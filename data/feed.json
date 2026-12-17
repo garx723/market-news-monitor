@@ -1,0 +1,917 @@
+{
+  "schema_version": 1,
+  "is_sample": true,
+  "generated_at": "2026-12-17T11:02:41Z",
+  "watchlist_version": "2026-12-17.1",
+  "window": {
+    "start": "2026-12-16T21:00:00Z",
+    "end": "2026-12-17T11:00:00Z"
+  },
+  "source_health": [
+    {
+      "source": "sec_edgar",
+      "status": "ok",
+      "items_fetched": 14,
+      "errors": []
+    },
+    {
+      "source": "google_news",
+      "status": "partial",
+      "items_fetched": 52,
+      "errors": [
+        "timeout: CRWV"
+      ]
+    },
+    {
+      "source": "yahoo_finance",
+      "status": "ok",
+      "items_fetched": 31,
+      "errors": []
+    },
+    {
+      "source": "finnhub",
+      "status": "ok",
+      "items_fetched": 18,
+      "errors": []
+    },
+    {
+      "source": "gemini",
+      "status": "ok",
+      "items_fetched": 9,
+      "errors": []
+    }
+  ],
+  "items": [
+    {
+      "id": "10be30677efb",
+      "ticker": "VRT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 95,
+      "tier": "Critical",
+      "headline": "Vertiv to Acquire Liquid-Cooling Technology Provider to Expand Data Center Thermal Portfolio",
+      "what_happened": "Vertiv announced a definitive agreement to acquire a privately held liquid-cooling technology provider. The deal is expected to close in the first quarter of 2027, subject to customary conditions; terms were not disclosed.",
+      "key_numbers": [],
+      "why_it_matters": "Expands Vertiv's liquid-cooling capacity for high-density AI racks; watch for integration costs and any update to 2027 guidance.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-16T21:30:00Z",
+      "first_seen_at": "2026-12-16T22:01:07Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+10 primary source (SEC filing or company release)"
+      ],
+      "sources": [
+        {
+          "title": "Vertiv to Acquire Liquid-Cooling Technology Provider to Expand Data Center Thermal Portfolio",
+          "url": "https://example.com/sample/vrt-acquisition-businesswire",
+          "publisher": "Business Wire",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-16T21:30:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Vertiv agrees to buy liquid-cooling firm as AI data center demand climbs - Reuters",
+          "url": "https://example.com/sample/vrt-acquisition-reuters",
+          "publisher": "Reuters",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T21:52:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "cdd8cb3c8b0d",
+      "ticker": "IREN",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 90,
+      "tier": "Critical",
+      "headline": "IREN Signs Multi-Year AI Cloud Services Contract Valued at Approximately $1.2 Billion",
+      "what_happened": "IREN announced a multi-year AI cloud services contract with a hyperscale customer, valued at approximately $1.2 billion over five years. Deployment is scheduled to begin in the second quarter of 2027.",
+      "key_numbers": [
+        "Contract value approximately $1.2 billion",
+        "Term: five years"
+      ],
+      "why_it_matters": "Contracted revenue of this size is material relative to IREN's market capitalization and de-risks its GPU capacity build-out.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-16T21:30:00Z",
+      "first_seen_at": "2026-12-16T22:01:07Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company"
+      ],
+      "sources": [
+        {
+          "title": "IREN Signs Multi-Year AI Cloud Services Contract Valued at Approximately $1.2 Billion",
+          "url": "https://example.com/sample/iren-contract-globenewswire",
+          "publisher": "GlobeNewswire",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-16T21:30:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "IREN Signs Multi-Year AI Cloud Services Contract Valued at Approximately $1.2 Billion",
+          "url": "https://example.com/sample/iren-contract-yahoo",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T21:41:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "9157e3fbfa6d",
+      "ticker": "ANET",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 90,
+      "tier": "Critical",
+      "headline": "Arista Networks Announces CFO Transition",
+      "what_happened": "Arista Networks said its Chief Financial Officer will step down and that a successor has been appointed effective January 2027. The outgoing CFO will remain in an advisory role through a transition period.",
+      "key_numbers": [],
+      "why_it_matters": "A CFO change ahead of the fiscal Q4 report can affect guidance philosophy; monitor the first earnings call under the new CFO.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-16T21:05:00Z",
+      "first_seen_at": "2026-12-16T22:01:07Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base exec_change_c_suite 80",
+        "+10 primary source (SEC filing or company release)"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ANET&type=8-K&dateb=&owner=include&count=40",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-16T21:10:12Z",
+          "form": "8-K",
+          "accession": "0001596532-26-000123"
+        },
+        {
+          "title": "Arista Networks Announces CFO Transition",
+          "url": "https://example.com/sample/anet-cfo-businesswire",
+          "publisher": "Business Wire",
+          "role": "secondary",
+          "kind": "press_release",
+          "published_at": "2026-12-16T21:05:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "fa60a8db6140",
+      "ticker": "AVGO",
+      "event_type": "Earnings",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 90,
+      "tier": "Critical",
+      "headline": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results",
+      "what_happened": "Broadcom reported fourth-quarter fiscal 2026 results and issued first-quarter fiscal 2027 revenue guidance. The company also declared a quarterly dividend.",
+      "key_numbers": [
+        "Fourth-quarter revenue $18.2 billion (illustrative)",
+        "Q1 FY2027 revenue guidance approximately $19.5 billion (illustrative)"
+      ],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance, with focus on AI semiconductor revenue.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-10T21:05:00Z",
+      "first_seen_at": "2026-12-11T11:01:44Z",
+      "is_new": false,
+      "cluster_size": 5,
+      "score_breakdown": [
+        "base earnings 90",
+        "+10 primary source (SEC filing or company release)",
+        "+5 corroborated by 3+ distinct publishers",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 2.02 Results of Operations and Financial Condition",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AVGO&type=8-K&dateb=&owner=include&count=40",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-10T21:10:05Z",
+          "form": "8-K",
+          "accession": "0001730168-26-000150"
+        },
+        {
+          "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results",
+          "url": "https://example.com/sample/avgo-q4-ir",
+          "publisher": "Broadcom Investor Relations",
+          "role": "secondary",
+          "kind": "press_release",
+          "published_at": "2026-12-10T21:05:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom forecasts first-quarter revenue above estimates on AI chip demand - Reuters",
+          "url": "https://example.com/sample/avgo-q4-reuters",
+          "publisher": "Reuters",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-10T21:30:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom Gives Upbeat Forecast as AI Chip Sales Climb - Bloomberg",
+          "url": "https://example.com/sample/avgo-q4-bloomberg",
+          "publisher": "Bloomberg",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-10T21:35:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom fourth-quarter results: here are the numbers - CNBC",
+          "url": "https://example.com/sample/avgo-q4-cnbc",
+          "publisher": "CNBC",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-10T21:40:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "0f11717f1c1f",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 80,
+      "tier": "High",
+      "headline": "Palantir awarded $480 million U.S. Army software contract",
+      "what_happened": "Palantir was awarded a U.S. Army contract worth up to $480 million for data integration and AI software, according to a Department of Defense contract announcement. Work is expected to run through 2031.",
+      "key_numbers": [
+        "Contract value up to $480 million"
+      ],
+      "why_it_matters": "Extends Palantir's U.S. government footprint; the award is a ceiling value, so realized revenue depends on task orders.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-16T22:40:00Z",
+      "first_seen_at": "2026-12-17T00:01:12Z",
+      "is_new": true,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 corroborated by 3+ distinct publishers",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "Palantir awarded $480 million U.S. Army software contract - Reuters",
+          "url": "https://example.com/sample/pltr-army-reuters",
+          "publisher": "Reuters",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-16T22:40:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir Wins Army Data Contract Worth Up to $480 Million - Bloomberg",
+          "url": "https://example.com/sample/pltr-army-bloomberg",
+          "publisher": "Bloomberg",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T22:55:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Army taps Palantir for $480M data integration award - Defense News",
+          "url": "https://example.com/sample/pltr-army-defensenews",
+          "publisher": "Defense News",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T23:30:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "1089404c00d5",
+      "ticker": "CRWD",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 80,
+      "tier": "High",
+      "headline": "CrowdStrike Expands Strategic Partnership with Global Systems Integrator to Deliver Falcon Platform",
+      "what_happened": "CrowdStrike announced an expanded strategic partnership with a global systems integrator to resell and deliver Falcon platform modules to enterprise customers. The agreement adds managed detection and response services built on Falcon.",
+      "key_numbers": [],
+      "why_it_matters": "Partner-led distribution can widen the enterprise funnel; watch for disclosure of partner-sourced ARR.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-16T21:15:00Z",
+      "first_seen_at": "2026-12-16T22:01:07Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+10 primary source (SEC filing or company release)"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike Expands Strategic Partnership with Global Systems Integrator to Deliver Falcon Platform",
+          "url": "https://example.com/sample/crwd-partnership-businesswire",
+          "publisher": "Business Wire",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-16T21:15:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike Expands Strategic Partnership with Global Systems Integrator to Deliver Falcon Platform",
+          "url": "https://example.com/sample/crwd-partnership-yahoo",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T21:20:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "31f77638f9e8",
+      "ticker": "ZS",
+      "event_type": "Capital Return",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 80,
+      "tier": "High",
+      "headline": "Zscaler Announces $1 Billion Share Repurchase Program",
+      "what_happened": "Zscaler's board authorized a share repurchase program of up to $1 billion of common stock. Repurchases may be made from time to time through open-market transactions or other means.",
+      "key_numbers": [
+        "Repurchase authorization up to $1 billion"
+      ],
+      "why_it_matters": "Signals confidence in free cash flow; compare the size to annual stock-based compensation to judge the net share-count impact.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-16T21:05:00Z",
+      "first_seen_at": "2026-12-16T22:01:07Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base capital_return_program 65",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "Zscaler Announces $1 Billion Share Repurchase Program",
+          "url": "https://example.com/sample/zs-buyback-businesswire",
+          "publisher": "Business Wire",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-16T21:05:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "cd2291cfab87",
+      "ticker": "IONQ",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": true,
+      "materiality": 75,
+      "tier": "High",
+      "headline": "IonQ Announces Pricing of $500 Million Public Offering of Common Stock",
+      "what_happened": "IonQ priced an underwritten public offering of common stock for gross proceeds of $500 million. The company said it intends to use the net proceeds for general corporate purposes, including potential acquisitions.",
+      "key_numbers": [
+        "Gross proceeds $500 million"
+      ],
+      "why_it_matters": "Equity issuance dilutes existing holders; the stated use of proceeds suggests more M&A may follow.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-17T03:05:00Z",
+      "first_seen_at": "2026-12-17T04:01:03Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base offering 60",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "IonQ Announces Pricing of $500 Million Public Offering of Common Stock",
+          "url": "https://example.com/sample/ionq-offering-businesswire",
+          "publisher": "Business Wire",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-17T03:05:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "IonQ raises $500 million in stock sale - Reuters",
+          "url": "https://example.com/sample/ionq-offering-reuters",
+          "publisher": "Reuters",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T03:31:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "6fd693820ad9",
+      "ticker": "MSFT",
+      "event_type": "Investor Event",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Microsoft to Webcast Fireside Chat at January Investor Conference",
+      "what_happened": "Microsoft will participate in a fireside chat at an investor conference in January. A live webcast will be available on the Microsoft Investor Relations website.",
+      "key_numbers": [],
+      "why_it_matters": "Management may update targets or strategy; watch for new long-term financial frameworks.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T21:30:00Z",
+      "first_seen_at": "2026-12-16T22:01:07Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base conference_presentation 50",
+        "+10 primary source (SEC filing or company release)"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft to Webcast Fireside Chat at January Investor Conference",
+          "url": "https://example.com/sample/msft-ir-webcast",
+          "publisher": "Microsoft Investor Relations",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-16T21:30:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "1d9d97ccf07b",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Nvidia CEO says demand for AI infrastructure remains strong heading into 2027",
+      "what_happened": "Nvidia's chief executive said in remarks at an industry event that customer demand for AI infrastructure remains strong heading into 2027. He did not provide new financial targets.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance at the next earnings report.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-17T02:10:00Z",
+      "first_seen_at": "2026-12-17T04:01:03Z",
+      "is_new": true,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO says demand for AI infrastructure remains strong heading into 2027 - Reuters",
+          "url": "https://example.com/sample/nvda-ceo-reuters",
+          "publisher": "Reuters",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T02:10:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia's CEO Says AI Infrastructure Demand Still Strong - Bloomberg",
+          "url": "https://example.com/sample/nvda-ceo-bloomberg",
+          "publisher": "Bloomberg",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T02:25:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO: AI demand remains strong into 2027 - CNBC",
+          "url": "https://example.com/sample/nvda-ceo-cnbc",
+          "publisher": "CNBC",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T02:40:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "fd61cdf3a433",
+      "ticker": "PANW",
+      "event_type": "SEC Filing",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks files quarterly report (10-Q)",
+      "what_happened": "Palo Alto Networks filed its quarterly report on Form 10-Q for the fiscal first quarter. The filing contains the full financial statements and updated risk factors.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-11-20T21:20:44Z",
+      "first_seen_at": "2026-11-21T11:01:30Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "10-Q: Quarterly report",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PANW&type=10-Q&dateb=&owner=include&count=40",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-11-20T21:20:44Z",
+          "form": "10-Q",
+          "accession": "0001327567-26-000088"
+        }
+      ]
+    },
+    {
+      "id": "bffd6bad823a",
+      "ticker": "QBTS",
+      "event_type": "SEC Filing",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "D-Wave Quantum files definitive proxy statement (DEF 14A)",
+      "what_happened": "D-Wave Quantum filed a definitive proxy statement with the SEC. The filing sets out proposals for an upcoming stockholder meeting.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T21:45:30Z",
+      "first_seen_at": "2026-12-16T22:01:07Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base proxy 35",
+        "+10 primary source (SEC filing or company release)"
+      ],
+      "sources": [
+        {
+          "title": "DEF 14A: Definitive proxy statement",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=QBTS&type=DEF 14A&dateb=&owner=include&count=40",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-16T21:45:30Z",
+          "form": "DEF 14A",
+          "accession": "0001907982-26-000210"
+        }
+      ]
+    },
+    {
+      "id": "9b7d9584ee7d",
+      "ticker": "RGTI",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Rigetti Computing Announces Availability of Its Latest Quantum System on a Public Cloud Platform",
+      "what_happened": "Rigetti Computing announced that its latest quantum processing system is now available to customers through a public cloud platform. Researchers can access the system on demand.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T21:20:00Z",
+      "first_seen_at": "2026-12-16T22:01:07Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "+10 primary source (SEC filing or company release)"
+      ],
+      "sources": [
+        {
+          "title": "Rigetti Computing Announces Availability of Its Latest Quantum System on a Public Cloud Platform",
+          "url": "https://example.com/sample/rgti-cloud-globenewswire",
+          "publisher": "GlobeNewswire",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-16T21:20:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "04bfaeb79f39",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Cloudflare CEO says AI crawler traffic is reshaping how websites are monetized",
+      "what_happened": "Cloudflare's CEO said in a television interview that AI crawler traffic is changing how publishers monetize content. He described the company's tools for controlling crawler access.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-15T14:00:00Z",
+      "first_seen_at": "2026-12-15T15:01:20Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cloudflare CEO says AI crawler traffic is reshaping how websites are monetized - CNBC",
+          "url": "https://example.com/sample/net-ceo-cnbc",
+          "publisher": "CNBC",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-15T14:00:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    }
+  ],
+  "tickers": {
+    "ANET": {
+      "name": "Arista Networks, Inc.",
+      "cik": "0001596532",
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-02-16",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=ANET",
+      "quartr_verified": false
+    },
+    "CRWD": {
+      "name": "CrowdStrike Holdings, Inc.",
+      "cik": null,
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-03-02",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=CRWD",
+      "quartr_verified": false
+    },
+    "ZS": {
+      "name": "Zscaler, Inc.",
+      "cik": null,
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-02-24",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=ZS",
+      "quartr_verified": false
+    },
+    "PANW": {
+      "name": "Palo Alto Networks, Inc.",
+      "cik": "0001327567",
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-02-17",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=PANW",
+      "quartr_verified": false
+    },
+    "NET": {
+      "name": "Cloudflare, Inc.",
+      "cik": null,
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-02-10",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=NET",
+      "quartr_verified": false
+    },
+    "NVDA": {
+      "name": "NVIDIA Corporation",
+      "cik": "0001045810",
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-02-24",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=NVDA",
+      "quartr_verified": false
+    },
+    "AVGO": {
+      "name": "Broadcom Inc.",
+      "cik": "0001730168",
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-03-04",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=AVGO",
+      "quartr_verified": false
+    },
+    "VRT": {
+      "name": "Vertiv Holdings Co",
+      "cik": null,
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-02-10",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=VRT",
+      "quartr_verified": false
+    },
+    "CRWV": {
+      "name": "CoreWeave, Inc.",
+      "cik": null,
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-02-24",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=CRWV",
+      "quartr_verified": false
+    },
+    "IREN": {
+      "name": "IREN Limited",
+      "cik": null,
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-02-12",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=IREN",
+      "quartr_verified": false
+    },
+    "NBIS": {
+      "name": "Nebius Group N.V.",
+      "cik": null,
+      "in_last_batch": true,
+      "next_event": null,
+      "quartr_url": "https://quartr.com/search?q=NBIS",
+      "quartr_verified": false
+    },
+    "MSFT": {
+      "name": "Microsoft Corporation",
+      "cik": "0000789019",
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-01-27",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=MSFT",
+      "quartr_verified": false
+    },
+    "PLTR": {
+      "name": "Palantir Technologies Inc.",
+      "cik": null,
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-02-01",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=PLTR",
+      "quartr_verified": false
+    },
+    "SHOP": {
+      "name": "Shopify Inc.",
+      "cik": null,
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-02-10",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=SHOP",
+      "quartr_verified": false
+    },
+    "PATH": {
+      "name": "UiPath, Inc.",
+      "cik": null,
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-03-10",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=PATH",
+      "quartr_verified": false
+    },
+    "IONQ": {
+      "name": "IonQ, Inc.",
+      "cik": null,
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-02-25",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=IONQ",
+      "quartr_verified": false
+    },
+    "QBTS": {
+      "name": "D-Wave Quantum Inc.",
+      "cik": "0001907982",
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-02-26",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=QBTS",
+      "quartr_verified": false
+    },
+    "RGTI": {
+      "name": "Rigetti Computing, Inc.",
+      "cik": null,
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-03-05",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=RGTI",
+      "quartr_verified": false
+    },
+    "IBM": {
+      "name": "International Business Machines Corporation",
+      "cik": "0000051143",
+      "in_last_batch": true,
+      "next_event": {
+        "type": "Earnings",
+        "date": "2027-01-20",
+        "source": "finnhub",
+        "confirmed": false
+      },
+      "quartr_url": "https://quartr.com/search?q=IBM",
+      "quartr_verified": false
+    }
+  }
+}

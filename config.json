@@ -1,0 +1,702 @@
+{
+  "config_version": 1,
+  "timezone": "America/New_York",
+  "schedule": {
+    "primary_run_hour_et": 6,
+    "daytime_refresh_enabled": true,
+    "daytime_refresh_hours_et": [
+      10,
+      13
+    ]
+  },
+  "digest": {
+    "market_close_hour_et": 16,
+    "early_close_hour_et": 13,
+    "retention_days": 30,
+    "stale_after_hours": 26,
+    "date_bucket": "ET calendar date (YYYY-MM-DD) of the cluster's earliest published_at",
+    "market_holidays": [
+      "2026-01-01",
+      "2026-01-19",
+      "2026-02-16",
+      "2026-04-03",
+      "2026-05-25",
+      "2026-06-19",
+      "2026-07-03",
+      "2026-09-07",
+      "2026-11-26",
+      "2026-12-25",
+      "2027-01-01",
+      "2027-01-18",
+      "2027-02-15",
+      "2027-03-26",
+      "2027-05-31",
+      "2027-06-18",
+      "2027-07-05",
+      "2027-09-06",
+      "2027-11-25",
+      "2027-12-24"
+    ],
+    "market_early_closes": [
+      "2026-11-27",
+      "2026-12-24",
+      "2027-11-26"
+    ],
+    "_holiday_note": "NYSE calendar. Verify against nyse.com each December and extend the list."
+  },
+  "sources": {
+    "sec_edgar": {
+      "enabled": true,
+      "company_tickers_url": "https://www.sec.gov/files/company_tickers.json",
+      "submissions_url_template": "https://data.sec.gov/submissions/CIK{cik}.json",
+      "filing_index_url_template": "https://www.sec.gov/Archives/edgar/data/{cik_int}/{accession_nodash}/{primary_document}",
+      "cik_cache_path": "data/cache/company_tickers.json",
+      "cik_cache_max_age_days": 7,
+      "max_requests_per_second": 8,
+      "timeout_seconds": 20,
+      "forms": [
+        "8-K",
+        "8-K/A",
+        "10-Q",
+        "10-K",
+        "10-K/A",
+        "DEF 14A"
+      ],
+      "include_foreign_issuer_forms": true,
+      "foreign_issuer_forms": [
+        "6-K",
+        "20-F",
+        "40-F"
+      ],
+      "_foreign_note": "Some watchlist names may file as foreign private issuers (6-K/20-F/40-F) instead of 8-K/10-K. 20-F/40-F score as periodic_report; 6-K scores as reg_fd_other unless text rules upgrade it.",
+      "lookback_days": 14,
+      "fetch_filing_text": true,
+      "filing_text_forms": [
+        "8-K",
+        "8-K/A",
+        "6-K"
+      ],
+      "max_filing_text_chars": 20000,
+      "periodic_scan_forms": [
+        "10-Q",
+        "10-K",
+        "10-K/A",
+        "20-F",
+        "40-F"
+      ],
+      "periodic_scan_max_bytes": 3000000,
+      "acceptance_time_is_eastern": true,
+      "_acceptance_note": "EDGAR's acceptanceDateTime carries a 'Z' suffix but is Eastern wall-clock time; the script converts it from America/New_York."
+    },
+    "google_news": {
+      "enabled": true,
+      "url_template": "https://news.google.com/rss/search?q={query}&hl=en-US&gl=US&ceid=US:en",
+      "query_template": "(\"{name}\" OR {ticker}) ({keywords})",
+      "keywords": [
+        "earnings",
+        "results",
+        "guidance",
+        "outlook",
+        "acquire",
+        "acquisition",
+        "merger",
+        "contract",
+        "partnership",
+        "CEO",
+        "CFO",
+        "dividend",
+        "buyback",
+        "repurchase",
+        "investor day",
+        "offering",
+        "8-K"
+      ],
+      "max_items_per_ticker": 40,
+      "timeout_seconds": 15,
+      "min_seconds_between_requests": 1.0,
+      "when": "3d",
+      "lookback_days": 3
+    },
+    "yahoo_finance": {
+      "enabled": true,
+      "url_template": "https://feeds.finance.yahoo.com/rss/2.0/headline?s={ticker}&region=US&lang=en-US",
+      "max_items_per_ticker": 30,
+      "timeout_seconds": 15,
+      "min_seconds_between_requests": 1.0,
+      "lookback_days": 3
+    },
+    "finnhub": {
+      "enabled": true,
+      "api_base": "https://finnhub.io/api/v1",
+      "company_news": true,
+      "earnings_calendar": true,
+      "company_profile": true,
+      "earnings_lookahead_days": 120,
+      "max_calls_per_minute": 55,
+      "timeout_seconds": 15,
+      "news_lookback_days": 3
+    },
+    "gemini": {
+      "enabled": true,
+      "api_url_template": "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+      "max_calls_per_run": 60,
+      "max_retries": 4,
+      "backoff_base_seconds": 4,
+      "backoff_max_seconds": 60,
+      "temperature": 0.1,
+      "max_input_chars": 6000,
+      "timeout_seconds": 45
+    }
+  },
+  "query": {
+    "name_strip_pattern": "(,?\\s+(Inc\\.?|Corporation|Corp\\.?|Holdings|Co\\.?|Ltd\\.?|Limited|N\\.V\\.|Group|plc|Technologies))+$",
+    "relevance_check": true,
+    "generic_name_words": [
+      "international",
+      "advanced",
+      "general",
+      "united",
+      "american",
+      "global",
+      "national",
+      "first",
+      "new",
+      "digital"
+    ],
+    "_relevance_note": "News is kept only if the headline or snippet names the company (name with suffixes stripped, or its distinctive first word) or shows the ticker in capitals."
+  },
+  "filters": {
+    "min_materiality": 25,
+    "require_keep_match_for_news": true,
+    "primary_sources_bypass_drop_patterns": true,
+    "_semantics": "Order: (1) SEC filings and company press releases skip drop_patterns. (2) News matching any drop_pattern is dropped with that rule's name as the reason. (3) News matching no keep_pattern is dropped with reason 'no_keep_match'. (4) Items scoring below min_materiality are dropped with reason 'below_min_materiality'. Patterns are case-insensitive Python regex tested against headline + ' ' + snippet.",
+    "keep_patterns": [
+      {
+        "name": "earnings",
+        "pattern": "\\b(earnings|quarterly results|financial results|(first|second|third|fourth)[- ]quarter|Q[1-4]\\b.*\\bresults|fiscal (year|\\d{4}) results|reports? (record )?revenue)\\b"
+      },
+      {
+        "name": "guidance",
+        "pattern": "\\b(guidance|outlook|forecasts?|projects? (revenue|sales|earnings))\\b"
+      },
+      {
+        "name": "sec_filing",
+        "pattern": "\\b(8-K|10-Q|10-K|DEF 14A|proxy statement|SEC filing|files with the SEC)\\b"
+      },
+      {
+        "name": "m_and_a",
+        "pattern": "\\b(acquire[sd]?|acquisition|merger|merge[sd]?|definitive agreement|divest\\w*|spin[- ]?off|takeover|buyout|agree[sd]? to (buy|acquire|purchase)|to buy|buys|to sell (its|the) \\w+ (unit|business|division))\\b"
+      },
+      {
+        "name": "contract_partnership",
+        "pattern": "\\b(contract|partnership|partners with|strategic (alliance|collaboration)|collaboration|multi-year (agreement|deal)|awarded|selected by|deal with|supply agreement)\\b"
+      },
+      {
+        "name": "investor_event",
+        "pattern": "\\b(investor day|analyst day|capital markets day|investor conference|fireside chat|to present at|presentation at|webcast)\\b"
+      },
+      {
+        "name": "executive",
+        "pattern": "\\b(CEO|CFO|chief (executive|financial|operating|technology) officer|president|chair(man|woman|person)?|board of directors)\\b"
+      },
+      {
+        "name": "capital_return",
+        "pattern": "\\b(dividend|buyback|share repurchase|repurchase (program|authorization))\\b"
+      },
+      {
+        "name": "financing",
+        "pattern": "\\b(offering|convertible|senior notes|at-the-market|private placement|credit facility|term loan)\\b"
+      },
+      {
+        "name": "distress",
+        "pattern": "\\b(bankruptcy|chapter 11|going concern|delist\\w*|non-reliance|restat\\w+|material weakness)\\b"
+      },
+      {
+        "name": "company_announcement",
+        "pattern": "\\b(announces|unveils|launches|introduces)\\b"
+      }
+    ],
+    "drop_patterns": [
+      {
+        "name": "top_n_list",
+        "pattern": "\\b(top|best)\\s+\\d+\\s+\\w*\\s*(stocks?|picks|shares|names)\\b|\\bstocks? to (buy|watch|sell|own)\\b"
+      },
+      {
+        "name": "if_you_invested",
+        "pattern": "\\bif you('d| had)? invested\\b|\\$[\\d,]+ invested\\b|\\bcould (make you|turn) .* millionaire\\b"
+      },
+      {
+        "name": "price_action_recap",
+        "pattern": "\\bwhy .{0,60}\\b(stock|shares)\\b.{0,30}\\b(up|down|soar\\w*|jump\\w*|plung\\w*|sink\\w*|fall\\w*|ris\\w*|mov\\w*|trading|rall\\w*|surg\\w*|tank\\w*|slid\\w*)\\b|\\b(stock|shares) (is |are )?(up|down) \\d+(\\.\\d+)?%|\\b(gains?|drops?|falls?|rises?|jumps?|slides?|sinks?) \\d+(\\.\\d+)?% (today|on|in)\\b|\\bstock (is )?(soaring|plunging|sinking|climbing) today\\b"
+      },
+      {
+        "name": "listicle",
+        "pattern": "\\b\\d+\\s+(reasons|things|ways|signs)\\b|\\b(must-own|unstoppable|millionaire-maker|no-brainer|screaming buy)\\b|\\b(should you buy|is it (a buy|too late)|buy (now|and hold)( forever)?)\\b"
+      },
+      {
+        "name": "analyst_pt_roundup",
+        "pattern": "\\bprice targets?\\b|\\banalysts? (are )?(bullish|bearish|weigh in)\\b|\\b(upgrade[sd]?|downgrade[sd]?|reiterate[sd]?|initiates? coverage)\\b|\\banalyst ratings?\\b"
+      },
+      {
+        "name": "trading_noise",
+        "pattern": "\\b(unusual options|options activity|short interest|technical analysis|chart pattern|stock forecast|price prediction)\\b"
+      },
+      {
+        "name": "earnings_preview",
+        "pattern": "\\b(what to expect|earnings preview|ahead of earnings|options traders|whisper number)\\b"
+      }
+    ]
+  },
+  "classification": {
+    "sec_8k_items": {
+      "1.01": {
+        "event_type": "M&A / Contract",
+        "base_key": "major_contract",
+        "watch": false
+      },
+      "2.01": {
+        "event_type": "M&A / Contract",
+        "base_key": "ma_definitive",
+        "watch": false
+      },
+      "1.03": {
+        "event_type": "SEC Filing",
+        "base_key": "distress",
+        "watch": true,
+        "sentiment": "Negative"
+      },
+      "3.01": {
+        "event_type": "SEC Filing",
+        "base_key": "distress",
+        "watch": true,
+        "sentiment": "Negative"
+      },
+      "4.02": {
+        "event_type": "SEC Filing",
+        "base_key": "distress",
+        "watch": true,
+        "sentiment": "Negative"
+      },
+      "2.02": {
+        "event_type": "Earnings",
+        "base_key": "earnings",
+        "watch": false
+      },
+      "5.02": {
+        "event_type": "Executive Change",
+        "base_key": "officer_director_change",
+        "watch": true,
+        "c_suite_base_key": "exec_change_c_suite"
+      },
+      "7.01": {
+        "event_type": "Other",
+        "base_key": "reg_fd_other",
+        "watch": false,
+        "presentation_upgrade": true
+      },
+      "8.01": {
+        "event_type": "Other",
+        "base_key": "reg_fd_other",
+        "watch": false,
+        "presentation_upgrade": true
+      },
+      "2.03": {
+        "event_type": "SEC Filing",
+        "base_key": "offering",
+        "watch": true
+      },
+      "3.02": {
+        "event_type": "SEC Filing",
+        "base_key": "offering",
+        "watch": true
+      }
+    },
+    "sec_multi_item_rule": "highest_base_score",
+    "c_suite_pattern": "\\b(chief executive officer|chief financial officer|CEO|CFO|principal executive officer|principal financial officer)\\b",
+    "presentation_upgrade": {
+      "pattern": "\\b(investor presentation|slide|deck|investor day|analyst day|conference presentation|presentation)\\b",
+      "event_type": "Investor Event",
+      "base_key": "conference_presentation",
+      "investor_day_pattern": "\\b(investor day|analyst day|capital markets day)\\b",
+      "investor_day_base_key": "investor_day"
+    },
+    "sec_form_rules": {
+      "10-Q": {
+        "event_type": "SEC Filing",
+        "base_key": "periodic_report"
+      },
+      "10-K": {
+        "event_type": "SEC Filing",
+        "base_key": "periodic_report"
+      },
+      "10-K/A": {
+        "event_type": "SEC Filing",
+        "base_key": "periodic_report",
+        "watch": true
+      },
+      "20-F": {
+        "event_type": "SEC Filing",
+        "base_key": "periodic_report"
+      },
+      "40-F": {
+        "event_type": "SEC Filing",
+        "base_key": "periodic_report"
+      },
+      "6-K": {
+        "event_type": "SEC Filing",
+        "base_key": "reg_fd_other"
+      },
+      "DEF 14A": {
+        "event_type": "SEC Filing",
+        "base_key": "proxy"
+      }
+    },
+    "event_rules": [
+      {
+        "name": "distress",
+        "event_type": "SEC Filing",
+        "base_key": "distress",
+        "watch": true,
+        "pattern": "\\b(bankruptcy|chapter 11|going concern|delisting notice|delist\\w*|non-reliance|restat(e|es|ed|ement)|material weakness)\\b"
+      },
+      {
+        "name": "guidance",
+        "event_type": "Guidance",
+        "base_key": "guidance",
+        "pattern": "\\b(rais\\w*|lower\\w*|cut\\w*|withdr[ae]w\\w*|suspend\\w*|boost\\w*|trim\\w*|reaffirm\\w*|lift\\w*|updat\\w*)\\b.{0,40}\\b(guidance|outlook|forecast)\\b|\\b(guidance|outlook|forecast)\\b.{0,20}\\b(raised|lowered|cut|withdrawn|suspended)\\b|\\b(forecasts?|projects?|sees|expects?)\\b.{0,40}\\b(revenue|sales|earnings|EPS|profit)\\b"
+      },
+      {
+        "name": "earnings",
+        "event_type": "Earnings",
+        "base_key": "earnings",
+        "pattern": "\\b(reports?|announces?|posts?|delivers?)\\b.{0,60}\\b(results|earnings|quarter)\\b|\\b(quarterly|financial) results\\b|\\bQ[1-4]\\b.{0,20}\\b(results|earnings)\\b|\\b(first|second|third|fourth)[- ]quarter\\b.{0,30}\\b(results|earnings|revenue|profit|sales)\\b|\\b(beats?|miss(es)?|tops?)\\b.{0,30}\\bestimates\\b"
+      },
+      {
+        "name": "ma_definitive",
+        "event_type": "M&A / Contract",
+        "base_key": "ma_definitive",
+        "pattern": "\\b(to acquire|acquires|acquired|acquisition of|definitive (merger )?agreement|to merge|merger agreement|completes? (the )?acquisition|agree\\w* to (buy|purchase|acquire)|to buy|buys|divest\\w*|to sell (its|the)|spin[- ]?off)\\b"
+      },
+      {
+        "name": "exec_change_c_suite",
+        "event_type": "Executive Change",
+        "base_key": "exec_change_c_suite",
+        "watch": true,
+        "pattern": "\\b(CEO|CFO|chief executive|chief financial)\\b.{0,80}\\b(appoint\\w*|names?|named|step(s|ping)? down|resign\\w*|retire\\w*|depart\\w*|succeed\\w*|transition|hire[sd]?|promot\\w*)\\b|\\b(appoint\\w*|names?|named)\\b.{0,60}\\b(CEO|CFO|chief executive officer|chief financial officer)\\b"
+      },
+      {
+        "name": "officer_director",
+        "event_type": "Executive Change",
+        "base_key": "officer_director_change",
+        "pattern": "\\b(appoint\\w*|names?|named|elect\\w*|resign\\w*|retire\\w*|step(s|ping)? down)\\b.{0,60}\\b(board|director|officer|president|chair\\w*)\\b"
+      },
+      {
+        "name": "investor_day",
+        "event_type": "Investor Event",
+        "base_key": "investor_day",
+        "pattern": "\\b(investor day|analyst day|capital markets day)\\b"
+      },
+      {
+        "name": "conference",
+        "event_type": "Investor Event",
+        "base_key": "conference_presentation",
+        "pattern": "\\b(to present at|present at|presentation at|fireside chat|participate in .{0,40}conference|investor conference|webcast)\\b"
+      },
+      {
+        "name": "capital_return",
+        "event_type": "Capital Return",
+        "base_key": "capital_return_program",
+        "pattern": "\\b(share repurchase|buyback|repurchase (program|authorization)|authoriz\\w* .{0,30}repurchase|special dividend|initiat\\w* .{0,20}dividend|(rais|increas|cut|suspend)\\w* .{0,20}dividend|dividend (increase|cut|initiation))\\b"
+      },
+      {
+        "name": "routine_dividend",
+        "event_type": "Capital Return",
+        "base_key": "routine_dividend",
+        "pattern": "\\bdeclares? .{0,30}(quarterly|regular|cash) dividend\\b"
+      },
+      {
+        "name": "offering",
+        "event_type": "SEC Filing",
+        "base_key": "offering",
+        "watch": true,
+        "pattern": "\\b(public offering|pricing of|prices? .{0,30}offering|convertible (senior )?notes|senior notes|at-the-market|private placement|registered direct)\\b"
+      },
+      {
+        "name": "major_contract",
+        "event_type": "M&A / Contract",
+        "base_key": "major_contract",
+        "pattern": "\\b(contract|partnership|partners with|strategic (alliance|collaboration)|collaboration|multi-year (agreement|deal)|awarded|selected by|deal with|supply agreement)\\b"
+      },
+      {
+        "name": "executive_statement",
+        "event_type": "Executive Statement",
+        "base_key": "executive_statement",
+        "pattern": "\\b(CEO|CFO|chief executive|chief financial)\\b.{0,60}\\b(says?|said|told|interview|comments?|warns?|expects?|sees|letter to shareholders)\\b"
+      },
+      {
+        "name": "periodic_report",
+        "event_type": "SEC Filing",
+        "base_key": "periodic_report",
+        "pattern": "\\b(10-Q|10-K|annual report|quarterly report)\\b"
+      }
+    ],
+    "fallback": {
+      "event_type": "Other",
+      "base_key": "other"
+    },
+    "sentiment": {
+      "positive_pattern": "\\b(beat\\w*|tops?|topped|exceed\\w*|record|rais\\w* .{0,20}(guidance|outlook|forecast|dividend)|wins?|won|awarded|selected|signs? .{0,40}(contract|agreement|deal)|expand\\w* .{0,20}partnership|authoriz\\w* .{0,30}repurchase|repurchase program|increas\\w* .{0,20}dividend|above estimates|strong(er)? than expected|accelerat\\w*)\\b",
+      "negative_pattern": "\\b(miss(es|ed)?|falls? short|cut\\w* .{0,20}(guidance|outlook|forecast|dividend)|lower\\w* .{0,20}(guidance|outlook|forecast)|withdr[ae]w\\w*|layoffs?|restat\\w+|material weakness|going concern|delist\\w*|investigation|subpoena|lawsuit|class action|recall|breach|outage|dilut\\w*|default|impairment|weaker than expected)\\b",
+      "watch_pattern": "\\b(probe|investigation|strategic alternatives|reportedly|in talks|exploring|considering|rumou?r\\w*|people familiar|according to (people|sources)|step(s|ping)? down|departure|transition|interim|offering|convertible|under review)\\b",
+      "_rule": "Per article: Positive if only positive matches; Negative if only negative; Neutral if neither or both (watch = true when both). Per cluster: the primary source's sentiment, or if that is Neutral, the coverage's consensus when no source disagrees. watch is also true when watch_pattern matches or a classification rule sets watch."
+    }
+  },
+  "scoring": {
+    "base_scores": {
+      "distress": 95,
+      "earnings": 90,
+      "guidance": 90,
+      "ma_definitive": 85,
+      "exec_change_c_suite": 80,
+      "major_contract": 70,
+      "investor_day": 70,
+      "capital_return_program": 65,
+      "periodic_report": 60,
+      "offering": 60,
+      "officer_director_change": 55,
+      "conference_presentation": 50,
+      "executive_statement": 45,
+      "routine_dividend": 40,
+      "reg_fd_other": 40,
+      "proxy": 35,
+      "other": 30
+    },
+    "modifiers": {
+      "primary_source": 10,
+      "corroborated": 5,
+      "corroboration_min_publishers": 3,
+      "quantified_figure": 5,
+      "periodic_report_red_flag": 10,
+      "large_deal_value": 5,
+      "older_than_24h": -10,
+      "older_than_72h": -20
+    },
+    "quantified_figure_pattern": "(\\$\\s?\\d[\\d,.]*\\s?(billion|million|thousand|bn|mn|[BMK])?\\b|\\b\\d+(\\.\\d+)?\\s?%|\\bEPS\\b.{0,20}\\d|\\b(revenue|sales)\\b.{0,30}\\d)",
+    "periodic_report_red_flag_pattern": "\\b(identified (a|two|several|certain) material weakness(es)?|material weakness(es)? (existed|exists|was identified|were identified)|substantial doubt about (the company's|our|its) ability to continue as a going concern|restatement of (our|the company's|its)? ?previously issued|non-reliance on previously issued)\\b",
+    "deal_value_pattern": "(?:\\$|USD\\s?)\\s?(\\d[\\d,]*(?:\\.\\d+)?)\\s?(billion|bn|B|million|mn|M)\\b",
+    "large_deal": {
+      "pct_of_market_cap": 5,
+      "fallback_min_usd": 1000000000,
+      "_note": "Market cap comes from Finnhub /stock/profile2 when enabled; otherwise the fallback absolute threshold applies."
+    },
+    "corroboration_rule": "Count distinct publishers in the cluster. A wire release and its aggregator reprints (Yahoo Finance, MSN, etc.) count as one publisher.",
+    "age_reference": "generated_at of the current run, measured against the item's published_at",
+    "tiers": [
+      {
+        "name": "Critical",
+        "min": 85,
+        "max": 100
+      },
+      {
+        "name": "High",
+        "min": 65,
+        "max": 84
+      },
+      {
+        "name": "Medium",
+        "min": 45,
+        "max": 64
+      },
+      {
+        "name": "Low",
+        "min": 25,
+        "max": 44
+      }
+    ]
+  },
+  "clustering": {
+    "window_hours": 48,
+    "title_similarity_threshold": 0.8,
+    "similar_event_types": [
+      [
+        "Earnings",
+        "Guidance"
+      ],
+      [
+        "M&A / Contract"
+      ],
+      [
+        "Executive Change",
+        "Executive Statement"
+      ],
+      [
+        "SEC Filing"
+      ],
+      [
+        "Investor Event"
+      ],
+      [
+        "Capital Return"
+      ],
+      [
+        "Other"
+      ]
+    ],
+    "id_formula": "sha1(ticker + '|' + event_type + '|' + normalized_primary_title + '|' + date_bucket).hexdigest()[:12]",
+    "wire_publishers": [
+      "Business Wire",
+      "PR Newswire",
+      "GlobeNewswire",
+      "Accesswire",
+      "Newsfile",
+      "ACCESS Newswire"
+    ],
+    "aggregator_publishers": [
+      "Yahoo Finance",
+      "Yahoo",
+      "MSN",
+      "Morningstar",
+      "MarketScreener",
+      "Nasdaq",
+      "Nasdaq.com",
+      "Benzinga",
+      "Stock Titan",
+      "Finnhub",
+      "TradingView",
+      "MarketWatch Press Release"
+    ],
+    "tier1_publishers": [
+      "Reuters",
+      "Associated Press",
+      "AP",
+      "AP News",
+      "Bloomberg",
+      "The Wall Street Journal",
+      "WSJ",
+      "Financial Times",
+      "FT"
+    ],
+    "company_ir_url_patterns": [
+      "://ir\\.",
+      "://investors?\\.",
+      "://investor\\.",
+      "/investor-relations",
+      "/news-releases?/",
+      "/press-releases?/",
+      "/newsroom/"
+    ],
+    "source_rank": {
+      "sec_filing": 1,
+      "press_release": 2,
+      "tier1_news": 3,
+      "other": 4
+    },
+    "normalization": {
+      "steps": [
+        "strip a trailing ' - <publisher>', ' | <publisher>' or ' — <publisher>' segment when <publisher> equals the source's publisher or any name in wire/aggregator/tier1 lists",
+        "lowercase",
+        "replace every character that is not a letter, digit or whitespace with a space",
+        "split on whitespace and drop stopwords",
+        "join with single spaces"
+      ],
+      "stopwords": [
+        "a",
+        "an",
+        "and",
+        "are",
+        "as",
+        "at",
+        "be",
+        "by",
+        "for",
+        "from",
+        "has",
+        "have",
+        "in",
+        "inc",
+        "is",
+        "it",
+        "its",
+        "of",
+        "on",
+        "or",
+        "that",
+        "the",
+        "to",
+        "was",
+        "will",
+        "with",
+        "corp",
+        "corporation",
+        "co",
+        "ltd",
+        "plc",
+        "announces",
+        "announced",
+        "says",
+        "said"
+      ]
+    },
+    "wire_reprint_similarity": 0.7,
+    "anchor_rules": {
+      "_note": "Different outlets write different headlines for the same event. A news article joins a cluster when the cluster holds a primary source (SEC filing or company release) of an event type in the same group, published within `hours`, and the normalized titles share at least `min_token_overlap` (Jaccard).",
+      "Earnings": {
+        "hours": 24,
+        "min_token_overlap": 0.0
+      },
+      "Guidance": {
+        "hours": 24,
+        "min_token_overlap": 0.0
+      },
+      "Executive Change": {
+        "hours": 24,
+        "min_token_overlap": 0.15
+      },
+      "M&A / Contract": {
+        "hours": 24,
+        "min_token_overlap": 0.2
+      },
+      "Capital Return": {
+        "hours": 24,
+        "min_token_overlap": 0.2
+      },
+      "SEC Filing": {
+        "hours": 24,
+        "min_token_overlap": 0.25
+      }
+    }
+  },
+  "summaries": {
+    "not_reported": "Not reported",
+    "max_key_numbers": 4,
+    "extractive_sentence_count": 2,
+    "key_number_sentence_pattern": "(\\$|%|\\bEPS\\b|\\brevenue\\b|\\bguidance\\b|\\boutlook\\b)",
+    "number_token_pattern": "\\$?\\d[\\d,]*(?:\\.\\d+)?\\s?(?:%|billion|million|thousand|bn|mn|[BMK]\\b)?",
+    "why_it_matters_templates": {
+      "Earnings": "Earnings print; compare against consensus and prior guidance.",
+      "Guidance": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "SEC Filing": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "Investor Event": "Management may update targets or strategy; watch for new long-term financial frameworks.",
+      "M&A / Contract": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "Executive Change": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "Executive Statement": "Management commentary may signal demand trends; verify against formal guidance.",
+      "Capital Return": "Signals management's view of cash generation and valuation; compare size to market cap and free cash flow.",
+      "Other": "Company-specific development; assess relevance to the investment thesis."
+    }
+  },
+  "quartr": {
+    "fallback_url_template": "https://quartr.com/search?q={ticker}",
+    "verified": false,
+    "label": "unverified"
+  },
+  "output": {
+    "feed_path": "data/feed.json",
+    "schema_version": 1,
+    "diff_ignore_fields": [
+      "generated_at",
+      "window.end"
+    ],
+    "heartbeat_hours": 20,
+    "_heartbeat_note": "If content is unchanged the file is not rewritten (no commit), unless the existing generated_at is older than heartbeat_hours, so 'Last Updated' and the stale banner stay truthful on quiet days."
+  }
+}

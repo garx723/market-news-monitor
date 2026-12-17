@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content="Material corporate news for a watchlist of up to 25 stocks, refreshed before 7:00 AM ET each weekday." />
+  <title>Material News Monitor</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d4ed8'/%3E%3Cpath d='M7 22l6-7 4 4 8-9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <!--
+    Pinned CDN dependencies. Bump these deliberately, never to "latest".
+    - React 18.3.1: React 19 no longer ships UMD builds, so 18.3.1 is the newest version usable via <script> tags.
+    - Babel standalone 7.29.0: compiles App.jsx (JSX) in the browser.
+    - lucide-react 0.562.0: one of the last releases with a UMD build (1.x dropped it). It reads the React global
+      as `window.react` (lowercase), which is aliased below.
+    - Tailwind Play CDN 3.4.17: v3, matching the core utility classes used in Claude Artifacts.
+  -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+  <script>window.react = window.React;</script>
+  <script crossorigin src="https://unpkg.com/lucide-react@0.562.0/dist/umd/lucide-react.min.js"></script>
+  <script crossorigin src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js"></script>
+
+  <style>
+    html { -webkit-text-size-adjust: 100%; }
+    body { margin: 0; }
+    #boot { font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 24px; color: #111827; }
+    #boot.error { color: #991b1b; }
+    #boot code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+</head>
+<body>
+  <div id="root"><div id="boot" role="status">Loading Material News Monitor…</div></div>
+
+  <script>
+    /*
+     * Boot loader.
+     *
+     * Why this loader exists (deviation from "just mount App.jsx"):
+     * App.jsx is written as an ES module so it can be pasted into a Claude Artifact unchanged
+     * (`import ... from "react"`, `import ... from "lucide-react"`, `export default function App`).
+     * Babel standalone only compiles code; it cannot resolve bare module imports in the browser.
+     * So this loader fetches App.jsx, rewrites those import/export lines to use the UMD globals
+     * loaded above (React, LucideReact), compiles the JSX with Babel, and mounts the component.
+     * Nothing else in App.jsx is changed.
+     *
+     * Note: fetch() needs http(s). Opening index.html from disk (file://) won't work.
+     * For local testing, run: python3 -m http.server 8000  then open http://localhost:8000
+     */
+    (function () {
+      var bootEl = document.getElementById("boot");
+
+      function fail(message, detail) {
+        if (!bootEl) {
+          document.getElementById("root").innerHTML = '<div id="boot"></div>';
+          bootEl = document.getElementById("boot");
+        }
+        bootEl.className = "error";
+        bootEl.setAttribute("role", "alert");
+        bootEl.innerHTML = "";
+        var strong = document.createElement("strong");
+        strong.textContent = "Couldn't start the app: " + message;
+        bootEl.appendChild(strong);
+        if (detail) {
+          var pre = document.createElement("pre");
+          pre.style.whiteSpace = "pre-wrap";
+          pre.textContent = String(detail);
+          bootEl.appendChild(pre);
+        }
+      }
+
+      /* Map `{ a, b as c }` import specifiers to `{ a, b: c }` destructuring. */
+      function namedToDestructure(spec) {
+        return spec.replace(/\b([A-Za-z_$][\w$]*)\s+as\s+([A-Za-z_$][\w$]*)/g, "$1: $2");
+      }
+
+      var MODULE_GLOBALS = {
+        "react": "React",
+        "react-dom": "ReactDOM",
+        "react-dom/client": "ReactDOM",
+        "lucide-react": "LucideReact"
+      };
+
+      function rewriteModuleSyntax(src) {
+        var out = src.replace(/^\s*import\s+([\s\S]*?)\s+from\s+["']([^"']+)["'];?/gm, function (_m, clause, mod) {
+          var globalName = MODULE_GLOBALS[mod];
+          if (!globalName) throw new Error("Unsupported import from '" + mod + "' in App.jsx");
+          var lines = [];
+          var defaultMatch = /^([A-Za-z_$][\w$]*)\s*(,|$)/.exec(clause.trim());
+          var named = /\{([\s\S]*)\}/.exec(clause);
+          var star = /\*\s+as\s+([A-Za-z_$][\w$]*)/.exec(clause);
+          if (defaultMatch && defaultMatch[1] !== globalName) lines.push("var " + defaultMatch[1] + " = " + globalName + ";");
+          if (star) lines.push("var " + star[1] + " = " + globalName + ";");
+          if (named) lines.push("var {" + namedToDestructure(named[1]) + "} = " + globalName + ";");
+          return lines.join("\n");
+        });
+        out = out.replace(/export\s+default\s+function\s+([A-Za-z_$][\w$]*)/, "function $1");
+        return out;
+      }
+
+      function missingGlobals() {
+        var missing = [];
+        if (!window.React) missing.push("React");
+        if (!window.ReactDOM) missing.push("ReactDOM");
+        if (!window.Babel) missing.push("Babel standalone");
+        return missing;
+      }
+
+      async function boot() {
+        var missing = missingGlobals();
+        if (missing.length) {
+          fail("these libraries didn't load from the CDN: " + missing.join(", ") + ". Check your connection or content blockers, then reload.");
+          return;
+        }
+        /* If the icon library fails to load, render nothing in place of each icon instead of crashing. */
+        var Icons = window.LucideReact || new Proxy({}, { get: function () { return function () { return null; }; } });
+
+        var source;
+        try {
+          var res = await fetch("./App.jsx?t=" + Date.now(), { cache: "no-store" });
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          source = await res.text();
+        } catch (e) {
+          fail("App.jsx could not be fetched (" + (e && e.message ? e.message : e) + ").",
+            location.protocol === "file:" ? "This page must be served over http(s). Locally, run: python3 -m http.server 8000" : "");
+          return;
+        }
+
+        var compiled;
+        try {
+          var rewritten = rewriteModuleSyntax(source);
+          compiled = window.Babel.transform(rewritten, {
+            filename: "App.jsx",
+            presets: [["react", { runtime: "classic" }]],
+            sourceType: "script"
+          }).code;
+        } catch (e) {
+          fail("App.jsx failed to compile.", e && e.message ? e.message : e);
+          return;
+        }
+
+        try {
+          var factory = new Function("React", "ReactDOM", "LucideReact", compiled + "\nreturn App;");
+          var App = factory(window.React, window.ReactDOM, Icons);
+          var root = window.ReactDOM.createRoot(document.getElementById("root"));
+          root.render(window.React.createElement(App));
+        } catch (e) {
+          fail("App.jsx failed to run.", e && e.stack ? e.stack : e);
+        }
+      }
+
+      boot();
+    })();
+  </script>
+  <noscript>This app needs JavaScript enabled.</noscript>
+</body>
+</html>

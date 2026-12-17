@@ -1,0 +1,135 @@
+name: Daily news
+
+# ------------------------------------------------------------------------------------------------
+# Schedule (DST-safe)
+# GitHub cron runs in UTC only, and Eastern Time shifts between UTC-5 (EST) and UTC-4 (EDT).
+# Each slot is therefore scheduled twice, one hour apart. scripts/fetch_news.py checks the
+# America/New_York clock and proceeds only in the configured ET hour (config.json: schedule), so
+# exactly one of each pair does real work and the other exits immediately.
+#
+# GitHub scheduled runs are best-effort and are often delayed 15-45 minutes (sometimes longer)
+# at busy times. Targeting ~6:00 AM ET leaves that much slack and still lands before 7:00 AM ET.
+# ------------------------------------------------------------------------------------------------
+on:
+  schedule:
+    - cron: "0 10 * * 1-5"   # 6:00 AM EDT / 5:00 AM EST   (primary)
+    - cron: "0 11 * * 1-5"   # 7:00 AM EDT / 6:00 AM EST   (primary)
+    - cron: "0 14 * * 1-5"   # 10:00 AM EDT / 9:00 AM EST  (optional daytime refresh)
+    - cron: "0 15 * * 1-5"   # 11:00 AM EDT / 10:00 AM EST (optional daytime refresh)
+    - cron: "0 17 * * 1-5"   # 1:00 PM EDT / 12:00 PM EST  (optional daytime refresh)
+    - cron: "0 18 * * 1-5"   # 2:00 PM EDT / 1:00 PM EST   (optional daytime refresh)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Skip the time gate and write feed.json even if nothing changed"
+        type: boolean
+        default: true
+  # Redeploy the site when you push changes (watchlist.json, App.jsx, config.json, ...).
+  # Pushes made by this workflow's own bot commit do not re-trigger it (GITHUB_TOKEN pushes never do).
+  push:
+    branches: [main]
+    paths-ignore:
+      - "**.md"
+
+permissions:
+  contents: write   # commit data/feed.json
+  pages: write      # deploy to GitHub Pages
+  id-token: write   # required by actions/deploy-pages
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Fetch, score and commit feed
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      changed: ${{ steps.fetch.outputs.changed }}
+      skipped: ${{ steps.fetch.outputs.skipped }}
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Cache SEC ticker-to-CIK map
+        uses: actions/cache@v6
+        with:
+          path: data/cache
+          key: sec-cik-${{ github.run_id }}
+          restore-keys: sec-cik-
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch news and build feed
+        id: fetch
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force && '--force' || '' }}
+        # A non-zero exit (no usable results / all sources failed) fails the job, leaves the
+        # previous data/feed.json untouched, and skips the commit and deploy.
+        run: python scripts/fetch_news.py $FORCE
+
+      - name: Commit feed.json if it changed
+        if: steps.fetch.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/feed.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Update feed.json ($(TZ=America/New_York date '+%Y-%m-%d %H:%M %Z'))"
+          for attempt in 1 2 3 4; do
+            if git push origin HEAD:${GITHUB_REF_NAME}; then exit 0; fi
+            echo "Push failed (attempt $attempt); rebasing and retrying..."
+            sleep $((attempt * 5))
+            git pull --rebase origin ${GITHUB_REF_NAME}
+          done
+          echo "::error::Could not push feed.json after 4 attempts"
+          exit 1
+
+  # Pages source is "GitHub Actions": the site is deployed by this job, not by a branch build.
+  # It runs after a successful update that changed the feed, after any manual run, and on pushes.
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: update
+    if: >-
+      always() &&
+      (github.event_name == 'push' ||
+       (needs.update.result == 'success' &&
+        (needs.update.outputs.changed == 'true' || github.event_name == 'workflow_dispatch')))
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the latest commit (including the bot's feed commit)
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v5
