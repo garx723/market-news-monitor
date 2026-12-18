@@ -13,8 +13,8 @@ import React, { useState, useEffect, useMemo, useRef, useCallback } from "react"
 import {
   RefreshCw, Search, Sun, Moon, List, LayoutGrid, X, Plus, Trash2, Download, AlertTriangle, CheckCircle2,
   Circle, Eye, ExternalLink, TrendingUp, TrendingDown, Minus, Activity, Clock, ChevronRight, Pencil, Check,
-  Info, Calendar, FileText, Link2, Rows, AlignJustify, RotateCcw, Copy, XCircle, Loader2, Presentation,
-  BarChart3, Inbox,
+  Info, Calendar, FileText, Link2, RotateCcw, Copy, XCircle, Loader2, Presentation,
+  BarChart3, Inbox, ChevronDown, SlidersHorizontal, Keyboard,
 } from "lucide-react";
 
 /* ------------------------------------------------------------------------------------------------
@@ -58,6 +58,7 @@ const DEFAULT_PREFS = {
   sentiment: "All",
   tier: "All",
   unreadOnly: false,
+  dashSort: "activity",
 };
 
 const SOURCE_LABELS = {
@@ -1032,69 +1033,103 @@ const SAMPLE_FEED = {
 
 const THEMES = {
   light: {
-    page: "bg-gray-50 text-gray-900",
+    page: "bg-slate-50 text-slate-900",
     surface: "bg-white",
-    surfaceRead: "bg-gray-50",
-    surfaceAlt: "bg-gray-100",
-    border: "border-gray-200",
-    borderStrong: "border-gray-300",
+    surfaceRead: "bg-white",
+    surfaceAlt: "bg-slate-100",
+    card: "bg-white border-slate-200 shadow-sm hover:shadow-md",
+    border: "border-slate-200",
+    borderStrong: "border-slate-300",
     newBorder: "border-blue-600",
-    text: "text-gray-900",
-    muted: "text-gray-600",
-    input: "bg-white border-gray-400 text-gray-900 placeholder-gray-500",
-    link: "text-blue-800 hover:text-blue-900",
+    text: "text-slate-900",
+    body: "text-slate-700",
+    muted: "text-slate-600",
+    input: "bg-white border-slate-300 text-slate-900 placeholder-slate-500",
+    link: "text-blue-700 hover:text-blue-900",
     focus: "focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 focus-visible:ring-offset-white",
     focusCard: "focus:outline-none focus:ring-2 focus:ring-blue-600",
-    btn: "bg-white border-gray-300 text-gray-900 hover:bg-gray-100",
+    btn: "bg-white border-slate-300 text-slate-800 hover:bg-slate-100",
     btnPrimary: "bg-blue-700 border-blue-700 text-white hover:bg-blue-800",
-    btnGhost: "bg-transparent border-transparent text-gray-800 hover:bg-gray-100",
+    btnGhost: "bg-transparent border-transparent text-slate-700 hover:bg-slate-100",
     btnDanger: "bg-white border-red-300 text-red-800 hover:bg-red-50",
-    segActive: "bg-gray-900 text-white",
-    segIdle: "text-gray-800 hover:bg-gray-100",
-    skeleton: "bg-gray-200",
-    chip: "bg-gray-100 text-gray-900 border-gray-300",
-    tickerChip: "bg-gray-900 text-white border-gray-900",
-    primaryTag: "bg-gray-900 text-white border-gray-900",
-    newTag: "bg-blue-700 text-white border-blue-700",
-    visitTag: "bg-blue-50 text-blue-900 border-blue-400",
-    readTag: "bg-gray-100 text-gray-700 border-gray-300",
-    warnTag: "bg-amber-50 text-amber-900 border-amber-400",
-    header: "bg-white border-gray-200",
-    dashedSlot: "border-gray-300 text-gray-600 hover:bg-gray-100",
+    segActive: "bg-slate-900 text-white shadow-sm",
+    segIdle: "text-slate-700 hover:bg-slate-100",
+    tabActive: "border-blue-700 text-blue-800",
+    tabIdle: "border-transparent text-slate-600 hover:text-slate-900 hover:border-slate-300",
+    chipOn: "bg-slate-900 text-white border-slate-900",
+    chipOff: "bg-white text-slate-800 border-slate-300 hover:bg-slate-100",
+    logo: "bg-blue-700 text-white",
+    kbd: "bg-slate-100 border-slate-300 text-slate-700",
+    skeleton: "bg-slate-200",
+    chip: "bg-slate-100 text-slate-800 border-slate-200",
+    tickerChip: "bg-slate-900 text-white border-slate-900 hover:bg-slate-700",
+    primaryTag: "bg-slate-900 text-white border-slate-900",
+    newTag: "bg-blue-600 text-white border-blue-600",
+    visitTag: "bg-blue-50 text-blue-900 border-blue-300",
+    readTag: "bg-slate-100 text-slate-600 border-slate-200",
+    warnTag: "bg-amber-50 text-amber-900 border-amber-300",
+    header: "bg-white border-slate-200",
+    dashedSlot: "border-slate-300 text-slate-600 hover:bg-white hover:border-slate-400",
     errorText: "text-red-700",
+    keyNumber: "bg-slate-100 text-slate-900",
   },
   dark: {
     page: "bg-slate-950 text-slate-100",
     surface: "bg-slate-900",
-    surfaceRead: "bg-slate-950",
+    surfaceRead: "bg-slate-900",
     surfaceAlt: "bg-slate-800",
-    border: "border-slate-700",
+    card: "bg-slate-900 border-slate-800 hover:border-slate-700",
+    border: "border-slate-800",
     borderStrong: "border-slate-600",
     newBorder: "border-sky-400",
     text: "text-slate-100",
-    muted: "text-slate-300",
-    input: "bg-slate-900 border-slate-500 text-slate-100 placeholder-slate-400",
+    body: "text-slate-300",
+    muted: "text-slate-400",
+    input: "bg-slate-900 border-slate-600 text-slate-100 placeholder-slate-400",
     link: "text-sky-300 hover:text-sky-200",
     focus: "focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900",
     focusCard: "focus:outline-none focus:ring-2 focus:ring-sky-400",
-    btn: "bg-slate-800 border-slate-600 text-slate-100 hover:bg-slate-700",
+    btn: "bg-slate-800 border-slate-700 text-slate-100 hover:bg-slate-700",
     btnPrimary: "bg-sky-300 border-sky-300 text-slate-900 hover:bg-sky-200",
-    btnGhost: "bg-transparent border-transparent text-slate-100 hover:bg-slate-800",
+    btnGhost: "bg-transparent border-transparent text-slate-200 hover:bg-slate-800",
     btnDanger: "bg-slate-800 border-red-500 text-red-200 hover:bg-slate-700",
-    segActive: "bg-slate-100 text-slate-900",
+    segActive: "bg-slate-100 text-slate-900 shadow-sm",
     segIdle: "text-slate-200 hover:bg-slate-800",
+    tabActive: "border-sky-300 text-sky-200",
+    tabIdle: "border-transparent text-slate-400 hover:text-slate-100 hover:border-slate-600",
+    chipOn: "bg-slate-100 text-slate-900 border-slate-100",
+    chipOff: "bg-slate-900 text-slate-200 border-slate-700 hover:bg-slate-800",
+    logo: "bg-sky-300 text-slate-900",
+    kbd: "bg-slate-800 border-slate-600 text-slate-200",
     skeleton: "bg-slate-800",
-    chip: "bg-slate-800 text-slate-100 border-slate-600",
-    tickerChip: "bg-slate-100 text-slate-900 border-slate-100",
+    chip: "bg-slate-800 text-slate-200 border-slate-700",
+    tickerChip: "bg-slate-100 text-slate-900 border-slate-100 hover:bg-white",
     primaryTag: "bg-slate-100 text-slate-900 border-slate-100",
     newTag: "bg-sky-300 text-slate-900 border-sky-300",
     visitTag: "bg-slate-800 text-sky-200 border-sky-400",
-    readTag: "bg-slate-800 text-slate-300 border-slate-600",
+    readTag: "bg-slate-800 text-slate-400 border-slate-700",
     warnTag: "bg-slate-800 text-amber-200 border-amber-400",
-    header: "bg-slate-900 border-slate-700",
-    dashedSlot: "border-slate-600 text-slate-300 hover:bg-slate-800",
+    header: "bg-slate-900 border-slate-800",
+    dashedSlot: "border-slate-700 text-slate-300 hover:bg-slate-900 hover:border-slate-500",
     errorText: "text-red-300",
+    keyNumber: "bg-slate-800 text-slate-100",
   },
+};
+
+/* Left accent bar and dot per tier, so priority reads at a glance without reading the score. */
+const TIER_BAR = {
+  light: { Critical: "border-l-red-600", High: "border-l-orange-500", Medium: "border-l-blue-500", Low: "border-l-slate-300", none: "border-l-slate-200" },
+  dark: { Critical: "border-l-red-500", High: "border-l-orange-400", Medium: "border-l-sky-400", Low: "border-l-slate-600", none: "border-l-slate-800" },
+};
+const TIER_DOT = {
+  light: { Critical: "bg-red-600", High: "bg-orange-500", Medium: "bg-blue-500", Low: "bg-slate-400" },
+  dark: { Critical: "bg-red-500", High: "bg-orange-400", Medium: "bg-sky-400", Low: "bg-slate-500" },
+};
+const TIER_HELP = {
+  Critical: "Act now: confirmed, high-impact events",
+  High: "Important: read today",
+  Medium: "Worth a look",
+  Low: "Background coverage",
 };
 
 const TIER_STYLES = {
@@ -1459,6 +1494,7 @@ function sanitizePrefs(raw) {
   if (raw.eventType === "All" || EVENT_TYPES.indexOf(raw.eventType) >= 0) p.eventType = raw.eventType;
   if (["All", "Watch"].concat(SENTIMENTS).indexOf(raw.sentiment) >= 0) p.sentiment = raw.sentiment;
   if (["All"].concat(TIERS).indexOf(raw.tier) >= 0) p.tier = raw.tier;
+  if (raw.dashSort === "activity" || raw.dashSort === "watchlist") p.dashSort = raw.dashSort;
   return p;
 }
 
@@ -1550,7 +1586,7 @@ function Button({ t, variant, className, children, ...rest }) {
     <button
       type="button"
       className={cx(
-        "inline-flex items-center justify-center gap-1.5 rounded-md border px-3 py-1.5 text-sm font-medium transition-colors disabled:opacity-60 disabled:cursor-not-allowed",
+        "inline-flex items-center justify-center gap-1.5 rounded-lg border px-3 py-1.5 text-sm font-medium transition-colors disabled:opacity-60 disabled:cursor-not-allowed",
         v,
         t.focus,
         className
@@ -1564,7 +1600,7 @@ function Button({ t, variant, className, children, ...rest }) {
 
 function Tag({ className, children, title }) {
   return (
-    <span title={title} className={cx("inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-xs font-semibold leading-none whitespace-nowrap", className)}>
+    <span title={title} className={cx("inline-flex items-center gap-1 rounded-md border px-1.5 py-0.5 text-xs font-semibold leading-none whitespace-nowrap", className)}>
       {children}
     </span>
   );
@@ -1622,7 +1658,7 @@ function Banner({ theme, tone, icon, children, actions }) {
 
 function Segmented({ t, label, options, value, onChange }) {
   return (
-    <div role="radiogroup" aria-label={label} className={cx("inline-flex rounded-md border p-0.5", t.borderStrong, t.surface)}>
+    <div role="radiogroup" aria-label={label} className={cx("inline-flex rounded-lg border p-0.5", t.borderStrong, t.surface)}>
       {options.map((o) => {
         const active = o.value === value;
         const Icon = o.icon;
@@ -1633,7 +1669,7 @@ function Segmented({ t, label, options, value, onChange }) {
             role="radio"
             aria-checked={active}
             onClick={() => onChange(o.value)}
-            className={cx("inline-flex items-center gap-1.5 rounded px-2.5 py-1 text-sm font-medium whitespace-nowrap", active ? t.segActive : t.segIdle, t.focus)}
+            className={cx("inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-sm font-medium whitespace-nowrap transition-colors", active ? t.segActive : t.segIdle, t.focus)}
           >
             {Icon ? <Icon className="w-4 h-4" aria-hidden="true" /> : null}
             <span>{o.label}</span>
@@ -1652,7 +1688,7 @@ function SelectFilter({ t, id, label, value, onChange, options }) {
         id={id}
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className={cx("rounded-md border px-2 py-1.5 text-sm", t.input, t.focus)}
+        className={cx("rounded-lg border px-2 py-1.5 text-sm", t.input, t.focus)}
       >
         {options.map((o) => (
           <option key={o.value} value={o.value}>
@@ -1696,7 +1732,7 @@ function Switch({ t, theme, checked, onChange, label, id }) {
 
 function SkeletonCard({ t }) {
   return (
-    <div className={cx("rounded-lg border p-4 animate-pulse", t.surface, t.border)} aria-hidden="true">
+    <div className={cx("rounded-xl border p-4 animate-pulse", t.surface, t.border)} aria-hidden="true">
       <div className="flex gap-2">
         <div className={cx("h-5 w-12 rounded", t.skeleton)} />
         <div className={cx("h-5 w-24 rounded", t.skeleton)} />
@@ -1717,9 +1753,9 @@ function SkeletonCard({ t }) {
 function SourcesStrip({ sources, t }) {
   if (!sources.length) return null;
   return (
-    <div className={cx("mt-3 pt-3 border-t", t.border)}>
+    <div>
       <h4 className={cx("text-xs font-semibold uppercase tracking-wide", t.muted)}>Sources ({sources.length})</h4>
-      <ul className="mt-1.5 space-y-1.5">
+      <ul className="mt-1.5 space-y-2">
         {sources.map((s, i) => {
           const url = safeUrl(s.url);
           return (
@@ -1750,87 +1786,194 @@ function SourcesStrip({ sources, t }) {
   );
 }
 
-function NewsCard({ item, t, theme, density, companyName, isRead, isNewSinceVisit, onToggleRead, nowMs, navigable }) {
-  const compact = density === "compact";
+/* SEC filing headlines arrive as "Broadcom files 8-K: Item 2.02 Results of Operations ...". Show them in plain English;
+ * the original stays in the title attribute. */
+const ITEM_8K_LABELS = {
+  "1.01": "Material agreement",
+  "1.02": "Agreement terminated",
+  "1.03": "Bankruptcy",
+  "2.01": "Acquisition or sale completed",
+  "2.02": "Quarterly results",
+  "2.03": "New debt obligation",
+  "2.04": "Debt acceleration",
+  "2.05": "Restructuring costs",
+  "2.06": "Impairment",
+  "3.01": "Listing notice",
+  "3.02": "Unregistered share sale",
+  "3.03": "Shareholder rights change",
+  "4.01": "Auditor change",
+  "4.02": "Prior financials unreliable",
+  "5.01": "Change in control",
+  "5.02": "Executive or director change",
+  "5.03": "Charter or bylaw change",
+  "5.07": "Shareholder vote results",
+  "7.01": "Investor disclosure",
+  "8.01": "Other events",
+};
+const FORM_LABELS = {
+  "10-K": "Annual report",
+  "10-Q": "Quarterly report",
+  "425": "Merger communication",
+  "S-4": "Merger registration",
+  "DEFM14A": "Merger proxy",
+  "SC 13D": "Activist stake disclosed",
+  "SC 13G": "Large stake disclosed",
+  "6-K": "Foreign issuer report",
+  "20-F": "Annual report",
+  "DEF 14A": "Proxy statement",
+};
+function displayHeadline(headline) {
+  const m = /^(.*?) files ([A-Z0-9][A-Z0-9 \-\/]*?): (.*)$/.exec(headline || "");
+  if (!m) return headline;
+  const [, company, form, rest] = m;
+  if (/^8-K/.test(form)) {
+    const codes = (rest.match(/\d\.\d{2}/g) || []).filter((c) => c !== "9.01");
+    let labels = codes.map((c) => ITEM_8K_LABELS[c]).filter(Boolean);
+    const specific = labels.filter((l) => l !== "Other events" && l !== "Investor disclosure");
+    if (specific.length) labels = specific;
+    if (!labels.length) return headline;
+    return `${company}: ${labels.slice(0, 2).join(", ")} (${form})`;
+  }
+  const label = FORM_LABELS[form.replace(/\/A$/, "")];
+  return label ? `${company}: ${label} (${form})` : headline;
+}
+function looksLikeCoverPage(text) {
+  return /\b\d{10}\b|\b(?:us-gaap|dei|srt):|[a-z]+-\d{8}\b|date of report|_{6,}/i.test(String(text || "").slice(0, 300));
+}
+
+function publisherSummary(sources) {
+  const seen = [];
+  sources.forEach((s) => {
+    if (s.publisher && seen.indexOf(s.publisher) < 0) seen.push(s.publisher);
+  });
+  if (!seen.length) return "";
+  return seen.length <= 2 ? seen.join(", ") : `${seen.slice(0, 2).join(", ")} +${seen.length - 2}`;
+}
+
+function NewsCard({ item, t, theme, companyName, isRead, isNew, expanded, onToggleExpand, onToggleRead, onOpenTicker, nowMs, navigable }) {
   const headingId = `h-${item.id}`;
-  const dtClass = cx("text-xs font-semibold uppercase tracking-wide", t.muted, compact ? "sm:w-36 sm:flex-shrink-0 sm:pt-0.5" : "");
-  const rowClass = compact ? "sm:flex sm:gap-3" : "";
+  const detailsId = `d-${item.id}`;
+  const pubs = publisherSummary(item.sources);
+  const squash = (x) => String(x || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+  const headline = displayHeadline(item.headline);
+  const cleanWhat = looksLikeCoverPage(item.what_happened) ? "" : item.what_happened;
+  const showSnippet = Boolean(cleanWhat) && squash(cleanWhat).indexOf(squash(item.headline)) !== 0;
   return (
     <article
       tabIndex={navigable ? 0 : undefined}
       data-nav-item={navigable ? "" : undefined}
       data-item-id={item.id}
       aria-labelledby={headingId}
-      className={cx("rounded-lg border", compact ? "p-3" : "p-4 sm:p-5", isRead ? t.surfaceRead : t.surface, isNewSinceVisit ? t.newBorder : t.border, t.focusCard)}
+      className={cx("rounded-xl border border-l-4 transition-shadow", t.card, TIER_BAR[theme][item.tier], t.focusCard)}
     >
-      <div className="flex flex-wrap items-center gap-1.5">
-        <Tag className={t.tickerChip}>{item.ticker}</Tag>
-        <Tag className={t.chip}>{item.event_type}</Tag>
-        <SentimentLabel sentiment={item.sentiment} theme={theme} />
-        {item.watch ? <WatchFlag t={t} /> : null}
-        {item.is_new ? <Tag className={t.newTag}>New today</Tag> : null}
-        {isNewSinceVisit ? <Tag className={t.visitTag}>New since last visit</Tag> : null}
-        {isRead ? (
-          <Tag className={t.readTag}>
-            <Check className="w-3 h-3" aria-hidden="true" />
-            Read
-          </Tag>
-        ) : null}
-        <span className="ml-auto">
-          <ScoreBadge item={item} theme={theme} />
-        </span>
-      </div>
-
-      <h3 id={headingId} className={cx("mt-2 font-semibold leading-snug", compact ? "text-sm" : "text-base")}>
-        {item.headline}
-      </h3>
-      <p className={cx("mt-0.5 text-xs tabular-nums", t.muted)}>
-        {companyName ? `${companyName} · ` : ""}
-        <time dateTime={item.published_at} title={formatET(item.published_at)}>
-          {formatET(item.published_at, "short")}
-        </time>
-        {` (${relativeAge(item.published_at, nowMs)})`}
-        {` · ${item.cluster_size} ${item.cluster_size === 1 ? "source" : "sources"}`}
-      </p>
-
-      <dl className={cx("text-sm", compact ? "mt-2 space-y-1.5" : "mt-3 space-y-2.5")}>
-        <div className={rowClass}>
-          <dt className={dtClass}>What happened</dt>
-          <dd className="mt-0.5">{item.what_happened || "Not reported"}</dd>
+      <div className="p-4 sm:px-5">
+        <div className="flex items-start gap-3">
+          <div className="min-w-0 flex-1">
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
+              {onOpenTicker ? (
+                <button
+                  type="button"
+                  onClick={() => onOpenTicker(item.ticker)}
+                  className={cx("inline-flex items-center rounded-md border px-1.5 py-0.5 text-xs font-bold leading-none transition-colors", t.tickerChip, t.focus)}
+                  title={`Open ${item.ticker} details`}
+                  aria-label={`${item.ticker}: open ticker details`}
+                >
+                  {item.ticker}
+                </button>
+              ) : (
+                <Tag className={t.primaryTag}>{item.ticker}</Tag>
+              )}
+              {companyName ? <span className={cx("hidden sm:inline truncate", t.muted)} style={{ maxWidth: "14rem" }}>{companyName}</span> : null}
+              {companyName ? <span className={cx("hidden sm:inline", t.muted)} aria-hidden="true">·</span> : null}
+              <span className="font-medium">{item.event_type}</span>
+              {item.sentiment !== "Neutral" ? <SentimentLabel sentiment={item.sentiment} theme={theme} /> : null}
+              {item.watch ? <WatchFlag t={t} /> : null}
+              {isNew ? <Tag className={t.newTag}>New</Tag> : null}
+            </div>
+            <h3 id={headingId} className={cx("mt-1.5 text-base font-semibold leading-snug", isRead ? t.muted : "")}>
+              {onToggleExpand ? (
+                <button
+                  type="button"
+                  onClick={() => onToggleExpand(item.id)}
+                  aria-expanded={expanded}
+                  aria-controls={detailsId}
+                  className={cx("text-left rounded hover:underline underline-offset-2", t.focus)}
+                  title={headline !== item.headline ? item.headline : undefined}
+                >
+                  {headline}
+                </button>
+              ) : (
+                headline
+              )}
+            </h3>
+          </div>
+          <div className="flex flex-col items-end gap-1 flex-shrink-0">
+            <ScoreBadge item={item} theme={theme} />
+            <time dateTime={item.published_at} title={formatET(item.published_at)} className={cx("text-xs tabular-nums whitespace-nowrap", t.muted)}>
+              {relativeAge(item.published_at, nowMs)}
+            </time>
+          </div>
         </div>
-        <div className={rowClass}>
-          <dt className={dtClass}>Key numbers / guidance</dt>
-          <dd className="mt-0.5">
+
+        {!expanded && showSnippet ? <p className={cx("mt-1.5 text-sm leading-relaxed line-clamp-2", t.body)}>{cleanWhat}</p> : null}
+
+        {expanded ? (
+          <div id={detailsId} className="mt-3 space-y-4 text-sm leading-relaxed">
+            <div>
+              <h4 className={cx("text-xs font-semibold uppercase tracking-wide", t.muted)}>What happened</h4>
+              <p className={cx("mt-1", t.body)}>{cleanWhat || (headline !== item.headline ? item.headline : "") || "Not reported"}</p>
+            </div>
             {item.key_numbers.length ? (
-              <ul className="list-disc pl-5 space-y-0.5 tabular-nums">
-                {item.key_numbers.map((k, i) => (
-                  <li key={i}>{k}</li>
-                ))}
-              </ul>
-            ) : (
-              <span className={t.muted}>Not reported</span>
-            )}
-          </dd>
-        </div>
-        <div className={rowClass}>
-          <dt className={dtClass}>Why it matters</dt>
-          <dd className="mt-0.5">{item.why_it_matters || "Not reported"}</dd>
-        </div>
-      </dl>
+              <div>
+                <h4 className={cx("text-xs font-semibold uppercase tracking-wide", t.muted)}>Key numbers</h4>
+                <ul className="mt-1.5 flex flex-wrap gap-1.5">
+                  {item.key_numbers.map((k, i) => (
+                    <li key={i} className={cx("rounded-md px-2 py-1 text-sm font-medium tabular-nums", t.keyNumber)}>
+                      {k}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
+            {item.why_it_matters ? (
+              <div>
+                <h4 className={cx("text-xs font-semibold uppercase tracking-wide", t.muted)}>Why it matters</h4>
+                <p className={cx("mt-1", t.body)}>{item.why_it_matters}</p>
+              </div>
+            ) : null}
+            <div className={cx("pt-3 border-t", t.border)}>
+              <SourcesStrip sources={item.sources} t={t} />
+            </div>
+            <p className={cx("text-xs", t.muted)}>
+              {item.summary_method === "gemini" ? "AI summary (Gemini); figures checked against the source text." : "Summary quoted from the source text."}{" "}
+              Score {item.materiality}/100. Hover the score for the breakdown.
+            </p>
+          </div>
+        ) : null}
 
-      <SourcesStrip sources={item.sources} t={t} />
-
-      {onToggleRead ? (
-        <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
-          <span className={cx("text-xs", t.muted)}>
-            {item.summary_method === "gemini" ? "Automated summary (Gemini); figures checked against source text" : "Extractive summary from source text"}
+        <div className={cx("mt-3 flex flex-wrap items-center gap-x-2 gap-y-2 text-xs", t.muted)}>
+          <span className="tabular-nums">{formatET(item.published_at, "short")}</span>
+          <span aria-hidden="true">·</span>
+          <span>
+            {item.cluster_size} {item.cluster_size === 1 ? "source" : "sources"}
+            {pubs ? `: ${pubs}` : ""}
           </span>
-          <Button t={t} onClick={() => onToggleRead(item.id)} aria-pressed={isRead} className="py-1">
-            {isRead ? <Circle className="w-4 h-4" aria-hidden="true" /> : <Check className="w-4 h-4" aria-hidden="true" />}
-            {isRead ? "Mark unread" : "Mark as read"}
-          </Button>
+          <div className="ml-auto flex items-center gap-1">
+            {onToggleExpand ? (
+              <Button t={t} variant="ghost" className="px-2 py-1 text-xs" onClick={() => onToggleExpand(item.id)} aria-expanded={expanded} aria-controls={detailsId}>
+                {expanded ? "Hide details" : "Details"}
+                <ChevronDown className={cx("w-4 h-4 transition-transform", expanded ? "rotate-180" : "")} aria-hidden="true" />
+              </Button>
+            ) : null}
+            {onToggleRead ? (
+              <Button t={t} variant="ghost" className="px-2 py-1 text-xs" onClick={() => onToggleRead(item.id)} aria-pressed={isRead} title={isRead ? "Mark unread (m)" : "Mark as read (m)"}>
+                {isRead ? <CheckCircle2 className="w-4 h-4" aria-hidden="true" /> : <Check className="w-4 h-4" aria-hidden="true" />}
+                {isRead ? "Read" : "Mark read"}
+              </Button>
+            ) : null}
+          </div>
         </div>
-      ) : null}
+      </div>
     </article>
   );
 }
@@ -1839,56 +1982,73 @@ function NewsCard({ item, t, theme, density, companyName, isRead, isNewSinceVisi
  * Ticker dashboard tile
  * ---------------------------------------------------------------------------------------------- */
 
-function TickerTile({ entry, feedTicker, items, inBatch, t, theme, onOpen }) {
+function topStory(items) {
+  let best = null;
+  items.forEach((i) => {
+    if (!best || i.materiality > best.materiality) best = i;
+  });
+  return best;
+}
+
+function TickerTile({ entry, feedTicker, items, newCount, inBatch, t, theme, onOpen, nowMs }) {
+  const top = topStory(items);
   const latest = items[0];
-  const newCount = items.filter((i) => i.is_new).length;
   const next = feedTicker && feedTicker.next_event;
   return (
     <button
       type="button"
       data-nav-item=""
       onClick={(e) => onOpen(entry.ticker, e.currentTarget)}
-      className={cx("text-left rounded-lg border p-4 flex flex-col gap-2 h-full transition-colors", t.surface, t.border, theme === "dark" ? "hover:bg-slate-800" : "hover:bg-gray-50", t.focusCard)}
-      aria-label={`${entry.ticker}, ${entry.name}. Open details`}
+      className={cx("group text-left rounded-xl border border-l-4 p-4 flex flex-col gap-3 h-full transition-shadow", t.card, TIER_BAR[theme][top ? top.tier : "none"], t.focusCard)}
+      aria-label={`${entry.ticker}, ${entry.name}. ${items.length} ${items.length === 1 ? "story" : "stories"}${newCount ? `, ${newCount} new` : ""}. Open details`}
     >
       <div className="flex items-start gap-2 w-full">
         <div className="min-w-0 flex-1">
-          <div className="text-lg font-bold tracking-tight">{entry.ticker}</div>
+          <div className="flex items-center gap-2">
+            <span className="text-lg font-bold tracking-tight">{entry.ticker}</span>
+            {newCount > 0 ? <Tag className={t.newTag}>{newCount} new</Tag> : null}
+          </div>
           <div className={cx("text-xs truncate", t.muted)}>{entry.name}</div>
         </div>
-        {newCount > 0 ? <Tag className={t.newTag}>{newCount === 1 ? "New today" : `New today · ${newCount}`}</Tag> : null}
+        {top ? <ScoreBadge item={top} theme={theme} /> : null}
       </div>
       {!inBatch ? (
         <Tag className={t.warnTag}>
           <AlertTriangle className="w-3.5 h-3.5" aria-hidden="true" />
-          Not in last batch. Commit watchlist.json.
+          Not in last run yet
         </Tag>
       ) : null}
       <div className="flex-1 w-full">
-        {latest ? (
+        {top ? (
           <div>
-            <div className="flex flex-wrap items-center gap-1.5">
-              <Tag className={t.chip}>{latest.event_type}</Tag>
-              <SentimentLabel sentiment={latest.sentiment} theme={theme} />
-            </div>
-            <p className="mt-1 text-sm font-medium leading-snug line-clamp-3">{latest.headline}</p>
-            <p className={cx("mt-0.5 text-xs tabular-nums", t.muted)}>{formatET(latest.published_at, "short")}</p>
+            <p className={cx("text-xs font-semibold uppercase tracking-wide", t.muted)}>Top story · {top.event_type}</p>
+            <p className="mt-1 text-sm font-medium leading-snug line-clamp-3" title={top.headline}>
+              {displayHeadline(top.headline)}
+            </p>
           </div>
         ) : (
-          <p className={cx("text-sm", t.muted)}>No retained items in the last 30 days.</p>
+          <p className={cx("text-sm", t.muted)}>No material news in the last 30 days.</p>
         )}
       </div>
-      <div className={cx("flex items-center gap-1.5 text-xs pt-2 border-t w-full tabular-nums", t.border, t.muted)}>
-        <Calendar className="w-3.5 h-3.5 flex-shrink-0" aria-hidden="true" />
-        {next && next.date ? (
+      <div className={cx("flex flex-wrap items-center gap-x-3 gap-y-1 text-xs pt-2 border-t w-full tabular-nums", t.border, t.muted)}>
+        {latest ? (
           <span>
-            Next {next.type || "event"}: {formatCalendarDate(next.date)}
-            {next.confirmed ? "" : " (unconfirmed)"}
+            {items.length} {items.length === 1 ? "story" : "stories"} · latest {relativeAge(latest.published_at, nowMs)}
           </span>
         ) : (
-          <span>Next event: not available</span>
+          <span>Quiet</span>
         )}
-        <ChevronRight className="w-4 h-4 ml-auto flex-shrink-0" aria-hidden="true" />
+        {next && next.date ? (
+          <span className="inline-flex items-center gap-1">
+            <Calendar className="w-3.5 h-3.5" aria-hidden="true" />
+            {next.type || "Event"} {formatCalendarDate(next.date)}
+            {next.confirmed ? "" : "?"}
+          </span>
+        ) : null}
+        <span className="ml-auto inline-flex items-center gap-0.5 font-medium group-hover:underline">
+          Open
+          <ChevronRight className="w-4 h-4" aria-hidden="true" />
+        </span>
       </div>
     </button>
   );
@@ -1992,108 +2152,91 @@ function ManualLinkField({ field, value, onSave, t }) {
  * Ticker drawer (right panel on desktop, bottom sheet on mobile)
  * ---------------------------------------------------------------------------------------------- */
 
-function TickerDrawer({ ticker, entry, feedTicker, items, inBatch, template, links, onSaveLink, onClose, t, theme, density, readMap, onToggleRead, nowMs }) {
+function TickerDrawer({ ticker, entry, feedTicker, items, inBatch, template, links, onSaveLink, onClose, t, theme, readMap, onToggleRead, nowMs }) {
   const panelRef = useRef(null);
   useFocusTrap(panelRef, true);
+  const [expanded, setExpanded] = useState(() => (items[0] ? { [items[0].id]: true } : {}));
+  const [linksOpen, setLinksOpen] = useState(false);
   const quartr = quartrUrlFor(ticker, feedTicker, template);
   const cik = (feedTicker && feedTicker.cik) || (entry && entry.cik) || null;
   const next = feedTicker && feedTicker.next_event;
   const titleId = "drawer-title";
+  const top = topStory(items);
+  const savedLinks = MANUAL_LINK_FIELDS.filter((f) => links && safeUrl(links[f.key]));
+  const toggle = (id) => setExpanded((m) => ({ ...m, [id]: !m[id] }));
+  const linkBtn = cx("inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-sm font-medium transition-colors", t.btn, t.focus);
 
   return (
     <div className="fixed inset-0 z-40">
-      <div className="absolute inset-0 bg-black" style={{ opacity: 0.5 }} onClick={onClose} aria-hidden="true" />
+      <div className="absolute inset-0 bg-black" style={{ opacity: 0.45 }} onClick={onClose} aria-hidden="true" />
       <aside
         ref={panelRef}
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
         className={cx(
-          "absolute left-0 right-0 bottom-0 h-5/6 rounded-t-2xl md:rounded-none md:top-0 md:left-auto md:h-full md:w-full md:max-w-xl flex flex-col shadow-2xl border",
-          t.surface,
-          t.border,
-          t.text
+          "absolute left-0 right-0 bottom-0 h-5/6 rounded-t-2xl md:rounded-none md:top-0 md:left-auto md:h-full md:w-full md:max-w-2xl flex flex-col shadow-2xl border",
+          t.page,
+          t.border
         )}
       >
-        <div className={cx("flex items-start gap-3 border-b px-4 py-3", t.border)}>
-          <div className="min-w-0 flex-1">
-            <h2 id={titleId} className="text-xl font-bold tracking-tight">
-              {ticker}
-            </h2>
-            <p className={cx("text-sm", t.muted)}>{(entry && entry.name) || (feedTicker && feedTicker.name) || ""}</p>
+        <div className={cx("border-b px-4 sm:px-6 pt-3 pb-4", t.header)}>
+          <div className={cx("mx-auto mb-2 h-1.5 w-10 rounded-full md:hidden", t.skeleton)} aria-hidden="true" />
+          <div className="flex items-start gap-3">
+            <div className="min-w-0 flex-1">
+              <h2 id={titleId} className="text-2xl font-bold tracking-tight">
+                {ticker}
+              </h2>
+              <p className={cx("text-sm", t.muted)}>{(entry && entry.name) || (feedTicker && feedTicker.name) || ""}</p>
+            </div>
+            {top ? <ScoreBadge item={top} theme={theme} /> : null}
+            <Button t={t} variant="ghost" onClick={onClose} aria-label="Close details (Esc)" data-autofocus="" className="px-2">
+              <X className="w-5 h-5" aria-hidden="true" />
+            </Button>
           </div>
-          <Button t={t} variant="ghost" onClick={onClose} aria-label="Close details (Esc)" data-autofocus="">
-            <X className="w-5 h-5" aria-hidden="true" />
-          </Button>
+          <div className="mt-3 flex flex-wrap gap-2">
+            <a href={edgarUrlFor(ticker, cik)} target="_blank" rel="noopener noreferrer" className={linkBtn}>
+              <FileText className="w-4 h-4" aria-hidden="true" />
+              SEC filings
+              <ExternalLink className="w-3 h-3" aria-hidden="true" />
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+            <a href={quartr} target="_blank" rel="noopener noreferrer" className={linkBtn} title="Generic Quartr search, not a verified company page">
+              <Link2 className="w-4 h-4" aria-hidden="true" />
+              Quartr search
+              <Tag className={t.warnTag}>unverified</Tag>
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+            {savedLinks.map((f) => {
+              const Icon = f.icon;
+              return (
+                <a key={f.key} href={safeUrl(links[f.key])} target="_blank" rel="noopener noreferrer" className={linkBtn}>
+                  <Icon className="w-4 h-4" aria-hidden="true" />
+                  {f.label}
+                  <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </a>
+              );
+            })}
+          </div>
         </div>
 
-        <div className="flex-1 overflow-y-auto px-4 py-4 space-y-5">
+        <div className="flex-1 overflow-y-auto px-4 sm:px-6 py-4 space-y-6">
           {!inBatch ? (
             <Banner theme={theme} tone="warn" icon={AlertTriangle}>
-              Not in last batch. Commit watchlist.json so the daily job includes {ticker}.
+              {ticker} wasn't in the last run. Commit watchlist.json so the daily job includes it.
             </Banner>
           ) : null}
 
-          <section aria-labelledby="drawer-facts" className="space-y-1 text-sm">
-            <h3 id="drawer-facts" className="sr-only">
-              Key facts
-            </h3>
-            <div className="flex items-center gap-2 tabular-nums">
-              <Calendar className="w-4 h-4" aria-hidden="true" />
-              {next && next.date ? (
-                <span>
-                  Next {next.type || "event"}: <strong>{formatCalendarDate(next.date)}</strong>
-                  {next.confirmed ? " (confirmed)" : " (unconfirmed)"}
-                  {next.source ? <span className={t.muted}> · via {next.source}</span> : null}
-                </span>
-              ) : (
-                <span className={t.muted}>Next event: not available</span>
-              )}
-            </div>
-            <div className={cx("tabular-nums", t.muted)}>CIK: {cik || "not resolved"}</div>
-          </section>
-
-          <section aria-labelledby="drawer-links" className="space-y-2">
-            <h3 id="drawer-links" className="text-sm font-semibold uppercase tracking-wide">
-              Research links
-            </h3>
-            <div className="flex flex-wrap gap-2">
-              <a
-                href={quartr}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={cx("inline-flex items-center gap-1.5 rounded-md border px-3 py-1.5 text-sm font-medium", t.btn, t.focus)}
-              >
-                <Link2 className="w-4 h-4" aria-hidden="true" />
-                Quartr search
-                <Tag className={t.warnTag}>unverified</Tag>
-                <span className="sr-only"> (opens in a new tab)</span>
-              </a>
-              <a
-                href={edgarUrlFor(ticker, cik)}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={cx("inline-flex items-center gap-1.5 rounded-md border px-3 py-1.5 text-sm font-medium", t.btn, t.focus)}
-              >
-                <FileText className="w-4 h-4" aria-hidden="true" />
-                SEC EDGAR filings
-                <span className="sr-only"> (opens in a new tab)</span>
-              </a>
-            </div>
-            <p className={cx("text-xs", t.muted)}>
-              Quartr has no free API; this link is a generic search, not a verified company page. Add your own links below.
-            </p>
-            <div className="grid gap-2">
-              {MANUAL_LINK_FIELDS.map((f) => (
-                <ManualLinkField key={f.key} field={f} value={(links && links[f.key]) || ""} onSave={(v) => onSaveLink(ticker, f.key, v)} t={t} />
-              ))}
-            </div>
-          </section>
-
           <section aria-labelledby="drawer-history" className="space-y-3">
-            <h3 id="drawer-history" className="text-sm font-semibold uppercase tracking-wide">
-              History (last 30 days) · {items.length}
-            </h3>
+            <div className="flex items-baseline gap-2">
+              <h3 id="drawer-history" className="text-base font-semibold">
+                News, last 30 days
+              </h3>
+              <span className={cx("text-sm tabular-nums", t.muted)}>
+                {items.length} {items.length === 1 ? "story" : "stories"}
+              </span>
+            </div>
             {items.length ? (
               items.map((item) => (
                 <NewsCard
@@ -2101,19 +2244,70 @@ function TickerDrawer({ ticker, entry, feedTicker, items, inBatch, template, lin
                   item={item}
                   t={t}
                   theme={theme}
-                  density={density}
                   companyName=""
                   isRead={Boolean(readMap[item.id])}
-                  isNewSinceVisit={false}
+                  isNew={false}
+                  expanded={Boolean(expanded[item.id])}
+                  onToggleExpand={toggle}
                   onToggleRead={onToggleRead}
                   nowMs={nowMs}
                   navigable={false}
                 />
               ))
             ) : (
-              <p className={cx("text-sm", t.muted)}>No retained items for {ticker}.</p>
+              <div className={cx("rounded-xl border px-4 py-8 text-center text-sm", t.surface, t.border, t.muted)}>
+                <Inbox className="mx-auto mb-2 w-6 h-6" aria-hidden="true" />
+                No material news for {ticker} in the last 30 days.
+              </div>
             )}
           </section>
+
+          <section aria-labelledby="drawer-links" className={cx("rounded-xl border", t.surface, t.border)}>
+            <h3 id="drawer-links">
+              <button
+                type="button"
+                onClick={() => setLinksOpen((o) => !o)}
+                aria-expanded={linksOpen}
+                aria-controls="drawer-links-body"
+                className={cx("w-full flex items-center gap-2 px-4 py-3 text-left text-sm font-semibold rounded-xl", t.focus)}
+              >
+                <Link2 className="w-4 h-4" aria-hidden="true" />
+                Your research links
+                <span className={cx("font-normal", t.muted)}>
+                  ({savedLinks.length} of {MANUAL_LINK_FIELDS.length} saved)
+                </span>
+                <ChevronDown className={cx("w-4 h-4 ml-auto transition-transform", linksOpen ? "rotate-180" : "")} aria-hidden="true" />
+              </button>
+            </h3>
+            {linksOpen ? (
+              <div id="drawer-links-body" className="px-4 pb-4 space-y-2">
+                <p className={cx("text-xs", t.muted)}>
+                  Paste links to the earnings deck, transcript or charts. They're saved in this browser and show as buttons at the top.
+                </p>
+                {MANUAL_LINK_FIELDS.map((f) => (
+                  <ManualLinkField key={f.key} field={f} value={(links && links[f.key]) || ""} onSave={(v) => onSaveLink(ticker, f.key, v)} t={t} />
+                ))}
+              </div>
+            ) : null}
+          </section>
+
+          <dl className={cx("grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1 text-xs tabular-nums", t.muted)}>
+            <div className="flex items-center gap-1.5">
+              <dt className="inline-flex items-center gap-1.5">
+                <Calendar className="w-3.5 h-3.5" aria-hidden="true" />
+                Next event:
+              </dt>
+              <dd>
+                {next && next.date
+                  ? `${next.type || "event"} ${formatCalendarDate(next.date)}${next.confirmed ? " (confirmed)" : " (unconfirmed)"}`
+                  : "not available"}
+              </dd>
+            </div>
+            <div className="flex items-center gap-1.5">
+              <dt>SEC CIK:</dt>
+              <dd>{cik || "not resolved"}</dd>
+            </div>
+          </dl>
         </div>
       </aside>
     </div>
@@ -2503,7 +2697,7 @@ function HealthPopover({ feed, feedSource, storageOk, t, theme, open, setOpen })
   const overall = overallHealth(health);
   const meta = STATUS_META[overall] || STATUS_META.partial;
   const OverallIcon = meta.Icon;
-  const label = overall === "ok" ? "Healthy" : overall === "failed" ? "Issues" : "Degraded";
+  const label = overall === "ok" ? "All sources OK" : overall === "failed" ? "Source issues" : "Some sources degraded";
 
   useEffect(() => {
     if (!open) return undefined;
@@ -2519,21 +2713,25 @@ function HealthPopover({ feed, feedSource, storageOk, t, theme, open, setOpen })
   }, [open, setOpen]);
 
   return (
-    <div ref={wrapRef} className="relative">
-      <Button t={t} onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="health-popover" className="px-2.5">
-        <Activity className="w-4 h-4" aria-hidden="true" />
-        <span className="hidden sm:inline">Data health:</span>
-        <span className={cx("inline-flex items-center gap-1", TONES[theme][meta.tone])}>
-          <OverallIcon className="w-4 h-4" aria-hidden="true" />
-          {label}
-        </span>
-      </Button>
+    <div ref={wrapRef} className="relative inline-block">
+      <button
+        type="button"
+        onClick={() => setOpen(!open)}
+        aria-expanded={open}
+        aria-controls="health-popover"
+        title="Data sources and run details"
+        className={cx("inline-flex items-center gap-1 rounded px-1 -mx-1 font-medium hover:underline underline-offset-2", TONES[theme][meta.tone], t.focus)}
+      >
+        <OverallIcon className="w-3.5 h-3.5" aria-hidden="true" />
+        <span className="sr-only">Data health: </span>
+        {label}
+      </button>
       {open ? (
         <div
           id="health-popover"
           role="dialog"
           aria-label="Data health"
-          className={cx("absolute right-0 z-30 mt-2 w-80 max-w-xs sm:max-w-sm rounded-lg border p-3 shadow-xl text-sm", t.surface, t.border, t.text)}
+          className={cx("absolute left-0 z-30 mt-2 w-80 max-w-xs sm:max-w-sm rounded-xl border p-3 shadow-xl text-sm", t.surface, t.border, t.text)}
         >
           <div className="flex items-center justify-between">
             <h2 className="font-semibold">Data health</h2>
@@ -2621,6 +2819,9 @@ export default function App() {
   const [drawerTicker, setDrawerTicker] = useState(null);
   const [watchlistOpen, setWatchlistOpen] = useState(false);
   const [healthOpen, setHealthOpen] = useState(false);
+  const [expanded, setExpanded] = useState({});
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const [showLow, setShowLow] = useState(false);
   const [nowMs, setNowMs] = useState(() => Date.now());
   const [storageOk] = useState(() => probeStorage());
 
@@ -2794,17 +2995,17 @@ export default function App() {
     [prevVisit, readMap]
   );
 
-  const filteredItems = useMemo(() => {
+  /* Every filter except tier, so the tier chips can show how many items each tier would add. */
+  const baseItems = useMemo(() => {
     const q = query.trim().toLowerCase();
     return watchedItems.filter((i) => {
       if (prefs.scope === "window" && !i.is_new) return false;
       if (prefs.eventType !== "All" && i.event_type !== prefs.eventType) return false;
       if (prefs.sentiment === "Watch" && !i.watch) return false;
       if (SENTIMENTS.indexOf(prefs.sentiment) >= 0 && i.sentiment !== prefs.sentiment) return false;
-      if (prefs.tier !== "All" && i.tier !== prefs.tier) return false;
       if (prefs.unreadOnly && readMap[i.id]) return false;
       if (q) {
-        const hay = [i.ticker, nameOf[i.ticker], i.headline, i.what_happened, i.why_it_matters, i.event_type]
+        const hay = [i.ticker, nameOf[i.ticker], i.headline, displayHeadline(i.headline), i.what_happened, i.why_it_matters, i.event_type]
           .concat(i.key_numbers)
           .concat(i.sources.map((s) => `${s.publisher} ${s.title}`))
           .join(" ")
@@ -2813,7 +3014,9 @@ export default function App() {
       }
       return true;
     });
-  }, [watchedItems, prefs.scope, prefs.eventType, prefs.sentiment, prefs.tier, prefs.unreadOnly, query, readMap, nameOf]);
+  }, [watchedItems, prefs.scope, prefs.eventType, prefs.sentiment, prefs.unreadOnly, query, readMap, nameOf]);
+
+  const filteredItems = useMemo(() => (prefs.tier === "All" ? baseItems : baseItems.filter((i) => i.tier === prefs.tier)), [baseItems, prefs.tier]);
 
   const groups = useMemo(() => {
     if (prefs.groupByTicker) {
@@ -2830,25 +3033,60 @@ export default function App() {
     }
     return TIERS.map((tier) => ({
       key: tier,
+      tier,
       label: tier,
-      sublabel: `Materiality ${TIER_RANGES[tier]}`,
+      sublabel: TIER_HELP[tier],
       items: filteredItems.filter((i) => i.tier === tier),
     })).filter((g) => g.items.length);
   }, [filteredItems, prefs.groupByTicker, nameOf]);
 
   const tierCounts = useMemo(() => {
     const c = { Critical: 0, High: 0, Medium: 0, Low: 0 };
-    filteredItems.forEach((i) => {
+    baseItems.forEach((i) => {
       c[i.tier] = (c[i.tier] || 0) + 1;
     });
     return c;
+  }, [baseItems]);
+
+  const toggleExpand = useCallback((id) => setExpanded((m) => ({ ...m, [id]: !m[id] })), []);
+  const allExpanded = filteredItems.length > 0 && filteredItems.every((i) => expanded[i.id]);
+  const toggleExpandAll = useCallback(() => {
+    setExpanded((m) => {
+      const next = { ...m };
+      const open = !filteredItems.every((i) => m[i.id]);
+      filteredItems.forEach((i) => {
+        next[i.id] = open;
+      });
+      return next;
+    });
   }, [filteredItems]);
+
+  /* Dashboard order: tickers with the most important news first, quiet ones last. */
+  const dashboardEntries = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    const list = watchlist.tickers.filter((x) => {
+      if (!q) return true;
+      return `${x.ticker} ${x.name}`.toLowerCase().indexOf(q) >= 0 || (itemsByTicker[x.ticker] || []).some((i) => i.headline.toLowerCase().indexOf(q) >= 0);
+    });
+    if (prefs.dashSort !== "activity") return list;
+    const rank = (x) => {
+      const items = itemsByTicker[x.ticker] || [];
+      const top = topStory(items);
+      return [top ? top.materiality : -1, items[0] ? parseTime(items[0].published_at) || 0 : 0];
+    };
+    return list
+      .map((x, idx) => ({ x, idx, r: rank(x) }))
+      .sort((a, b) => b.r[0] - a.r[0] || b.r[1] - a.r[1] || a.idx - b.idx)
+      .map((o) => o.x);
+  }, [watchlist.tickers, itemsByTicker, query, prefs.dashSort]);
 
   const newSinceVisitCount = useMemo(() => watchedItems.filter((i) => isNewSinceVisit(i)).length, [watchedItems, isNewSinceVisit]);
 
   const generatedMs = feed ? parseTime(feed.generated_at) : null;
   const isStale = feedState.source === "live" && isFeedStale(generatedMs, nowMs);
-  const filtersActive = prefs.eventType !== "All" || prefs.sentiment !== "All" || prefs.tier !== "All" || prefs.unreadOnly || query.trim() !== "";
+  const activeFilterCount =
+    (prefs.eventType !== "All" ? 1 : 0) + (prefs.sentiment !== "All" ? 1 : 0) + (prefs.tier !== "All" ? 1 : 0) + (prefs.unreadOnly ? 1 : 0);
+  const filtersActive = activeFilterCount > 0 || query.trim() !== "";
 
   /* ---- Actions ---- */
   const toggleRead = useCallback(
@@ -2979,6 +3217,9 @@ export default function App() {
       } else if (prefs.view === "dashboard" && (e.key === "ArrowRight" || e.key === "ArrowLeft")) {
         e.preventDefault();
         moveFocus(e.key === "ArrowRight" ? 1 : -1, false);
+      } else if ((e.key === "Enter" || e.key === "o") && prefs.view === "digest" && el && el.hasAttribute && el.hasAttribute("data-item-id")) {
+        e.preventDefault();
+        toggleExpand(el.getAttribute("data-item-id"));
       } else if (e.key === "m" && prefs.view === "digest") {
         const card = el && el.closest ? el.closest("[data-item-id]") : null;
         if (card) {
@@ -2989,7 +3230,7 @@ export default function App() {
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [drawerTicker, watchlistOpen, healthOpen, closeDrawer, moveFocus, prefs.view, toggleRead]);
+  }, [drawerTicker, watchlistOpen, healthOpen, closeDrawer, moveFocus, prefs.view, toggleRead, toggleExpand]);
 
   /* Restore focus to the tile that opened the drawer. */
   useEffect(() => {
@@ -3008,43 +3249,60 @@ export default function App() {
   const lastUpdatedLabel = feed ? formatET(feed.generated_at) : "—";
   const drawerEntry = drawerTicker ? watchlist.tickers.find((x) => x.ticker === drawerTicker) : null;
 
+  const tabs = [
+    { value: "digest", label: "Morning Digest", short: "Digest", icon: List, count: watchedItems.filter((i) => i.is_new).length },
+    { value: "dashboard", label: "Ticker Dashboard", short: "Tickers", icon: LayoutGrid, count: watchlist.tickers.length },
+  ];
+  const scopeLabel =
+    prefs.scope === "window" && feed && feed.window && feed.window.start ? `since ${formatET(feed.window.start, "short")}` : "in the last 30 days";
+  const slotsLeft = MAX_TICKERS - watchlist.tickers.length;
+  const tickersWithNews = watchlist.tickers.filter((x) => (itemsByTicker[x.ticker] || []).length).length;
+  const lowCollapsed = !prefs.groupByTicker && prefs.tier === "All" && !showLow && !query.trim();
+
   return (
     <div className={cx("min-h-screen font-sans antialiased", t.page)}>
       <a href="#main" className={cx("sr-only focus:not-sr-only focus:absolute focus:z-50 focus:m-2 focus:rounded focus:px-3 focus:py-2", t.btnPrimary)}>
         Skip to content
       </a>
 
-      {/* Header */}
-      <header className={cx("sticky top-0 z-20 border-b", t.header)}>
-        <div className="mx-auto max-w-7xl px-3 sm:px-6 py-3 space-y-3">
-          <div className="flex flex-wrap items-center gap-2">
-            <h1 className="text-lg sm:text-xl font-bold tracking-tight mr-1">{APP_TITLE}</h1>
-            <span className={cx("inline-flex items-center gap-1.5 rounded-md border px-2 py-1 text-xs font-medium tabular-nums", t.chip)}>
-              <Clock className="w-3.5 h-3.5" aria-hidden="true" />
-              Last Updated: {lastUpdatedLabel}
-              {feedState.source === "embedded" ? " (sample)" : ""}
+      {/* Header: brand + status, actions, then view tabs and search */}
+      <header className={cx("md:sticky md:top-0 z-20 border-b", t.header)}>
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <div className="flex items-center gap-3 pt-3 pb-2">
+            <span className={cx("hidden sm:inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-xl", t.logo)} aria-hidden="true">
+              <Activity className="w-5 h-5" />
             </span>
-            <div className="flex flex-wrap items-center gap-2 ml-auto">
-              <HealthPopover feed={feed} feedSource={feedState.source} storageOk={storageOk} t={t} theme={theme} open={healthOpen} setOpen={setHealthOpen} />
-              <Button t={t} variant="primary" onClick={() => loadFeed("check")} disabled={checking || loading}>
-                {checking ? <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> : <RefreshCw className="w-4 h-4" aria-hidden="true" />}
-                Check for Updates
-              </Button>
-              <Button t={t} onClick={() => setWatchlistOpen(true)}>
-                <List className="w-4 h-4" aria-hidden="true" />
-                <span className="tabular-nums">
-                  Manage Watchlist ({watchlist.tickers.length}/{MAX_TICKERS})
+            <div className="min-w-0 flex-1">
+              <h1 className="text-base sm:text-lg font-bold tracking-tight leading-tight">{APP_TITLE}</h1>
+              <div className={cx("flex flex-wrap items-center gap-x-2 text-xs tabular-nums", t.muted)}>
+                <span className="inline-flex items-center gap-1">
+                  <Clock className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span className="sm:hidden">Last Updated: {feed ? formatET(feed.generated_at, "short") : "—"}</span>
+                  <span className="hidden sm:inline">Last Updated: {lastUpdatedLabel}</span>
+                  {feedState.source === "embedded" ? " (sample)" : ""}
                 </span>
-              </Button>
+                <span aria-hidden="true">·</span>
+                <HealthPopover feed={feed} feedSource={feedState.source} storageOk={storageOk} t={t} theme={theme} open={healthOpen} setOpen={setHealthOpen} />
+              </div>
+            </div>
+            <div className="flex items-center gap-1.5 flex-shrink-0">
               <Button
                 t={t}
-                onClick={() => setPref("density", prefs.density === "compact" ? "comfortable" : "compact")}
-                aria-label={`Density: ${prefs.density}. Switch to ${prefs.density === "compact" ? "comfortable" : "compact"}`}
-                title={`Density: ${prefs.density}`}
+                onClick={() => loadFeed("check")}
+                disabled={checking || loading}
+                aria-label="Check for Updates"
+                title="Check for updates"
                 className="px-2.5"
               >
-                {prefs.density === "compact" ? <AlignJustify className="w-4 h-4" aria-hidden="true" /> : <Rows className="w-4 h-4" aria-hidden="true" />}
-                <span className="hidden md:inline">{prefs.density === "compact" ? "Compact" : "Comfortable"}</span>
+                {checking ? <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> : <RefreshCw className="w-4 h-4" aria-hidden="true" />}
+                <span className="hidden lg:inline">Check for Updates</span>
+              </Button>
+              <Button t={t} onClick={() => setWatchlistOpen(true)} aria-label={`Manage Watchlist (${watchlist.tickers.length}/${MAX_TICKERS})`} title="Manage watchlist" className="px-2.5">
+                <List className="w-4 h-4" aria-hidden="true" />
+                <span className="hidden sm:inline">Watchlist</span>
+                <span className={cx("text-xs tabular-nums", t.muted)}>
+                  {watchlist.tickers.length}/{MAX_TICKERS}
+                </span>
               </Button>
               <Button
                 t={t}
@@ -3054,92 +3312,57 @@ export default function App() {
                 className="px-2.5"
               >
                 {theme === "dark" ? <Sun className="w-4 h-4" aria-hidden="true" /> : <Moon className="w-4 h-4" aria-hidden="true" />}
-                <span className="hidden md:inline">{theme === "dark" ? "Light" : "Dark"}</span>
               </Button>
             </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
-            <Segmented
-              t={t}
-              label="View"
-              value={prefs.view}
-              onChange={(v) => setPref("view", v)}
-              options={[
-                { value: "digest", label: "Morning Digest", icon: List },
-                { value: "dashboard", label: "Ticker Dashboard", icon: LayoutGrid },
-              ]}
-            />
-            <div className="relative flex-1 min-w-0" style={{ minWidth: "12rem" }}>
+          <div className="flex flex-col-reverse sm:flex-row sm:items-end gap-2 sm:gap-4">
+            <div role="tablist" aria-label="View" className="flex gap-1 -mb-px">
+              {tabs.map((tab) => {
+                const active = prefs.view === tab.value;
+                const Icon = tab.icon;
+                return (
+                  <button
+                    key={tab.value}
+                    type="button"
+                    role="tab"
+                    aria-selected={active}
+                    aria-controls="main"
+                    onClick={() => setPref("view", tab.value)}
+                    className={cx("inline-flex items-center gap-2 border-b-2 px-3 py-2.5 text-sm font-semibold whitespace-nowrap transition-colors", active ? t.tabActive : t.tabIdle, t.focus)}
+                  >
+                    <Icon className="w-4 h-4" aria-hidden="true" />
+                    <span className="sm:hidden">{tab.short}</span>
+                    <span className="hidden sm:inline">{tab.label}</span>
+                    <span className={cx("rounded-full px-1.5 py-0.5 text-xs font-semibold tabular-nums leading-none", active ? t.chipOn : t.chip)}>{tab.count}</span>
+                  </button>
+                );
+              })}
+            </div>
+            <div className="relative sm:ml-auto w-full sm:w-80 sm:pb-2">
               <label htmlFor="search" className="sr-only">
                 Search news (press / to focus)
               </label>
-              <Search className={cx("absolute left-2.5 top-2 w-4 h-4 pointer-events-none", t.muted)} aria-hidden="true" />
+              <Search className={cx("absolute left-3 top-2.5 w-4 h-4 pointer-events-none", t.muted)} aria-hidden="true" />
               <input
                 id="search"
                 ref={searchRef}
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search tickers, headlines, publishers  ( / )"
-                className={cx("w-full rounded-md border pl-8 pr-3 py-1.5 text-sm", t.input, t.focus)}
+                placeholder={prefs.view === "digest" ? "Search news" : "Search tickers"}
+                className={cx("w-full rounded-lg border pl-9 pr-10 py-2 text-sm", t.input, t.focus)}
                 autoComplete="off"
               />
+              <kbd className={cx("hidden md:inline absolute right-2.5 top-2 rounded border px-1.5 text-xs font-mono", t.kbd)} aria-hidden="true">
+                /
+              </kbd>
             </div>
           </div>
-
-          {prefs.view === "digest" ? (
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-              <Segmented
-                t={t}
-                label="Time range"
-                value={prefs.scope}
-                onChange={(v) => setPref("scope", v)}
-                options={[
-                  { value: "window", label: "Since last close" },
-                  { value: "all", label: "Last 30 days" },
-                ]}
-              />
-              <SelectFilter
-                t={t}
-                id="f-event"
-                label="Event"
-                value={prefs.eventType}
-                onChange={(v) => setPref("eventType", v)}
-                options={[{ value: "All", label: "All events" }].concat(EVENT_TYPES.map((x) => ({ value: x, label: x })))}
-              />
-              <SelectFilter
-                t={t}
-                id="f-sentiment"
-                label="Sentiment"
-                value={prefs.sentiment}
-                onChange={(v) => setPref("sentiment", v)}
-                options={[{ value: "All", label: "All" }]
-                  .concat(SENTIMENTS.map((x) => ({ value: x, label: x })))
-                  .concat([{ value: "Watch", label: "Watch flag only" }])}
-              />
-              <SelectFilter
-                t={t}
-                id="f-tier"
-                label="Tier"
-                value={prefs.tier}
-                onChange={(v) => setPref("tier", v)}
-                options={[{ value: "All", label: "All tiers" }].concat(TIERS.map((x) => ({ value: x, label: `${x} (${TIER_RANGES[x]})` })))}
-              />
-              <Switch t={t} theme={theme} id="sw-group" checked={prefs.groupByTicker} onChange={(v) => setPref("groupByTicker", v)} label="Group by ticker" />
-              <Switch t={t} theme={theme} id="sw-unread" checked={prefs.unreadOnly} onChange={(v) => setPref("unreadOnly", v)} label="Unread only" />
-              {filtersActive ? (
-                <Button t={t} variant="ghost" onClick={clearFilters} className="px-2 py-1">
-                  <X className="w-4 h-4" aria-hidden="true" />
-                  Clear filters
-                </Button>
-              ) : null}
-            </div>
-          ) : null}
         </div>
       </header>
 
-      <main id="main" ref={mainRef} className="mx-auto max-w-7xl px-3 sm:px-6 py-4 space-y-4" tabIndex={-1}>
+      <main id="main" ref={mainRef} className="mx-auto max-w-6xl px-4 sm:px-6 py-5 space-y-4" tabIndex={-1}>
         {/* Banners */}
         {feed && feed.is_sample ? (
           <Banner theme={theme} tone="info" icon={Info}>
@@ -3208,46 +3431,113 @@ export default function App() {
           </div>
         ) : prefs.view === "digest" ? (
           <section aria-labelledby="digest-title" className="space-y-4">
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-              <h2 id="digest-title" className="text-base font-semibold">
-                Morning Digest
-              </h2>
-              <span className={cx("text-sm tabular-nums", t.muted)}>
-                {filteredItems.length} {filteredItems.length === 1 ? "item" : "items"}
-                {prefs.scope === "window" && feed && feed.window && feed.window.start ? ` since ${formatET(feed.window.start, "short")}` : " in the last 30 days"}
-              </span>
-              <span className="flex flex-wrap gap-1.5" aria-label="Items by tier">
-                {TIERS.map((tier) =>
-                  tierCounts[tier] ? (
-                    <Tag key={tier} className={TIER_STYLES[theme][tier]}>
-                      <span className="tabular-nums">{tierCounts[tier]}</span> {tier}
-                    </Tag>
-                  ) : null
-                )}
-              </span>
-              {newSinceVisitCount ? (
-                <Tag className={t.visitTag}>
-                  <span className="tabular-nums">{newSinceVisitCount}</span> new since last visit
-                </Tag>
-              ) : null}
-              <div className="ml-auto">
-                <Button t={t} onClick={markAllRead} disabled={!filteredItems.length}>
+            {/* Summary line + bulk actions */}
+            <div className="flex flex-wrap items-end gap-x-4 gap-y-2">
+              <div className="min-w-0">
+                <h2 id="digest-title" className="text-xl font-bold tracking-tight">
+                  Morning Digest
+                </h2>
+                <p className={cx("text-sm tabular-nums", t.muted)}>
+                  {filteredItems.length} {filteredItems.length === 1 ? "story" : "stories"} {scopeLabel}
+                  {newSinceVisitCount ? ` · ${newSinceVisitCount} new since your last visit` : ""}
+                </p>
+              </div>
+              <div className="ml-auto flex items-center gap-1.5">
+                <Button t={t} variant="ghost" onClick={toggleExpandAll} disabled={!filteredItems.length} className="px-2.5">
+                  <ChevronDown className={cx("w-4 h-4 transition-transform", allExpanded ? "rotate-180" : "")} aria-hidden="true" />
+                  {allExpanded ? "Collapse all" : "Expand all"}
+                </Button>
+                <Button t={t} onClick={markAllRead} disabled={!filteredItems.length} className="px-2.5">
                   <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
                   Mark all read
                 </Button>
               </div>
             </div>
-            <p className={cx("text-xs", t.muted)}>
-              Keyboard: <kbd className="font-mono">j</kbd>/<kbd className="font-mono">k</kbd> or arrows to move, <kbd className="font-mono">m</kbd> to mark read,{" "}
-              <kbd className="font-mono">/</kbd> to search, <kbd className="font-mono">Esc</kbd> to close.
-            </p>
+
+            {/* Tier chips double as the tier filter */}
+            <div role="group" aria-label="Filter by tier" className="flex flex-wrap gap-2">
+              {[{ key: "All", label: "All", count: baseItems.length }].concat(TIERS.map((tier) => ({ key: tier, label: tier, count: tierCounts[tier] }))).map((c) => {
+                const on = prefs.tier === c.key;
+                return (
+                  <button
+                    key={c.key}
+                    type="button"
+                    aria-pressed={on}
+                    onClick={() => setPref("tier", on && c.key !== "All" ? "All" : c.key)}
+                    disabled={c.key !== "All" && !c.count && !on}
+                    title={c.key === "All" ? "Show every tier" : `${TIER_HELP[c.key]} (materiality ${TIER_RANGES[c.key]})`}
+                    className={cx(
+                      "inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-sm font-medium transition-colors disabled:opacity-40 disabled:cursor-not-allowed",
+                      on ? t.chipOn : t.chipOff,
+                      t.focus
+                    )}
+                  >
+                    {c.key !== "All" ? <span className={cx("h-2.5 w-2.5 rounded-full", TIER_DOT[theme][c.key])} aria-hidden="true" /> : null}
+                    {c.label}
+                    <span className="tabular-nums opacity-80">{c.count}</span>
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Other filters: always shown on desktop, behind a toggle on phones */}
+            <div className="md:hidden">
+              <Button t={t} onClick={() => setFiltersOpen((o) => !o)} aria-expanded={filtersOpen} aria-controls="digest-filters">
+                <SlidersHorizontal className="w-4 h-4" aria-hidden="true" />
+                {filtersOpen ? "Hide filters" : "Filters"}
+                {activeFilterCount - (prefs.tier !== "All" ? 1 : 0) > 0 ? (
+                  <span className={cx("rounded-full px-1.5 text-xs tabular-nums", t.chipOn)}>{activeFilterCount - (prefs.tier !== "All" ? 1 : 0)}</span>
+                ) : null}
+              </Button>
+            </div>
+            <div
+              id="digest-filters"
+              className={cx("flex-wrap items-center gap-x-4 gap-y-3 rounded-xl border px-3 py-3", t.surface, t.border, filtersOpen ? "flex" : "hidden", "md:flex")}
+            >
+              <Segmented
+                t={t}
+                label="Time range"
+                value={prefs.scope}
+                onChange={(v) => setPref("scope", v)}
+                options={[
+                  { value: "window", label: "Since last close" },
+                  { value: "all", label: "Last 30 days" },
+                ]}
+              />
+              <SelectFilter
+                t={t}
+                id="f-event"
+                label="Event"
+                value={prefs.eventType}
+                onChange={(v) => setPref("eventType", v)}
+                options={[{ value: "All", label: "All events" }].concat(EVENT_TYPES.map((x) => ({ value: x, label: x })))}
+              />
+              <SelectFilter
+                t={t}
+                id="f-sentiment"
+                label="Sentiment"
+                value={prefs.sentiment}
+                onChange={(v) => setPref("sentiment", v)}
+                options={[{ value: "All", label: "All" }]
+                  .concat(SENTIMENTS.map((x) => ({ value: x, label: x })))
+                  .concat([{ value: "Watch", label: "Watch flag only" }])}
+              />
+              <Switch t={t} theme={theme} id="sw-unread" checked={prefs.unreadOnly} onChange={(v) => setPref("unreadOnly", v)} label="Unread only" />
+              <Switch t={t} theme={theme} id="sw-group" checked={prefs.groupByTicker} onChange={(v) => setPref("groupByTicker", v)} label="Group by ticker" />
+              {filtersActive ? (
+                <Button t={t} variant="ghost" onClick={clearFilters} className="px-2 py-1 md:ml-auto">
+                  <X className="w-4 h-4" aria-hidden="true" />
+                  Clear filters
+                </Button>
+              ) : null}
+            </div>
 
             {filteredItems.length === 0 ? (
-              <div className={cx("rounded-lg border px-4 py-10 text-center", t.surface, t.border)}>
+              <div className={cx("rounded-xl border px-4 py-12 text-center", t.surface, t.border)}>
                 <Inbox className={cx("mx-auto w-8 h-8", t.muted)} aria-hidden="true" />
                 {filtersActive ? (
                   <>
-                    <p className="mt-2 font-medium">No items match your filters.</p>
+                    <p className="mt-2 font-medium">No stories match your filters.</p>
                     <div className="mt-3">
                       <Button t={t} onClick={clearFilters}>
                         Clear filters
@@ -3256,7 +3546,7 @@ export default function App() {
                   </>
                 ) : prefs.scope === "window" ? (
                   <>
-                    <p className="mt-2 font-medium">No high-signal events since yesterday's close.</p>
+                    <p className="mt-2 font-medium">You're all caught up: no high-signal events since the last close.</p>
                     <div className="mt-3">
                       <Button t={t} onClick={() => setPref("scope", "all")}>
                         Show last 30 days
@@ -3268,85 +3558,139 @@ export default function App() {
                 )}
               </div>
             ) : (
-              groups.map((g) => (
-                <section key={g.key} aria-labelledby={`grp-${g.key}`} className="space-y-3">
-                  <div className={cx("flex items-baseline gap-2 border-b pb-1", t.border)}>
-                    <h3 id={`grp-${g.key}`} className="text-sm font-bold uppercase tracking-wide">
-                      {g.label}
-                    </h3>
-                    <span className={cx("text-xs tabular-nums", t.muted)}>
-                      {g.items.length} · {g.sublabel}
-                    </span>
-                  </div>
-                  {g.items.map((item) => (
-                    <NewsCard
-                      key={item.id}
-                      item={item}
-                      t={t}
-                      theme={theme}
-                      density={prefs.density}
-                      companyName={nameOf[item.ticker] || (feedTickers[item.ticker] && feedTickers[item.ticker].name) || ""}
-                      isRead={Boolean(readMap[item.id])}
-                      isNewSinceVisit={isNewSinceVisit(item)}
-                      onToggleRead={toggleRead}
-                      nowMs={nowMs}
-                      navigable
-                    />
-                  ))}
-                </section>
-              ))
+              groups.map((g) => {
+                const collapsed = g.key === "Low" && lowCollapsed;
+                return (
+                  <section key={g.key} aria-labelledby={`grp-${g.key}`} className="space-y-3 pt-2">
+                    <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                      {g.tier ? <span className={cx("h-2.5 w-2.5 rounded-full", TIER_DOT[theme][g.tier])} aria-hidden="true" /> : null}
+                      <h3 id={`grp-${g.key}`} className="text-sm font-bold uppercase tracking-wide">
+                        {g.label}
+                      </h3>
+                      <span className={cx("rounded-full px-2 py-0.5 text-xs font-semibold tabular-nums", t.chip)}>{g.items.length}</span>
+                      <span className={cx("text-xs", t.muted)}>{g.sublabel}</span>
+                      {g.key === "Low" && !prefs.groupByTicker && prefs.tier === "All" && !query.trim() ? (
+                        <Button t={t} variant="ghost" className="ml-auto px-2 py-1 text-xs" onClick={() => setShowLow((v) => !v)} aria-expanded={!collapsed}>
+                          {collapsed ? "Show" : "Hide"}
+                          <ChevronDown className={cx("w-4 h-4 transition-transform", collapsed ? "" : "rotate-180")} aria-hidden="true" />
+                        </Button>
+                      ) : null}
+                    </div>
+                    {collapsed ? (
+                      <button
+                        type="button"
+                        onClick={() => setShowLow(true)}
+                        className={cx("w-full rounded-xl border border-dashed px-4 py-4 text-sm font-medium transition-colors", t.dashedSlot, t.focus)}
+                      >
+                        Show {g.items.length} lower-priority {g.items.length === 1 ? "story" : "stories"}
+                      </button>
+                    ) : (
+                      g.items.map((item) => (
+                        <NewsCard
+                          key={item.id}
+                          item={item}
+                          t={t}
+                          theme={theme}
+                          companyName={nameOf[item.ticker] || (feedTickers[item.ticker] && feedTickers[item.ticker].name) || ""}
+                          isRead={Boolean(readMap[item.id])}
+                          isNew={isNewSinceVisit(item)}
+                          expanded={Boolean(expanded[item.id])}
+                          onToggleExpand={toggleExpand}
+                          onToggleRead={toggleRead}
+                          onOpenTicker={(tk) => openDrawer(tk, document.activeElement)}
+                          nowMs={nowMs}
+                          navigable
+                        />
+                      ))
+                    )}
+                  </section>
+                );
+              })
             )}
           </section>
         ) : (
-          <section aria-labelledby="dash-title" className="space-y-3">
-            <div className="flex flex-wrap items-baseline gap-2">
-              <h2 id="dash-title" className="text-base font-semibold">
-                Ticker Dashboard
-              </h2>
-              <span className={cx("text-sm tabular-nums", t.muted)}>
-                {watchlist.tickers.length} of {MAX_TICKERS} slots used
-              </span>
+          <section aria-labelledby="dash-title" className="space-y-4">
+            <div className="flex flex-wrap items-end gap-x-4 gap-y-2">
+              <div>
+                <h2 id="dash-title" className="text-xl font-bold tracking-tight">
+                  Ticker Dashboard
+                </h2>
+                <p className={cx("text-sm tabular-nums", t.muted)}>
+                  {watchlist.tickers.length} tickers · {tickersWithNews} with news in the last 30 days
+                </p>
+              </div>
+              <div className="ml-auto">
+                <Segmented
+                  t={t}
+                  label="Sort tickers"
+                  value={prefs.dashSort}
+                  onChange={(v) => setPref("dashSort", v)}
+                  options={[
+                    { value: "activity", label: "Most important first" },
+                    { value: "watchlist", label: "Watchlist order" },
+                  ]}
+                />
+              </div>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-3">
-              {watchlist.tickers
-                .filter((x) => {
-                  const q = query.trim().toLowerCase();
-                  if (!q) return true;
-                  return `${x.ticker} ${x.name}`.toLowerCase().indexOf(q) >= 0 || (itemsByTicker[x.ticker] || []).some((i) => i.headline.toLowerCase().indexOf(q) >= 0);
-                })
-                .map((x) => (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {dashboardEntries.map((x) => {
+                const items = itemsByTicker[x.ticker] || [];
+                return (
                   <TickerTile
                     key={x.ticker}
                     entry={x}
                     feedTicker={feedTickers[x.ticker]}
-                    items={itemsByTicker[x.ticker] || []}
+                    items={items}
+                    newCount={items.filter((i) => isNewSinceVisit(i)).length}
                     inBatch={missingFromBatch.indexOf(x.ticker) < 0}
                     t={t}
                     theme={theme}
                     onOpen={openDrawer}
+                    nowMs={nowMs}
                   />
-                ))}
-              {!query.trim() &&
-                Array.from({ length: MAX_TICKERS - watchlist.tickers.length }).map((_, k) => (
-                  <button
-                    key={`empty-${k}`}
-                    type="button"
-                    onClick={() => setWatchlistOpen(true)}
-                    className={cx("rounded-lg border border-dashed p-4 flex items-center justify-center gap-2 text-sm min-h-full", t.dashedSlot, t.focus)}
-                    style={{ minHeight: "8rem" }}
-                  >
-                    <Plus className="w-4 h-4" aria-hidden="true" />
-                    Empty slot: add ticker
-                  </button>
-                ))}
+                );
+              })}
+              {!query.trim() && slotsLeft > 0 ? (
+                <button
+                  type="button"
+                  onClick={() => setWatchlistOpen(true)}
+                  className={cx("rounded-xl border-2 border-dashed p-4 flex flex-col items-center justify-center gap-1 text-sm transition-colors", t.dashedSlot, t.focus)}
+                  style={{ minHeight: "9rem" }}
+                >
+                  <Plus className="w-5 h-5" aria-hidden="true" />
+                  <span className="font-semibold">Add a ticker</span>
+                  <span className="text-xs tabular-nums">
+                    {slotsLeft} of {MAX_TICKERS} {slotsLeft === 1 ? "slot" : "slots"} left
+                  </span>
+                </button>
+              ) : null}
+              {query.trim() && !dashboardEntries.length ? (
+                <p className={cx("text-sm col-span-full", t.muted)}>No tickers match "{query.trim()}".</p>
+              ) : null}
             </div>
           </section>
         )}
       </main>
 
-      <footer className={cx("mx-auto max-w-7xl px-3 sm:px-6 py-6 text-xs border-t", t.border, t.muted)}>
+      <footer className={cx("mx-auto max-w-6xl px-4 sm:px-6 py-8 text-xs space-y-1.5", t.muted)}>
+        <p className="hidden md:flex flex-wrap items-center gap-x-2 gap-y-1">
+          <Keyboard className="w-4 h-4" aria-hidden="true" />
+          Keyboard:
+          {[
+            ["j / k", "next / previous"],
+            ["Enter", "expand"],
+            ["m", "mark read"],
+            ["/", "search"],
+            ["Esc", "close"],
+          ].map(([k, d]) => (
+            <span key={k} className="inline-flex items-center gap-1">
+              <kbd className={cx("rounded border px-1.5 font-mono", t.kbd)}>{k}</kbd>
+              {d}
+            </span>
+          ))}
+        </p>
         <p>Summaries are automated and not investment advice. Verify against primary sources.</p>
-        <p className="mt-1 tabular-nums">
+        <p className="tabular-nums">
           All times ET (America/New_York). Feed schema v{SCHEMA_VERSION}. Watchlist version {watchlist.version}.
         </p>
       </footer>
@@ -3378,6 +3722,7 @@ export default function App() {
 
       {drawerTicker ? (
         <TickerDrawer
+          key={drawerTicker}
           ticker={drawerTicker}
           entry={drawerEntry}
           feedTicker={feedTickers[drawerTicker]}
@@ -3389,7 +3734,6 @@ export default function App() {
           onClose={closeDrawer}
           t={t}
           theme={theme}
-          density={prefs.density}
           readMap={readMap}
           onToggleRead={toggleRead}
           nowMs={nowMs}

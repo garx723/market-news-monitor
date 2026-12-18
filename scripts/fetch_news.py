@@ -197,6 +197,9 @@ def strip_html(value: str) -> str:
     if not value:
         return ""
     text = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", value)
+    # Inline XBRL keeps machine-readable facts in a hidden header; it is not prose.
+    text = re.sub(r"(?is)<ix:header>.*?</ix:header>", " ", text)
+    text = re.sub(r"(?is)<div[^>]*display:\s*none[^>]*>.*?</div>", " ", text)
     text = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</li>|</tr>", ". ", text)
     text = _TAG_RE.sub(" ", text)
     text = html.unescape(text).replace("\xa0", " ")
@@ -231,7 +234,30 @@ def good_sentence(sentence: str) -> bool:
         return False
     if re.search(r"(?i)\bexhibit\s+99|forward-looking statements|^item\s+\d|^table of contents|securities exchange act", sentence):
         return False
+    if COVER_PAGE_RE.search(sentence):
+        return False
     return True
+
+
+# Filing cover-page residue: CIKs, XBRL member names, "Date of Report" boilerplate, form check boxes.
+COVER_PAGE_RE = re.compile(
+    r"\b\d{10}\b|\b(?:us-gaap|dei|srt):|[a-z]+-\d{8}\b|date of report|commission file number|"
+    r"check the appropriate box|emerging growth company|_{6,}|\(exact name of registrant",
+    re.I,
+)
+
+
+def looks_like_cover_page(text: str) -> bool:
+    return bool(text) and bool(COVER_PAGE_RE.search(text[:300]))
+
+
+def filing_body(text: str) -> str:
+    """Drop an 8-K's cover page: the narrative starts at the first Item heading, and the signature block ends it."""
+    match = re.search(r"\bItem\s+\d\.\d{2}\b", text)
+    if match:
+        text = text[match.start():]
+    end = re.search(r"\bSIGNATURES?\b", text)
+    return text[: end.start()] if end else text
 
 
 def truncate(text: str, limit: int) -> str:
@@ -748,10 +774,12 @@ def fetch_filing_text(http: Http, ctx: Context, cik: str, accession: str, primar
         exhibits = [n for n in names if re.search(r"(?i)ex[-_]?99", n) and n.lower().endswith((".htm", ".html", ".txt"))][:2]
     except (requests.RequestException, ValueError):
         exhibits = []
-    for name in [primary_doc] + exhibits:
+    # The press release exhibit reads best, so it goes first; the 8-K itself follows without its cover page.
+    for name in exhibits + [primary_doc]:
         try:
             resp = http.get(f"{base}/{name}", throttle_key="sec", min_interval=interval, timeout=timeout)
-            texts.append(strip_html(resp.text))
+            text = strip_html(resp.text)
+            texts.append(filing_body(text) if name == primary_doc else text)
         except requests.RequestException as exc:
             log(logging.WARNING, "filing_text_failed", accession=accession, doc=name, error=short_error(exc))
     return truncate(" ".join(texts), int(cfg["max_filing_text_chars"]))
@@ -1563,7 +1591,8 @@ def init_gemini(ctx: Context) -> None:
 
 def summarize(ctx: Context, cluster: Cluster, lead: Article, headline: str) -> dict:
     prev = cluster.prev
-    if prev and prev.get("what_happened") and not any(not a.from_prev and a is lead for a in cluster.articles):
+    if (prev and prev.get("what_happened") and not looks_like_cover_page(prev["what_happened"])
+            and not any(not a.from_prev and a is lead for a in cluster.articles)):
         return {k: prev.get(k) for k in ("what_happened", "key_numbers", "why_it_matters", "summary_method")}
     fallback = extractive_summary(cluster, lead, headline, ctx)
     if not gemini_available(ctx):
