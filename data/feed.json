@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T16:43:19Z",
+  "generated_at": "2026-12-18T17:21:59Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-17T21:00:00Z",
-    "end": "2026-12-18T16:43:19Z"
+    "end": "2026-12-18T17:21:59Z"
   },
   "source_health": [
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 331,
+      "items_fetched": 326,
       "errors": []
     },
     {
@@ -761,7 +761,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T16:43:19Z",
+      "first_seen_at": "2026-12-18T17:21:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -831,7 +831,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T13:18:56Z",
-      "first_seen_at": "2026-12-18T16:43:19Z",
+      "first_seen_at": "2026-12-18T17:21:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1593,39 +1593,6 @@
       ]
     },
     {
-      "id": "ef09fbc9db8f",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
-      "what_happened": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T17:11:26Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWRfaG1iZzZjaXIxc0lSdEhyYXRVT1VTQjhKdEQycDRUMGU1RmZGMWxUV0pETlczVDhEQlFSTlBpY2JoZEpsampLRFBWR2VzTDg4Y3lmUTJRVjBkanhHNkthdkpjMUFrbEd0SFdCNUk3dWhPS3loZU5QSm5ET1d2a2NnSU5iTUp5QmExd2cxR05rQ1cyTlZqVXF0OVpGY0xUVXdoWWtOWUI0VlZVSHo3cG81RUc3ZVNhM21TNFdmOEN3bnRsbXQw?oc=5",
-          "publisher": "Reuters",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T17:11:26Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "4918febb9068",
       "ticker": "NET",
       "event_type": "Executive Statement",
@@ -2007,6 +1974,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T04:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "ef09fbc9db8f",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
+      "what_happened": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T17:11:26Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWRfaG1iZzZjaXIxc0lSdEhyYXRVT1VTQjhKdEQycDRUMGU1RmZGMWxUV0pETlczVDhEQlFSTlBpY2JoZEpsampLRFBWR2VzTDg4Y3lmUTJRVjBkanhHNkthdkpjMUFrbEd0SFdCNUk3dWhPS3loZU5QSm5ET1d2a2NnSU5iTUp5QmExd2cxR05rQ1cyTlZqVXF0OVpGY0xUVXdoWWtOWUI0VlZVSHo3cG81RUc3ZVNhM21TNFdmOEN3bnRsbXQw?oc=5",
+          "publisher": "Reuters",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T17:11:26Z",
           "form": null,
           "accession": null
         }
