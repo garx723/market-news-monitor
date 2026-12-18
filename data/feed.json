@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T14:33:09Z",
+  "generated_at": "2026-12-18T15:21:55Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-17T21:00:00Z",
-    "end": "2026-12-18T14:33:09Z"
+    "end": "2026-12-18T15:21:55Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 107,
+      "items_fetched": 112,
       "errors": []
     },
     {
@@ -726,7 +726,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T14:33:09Z",
+      "first_seen_at": "2026-12-18T15:21:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -796,7 +796,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T13:18:56Z",
-      "first_seen_at": "2026-12-18T14:33:09Z",
+      "first_seen_at": "2026-12-18T15:21:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -912,7 +912,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-16T17:13:51Z",
-      "first_seen_at": "2026-12-18T14:33:09Z",
+      "first_seen_at": "2026-12-18T15:21:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1299,70 +1299,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T19:14:31Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "283b598e2487",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Lutnick expects woman in Nvidia CEO's affair scandal to be indicted 'very soon'",
-      "what_happened": "US to Indict Chinese Woman Nvidia CEO Had an Affair With 'Soon,' Lutnick Says.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T14:51:34Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 4,
-      "score_breakdown": [
-        "base other 30",
-        "+5 corroborated by 3+ distinct publishers"
-      ],
-      "sources": [
-        {
-          "title": "Lutnick expects woman in Nvidia CEO's affair scandal to be indicted 'very soon' - Washington Times",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTVVdnU5WWU1ak9qcGpiNFhVNEpWQWhWc0lsekt2WjJGWlhkaXZvdzMtVEszN0RSbFFVcFRkdEpCZlJDSVVlR1ZtamdhVjd3X2FUUzNSZHFLakxyNHhmRmJvdVNESmIwbXR1aWFMQ0tNNnJsYXVBQll2WTc4dFUtUnh4S3o0bzlMTExiNmFSZUZXWHBqMEJXaA?oc=5",
-          "publisher": "Washington Times",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:51:34Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted - The Hill",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODVLN2paaHNsbUllU3VsbWJTY2tnOEs3cVlwMmY5ekZFd2lmUXJZb3VwVTZQQUwyMWNKcTZaRWxpS3RYVlZfLUlIZE1FRUE2N2NjYlNid0Y5dzNIYVJoeXlSOTcyYmd5TGUxR0x3RnRTNUxPcG1ycGFYNktrX0NLY3pUTmRjZmFfQTh0S0paSHJYb0sxVFHSAZsBQVVfeXFMT25aNWU1aWZpZnlrSHV2Y3JNRTE0ODJmUTNweW00cFFrWk5tSzZFVERKN1NVZDFoQzUzaEVRMlAwQmRHdHBmMGd5VVhZU1ZaTVNfbG1lQXJBZzZCZThvMW96S0R2OXdKQjNnaXhUbmppeksxUDdjT2Zhc2FMMW9nS1VpRDJSdlY2alZVUENBbnBQQnNPVUVQc2FfNm8?oc=5",
-          "publisher": "The Hill",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:28:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "US to Indict Chinese Woman Nvidia CEO Had an Affair With 'Soon,' Lutnick Says - PCMag",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXZCS3RfOU9BeWdFYVA0b1JlSWtBZnVHSU93c2JqNDljOFY3SXczeXg4cVNqb0lOQ09kWFFHbUhpMXpGUzh2b09ZVjVSR3ZfTUZyRWJ0UzFSOF9BQ2ZTZU5SeWNLQy1fZ1l2LXdudEtuUUQzdTZzWFVIeUFfWjNsaFg0ZGdPc293MzM2MDgzRXFqOWwtR1lqVzdQaDh3bkRjdHpr?oc=5",
-          "publisher": "PCMag",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T16:42:01Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang - TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHJCNWZtRFdnblhmS1JqRm96bVdwMmxSY2R3SVV1UFdnVWNJNVdSamNQSmxpRUs5N0tycllLWHk5VGtQN0E3UkNwT2V2c0l1QmQwZW9EOHdOUjRfZVRHZzBBMjNMM2dkTlpxZDExYXhGcmFNYW9sMTRpUlQ4NnRyXzZCLXdYWm9sSXF1RkJ4TQ?oc=5",
-          "publisher": "TechCrunch",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T20:52:29Z",
           "form": null,
           "accession": null
         }
@@ -1768,6 +1704,71 @@
       ]
     },
     {
+      "id": "283b598e2487",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Lutnick expects woman in Nvidia CEO's affair scandal to be indicted 'very soon'",
+      "what_happened": "US to Indict Chinese Woman Nvidia CEO Had an Affair With 'Soon,' Lutnick Says.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T14:51:34Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 4,
+      "score_breakdown": [
+        "base other 30",
+        "+5 corroborated by 3+ distinct publishers",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Lutnick expects woman in Nvidia CEO's affair scandal to be indicted 'very soon' - Washington Times",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTVVdnU5WWU1ak9qcGpiNFhVNEpWQWhWc0lsekt2WjJGWlhkaXZvdzMtVEszN0RSbFFVcFRkdEpCZlJDSVVlR1ZtamdhVjd3X2FUUzNSZHFLakxyNHhmRmJvdVNESmIwbXR1aWFMQ0tNNnJsYXVBQll2WTc4dFUtUnh4S3o0bzlMTExiNmFSZUZXWHBqMEJXaA?oc=5",
+          "publisher": "Washington Times",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T14:51:34Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted - The Hill",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODVLN2paaHNsbUllU3VsbWJTY2tnOEs3cVlwMmY5ekZFd2lmUXJZb3VwVTZQQUwyMWNKcTZaRWxpS3RYVlZfLUlIZE1FRUE2N2NjYlNid0Y5dzNIYVJoeXlSOTcyYmd5TGUxR0x3RnRTNUxPcG1ycGFYNktrX0NLY3pUTmRjZmFfQTh0S0paSHJYb0sxVFHSAZsBQVVfeXFMT25aNWU1aWZpZnlrSHV2Y3JNRTE0ODJmUTNweW00cFFrWk5tSzZFVERKN1NVZDFoQzUzaEVRMlAwQmRHdHBmMGd5VVhZU1ZaTVNfbG1lQXJBZzZCZThvMW96S0R2OXdKQjNnaXhUbmppeksxUDdjT2Zhc2FMMW9nS1VpRDJSdlY2alZVUENBbnBQQnNPVUVQc2FfNm8?oc=5",
+          "publisher": "The Hill",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T15:28:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "US to Indict Chinese Woman Nvidia CEO Had an Affair With 'Soon,' Lutnick Says - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXZCS3RfOU9BeWdFYVA0b1JlSWtBZnVHSU93c2JqNDljOFY3SXczeXg4cVNqb0lOQ09kWFFHbUhpMXpGUzh2b09ZVjVSR3ZfTUZyRWJ0UzFSOF9BQ2ZTZU5SeWNLQy1fZ1l2LXdudEtuUUQzdTZzWFVIeUFfWjNsaFg0ZGdPc293MzM2MDgzRXFqOWwtR1lqVzdQaDh3bkRjdHpr?oc=5",
+          "publisher": "PCMag",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T16:42:01Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang - TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHJCNWZtRFdnblhmS1JqRm96bVdwMmxSY2R3SVV1UFdnVWNJNVdSamNQSmxpRUs5N0tycllLWHk5VGtQN0E3UkNwT2V2c0l1QmQwZW9EOHdOUjRfZVRHZzBBMjNMM2dkTlpxZDExYXhGcmFNYW9sMTRpUlQ4NnRyXzZCLXdYWm9sSXF1RkJ4TQ?oc=5",
+          "publisher": "TechCrunch",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T20:52:29Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "5ca98f4a4e61",
       "ticker": "MSFT",
       "event_type": "Other",
@@ -1927,41 +1928,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T04:17:20Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "526e110a72e5",
-      "ticker": "QBTS",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "D-Wave’s Latest Acquisition Could Reshape Its Future Beyond Quantum Computing",
-      "what_happened": "D-Wave Quantum is acquiring defense engineering firm Davidson Technologies, projected to generate over $100 million in 2026 revenue, as it seeks stability amid lagging sales and widening losses",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T15:00:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "D-Wave’s Latest Acquisition Could Reshape Its Future Beyond Quantum Computing",
-          "url": "https://www.marketbeat.com/articles/d-waves-latest-acquisition-could-reshape-its-future-beyond-quantum-computing/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T15:00:00Z",
           "form": null,
           "accession": null
         }
@@ -2278,6 +2244,41 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T01:13:10Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "526e110a72e5",
+      "ticker": "QBTS",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 15,
+      "tier": "Low",
+      "headline": "D-Wave’s Latest Acquisition Could Reshape Its Future Beyond Quantum Computing",
+      "what_happened": "D-Wave Quantum is acquiring defense engineering firm Davidson Technologies, projected to generate over $100 million in 2026 revenue, as it seeks stability amid lagging sales and widening losses",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-15T15:00:00Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "D-Wave’s Latest Acquisition Could Reshape Its Future Beyond Quantum Computing",
+          "url": "https://www.marketbeat.com/articles/d-waves-latest-acquisition-could-reshape-its-future-beyond-quantum-computing/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-15T15:00:00Z",
           "form": null,
           "accession": null
         }
