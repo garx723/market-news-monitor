@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T13:42:39Z",
+  "generated_at": "2026-12-18T14:33:09Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-17T21:00:00Z",
-    "end": "2026-12-18T13:42:39Z"
+    "end": "2026-12-18T14:33:09Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 108,
+      "items_fetched": 107,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 333,
+      "items_fetched": 327,
       "errors": []
     },
     {
@@ -45,7 +45,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 100,
+      "materiality": 95,
       "tier": "Critical",
       "headline": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
       "what_happened": "Palo Alto Networks® (NASDAQ: PANW), the global AI cybersecurity leader, announced today its intent to acquire Clutch Security, a pioneer in Non-Human Identity (NHI) Security. Clutch discovers AI agents, maps their underlying non-human, agentic, and human identity relationships across endpoints, SaaS, and cloud environments, prevents identity threats in real time, and governs the lifecycle of these identities.",
@@ -61,7 +61,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "clamped to 100"
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
@@ -635,6 +635,84 @@
       ]
     },
     {
+      "id": "55c01c6ae35b",
+      "ticker": "IBM",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)",
+      "what_happened": "Voya Investment Management released its third-quarter 2026 investor letter for its “Voya Large Cap Value Fund.” The letter cna be downloaded here. Large-cap equities rose in Q3 2026, while mid- and small-cap indices declined, with value stocks generally outperforming growth.",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T14:13:49Z",
+      "first_seen_at": "2026-12-18T14:33:09Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base earnings 90",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM) - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2VyaDUzS2Q2RDhBS1BuejY5MWJVLU1wSTQ0M1RFcXRhM1MxR3BkcTdzR0N3Q0lkRDJWZUktR1h2NXFxZ2hkaDY4RkdNNkVGbnp4bXo2U0ZvVGNHOUg0VTg2VmxEVVFIa0VHRzZxOVBuNlpNR3Yta25vMlQ1UDNCZEFMY1dtNnBVbVBzNFZ3OHZuSGltRXNpQUl2aFRmaHBNSm9zQ2NvbGxjOWc0?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T14:13:49Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/disappointing-q2-earnings-software-weakness-141349237.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T14:13:49Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "466d5f4ced34",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks (PANW) Plans Clutch Security Acquisition For AI Identity Risks",
+      "what_happened": "Palo Alto Networks (NasdaqGS:PANW) announced a deal to acquire Clutch Security to tackle non-human identity and AI agent risks. The company plans to fold Clutch Security’s technology into its Prisma AIRS platform to monitor AI agent identities and machine credentials.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T14:07:57Z",
+      "first_seen_at": "2026-12-18T14:33:09Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks (PANW) Plans Clutch Security Acquisition For AI Identity Risks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-panw-plans-140757576.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T14:07:57Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "5e013cb5fba3",
       "ticker": "IONQ",
       "event_type": "M&A / Contract",
@@ -648,7 +726,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T13:42:39Z",
+      "first_seen_at": "2026-12-18T14:33:09Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -718,7 +796,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T13:18:56Z",
-      "first_seen_at": "2026-12-18T13:42:39Z",
+      "first_seen_at": "2026-12-18T14:33:09Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -834,7 +912,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-16T17:13:51Z",
-      "first_seen_at": "2026-12-18T13:42:39Z",
+      "first_seen_at": "2026-12-18T14:33:09Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
