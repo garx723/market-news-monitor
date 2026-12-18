@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T22:55:47Z",
+  "generated_at": "2026-12-18T23:34:20Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-18T22:55:47Z"
+    "end": "2026-12-18T23:34:20Z"
   },
   "source_health": [
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 323,
+      "items_fetched": 326,
       "errors": []
     },
     {
@@ -689,34 +689,35 @@
       ]
     },
     {
-      "id": "52e01e5d5b54",
-      "ticker": "CRWD",
-      "event_type": "Earnings",
+      "id": "cbb6fde6cbc8",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 60,
       "tier": "Medium",
-      "headline": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-      "what_happened": "Micron stock tumbles after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked",
+      "headline": "Renting GPUs Now Means Paying “as Much as 40% or 50%” Upfront. That’s Bad News for CoreWeave",
+      "what_happened": "Key TakeawaysThree-year GPU rentals from neoclouds can now require 40% to 50% of the contract upfront, up from about 30% six months ago, Modal CEO Erik Bernhardsson said. That tilts buyers toward owning GPUs, which is bad news for CoreWeave and Nebius, whose growth rests on long rental contracts",
       "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-18T17:59:00Z",
-      "first_seen_at": "2026-12-18T22:55:47Z",
+      "published_at": "2026-12-18T21:36:39Z",
+      "first_seen_at": "2026-12-18T23:34:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base earnings 90",
+        "base major_contract 70",
+        "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)"
       ],
       "sources": [
         {
-          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-          "url": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C.html?.tsrc=rss",
+          "title": "Renting GPUs Now Means Paying “as Much as 40% or 50%” Upfront. That’s Bad News for CoreWeave",
+          "url": "https://www.tikr.com/blog/renting-gpus-now-means-paying-as-much-as-40-or-50-upfront-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261218-8j55hqmm&.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-18T17:59:00Z",
+          "published_at": "2026-12-18T21:36:39Z",
           "form": null,
           "accession": null
         }
@@ -885,7 +886,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T22:55:47Z",
+      "first_seen_at": "2026-12-18T23:34:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1103,41 +1104,6 @@
       ]
     },
     {
-      "id": "6df887d4eee0",
-      "ticker": "MSFT",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "CSU students turn AI innovation into real-world impact through Microsoft partnership",
-      "what_happened": "CSU students turn AI innovation into real-world impact through Microsoft partnership.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T23:02:02Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "CSU students turn AI innovation into real-world impact through Microsoft partnership - Colorado State University",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPckg3Q2tybWRGN1pSc0NJOW8zSDVPTW9tM0RJV1RPdDZhcGlUNVJPZG9uTk1nbXlwYnk4WXN2dGd2UnUza0psTTFvV05xT1ZSZGh6dl9LLTl0eFRYa05PMXR1aUF6SXFHd0dxRkItYzhLOW03UkxDTDI3OThmN09weHpZWUYyR3V3cEV6Ny1HNEJjd2dqbGRjVUp1RHhid01vUWhmRkRtcUtTeC1ySlJsOWZMU2M?oc=5",
-          "publisher": "Colorado State University",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T23:02:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "5e95bd967257",
       "ticker": "PANW",
       "event_type": "Executive Change",
@@ -1348,6 +1314,41 @@
       ]
     },
     {
+      "id": "6df887d4eee0",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "CSU students turn AI innovation into real-world impact through Microsoft partnership",
+      "what_happened": "CSU students turn AI innovation into real-world impact through Microsoft partnership.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-15T23:02:02Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "CSU students turn AI innovation into real-world impact through Microsoft partnership - Colorado State University",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPckg3Q2tybWRGN1pSc0NJOW8zSDVPTW9tM0RJV1RPdDZhcGlUNVJPZG9uTk1nbXlwYnk4WXN2dGd2UnUza0psTTFvV05xT1ZSZGh6dl9LLTl0eFRYa05PMXR1aUF6SXFHd0dxRkItYzhLOW03UkxDTDI3OThmN09weHpZWUYyR3V3cEV6Ny1HNEJjd2dqbGRjVUp1RHhid01vUWhmRkRtcUtTeC1ySlJsOWZMU2M?oc=5",
+          "publisher": "Colorado State University",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-15T23:02:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "5c909e5e2fa8",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -1548,39 +1549,6 @@
           "published_at": "2026-12-07T18:00:34Z",
           "form": "8-K",
           "accession": "0001104659-26-135030"
-        }
-      ]
-    },
-    {
-      "id": "33fe764e9739",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "House Democrat Accuses DOJ and FBI of 'Brazen Coverup' to Protect Nvidia CEO Jensen Huang",
-      "what_happened": "House Democrat Accuses DOJ and FBI of 'Brazen Coverup' to Protect Nvidia CEO Jensen Huang.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T23:12:02Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "House Democrat Accuses DOJ and FBI of 'Brazen Coverup' to Protect Nvidia CEO Jensen Huang - International Business Times",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TV2xwbV9Ub1Y1RnZLUmQwSGFQQlhnekJMS3RMaUhkTFN0cjFWU1RVY1dnWjlLMm5FYTdTaHlCT0tuOExyNVZOU1gzUHZoR0xlWGRzM0hiUF9nWUxyUlRGNEwzT2JoaTJFZkc4Q3FldWp4OEJjTzdKNmtSdkdpUQ?oc=5",
-          "publisher": "International Business Times",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T23:12:02Z",
-          "form": null,
-          "accession": null
         }
       ]
     },
@@ -2041,6 +2009,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T04:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "33fe764e9739",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "House Democrat Accuses DOJ and FBI of 'Brazen Coverup' to Protect Nvidia CEO Jensen Huang",
+      "what_happened": "House Democrat Accuses DOJ and FBI of 'Brazen Coverup' to Protect Nvidia CEO Jensen Huang.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T23:12:02Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "House Democrat Accuses DOJ and FBI of 'Brazen Coverup' to Protect Nvidia CEO Jensen Huang - International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TV2xwbV9Ub1Y1RnZLUmQwSGFQQlhnekJMS3RMaUhkTFN0cjFWU1RVY1dnWjlLMm5FYTdTaHlCT0tuOExyNVZOU1gzUHZoR0xlWGRzM0hiUF9nWUxyUlRGNEwzT2JoaTJFZkc4Q3FldWp4OEJjTzdKNmtSdkdpUQ?oc=5",
+          "publisher": "International Business Times",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T23:12:02Z",
           "form": null,
           "accession": null
         }
