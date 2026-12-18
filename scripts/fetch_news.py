@@ -455,6 +455,11 @@ def time_gate(now: datetime, cfg: dict, bypass_reason: str | None) -> tuple[bool
     if et_now.weekday() >= 5:
         return False, "weekend in ET"
     sched = cfg["schedule"]
+    if sched.get("intraday_enabled"):
+        start, end = int(sched["intraday_start_hour_et"]), int(sched["intraday_end_hour_et"])
+        if start <= et_now.hour < end:
+            return True, f"ET hour {et_now.hour} is inside the intraday window {start}:00-{end}:00"
+        return False, f"ET hour {et_now.hour} is outside the intraday window {start}:00-{end}:00"
     hours = {int(sched["primary_run_hour_et"])}
     if sched.get("daytime_refresh_enabled"):
         hours |= {int(h) for h in sched.get("daytime_refresh_hours_et", [])}

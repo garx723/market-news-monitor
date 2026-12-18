@@ -37,4 +37,4 @@ This lets the daily job commit `data/feed.json` as `github-actions[bot]`. The wo
 2. Choose **Daily news** in the left sidebar, click **Run workflow**, leave **force** checked, and click the green **Run workflow** button.
 3. When both jobs show a green check (about 2–6 minutes), open the **Deploy to GitHub Pages** job and click the link it shows. You can also find the link under **Settings → Pages**.
 
-From now on, the job runs on its own every weekday around 6:00 AM ET, with optional refreshes around 10:00 AM and 1:00 PM ET. Use **Check for Updates** in the app to load a new file. GitHub Pages caches files for about 10 minutes.
+From now on, the job checks for news on its own every 15 minutes from 6:00 AM to 8:00 PM ET on weekdays, and saves new data only when something changed. While the app is open, it refreshes itself every 5 minutes. Use **Check for Updates** in the app to load a new file. GitHub Pages caches files for about 10 minutes.

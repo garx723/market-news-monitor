@@ -1,23 +1,19 @@
 name: Daily news
 
 # ------------------------------------------------------------------------------------------------
-# Schedule (DST-safe)
+# Schedule (DST-safe, every 15 minutes from 6:00 AM to 8:00 PM ET on weekdays)
 # GitHub cron runs in UTC only, and Eastern Time shifts between UTC-5 (EST) and UTC-4 (EDT).
-# Each slot is therefore scheduled twice, one hour apart. scripts/fetch_news.py checks the
-# America/New_York clock and proceeds only in the configured ET hour (config.json: schedule), so
-# exactly one of each pair does real work and the other exits immediately.
-#
-# GitHub scheduled runs are best-effort and are often delayed 15-45 minutes (sometimes longer)
-# at busy times. Targeting ~6:00 AM ET leaves that much slack and still lands before 7:00 AM ET.
+# The crons below cover 10:00-00:59 UTC, the union of 6 AM-8 PM ET in both seasons.
+# scripts/fetch_news.py checks the America/New_York clock and proceeds only inside the
+# configured window (config.json: schedule.intraday_*), so out-of-window runs exit in seconds.
+# Minutes 7/22/37/52 avoid the top of the hour, when GitHub delays scheduled runs the most.
+# Scheduled runs are still best-effort and can start 5-30 minutes late at busy times.
+# A run commits data/feed.json only when the news changed, so quiet runs add no commits.
 # ------------------------------------------------------------------------------------------------
 on:
   schedule:
-    - cron: "0 10 * * 1-5"   # 6:00 AM EDT / 5:00 AM EST   (primary)
-    - cron: "0 11 * * 1-5"   # 7:00 AM EDT / 6:00 AM EST   (primary)
-    - cron: "0 14 * * 1-5"   # 10:00 AM EDT / 9:00 AM EST  (optional daytime refresh)
-    - cron: "0 15 * * 1-5"   # 11:00 AM EDT / 10:00 AM EST (optional daytime refresh)
-    - cron: "0 17 * * 1-5"   # 1:00 PM EDT / 12:00 PM EST  (optional daytime refresh)
-    - cron: "0 18 * * 1-5"   # 2:00 PM EDT / 1:00 PM EST   (optional daytime refresh)
+    - cron: "7,22,37,52 10-23 * * 1-5"   # Mon-Fri 10:07-23:52 UTC
+    - cron: "7,22,37,52 0 * * 2-6"       # Tue-Sat 00:07-00:52 UTC = Mon-Fri evening ET
   workflow_dispatch:
     inputs:
       force:
@@ -60,11 +56,15 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
 
+      - name: Pick today's cache key
+        id: day
+        run: echo "d=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+
       - name: Cache SEC ticker-to-CIK map
         uses: actions/cache@v6
         with:
           path: data/cache
-          key: sec-cik-${{ github.run_id }}
+          key: sec-cik-${{ steps.day.outputs.d }}   # one cache per day, not one per 15-minute run
           restore-keys: sec-cik-
 
       - name: Install dependencies

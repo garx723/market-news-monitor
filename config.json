@@ -2,6 +2,11 @@
   "config_version": 1,
   "timezone": "America/New_York",
   "schedule": {
+    "_note": "Runs happen every 15 minutes on weekdays (see .github/workflows/daily_news.yml). The script proceeds only when the America/New_York hour is in [intraday_start_hour_et, intraday_end_hour_et), so the UTC crons stay DST-safe. Set intraday_enabled to false to fall back to primary_run_hour_et plus daytime_refresh_hours_et.",
+    "intraday_enabled": true,
+    "intraday_start_hour_et": 6,
+    "intraday_end_hour_et": 20,
+    "intraday_interval_minutes": 15,
     "primary_run_hour_et": 6,
     "daytime_refresh_enabled": true,
     "daytime_refresh_hours_et": [

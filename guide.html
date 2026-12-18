@@ -113,7 +113,7 @@
       User guide
     </span>
     <h1>How to use Material News Monitor</h1>
-    <p class="lede">Every weekday morning, the monitor reads SEC filings, company press releases and news for the stocks on your watchlist. It throws away the noise, groups repeat coverage into one story, and ranks what is left by how much it could matter. This guide shows you how to read it, filter it and make it your own.</p>
+    <p class="lede">All day on weekdays, the monitor reads SEC filings, company press releases and news for the stocks on your watchlist. It throws away the noise, groups repeat coverage into one story, and ranks what is left by how much it could matter. This guide shows you how to read it, filter it and make it your own.</p>
     <div class="cta">
       <a class="btn primary" href="./">Open the app →</a>
       <a class="btn" href="#routine">Start with the 2-minute routine</a>
@@ -135,7 +135,7 @@
         <li><a href="#filters">Filters, search and shortcuts</a></li>
         <li><a href="#dashboard">Ticker Dashboard</a></li>
         <li><a href="#panel">The company panel</a></li>
-        <li><a href="#updates">When the data updates</a></li>
+        <li><a href="#updates">Live updates: how fresh is it?</a></li>
         <li><a href="#watchlist">Changing your watchlist</a></li>
         <li><a href="#refresh">Refreshing on demand</a></li>
         <li><a href="#upgrades">Optional upgrades</a></li>
@@ -184,8 +184,9 @@
         <figcaption>The header stays at the top on a computer.</figcaption>
       </figure>
       <ul>
-        <li><strong>Last Updated</strong>: when the latest data was built, always in Eastern Time (ET).</li>
+        <li><strong>Last Updated</strong>: when the news data last changed, always in Eastern Time (ET).</li>
         <li><strong>All sources OK</strong>: click it to see each data source's status (see <a href="#health">Data health</a>).</li>
+        <li><strong>● Live, checked 2m ago</strong>: the app is refreshing itself, and this is when it last looked for new stories. Click it to pause (it then says <strong>Paused</strong>); click again to resume. See <a href="#updates">Live updates</a>.</li>
         <li><strong>Check for Updates</strong>: loads the newest data without reloading the page.</li>
         <li><strong>Watchlist 19/25</strong>: opens the watchlist manager. You can follow up to 25 stocks.</li>
         <li><strong>Moon/sun button</strong>: switches between light and dark mode.</li>
@@ -364,23 +365,54 @@
     </section>
 
     <section id="updates">
-      <h2><span class="num">10</span>When the data updates</h2>
-      <p>The data is rebuilt automatically by GitHub (where the app lives) every weekday. Weekends are skipped. Runs still happen on market holidays, and "Since last close" correctly reaches back to the last trading day.</p>
+      <h2><span class="num">10</span>Live updates: how fresh is it?</h2>
+      <p>New stories reach your screen through two automatic steps. You don't need to do anything for either one.</p>
+      <div class="cards">
+        <div class="card"><h4>① The data check, every 15 minutes</h4><p>From <strong>6:00 AM to 8:00 PM ET on weekdays</strong>, GitHub (where the app lives) runs the monitor every 15 minutes. Each run looks for new filings, press releases and news, and saves an updated story list <strong>only if something changed</strong>.</p></div>
+        <div class="card"><h4>② The app refreshes itself, every 5 minutes</h4><p>While the app is open on your screen, it quietly checks for that updated list every 5 minutes. When new stories arrive, a blue <strong>"3 new stories: show"</strong> button appears at the top.</p></div>
+      </div>
+
+      <figure>
+        <img src="guide/new-stories.jpg" alt="The app header showing Live, checked just now, and a blue button at the top reading 1 new story: show." width="1280" height="240" loading="lazy">
+        <figcaption>"Live" under the title, and the blue button that appears when new stories arrive.</figcaption>
+      </figure>
+
+      <h3>What you'll see</h3>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Time (ET)</th><th>Run</th></tr></thead>
+          <thead><tr><th>On screen</th><th>What it means</th></tr></thead>
           <tbody>
-            <tr><td class="num-col">~6:00 AM</td><td><strong>Main run.</strong> Builds the Morning Digest for the day.</td></tr>
-            <tr><td class="num-col">~10:00 AM</td><td>Refresh: adds anything new from the morning.</td></tr>
-            <tr><td class="num-col">~1:00 PM</td><td>Refresh: adds anything new from midday.</td></tr>
+            <tr><td><strong>● Live, checked 2m ago</strong> (green, under the title)</td><td>Auto-refresh is on, and this is when the app last checked. The pulsing dot means it's working.</td></tr>
+            <tr><td><strong>↑ 3 new stories: show</strong> (blue button at the top)</td><td>New stories have arrived. The list doesn't jump while you read; click the button to add them (they'll have a <strong>New</strong> label), or click <strong>✕</strong> to keep reading. A dismissed update won't pop up again, but <strong>Check for Updates</strong> still loads it.</td></tr>
+            <tr><td>Nothing appears, but scores or sources change</td><td>When an update only adds sources or adjusts scores on stories you already have, the app applies it quietly.</td></tr>
+            <tr><td><strong>Paused</strong> (gray, under the title)</td><td>You turned auto-refresh off. Click it to turn it back on. The app remembers your choice.</td></tr>
           </tbody>
         </table>
       </div>
+
+      <h3>How long until I see a new story?</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Step</th><th class="num-col">Typical delay</th></tr></thead>
+          <tbody>
+            <tr><td>The news source publishes it (Google News and Yahoo can lag the original article)</td><td class="num-col">0–60 min</td></tr>
+            <tr><td>The next 15-minute data check picks it up (GitHub sometimes starts checks late)</td><td class="num-col">0–15 min, up to ~30</td></tr>
+            <tr><td>The web host serves the new list (it caches files briefly)</td><td class="num-col">1–10 min</td></tr>
+            <tr><td>Your open app notices it</td><td class="num-col">0–5 min</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>In practice, <strong>SEC filings and company press releases usually show up within about 15–30 minutes</strong>. News articles can take a little longer, depending on how quickly Google News and Yahoo list them.</p>
+
+      <h3>Good to know</h3>
       <ul>
-        <li>GitHub may start a run up to about 15–30 minutes late at busy times.</li>
-        <li>After a run, the site can take up to about <strong>10 minutes</strong> to show the new data, because the web host caches files. Click <strong>Check for Updates</strong> to fetch it without reloading.</li>
+        <li><strong>Outside 6 AM–8 PM ET and on weekends</strong>, there are no checks. Anything published overnight or over the weekend arrives with the first check after 6:00 AM ET on the next weekday. Checks still run on market holidays.</li>
+        <li><strong>"Last Updated" is when the news last changed</strong>, not when the last check ran. On a quiet afternoon it can be an hour or two old even though checks are running. The "checked … ago" note shows the app is still looking.</li>
+        <li><strong>Background tabs don't check.</strong> When you switch back to the tab, the app checks right away if it's been more than 5 minutes.</li>
+        <li><strong>Want it now?</strong> Click <strong>Check for Updates</strong> to check immediately, or <a href="#refresh">start a data check yourself</a>.</li>
+        <li><strong>Why not instant?</strong> Second-by-second updates would need a paid, always-on server, and the free news feeds themselves lag by minutes. Checking every 15 minutes keeps the app free while catching filings and releases quickly.</li>
         <li>Stories are kept for <strong>30 days</strong>, then removed. When the same event gets more coverage later, the new sources are added to the existing card rather than creating a new one.</li>
-        <li>If no run has happened when one should have, a yellow <strong>"Data may be stale"</strong> banner appears. See <a href="#faq">Troubleshooting</a>.</li>
+        <li>If checks stop working, a yellow <strong>"Data may be stale"</strong> banner appears. See <a href="#faq">Troubleshooting</a>.</li>
       </ul>
     </section>
 
@@ -414,7 +446,7 @@
 
     <section id="refresh">
       <h2><span class="num">12</span>Refreshing on demand</h2>
-      <p>Don't want to wait for the next scheduled run? You can start one yourself:</p>
+      <p>Checks run every 15 minutes on weekday daytime hours, but you can start one yourself at any time, for example in the evening, on a weekend, or right after changing your watchlist:</p>
       <ol class="steps">
         <li>In your GitHub repository, click the <strong>Actions</strong> tab.</li>
         <li>Click <strong>Daily news</strong> in the left sidebar.</li>
@@ -476,6 +508,14 @@
       <details class="faq">
         <summary>It says "Not in last batch" or "Not in last run yet"</summary>
         <p>You changed your watchlist in the app, but the daily run hasn't used the new list yet. Finish <a href="#watchlist">Part 2 of changing your watchlist</a> (save watchlist.json to GitHub), then wait for the next run or start one by hand.</p>
+      </details>
+      <details class="faq">
+        <summary>It says "Live", but "Last Updated" is hours old</summary>
+        <p>That's normal on a quiet day. "Last Updated" only moves when the news changes; checks still run every 15 minutes in the background. If it's a weekday between 6 AM and 8 PM ET and nothing has changed for many hours, look at the latest run in GitHub's <strong>Actions</strong> tab.</p>
+      </details>
+      <details class="faq">
+        <summary>The "new stories" button doesn't appear</summary>
+        <p>Make sure the status under the title says <strong>Live</strong>, not <strong>Paused</strong>, and that the tab is in front (background tabs don't check). There's also a delay of up to about 30 minutes between a story being published and the app picking it up (<a href="#updates">details</a>).</p>
       </details>
       <details class="faq">
         <summary>"Check for Updates" says I'm already up to date, but a run just finished</summary>

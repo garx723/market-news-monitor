@@ -14,7 +14,7 @@ import {
   RefreshCw, Search, Sun, Moon, List, LayoutGrid, X, Plus, Trash2, Download, AlertTriangle, CheckCircle2,
   Circle, Eye, ExternalLink, TrendingUp, TrendingDown, Minus, Activity, Clock, ChevronRight, Pencil, Check,
   Info, Calendar, FileText, Link2, RotateCcw, Copy, XCircle, Loader2, Presentation,
-  BarChart3, Inbox, ChevronDown, SlidersHorizontal, Keyboard, HelpCircle,
+  BarChart3, Inbox, ChevronDown, SlidersHorizontal, Keyboard, HelpCircle, ArrowUp, Pause,
 } from "lucide-react";
 
 /* ------------------------------------------------------------------------------------------------
@@ -29,6 +29,8 @@ const ET_ZONE = "America/New_York";
 const FEED_URL = "./data/feed.json";
 const WATCHLIST_URL = "./data/watchlist.json";
 const FETCH_TIMEOUT_MS = 8000;
+/* While the tab is visible, look for a newer feed this often. The data job runs every 15 minutes. */
+const AUTO_REFRESH_MS = 5 * 60 * 1000;
 const QUARTR_FALLBACK_TEMPLATE = "https://quartr.com/search?q={ticker}";
 const TICKER_RE = /^[A-Z][A-Z0-9]{0,5}(?:[.-][A-Z]{1,2})?$/;
 
@@ -59,6 +61,7 @@ const DEFAULT_PREFS = {
   tier: "All",
   unreadOnly: false,
   dashSort: "activity",
+  autoRefresh: true,
 };
 
 const SOURCE_LABELS = {
@@ -1324,6 +1327,7 @@ function relativeAge(iso, nowMs) {
   const t = parseTime(iso);
   if (t === null) return "";
   const mins = Math.max(0, Math.round((nowMs - t) / 60000));
+  if (mins < 1) return "just now";
   if (mins < 60) return `${mins}m ago`;
   const hours = Math.round(mins / 60);
   if (hours < 48) return `${hours}h ago`;
@@ -1495,6 +1499,7 @@ function sanitizePrefs(raw) {
   if (["All", "Watch"].concat(SENTIMENTS).indexOf(raw.sentiment) >= 0) p.sentiment = raw.sentiment;
   if (["All"].concat(TIERS).indexOf(raw.tier) >= 0) p.tier = raw.tier;
   if (raw.dashSort === "activity" || raw.dashSort === "watchlist") p.dashSort = raw.dashSort;
+  if (typeof raw.autoRefresh === "boolean") p.autoRefresh = raw.autoRefresh;
   return p;
 }
 
@@ -2822,6 +2827,9 @@ export default function App() {
   const [expanded, setExpanded] = useState({});
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [showLow, setShowLow] = useState(false);
+  const [pending, setPending] = useState(null); // { feed, added } waiting for the reader to click "Show"
+  const [lastCheckedMs, setLastCheckedMs] = useState(null);
+  const dismissedGenRef = useRef(null); // generated_at of a background update the reader dismissed
   const [nowMs, setNowMs] = useState(() => Date.now());
   const [storageOk] = useState(() => probeStorage());
 
@@ -2856,11 +2864,19 @@ export default function App() {
   }, []);
 
   /* ---- Feed loading ---- */
+  const applyFeed = useCallback((feed) => {
+    setFeedState({ feed, source: "live" });
+    setPending(null);
+    setLoadError("");
+  }, []);
+
+  /* mode: "initial" | "retry" | "check" (button) | "auto" (background timer, silent unless there's news) */
   const loadFeed = useCallback(
     async (mode) => {
       if (mode === "check") setChecking(true);
-      else setLoading(true);
+      else if (mode !== "auto") setLoading(true);
       const res = await fetchJSON(FEED_URL);
+      setLastCheckedMs(Date.now());
       let feed = null;
       let error = res.error;
       if (res.ok) {
@@ -2871,19 +2887,30 @@ export default function App() {
         }
       }
       const current = feedRef.current;
+      const live = current.source === "live" && current.feed;
       if (feed) {
-        const prevGen = current.source === "live" && current.feed ? current.feed.generated_at : null;
-        const prevIds = new Set(current.source === "live" && current.feed ? current.feed.items.map((i) => i.id) : []);
-        setFeedState({ feed, source: "live" });
-        setLoadError("");
-        if (mode === "check") {
-          if (prevGen && prevGen === feed.generated_at) {
-            showToast(`Already up to date (last updated ${formatET(feed.generated_at)})`, "info");
-          } else {
-            const added = feed.items.filter((i) => !prevIds.has(i.id)).length;
-            showToast(prevGen ? `Updated: ${added} new ${added === 1 ? "item" : "items"}` : "Updated: loaded the live feed", "good");
+        const prevGen = live ? current.feed.generated_at : null;
+        const prevIds = new Set(live ? current.feed.items.map((i) => i.id) : []);
+        const added = feed.items.filter((i) => !prevIds.has(i.id)).length;
+        if (mode === "auto") {
+          if (!prevGen) {
+            applyFeed(feed); // recovered from sample/fallback data
+          } else if (prevGen !== feed.generated_at && dismissedGenRef.current !== feed.generated_at) {
+            if (added > 0) setPending({ feed, added });
+            else applyFeed(feed); // only scores, sources or summaries changed: update in place
+          }
+        } else {
+          applyFeed(feed);
+          if (mode === "check") {
+            if (prevGen && prevGen === feed.generated_at) {
+              showToast(`Already up to date (last updated ${formatET(feed.generated_at)})`, "info");
+            } else {
+              showToast(prevGen ? `Updated: ${added} new ${added === 1 ? "story" : "stories"}` : "Updated: loaded the live feed", "good");
+            }
           }
         }
+      } else if (mode === "auto") {
+        /* Background check failed: stay quiet and keep showing what we have; the next check will retry. */
       } else {
         if (current.source !== "live") {
           let sample = null;
@@ -2906,8 +2933,42 @@ export default function App() {
       setLoading(false);
       setChecking(false);
     },
-    [showToast]
+    [showToast, applyFeed]
   );
+
+  const showPending = useCallback(() => {
+    if (!pending) return;
+    applyFeed(pending.feed);
+    try {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } catch (e) {
+      window.scrollTo(0, 0);
+    }
+  }, [pending, applyFeed]);
+
+  /* Auto-refresh: check every AUTO_REFRESH_MS while the tab is visible, and right away when the reader
+   * comes back to a tab that hasn't checked for a while. Hidden tabs don't poll. */
+  const lastCheckedRef = useRef(null);
+  lastCheckedRef.current = lastCheckedMs;
+  useEffect(() => {
+    if (!prefs.autoRefresh) return undefined;
+    function due() {
+      const visible = typeof document === "undefined" || document.visibilityState !== "hidden";
+      const last = lastCheckedRef.current;
+      return visible && last !== null && Date.now() - last >= AUTO_REFRESH_MS;
+    }
+    function tick() {
+      if (due()) loadFeed("auto");
+    }
+    const id = setInterval(tick, 30000);
+    document.addEventListener("visibilitychange", tick);
+    window.addEventListener("focus", tick);
+    return () => {
+      clearInterval(id);
+      document.removeEventListener("visibilitychange", tick);
+      window.removeEventListener("focus", tick);
+    };
+  }, [prefs.autoRefresh, loadFeed]);
 
   useEffect(() => {
     loadFeed("initial");
@@ -3283,12 +3344,40 @@ export default function App() {
                 </span>
                 <span aria-hidden="true">·</span>
                 <HealthPopover feed={feed} feedSource={feedState.source} storageOk={storageOk} t={t} theme={theme} open={healthOpen} setOpen={setHealthOpen} />
+                <span aria-hidden="true">·</span>
+                <button
+                  type="button"
+                  onClick={() => setPref("autoRefresh", !prefs.autoRefresh)}
+                  aria-pressed={prefs.autoRefresh}
+                  title={
+                    prefs.autoRefresh
+                      ? `Auto-refresh is on: checks for new stories every ${AUTO_REFRESH_MS / 60000} minutes while this tab is open. Click to pause.`
+                      : "Auto-refresh is paused. Click to turn it back on."
+                  }
+                  className={cx("inline-flex items-center gap-1 rounded px-1 -mx-1 font-medium hover:underline underline-offset-2", prefs.autoRefresh ? TONES[theme].good : t.muted, t.focus)}
+                >
+                  {prefs.autoRefresh ? (
+                    <span className="relative inline-flex h-2 w-2" aria-hidden="true">
+                      <span className={cx("absolute inline-flex h-full w-full rounded-full opacity-75 animate-ping", theme === "dark" ? "bg-green-400" : "bg-green-600")} />
+                      <span className={cx("relative inline-flex h-2 w-2 rounded-full", theme === "dark" ? "bg-green-400" : "bg-green-600")} />
+                    </span>
+                  ) : (
+                    <Pause className="w-3.5 h-3.5" aria-hidden="true" />
+                  )}
+                  <span className="sr-only">Auto-refresh: </span>
+                  <span>
+                    {prefs.autoRefresh ? "Live" : "Paused"}
+                    {prefs.autoRefresh && lastCheckedMs ? (
+                      <span className={cx("hidden sm:inline font-normal", t.muted)}>, checked {relativeAge(new Date(lastCheckedMs).toISOString(), nowMs)}</span>
+                    ) : null}
+                  </span>
+                </button>
               </div>
             </div>
             <div className="flex items-center gap-1.5 flex-shrink-0">
               <Button
                 t={t}
-                onClick={() => loadFeed("check")}
+                onClick={() => (pending ? showPending() : loadFeed("check"))}
                 disabled={checking || loading}
                 aria-label="Check for Updates"
                 title="Check for updates"
@@ -3711,6 +3800,27 @@ export default function App() {
           All times ET (America/New_York). Feed schema v{SCHEMA_VERSION}. Watchlist version {watchlist.version}.
         </p>
       </footer>
+
+      {/* New stories arrived in the background: offer them instead of moving the page under the reader */}
+      {pending ? (
+        <div className="fixed inset-x-0 top-3 md:top-32 z-30 flex justify-center px-3 pointer-events-none">
+          <div role="status" className={cx("pointer-events-auto flex items-center gap-1 rounded-full border pl-1 pr-1 py-1 text-sm font-semibold shadow-lg", t.btnPrimary)}>
+            <button type="button" onClick={showPending} className={cx("inline-flex items-center gap-1.5 rounded-full px-3 py-1", t.focus)}>
+              <ArrowUp className="w-4 h-4" aria-hidden="true" />
+              {pending.added} new {pending.added === 1 ? "story" : "stories"}: show
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                dismissedGenRef.current = pending.feed.generated_at;
+                setPending(null);
+              }}
+              aria-label="Dismiss: keep the current list" title="Dismiss" className={cx("rounded-full p-1 opacity-80 hover:opacity-100", t.focus)}>
+              <X className="w-4 h-4" aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+      ) : null}
 
       {/* Toast */}
       <div aria-live="polite" className="fixed bottom-4 left-1/2 z-50 -translate-x-1/2 transform px-3 w-full max-w-md pointer-events-none">
