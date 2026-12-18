@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T17:21:59Z",
+  "generated_at": "2026-12-18T17:57:38Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-17T21:00:00Z",
-    "end": "2026-12-18T17:21:59Z"
+    "end": "2026-12-18T17:57:38Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 113,
+      "items_fetched": 116,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 326,
+      "items_fetched": 325,
       "errors": []
     },
     {
@@ -761,7 +761,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T17:21:59Z",
+      "first_seen_at": "2026-12-18T17:57:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -831,7 +831,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T13:18:56Z",
-      "first_seen_at": "2026-12-18T17:21:59Z",
+      "first_seen_at": "2026-12-18T17:57:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1218,6 +1218,41 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-18T15:34:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "e2c748d40aca",
+      "ticker": "SHOP",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment",
+      "what_happened": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T14:15:00Z",
+      "first_seen_at": "2026-12-18T17:57:38Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment - Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWXZnN1Q2Rzl3SDE3MW5pZkZGdmxtTXhtUW1ka0duZHJHUUhYSmNlUHZZYlNqVFotZkV4dFkyR2pUMUZ6dE1QcWEzZURNNU55NFBZQlUyTzUxelpXdkFhX19SY0xQaGk1b0JiaDJRT0k2bXB2ZXZManpFRV9IVGpmdmxpdVk3aUtUVXdvUGFWNjFGUGwwZkdvZDIxbHVldGpIdVRsYUREVUlKQXh5OHNBYS12Rnc5NmcwbTVnMVFzT0kxOE9nRjZUeXB3TWlkNDRHcDFpZ1ZSMnJsQ28?oc=5",
+          "publisher": "Business Wire",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-18T14:15:00Z",
           "form": null,
           "accession": null
         }
