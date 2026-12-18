@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T21:02:35Z",
+  "generated_at": "2026-12-18T21:41:02Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-18T21:02:35Z"
+    "end": "2026-12-18T21:41:02Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 114,
+      "items_fetched": 115,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 322,
+      "items_fetched": 324,
       "errors": []
     },
     {
@@ -668,7 +668,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T17:59:00Z",
-      "first_seen_at": "2026-12-18T21:02:35Z",
+      "first_seen_at": "2026-12-18T21:41:02Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -851,7 +851,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T21:02:35Z",
+      "first_seen_at": "2026-12-18T21:41:02Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1644,7 +1644,7 @@
       "published_at": "2026-12-17T14:51:34Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": false,
-      "cluster_size": 7,
+      "cluster_size": 8,
       "score_breakdown": [
         "base other 30",
         "+5 corroborated by 3+ distinct publishers",
@@ -1718,6 +1718,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-18T16:08:25Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia’s Board Talked With Trump Administration Before Reinstating Jensen Huang as CEO",
+          "url": "https://firstformoney.com/nvidias-board-talked-with-trump-administration-before-reinstating-jensen-huang-as-ceo/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T20:58:00Z",
           "form": null,
           "accession": null
         }
