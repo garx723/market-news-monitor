@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T16:04:05Z",
+  "generated_at": "2026-12-18T16:43:19Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-17T21:00:00Z",
-    "end": "2026-12-18T16:04:05Z"
+    "end": "2026-12-18T16:43:19Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 115,
+      "items_fetched": 113,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 329,
+      "items_fetched": 331,
       "errors": []
     },
     {
@@ -761,7 +761,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T16:04:05Z",
+      "first_seen_at": "2026-12-18T16:43:19Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -831,7 +831,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T13:18:56Z",
-      "first_seen_at": "2026-12-18T16:04:05Z",
+      "first_seen_at": "2026-12-18T16:43:19Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1049,51 +1049,6 @@
       ]
     },
     {
-      "id": "5c909e5e2fa8",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Zeta Global And Palantir Technologies Expand Strategic Partnership To Include Tealium",
-      "what_happened": "Palantir and Zeta add Tealium data to expanded partnership.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T16:07:20Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Zeta Global And Palantir Technologies Expand Strategic Partnership To Include Tealium - marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVUpUX0hzTmw2ZGVXRXBJV3d2dmxFWFh2WDdmblhUV3lwYmRkV1E2YTBiUWhmdm5wWU9QSDNOcmd0dXA3RjI0LTB4Zzc1bEg3UE81MjI3blBsejJXS2FsR1hoMEdvUjFLMHBhUzRMWnJINk1KR2JkWVExd0lHakxDQ0M0MXRNMWd4ckxjTmFULVZ5R2praE1adE5kT2hXZW5jZF9XVk82MkdVcUxIMnhhMnJqRlZ2UklSbEFfOFB4aVRSVGdLbThvVENyMWdrRnpHMGpZbg?oc=5",
-          "publisher": "marketscreener.com",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T16:07:20Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palantir and Zeta add Tealium data to expanded partnership - Verdict",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1QUpSVThHTU5yV2l5RDh4eXhJd0pYZ2t0YWt3d09nTVJkV1RSMUdKenNiMTE5T1NqX2hGZU5EUjhhYzBOUFJrT2ppaWp2dVNvVmZ3TFNobVlXWUROQzF4RHFvelQzdUI2?oc=5",
-          "publisher": "Verdict",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-16T13:23:52Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "5e95bd967257",
       "ticker": "PANW",
       "event_type": "Executive Change",
@@ -1263,6 +1218,94 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-18T15:34:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "8f31c920e548",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Watch Huang Safety as Nvidia CEO Holds, For Now, Says Ives",
+      "what_happened": "Commerce Secretary Howard Lutnick blamed Treasury Secretary Scott Bessent and other Trump administration officials for gaps in US export controls, in a combative defense against accusations that his department had allowed the diversion of Nvidia Corp.'s AI chips to China. Dan Ives, Partner at Yorkville Ives & Co discusses the testimony and what it means for Jensen Huang's position as CEO of Nvidia and the broader…",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T00:00:00Z",
+      "first_seen_at": "2026-12-18T16:43:19Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Watch Huang Safety as Nvidia CEO Holds, For Now, Says Ives - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0NlSl9mVmVNWXJSSnZrTGoyV2pwSzVwNFFkcTJxZ3VRRmFQLS1SOFNpd18wMHF3ejNtU1BXM3NSUFMtUXlkOVMxMlFnc1dpWGo5Q2hXdUFXUFZhTDJjOENEVWdUMzhrRjNPTWlVMG8zcUVxU19yTkthWWstdGdvdGJoaExGT0JCOHYwN1A1QWZpYzBiM3B5Wll4NGxMTTFUZGJEb2VCZ1A?oc=5",
+          "publisher": "Bloomberg.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T00:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Huang Safety as Nvidia CEO Holds, For Now, Says Ives",
+          "url": "https://finance.yahoo.com/video/huang-safety-nvidia-ceo-holds-160825590.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T16:08:25Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5c909e5e2fa8",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Zeta Global And Palantir Technologies Expand Strategic Partnership To Include Tealium",
+      "what_happened": "Palantir and Zeta add Tealium data to expanded partnership.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-15T16:07:20Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Zeta Global And Palantir Technologies Expand Strategic Partnership To Include Tealium - marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVUpUX0hzTmw2ZGVXRXBJV3d2dmxFWFh2WDdmblhUV3lwYmRkV1E2YTBiUWhmdm5wWU9QSDNOcmd0dXA3RjI0LTB4Zzc1bEg3UE81MjI3blBsejJXS2FsR1hoMEdvUjFLMHBhUzRMWnJINk1KR2JkWVExd0lHakxDQ0M0MXRNMWd4ckxjTmFULVZ5R2praE1adE5kT2hXZW5jZF9XVk82MkdVcUxIMnhhMnJqRlZ2UklSbEFfOFB4aVRSVGdLbThvVENyMWdrRnpHMGpZbg?oc=5",
+          "publisher": "marketscreener.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-15T16:07:20Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir and Zeta add Tealium data to expanded partnership - Verdict",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1QUpSVThHTU5yV2l5RDh4eXhJd0pYZ2t0YWt3d09nTVJkV1RSMUdKenNiMTE5T1NqX2hGZU5EUjhhYzBOUFJrT2ppaWp2dVNvVmZ3TFNobVlXWUROQzF4RHFvelQzdUI2?oc=5",
+          "publisher": "Verdict",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T13:23:52Z",
           "form": null,
           "accession": null
         }
@@ -1577,105 +1620,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T17:11:26Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f639f8232ba5",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’",
-      "what_happened": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T16:40:33Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’ - EL PAÍS English",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQWVLUEdxTXhLR3BLckIxY3FaMnAteHV6ckZOSE5Ua1RqM0hyOUdwdmF1R2doUnJjOE1jcVQwNVkxZEk1U0tsMGVJQ1dTX3FIQWFON3FBakY1ZXJPa3p0OVFEYmdRa1otZXlscW1mcGZ4N25aVjVPQ2o5eWVHX1lyVS1ib2RXX0pGZFM0TkJqVDZ4QlU3TnlNSVVTYng3Sjh6RlZvY1F0ZUtxN19pRXQzQ3FwV2lXNDJCWk82QnlxaGV6bzRHZjM4S3Y4ZkdrZ09DbUlF0gHnAUFVX3lxTE9xVGxIdW04ejZCMS10eF9nMG5oemtwejhPLU1CZms0YV8ySkdrQWxvMlVTejMtTDNKWDc3NzF5SmVMZ0sxVjlodFppNFZzNjluamZ4VzhNMm50UmM1REkwdUZLWUlsbDI1dXRQZHI3ZWZDY0paOXdJWGJ0Q3ItOHR3emg0enVacm5nTm1KVWo1YlJPWWdqVXNaLWpVUkdRTDRUN216by13aUtZXzROTFJBVmZlNzVsdTZ5VzJ3NF9pTUkzdlRwbHgzUnFLOW1ZX083OThTMU16S1B4YlFRSWNJc1Z4Q3d3OA?oc=5",
-          "publisher": "EL PAÍS English",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T16:40:33Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "8b29293c93d7",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Lutnick says Nvidia CEO hated export control licensing",
-      "what_happened": "Lutnick says Nvidia CEO hated export control licensing.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T16:13:08Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Lutnick says Nvidia CEO hated export control licensing - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85RFdpR3pfeXBsVkdRV1h2c3FNZmx6dWVDTDkxY0twN0FyWDktN0hfbk1JRlBWdUl4dDdwazlJS1FocUwxeDRPTUZMQkNEU3FTaUgwYURpTUd4cXNDY2VvcGZtVUszN00?oc=5",
-          "publisher": "Reuters",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T16:13:08Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a7dc99629caf",
-      "ticker": "MSFT",
-      "event_type": "Other",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "what_happened": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T16:10:16Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Is Outlook down? Microsoft reports Outlook outage, email errors. - Mashable",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-          "publisher": "Mashable",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T16:10:16Z",
           "form": null,
           "accession": null
         }
@@ -2063,6 +2007,108 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T04:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f639f8232ba5",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’",
+      "what_happened": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T16:40:33Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’ - EL PAÍS English",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQWVLUEdxTXhLR3BLckIxY3FaMnAteHV6ckZOSE5Ua1RqM0hyOUdwdmF1R2doUnJjOE1jcVQwNVkxZEk1U0tsMGVJQ1dTX3FIQWFON3FBakY1ZXJPa3p0OVFEYmdRa1otZXlscW1mcGZ4N25aVjVPQ2o5eWVHX1lyVS1ib2RXX0pGZFM0TkJqVDZ4QlU3TnlNSVVTYng3Sjh6RlZvY1F0ZUtxN19pRXQzQ3FwV2lXNDJCWk82QnlxaGV6bzRHZjM4S3Y4ZkdrZ09DbUlF0gHnAUFVX3lxTE9xVGxIdW04ejZCMS10eF9nMG5oemtwejhPLU1CZms0YV8ySkdrQWxvMlVTejMtTDNKWDc3NzF5SmVMZ0sxVjlodFppNFZzNjluamZ4VzhNMm50UmM1REkwdUZLWUlsbDI1dXRQZHI3ZWZDY0paOXdJWGJ0Q3ItOHR3emg0enVacm5nTm1KVWo1YlJPWWdqVXNaLWpVUkdRTDRUN216by13aUtZXzROTFJBVmZlNzVsdTZ5VzJ3NF9pTUkzdlRwbHgzUnFLOW1ZX083OThTMU16S1B4YlFRSWNJc1Z4Q3d3OA?oc=5",
+          "publisher": "EL PAÍS English",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T16:40:33Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "8b29293c93d7",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "Lutnick says Nvidia CEO hated export control licensing",
+      "what_happened": "Lutnick says Nvidia CEO hated export control licensing.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T16:13:08Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Lutnick says Nvidia CEO hated export control licensing - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85RFdpR3pfeXBsVkdRV1h2c3FNZmx6dWVDTDkxY0twN0FyWDktN0hfbk1JRlBWdUl4dDdwazlJS1FocUwxeDRPTUZMQkNEU3FTaUgwYURpTUd4cXNDY2VvcGZtVUszN00?oc=5",
+          "publisher": "Reuters",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T16:13:08Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "a7dc99629caf",
+      "ticker": "MSFT",
+      "event_type": "Other",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+      "what_happened": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T16:10:16Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Is Outlook down? Microsoft reports Outlook outage, email errors. - Mashable",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+          "publisher": "Mashable",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T16:10:16Z",
           "form": null,
           "accession": null
         }
