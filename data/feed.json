@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T17:57:38Z",
+  "generated_at": "2026-12-18T18:52:15Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-17T21:00:00Z",
-    "end": "2026-12-18T17:57:38Z"
+    "end": "2026-12-18T18:52:15Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 116,
+      "items_fetched": 113,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 325,
+      "items_fetched": 331,
       "errors": []
     },
     {
@@ -55,7 +55,7 @@
       "published_at": "2026-12-17T14:00:00Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
-      "cluster_size": 6,
+      "cluster_size": 7,
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
@@ -71,6 +71,16 @@
           "role": "primary",
           "kind": "press_release",
           "published_at": "2026-12-17T14:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise - Palo Alto Networks",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTUhpMF9lR09DNzJ2NjR5YjMtQWlMdThYRWZXaU9zWXJDMV9pM1huMkNLNU9kM2tXSkFLZ1pkRk9nNUdaYVRkSDZwQm9HeE12VW9WX3RmRWRWak9KZVY5RFNuQXlmV0FfaDhsSFl1NVFUazZSUG52enhYWVUxZ3RPZ2stSUlobV9ZbWZxUDRwcFVnUXN5Rmo0MjdiVVJ5c2g0aS1qNG5MTnQ2M3l1em4tY3k1MXloaU1YSHRkMVJVT0dIckdTWS16WkpmWmtNdTZpWjZmNFVpSmEzV2p2OHh6aUhsYWN4ZGFCTmFNVVk4ekcwQUQwWVIxdTZR?oc=5",
+          "publisher": "Palo Alto Networks",
+          "role": "secondary",
+          "kind": "press_release",
+          "published_at": "2026-12-17T17:43:28Z",
           "form": null,
           "accession": null
         },
@@ -635,6 +645,40 @@
       ]
     },
     {
+      "id": "96e0ac5de35b",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise",
+      "what_happened": "Musk shot down the report in two words, but analysts had already pointed to a mystery customer inside Broadcom's books. Follow the clues, and the financing pressure behind SpaceX's AI ambitions, to see why the denial may not settle anything",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T16:37:31Z",
+      "first_seen_at": "2026-12-18T18:52:15Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise",
+          "url": "https://247wallst.com/investing/2026/12/18/elon-musk-says-not-true-on-spacex-ai-chip-deal-with-broadcom-wall-street-has-good-reason-to-think-otherwise/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T16:37:31Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "4ecd6dd34e73",
       "ticker": "QBTS",
       "event_type": "M&A / Contract",
@@ -761,7 +805,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T17:57:38Z",
+      "first_seen_at": "2026-12-18T18:52:15Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -831,7 +875,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T13:18:56Z",
-      "first_seen_at": "2026-12-18T17:57:38Z",
+      "first_seen_at": "2026-12-18T18:52:15Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1595,39 +1639,6 @@
       ]
     },
     {
-      "id": "f90c2c48f0c3",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Nvidia CEO Jensen Huang Admits to More Affairs, Including With Foreign Nationals. Still Nothing Has Dented the Real Value of NVDA’s Stock.",
-      "what_happened": "Nvidia CEO Jensen Huang Admits to More Affairs, Including With Foreign Nationals. Still Nothing Has Dented the Real Value of NVDA’s Stock.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T18:50:03Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Jensen Huang Admits to More Affairs, Including With Foreign Nationals. Still Nothing Has Dented the Real Value of NVDA’s Stock. - Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUEpqcVVsRDRIRTJWTldFb0w0U2NJel9YQXowN0g4YTdLSTFVUDNlT0dJT2lnTXFuRndNcGxDUVVBTFp4MWxOcXZhTDRHWEhmMmVyU1llU3Zma3Y3Z0FzcHIxTWo5R2k3ZnVpUkg4MF9CTnhVWWN5NHBCbmY0M1NhT3o1WGduYVhCOVRRRWlnRGhvVFJWTWRDVzJNX2hMMGtZeFlSWGJYUmVaQlYxVW4yaXotMHZUczdRMHBDRnVFYlJYalphdzcxUlhTd2pGa2lJZHNJSlUtQ3JRR0VxOHZVXzgtWXY5MTlLX0pvSktISkxsYVJhRWJBbFRZVDJEWmZfUkRxa3YxNi1pdw?oc=5",
-          "publisher": "Barchart.com",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T18:50:03Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "4918febb9068",
       "ticker": "NET",
       "event_type": "Executive Statement",
@@ -1685,20 +1696,20 @@
     {
       "id": "283b598e2487",
       "ticker": "NVDA",
-      "event_type": "Executive Statement",
+      "event_type": "Other",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 25,
       "tier": "Low",
-      "headline": "Lutnick expects woman in Nvidia CEO's affair scandal to be indicted 'very soon'",
-      "what_happened": "US to Indict Chinese Woman Nvidia CEO Had an Affair With 'Soon,' Lutnick Says.",
+      "headline": "Watch Jensen Safe as Nvidia CEO After Lutnick Testimony: Ives",
+      "what_happened": "Watch Jensen Safe as Nvidia CEO After Lutnick Testimony: Ives.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T14:51:34Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
-      "cluster_size": 4,
+      "cluster_size": 5,
       "score_breakdown": [
         "base other 30",
         "+5 corroborated by 3+ distinct publishers",
@@ -1706,10 +1717,20 @@
       ],
       "sources": [
         {
+          "title": "Watch Jensen Safe as Nvidia CEO After Lutnick Testimony: Ives - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMmpGc2FGdkMtUHJJRldJX2t3cWJxd3d5Unp6OXR3UTB6aVp6UjFRai1jMEduYzJYS014cEdOOUpTd0tTQkhIR2JCc1RpMVhuemlNS1VTcm4xLUswVERqTmx4c3lBMnRMTFMzUUdqbV9DckVMSklBa3B6dHNlNmREcTQ0eXZmM3BGcFNDN3QtcGNsWmQwTTI4SmF5dkJLOWtEUDBydmZLOGFUYWxZcmc?oc=5",
+          "publisher": "Bloomberg",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T00:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Lutnick expects woman in Nvidia CEO's affair scandal to be indicted 'very soon' - Washington Times",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTVVdnU5WWU1ak9qcGpiNFhVNEpWQWhWc0lsekt2WjJGWlhkaXZvdzMtVEszN0RSbFFVcFRkdEpCZlJDSVVlR1ZtamdhVjd3X2FUUzNSZHFLakxyNHhmRmJvdVNESmIwbXR1aWFMQ0tNNnJsYXVBQll2WTc4dFUtUnh4S3o0bzlMTExiNmFSZUZXWHBqMEJXaA?oc=5",
           "publisher": "Washington Times",
-          "role": "primary",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-17T14:51:34Z",
           "form": null,
@@ -2009,6 +2030,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T04:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f90c2c48f0c3",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "Nvidia CEO Jensen Huang Admits to More Affairs, Including With Foreign Nationals. Still Nothing Has Dented the Real Value of NVDA’s Stock.",
+      "what_happened": "Nvidia CEO Jensen Huang Admits to More Affairs, Including With Foreign Nationals. Still Nothing Has Dented the Real Value of NVDA’s Stock.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T18:50:03Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang Admits to More Affairs, Including With Foreign Nationals. Still Nothing Has Dented the Real Value of NVDA’s Stock. - Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUEpqcVVsRDRIRTJWTldFb0w0U2NJel9YQXowN0g4YTdLSTFVUDNlT0dJT2lnTXFuRndNcGxDUVVBTFp4MWxOcXZhTDRHWEhmMmVyU1llU3Zma3Y3Z0FzcHIxTWo5R2k3ZnVpUkg4MF9CTnhVWWN5NHBCbmY0M1NhT3o1WGduYVhCOVRRRWlnRGhvVFJWTWRDVzJNX2hMMGtZeFlSWGJYUmVaQlYxVW4yaXotMHZUczdRMHBDRnVFYlJYalphdzcxUlhTd2pGa2lJZHNJSlUtQ3JRR0VxOHZVXzgtWXY5MTlLX0pvSktISkxsYVJhRWJBbFRZVDJEWmZfUkRxa3YxNi1pdw?oc=5",
+          "publisher": "Barchart.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T18:50:03Z",
           "form": null,
           "accession": null
         }
