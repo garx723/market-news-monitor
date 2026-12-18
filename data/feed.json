@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T00:58:29Z",
+  "generated_at": "2026-12-18T11:34:54Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-17T21:00:00Z",
-    "end": "2026-12-18T00:58:29Z"
+    "end": "2026-12-18T11:34:54Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 27,
+      "items_fetched": 25,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 97,
+      "items_fetched": 104,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 347,
+      "items_fetched": 339,
       "errors": []
     },
     {
@@ -55,11 +55,13 @@
       "published_at": "2026-12-17T14:00:00Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
-      "cluster_size": 3,
+      "cluster_size": 5,
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure"
+        "+5 corroborated by 3+ distinct publishers",
+        "+5 contains a quantified figure",
+        "clamped to 100"
       ],
       "sources": [
         {
@@ -91,40 +93,26 @@
           "published_at": "2026-12-17T14:37:00Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "62d5933b61a8",
-      "ticker": "CRWD",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 95,
-      "tier": "Critical",
-      "headline": "CrowdStrike files 425: Business combination communication",
-      "what_happened": "CrowdStrike files 425: Business combination communication.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T16:03:20Z",
-      "first_seen_at": "2026-12-18T00:58:29Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+10 primary source (SEC filing or company release)"
-      ],
-      "sources": [
+        },
         {
-          "title": "425: Business combination communication",
-          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926138010/tm2630454d24_425.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T16:03:20Z",
-          "form": "425",
-          "accession": "0001104659-26-138010"
+          "title": "Palo Alto Networks to Acquire Clutch Security to Strengthen AI Agent Identity Protection - The Fast Mode",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLTcwZFEzTGJFcS1INXluRGNHYTAxaUloODhnck1ETHVEZW9UanZzZ0JHWHhOY2pDdkgwZ2Q2amJOOGpSTEF3cExfUU1iYUZHendTUXdQdUt2V1FQQ1pRakZsOWFJR2Q2LUNhQ1AwWGk3WUZrWjFFeFhFMVRJd3dsSkFxWXVhQlRKNWlRdGhnYVNVbGI1Tk81YmRfNWJLeEZ0SkFyTWJjNVlnWVpTbzNSR1NRdlFSandWcXluNG9kVDE3ek0tRWdiNkItSlY3c1VRTS1OaHZaOFdmYXc?oc=5",
+          "publisher": "The Fast Mode",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T01:55:36Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks announces plans to buy Clutch Security",
+          "url": "https://www.verdict.co.uk/palo-alto-networks-to-buy-clutch-security/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T08:52:01Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -137,13 +125,8 @@
       "materiality": 90,
       "tier": "Critical",
       "headline": "D-Wave Quantum files 8-K: Item 7.01 Regulation FD Disclosure",
-      "what_happened": "qbts-20261216 0001907982 FALSE 0001907982 2026-12-16 2026-12-16 . Date of Report (Date of earliest event reported): December 16, 2026 . _____________________________________________________________ .",
-      "key_numbers": [
-        "Common stock, par value $0.0001 per share QBTS The Nasdaq Stock Market LLC .",
-        "On December 16, 2026, D-Wave Quantum Inc. (“D-Wave” or the “Company”) announced that QuantumCT, a public-private partnership accelerating the adoption of quantum technologies in Connecticut, has entered into an…",
-        "This year, D-Wave was awarded second-year funding for the Improved Materials for Superconducting Qubits with Scalable Fabrication (SQFab) project by the Northeast Regional Defense Technology Hub (NORDTECH) and was…",
-        "PALO ALTO, Calif & NEW HAVEN, Conn., December 16, 2026--D-Wave Quantum Inc. (NASDAQ: QBTS) (\"D-Wave\" or the \"Company\"), the only dual-platform quantum computing company providing both annealing and gate-model systems,…"
-      ],
+      "what_happened": "D-Wave Quantum files 8-K: Item 7.01 Regulation FD Disclosure.",
+      "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-16T12:00:00Z",
@@ -200,33 +183,302 @@
       ]
     },
     {
-      "id": "6ae21feab62e",
-      "ticker": "ZS",
+      "id": "82ca85863ac3",
+      "ticker": "AVGO",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 85,
+      "tier": "Critical",
+      "headline": "Broadcom files 8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
+      "what_happened": "Broadcom files 8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events.",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-10T02:17:56Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-10T02:17:56Z",
+          "form": "8-K",
+          "accession": "0001730168-26-000089"
+        }
+      ]
+    },
+    {
+      "id": "787dcdcf50ca",
+      "ticker": "PATH",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 85,
+      "tier": "Critical",
+      "headline": "UiPath files 8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
+      "what_happened": "UiPath files 8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events.",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-04T02:13:11Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261203.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-04T02:13:11Z",
+          "form": "8-K",
+          "accession": "0001734722-26-000053"
+        }
+      ]
+    },
+    {
+      "id": "3326e21d794d",
+      "ticker": "QBTS",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 85,
-      "tier": "Critical",
-      "headline": "Zscaler files 425: Business combination communication",
-      "what_happened": "Zscaler files 425: Business combination communication.",
+      "materiality": 80,
+      "tier": "High",
+      "headline": "D-Wave Quantum files 8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
+      "what_happened": "D-Wave Quantum files 8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events.",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-16T02:30:27Z",
-      "first_seen_at": "2026-12-18T00:58:29Z",
+      "published_at": "2026-12-08T17:01:25Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000194/qbts-20261204.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-08T17:01:25Z",
+          "form": "8-K",
+          "accession": "0001907982-26-000194"
+        }
+      ]
+    },
+    {
+      "id": "784d061627e9",
+      "ticker": "NVDA",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 75,
+      "tier": "High",
+      "headline": "NVIDIA files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
+      "what_happened": "NVIDIA files 8-K: Item 5.02 Departure/Appointment of Certain Officers.",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-10T02:39:34Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base exec_change_c_suite 80",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-10T02:39:34Z",
+          "form": "8-K",
+          "accession": "0001045810-26-000100"
+        }
+      ]
+    },
+    {
+      "id": "62d5933b61a8",
+      "ticker": "CRWD",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 75,
+      "tier": "High",
+      "headline": "CrowdStrike files 425: Business combination communication",
+      "what_happened": "CrowdStrike files 425: Business combination communication.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-09T03:08:05Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
       "cluster_size": 4,
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
-        "-10 older than 24 hours"
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
           "title": "425: Business combination communication",
-          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000269/jconbloomberg121426.htm",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926135628/tm2630454d22_425.htm",
           "publisher": "SEC EDGAR",
           "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-09T03:08:05Z",
+          "form": "425",
+          "accession": "0001104659-26-135628"
+        },
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926136484/tm2630454d23_425.htm",
+          "publisher": "SEC EDGAR",
+          "role": "secondary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-11T22:04:48Z",
+          "form": "425",
+          "accession": "0001104659-26-136484"
+        },
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926138010/tm2630454d24_425.htm",
+          "publisher": "SEC EDGAR",
+          "role": "secondary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T16:03:20Z",
+          "form": "425",
+          "accession": "0001104659-26-138010"
+        },
+        {
+          "title": "Zscaler Discusses Proposed Acquisition by CrowdStrike | ZS SEC Filing - Form 425 - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWUI4OFFaZ0NUMmozM0FUanJIaWQxWlJTM1FPbi1Hemd1dHI2dFhKWjdCTFktQmd0TmVibnRsWk1nWmRFNjFUeUtORWxBUmYwWUdfTFdlS1Qtekt1RnduNzRRT09IZnBkTjZyMG54NXUzTUNqMDRvbGZMaU1nS0dITVhIelRQWW43TWxlaTFhS1E2NFl6Y1B0MTVBZ3JVY1BTc25hNGJXc2M4aDRyQmhn?oc=5",
+          "publisher": "StockTitan",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T21:01:49Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "6ae21feab62e",
+      "ticker": "ZS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 75,
+      "tier": "High",
+      "headline": "Zscaler files 425: Business combination communication",
+      "what_happened": "Zscaler files 425: Business combination communication.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-04T02:40:24Z",
+      "first_seen_at": "2026-12-18T00:58:29Z",
+      "is_new": true,
+      "cluster_size": 10,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+10 primary source (SEC filing or company release)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000259/jcontime12126.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-04T02:40:24Z",
+          "form": "425",
+          "accession": "0001713683-26-000259"
+        },
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000261/jconfoxclamancountdown12326.htm",
+          "publisher": "SEC EDGAR",
+          "role": "secondary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-05T03:12:34Z",
+          "form": "425",
+          "accession": "0001713683-26-000261"
+        },
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926135628/tm2630454d22_425.htm",
+          "publisher": "SEC EDGAR",
+          "role": "secondary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-09T03:08:05Z",
+          "form": "425",
+          "accession": "0001104659-26-135628"
+        },
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000263/jcontitvmedia12926.htm",
+          "publisher": "SEC EDGAR",
+          "role": "secondary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-10T03:16:23Z",
+          "form": "425",
+          "accession": "0001713683-26-000263"
+        },
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000266/zsemltocustomers12926.htm",
+          "publisher": "SEC EDGAR",
+          "role": "secondary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-10T05:19:20Z",
+          "form": "425",
+          "accession": "0001713683-26-000266"
+        },
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926136484/tm2630454d23_425.htm",
+          "publisher": "SEC EDGAR",
+          "role": "secondary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-11T22:04:48Z",
+          "form": "425",
+          "accession": "0001104659-26-136484"
+        },
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000269/jconbloomberg121426.htm",
+          "publisher": "SEC EDGAR",
+          "role": "secondary",
           "kind": "sec_filing",
           "published_at": "2026-12-16T02:30:27Z",
           "form": "425",
@@ -265,94 +517,12 @@
       ]
     },
     {
-      "id": "82ca85863ac3",
-      "ticker": "AVGO",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 85,
-      "tier": "Critical",
-      "headline": "Broadcom files 8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
-      "what_happened": "avgo-20261209 0001730168 FALSE 0001730168 2026-12-09 2026-12-09 . Date of Report (Date of earliest event reported): December 9, 2026 .",
-      "key_numbers": [
-        "Common Stock, $0.001 par value AVGO The NASDAQ Global Select Market .",
-        "On December 9, 2026 , the Company announced that the Board of Directors has declared a quarterly cash dividend on the Company’s common stock of $0.72 per share.",
-        "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend . • Revenue of $35.4 billion for the fourth quarter, up 97 percent from the prior year period . • GAAP operating…",
-        "PALO ALTO, Calif. – December 9, 2026 – Broadcom Inc. (Nasdaq: AVGO), a global technology leader that designs, develops and supplies semiconductor and infrastructure software solutions, today reported financial results…"
-      ],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-10T02:17:56Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-10T02:17:56Z",
-          "form": "8-K",
-          "accession": "0001730168-26-000089"
-        }
-      ]
-    },
-    {
-      "id": "787dcdcf50ca",
-      "ticker": "PATH",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 85,
-      "tier": "Critical",
-      "headline": "UiPath files 8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
-      "what_happened": "path-20261203 FALSE 0001734722 0001734722 2026-12-03 2026-12-03 . Date of Report (Date of earliest event reported): December 3, 2026 .",
-      "key_numbers": [
-        "Class A Common Stock, par value $0.00001 per share PATH New York Stock Exchange .",
-        "The shares subject to the trading plan represent less than 5% of Mr. Dines’s holdings and he will continue to remain a significant controlling stockholder of the Company.",
-        "Revenue of $461 million increased 12 percent year-over-year .",
-        "ARR of $1.998 billion increased 12 percent year-over-year ."
-      ],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-04T02:13:11Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
-          "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261203.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-04T02:13:11Z",
-          "form": "8-K",
-          "accession": "0001734722-26-000053"
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
       "sentiment": "Negative",
       "watch": false,
-      "materiality": 80,
+      "materiality": 70,
       "tier": "High",
       "headline": "Broadcom files 10-K: 10-K",
       "what_happened": "Broadcom files 10-K: 10-K.",
@@ -366,7 +536,8 @@
       "score_breakdown": [
         "base periodic_report 60",
         "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern"
+        "+10 restatement/material weakness/going concern",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
@@ -382,59 +553,16 @@
       ]
     },
     {
-      "id": "3326e21d794d",
-      "ticker": "QBTS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 80,
-      "tier": "High",
-      "headline": "D-Wave Quantum files 8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
-      "what_happened": "qbts-20261204 0001907982 FALSE 0001907982 2026-12-04 2026-12-04 . Date of Report (Date of earliest event reported): December 4, 2026 . _____________________________________________________________ .",
-      "key_numbers": [
-        "Common stock, par value $0.0001 per share QBTS The Nasdaq Stock Market LLC ."
-      ],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-08T17:01:25Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
-          "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000194/qbts-20261204.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-08T17:01:25Z",
-          "form": "8-K",
-          "accession": "0001907982-26-000194"
-        }
-      ]
-    },
-    {
       "id": "0d8aa28c2f07",
       "ticker": "NET",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 75,
+      "materiality": 65,
       "tier": "High",
       "headline": "Cloudflare files 8-K: Item 1.01 Entry into a Material Definitive Agreement; Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
-      "what_happened": "cloud-20261210 false 0001477333 0001477333 2026-12-10 2026-12-10 . Date of Report (date of earliest event reported): December 10, 2026 .",
-      "key_numbers": [
-        "Class A Common Stock, $0.001 par value NET New York Stock Exchange .",
-        "The Company expects to deliver the initial capacity of approximately 45% of the total CPU compute infrastructure services at the end of the second quarter of fiscal 2027, ramping to full deployment by year-end fiscal…",
-        "The CPU Compute Infrastructure Agreement provides for aggregate payments to the Company over the term of the agreement of approximately $7.9 billion, subject to certain adjustments and late delivery discounts and…",
-        "The Company currently expects incremental capital expenditures of approximately $2.3 billion in connection with its obligations under the CPU Compute Infrastructure Agreement, with approximately half currently expected…"
-      ],
+      "what_happened": "Cloudflare files 8-K: Item 1.01 Entry into a Material Definitive Agreement; Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events.",
+      "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-15T02:21:14Z",
@@ -445,7 +573,7 @@
         "base major_contract 70",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-10 older than 24 hours"
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
@@ -466,16 +594,11 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 75,
+      "materiality": 65,
       "tier": "High",
       "headline": "CoreWeave files 8-K: Item 1.01 Entry into a Material Definitive Agreement; Item 2.03 Creation of a Direct Financial Obligation; Item 7.01 Regulation FD Disclosure",
-      "what_happened": "crwv-20261211 FALSE 0001769628 0001769628 2026-12-11 2026-12-11 . Date of Report (date of earliest event reported): December 11, 2026 . ___________________________________ .",
-      "key_numbers": [
-        "Class A Common Stock, $0.000005 par value per share .",
-        "On December 11, 2026, CoreWeave Financing DDTL IV-V, LLC (“CW Financing IV-V” or the “Borrower”), a Delaware limited liability company and an indirect subsidiary of CoreWeave, Inc., a Delaware corporation (the…",
-        "Amounts borrowed under the DDTL 4.5 Facility are subject to an interest rate per annum equal to (a) for SOFR loans, daily compounded SOFR (subject to a 0.00% floor) plus an applicable margin of 3.00% per annum, and (b)…",
-        "All obligations under the DDTL 4.5 Facility are secured by substantially all assets of CW Financing IV-V and its subsidiaries and a pledge of 100% of the equity interests in CW Financing IV-V held by CW Financing DDTL…"
-      ],
+      "what_happened": "CoreWeave files 8-K: Item 1.01 Entry into a Material Definitive Agreement; Item 2.03 Creation of a Direct Financial Obligation; Item 7.01 Regulation FD Disclosure.",
+      "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-15T02:04:34Z",
@@ -486,7 +609,7 @@
         "base major_contract 70",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-10 older than 24 hours"
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
@@ -498,252 +621,6 @@
           "published_at": "2026-12-15T02:04:34Z",
           "form": "8-K",
           "accession": "0001769628-26-000496"
-        }
-      ]
-    },
-    {
-      "id": "37c2bead3c84",
-      "ticker": "CRWD",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 75,
-      "tier": "High",
-      "headline": "CrowdStrike files 425: Business combination communication",
-      "what_happened": "CrowdStrike files 425: Business combination communication.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-11T22:04:48Z",
-      "first_seen_at": "2026-12-18T00:58:29Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+10 primary source (SEC filing or company release)",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "425: Business combination communication",
-          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926136484/tm2630454d23_425.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-11T22:04:48Z",
-          "form": "425",
-          "accession": "0001104659-26-136484"
-        }
-      ]
-    },
-    {
-      "id": "10134dacbe38",
-      "ticker": "ZS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 75,
-      "tier": "High",
-      "headline": "Zscaler files 425: Business combination communication",
-      "what_happened": "Zscaler files 425: Business combination communication.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-11T22:04:48Z",
-      "first_seen_at": "2026-12-18T00:58:29Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+10 primary source (SEC filing or company release)",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "425: Business combination communication",
-          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926136484/tm2630454d23_425.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-11T22:04:48Z",
-          "form": "425",
-          "accession": "0001104659-26-136484"
-        }
-      ]
-    },
-    {
-      "id": "784d061627e9",
-      "ticker": "NVDA",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 75,
-      "tier": "High",
-      "headline": "NVIDIA files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
-      "what_happened": "nvda-20261207 0001045810 false 0001045810 2026-12-07 2026-12-07 . Date of Report (Date of earliest event reported): December 7, 2026 .",
-      "key_numbers": [
-        "Common Stock, $0.001 par value per share NVDA The Nasdaq Global Select Market .",
-        "Upon his resignation, Mr. Huang forfeited all equity awards that were unvested, valued at approximately $189 million based on the Company’s closing stock price on November 11, 2026, assuming maximum achievement of…",
-        "After Mr. Huang’s reinstatement as the Company’s President and Chief Executive Officer, the Committee determined, and Mr. Huang agreed, to reduce his annual base salary to $1 (after deductions for amounts necessary to…",
-        "Executive Vice President and Chief Financial Officer . $15,000,000 ."
-      ],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-10T02:39:34Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base exec_change_c_suite 80",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-10T02:39:34Z",
-          "form": "8-K",
-          "accession": "0001045810-26-000100"
-        }
-      ]
-    },
-    {
-      "id": "e74e178b4a31",
-      "ticker": "CRWD",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 75,
-      "tier": "High",
-      "headline": "CrowdStrike files 425: Business combination communication",
-      "what_happened": "CrowdStrike files 425: Business combination communication.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-09T03:08:05Z",
-      "first_seen_at": "2026-12-18T00:58:29Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+10 primary source (SEC filing or company release)",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "425: Business combination communication",
-          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926135628/tm2630454d22_425.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-09T03:08:05Z",
-          "form": "425",
-          "accession": "0001104659-26-135628"
-        }
-      ]
-    },
-    {
-      "id": "a7e67e5498ac",
-      "ticker": "ZS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 75,
-      "tier": "High",
-      "headline": "Zscaler files 425: Business combination communication",
-      "what_happened": "Zscaler files 425: Business combination communication.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-09T03:08:05Z",
-      "first_seen_at": "2026-12-18T00:58:29Z",
-      "is_new": true,
-      "cluster_size": 3,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+10 primary source (SEC filing or company release)",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "425: Business combination communication",
-          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926135628/tm2630454d22_425.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-09T03:08:05Z",
-          "form": "425",
-          "accession": "0001104659-26-135628"
-        },
-        {
-          "title": "425: Business combination communication",
-          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000263/jcontitvmedia12926.htm",
-          "publisher": "SEC EDGAR",
-          "role": "secondary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-10T03:16:23Z",
-          "form": "425",
-          "accession": "0001713683-26-000263"
-        },
-        {
-          "title": "425: Business combination communication",
-          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000266/zsemltocustomers12926.htm",
-          "publisher": "SEC EDGAR",
-          "role": "secondary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-10T05:19:20Z",
-          "form": "425",
-          "accession": "0001713683-26-000266"
-        }
-      ]
-    },
-    {
-      "id": "47c800bf8e34",
-      "ticker": "ZS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 75,
-      "tier": "High",
-      "headline": "Zscaler files 425: Business combination communication",
-      "what_happened": "Zscaler files 425: Business combination communication.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-04T02:40:24Z",
-      "first_seen_at": "2026-12-18T00:58:29Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+10 primary source (SEC filing or company release)",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "425: Business combination communication",
-          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000259/jcontime12126.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-04T02:40:24Z",
-          "form": "425",
-          "accession": "0001713683-26-000259"
-        },
-        {
-          "title": "425: Business combination communication",
-          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000261/jconfoxclamancountdown12326.htm",
-          "publisher": "SEC EDGAR",
-          "role": "secondary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-05T03:12:34Z",
-          "form": "425",
-          "accession": "0001713683-26-000261"
         }
       ]
     },
@@ -761,7 +638,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T00:58:29Z",
+      "first_seen_at": "2026-12-18T11:34:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -795,7 +672,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T13:18:56Z",
-      "first_seen_at": "2026-12-18T00:58:29Z",
+      "first_seen_at": "2026-12-18T11:34:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -824,13 +701,8 @@
       "materiality": 55,
       "tier": "Medium",
       "headline": "CoreWeave files 8-K: Item 8.01 Other Events",
-      "what_happened": "crwv-20261207 FALSE 0001769628 0001769628 2026-12-07 2026-12-07 . Date of Report (date of earliest event reported): December 7, 2026 . ___________________________________ .",
-      "key_numbers": [
-        "Class A Common Stock, $0.000005 par value per share .",
-        "On December 7, 2026, CoreWeave, Inc. (the “Company”) issued a press release announcing the pricing of its underwritten offering and sale (the “Offering”) of (i) 7,000,000 shares (the “Shares”) of the Company’s Class A…",
-        "Each share of Common Stock was offered with one Detachable Warrant to purchase one share of Common Stock at a combined price to the public of $60.00.",
-        "Each Pre-Funded Warrant was offered with one Detachable Warrant to purchase one share of Common Stock at a combined price to the public of $60.00 (with a nominal exercise price of $0.000005 per share remaining unpaid…"
-      ],
+      "what_happened": "CoreWeave files 8-K: Item 8.01 Other Events.",
+      "key_numbers": [],
       "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
       "summary_method": "extractive",
       "published_at": "2026-12-10T02:05:42Z",
@@ -853,6 +725,42 @@
           "published_at": "2026-12-10T02:05:42Z",
           "form": "8-K",
           "accession": "0001769628-26-000490"
+        }
+      ]
+    },
+    {
+      "id": "6cadd1609012",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
+      "what_happened": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T09:21:17Z",
+      "first_seen_at": "2026-12-18T11:34:54Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZUxIbEo3aVc1Q3lTazd6UWJmRWJxV1VFWmkxXzk4UXJ1WnRBRWVFQU1HX2JEMzlzN05FaFFjajY0S0s2b2R4eDFxV01pbngxVWhxQjdhWWlyLTBKVnNvX1VzRklNQVFaYWhURkJyQVZSa29RWnVjQjJJdy0zaG5JSmxCNGc4R2lEQkFyNkN3N0xWSE1ZcFdWeUtITkhreHd2VXVONGNuRXdSeFZmLUEySnFWa2R3OGtBWnZBdUVMemYxbmpXZndmRmNWM1ZIVDAzLWN1bnVJdENpLTZjV2pLMHZqZjFDTFAwRFE?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T09:21:17Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -915,7 +823,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-16T17:13:51Z",
-      "first_seen_at": "2026-12-18T00:58:29Z",
+      "first_seen_at": "2026-12-18T11:34:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -966,41 +874,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-16T15:54:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "5c909e5e2fa8",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palantir and Zeta add Tealium data to expanded partnership",
-      "what_happened": "Palantir and Zeta add Tealium data to expanded partnership.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T13:23:52Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir and Zeta add Tealium data to expanded partnership - Verdict",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1QUpSVThHTU5yV2l5RDh4eXhJd0pYZ2t0YWt3d09nTVJkV1RSMUdKenNiMTE5T1NqX2hGZU5EUjhhYzBOUFJrT2ppaWp2dVNvVmZ3TFNobVlXWUROQzF4RHFvelQzdUI2?oc=5",
-          "publisher": "Verdict",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T13:23:52Z",
           "form": null,
           "accession": null
         }
@@ -1065,7 +938,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-16T05:35:46Z",
-      "first_seen_at": "2026-12-18T00:58:29Z",
+      "first_seen_at": "2026-12-18T11:34:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1124,7 +997,7 @@
       ]
     },
     {
-      "id": "d13d8caf8489",
+      "id": "5c909e5e2fa8",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
       "sentiment": "Positive",
@@ -1132,14 +1005,14 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Zeta Global And Palantir Technologies Expand Strategic Partnership To Include Tealium",
-      "what_happened": "Zeta Global And Palantir Technologies Expand Strategic Partnership To Include Tealium.",
+      "what_happened": "Palantir and Zeta add Tealium data to expanded partnership.",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-15T16:07:20Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
@@ -1153,6 +1026,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T16:07:20Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir and Zeta add Tealium data to expanded partnership - Verdict",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1QUpSVThHTU5yV2l5RDh4eXhJd0pYZ2t0YWt3d09nTVJkV1RSMUdKenNiMTE5T1NqX2hGZU5EUjhhYzBOUFJrT2ppaWp2dVNvVmZ3TFNobVlXWUROQzF4RHFvelQzdUI2?oc=5",
+          "publisher": "Verdict",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T13:23:52Z",
           "form": null,
           "accession": null
         }
@@ -1202,10 +1085,8 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Palo Alto Networks files 8-K: Item 5.02 Departure/Appointment of Certain Officers; Item 5.07 Submission of Matters to a Vote of Security Holders",
-      "what_happened": "8-K Palo Alto Networks Inc false 0001327567 0001327567 2026-12-08 2026-12-08 . Date of Report (Date of earliest event reported).",
-      "key_numbers": [
-        "Common stock, $0.0001 par value per share PANW The Nasdaq Stock Market LLC ."
-      ],
+      "what_happened": "Palo Alto Networks files 8-K: Item 5.02 Departure/Appointment of Certain Officers; Item 5.07 Submission of Matters to a Vote of Security Holders.",
+      "key_numbers": [],
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-10T19:00:06Z",
@@ -1275,11 +1156,8 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Microsoft files 8-K: Item 5.07 Submission of Matters to a Vote of Security Holders",
-      "what_happened": "8-K false 0000789019 0000789019 2026-12-08 2026-12-08 0000789019 msft:NotesTwoPointOneTwoFivePercentDueDecemberSixTwentyTwentyOneMember 2026-12-08 2026-12-08 0000789019 msft:NotesThreePointOneTwoFivePercentDueDecemberSixTwentyTwentyEightMember 2026-12-08 2026-12-08 0000789019 msft:NotesTwoPointSixTwoFivePercentDueMayTwoTwentyThirtyThreeMember 2026-12-08 2026-12-08 . Date of Report (Date of earliest event reported)…",
-      "key_numbers": [
-        "Common stock, $0.00000625 par value per share MSFT NASDAQ .",
-        "Vote result. % Votes For."
-      ],
+      "what_happened": "Microsoft files 8-K: Item 5.07 Submission of Matters to a Vote of Security Holders.",
+      "key_numbers": [],
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-10T02:11:18Z",
@@ -1341,39 +1219,6 @@
       ]
     },
     {
-      "id": "283b598e2487",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "US to Indict Chinese Woman Nvidia CEO Had an Affair With 'Soon,' Lutnick Says",
-      "what_happened": "US to Indict Chinese Woman Nvidia CEO Had an Affair With 'Soon,' Lutnick Says.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T16:42:01Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "US to Indict Chinese Woman Nvidia CEO Had an Affair With 'Soon,' Lutnick Says - PCMag",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXZCS3RfOU9BeWdFYVA0b1JlSWtBZnVHSU93c2JqNDljOFY3SXczeXg4cVNqb0lOQ09kWFFHbUhpMXpGUzh2b09ZVjVSR3ZfTUZyRWJ0UzFSOF9BQ2ZTZU5SeWNLQy1fZ1l2LXdudEtuUUQzdTZzWFVIeUFfWjNsaFg0ZGdPc293MzM2MDgzRXFqOWwtR1lqVzdQaDh3bkRjdHpr?oc=5",
-          "publisher": "PCMag",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T16:42:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "f0f60ab902e5",
       "ticker": "AVGO",
       "event_type": "Other",
@@ -1408,34 +1253,118 @@
       ]
     },
     {
-      "id": "6f1061fd2c7d",
-      "ticker": "AVGO",
+      "id": "283b598e2487",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Lutnick expects woman in Nvidia CEO's affair scandal to be indicted 'very soon'",
+      "what_happened": "US to Indict Chinese Woman Nvidia CEO Had an Affair With 'Soon,' Lutnick Says.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T14:51:34Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base other 30",
+        "+5 corroborated by 3+ distinct publishers"
+      ],
+      "sources": [
+        {
+          "title": "Lutnick expects woman in Nvidia CEO's affair scandal to be indicted 'very soon' - Washington Times",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTVVdnU5WWU1ak9qcGpiNFhVNEpWQWhWc0lsekt2WjJGWlhkaXZvdzMtVEszN0RSbFFVcFRkdEpCZlJDSVVlR1ZtamdhVjd3X2FUUzNSZHFLakxyNHhmRmJvdVNESmIwbXR1aWFMQ0tNNnJsYXVBQll2WTc4dFUtUnh4S3o0bzlMTExiNmFSZUZXWHBqMEJXaA?oc=5",
+          "publisher": "Washington Times",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T14:51:34Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted - The Hill",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODVLN2paaHNsbUllU3VsbWJTY2tnOEs3cVlwMmY5ekZFd2lmUXJZb3VwVTZQQUwyMWNKcTZaRWxpS3RYVlZfLUlIZE1FRUE2N2NjYlNid0Y5dzNIYVJoeXlSOTcyYmd5TGUxR0x3RnRTNUxPcG1ycGFYNktrX0NLY3pUTmRjZmFfQTh0S0paSHJYb0sxVFHSAZsBQVVfeXFMT25aNWU1aWZpZnlrSHV2Y3JNRTE0ODJmUTNweW00cFFrWk5tSzZFVERKN1NVZDFoQzUzaEVRMlAwQmRHdHBmMGd5VVhZU1ZaTVNfbG1lQXJBZzZCZThvMW96S0R2OXdKQjNnaXhUbmppeksxUDdjT2Zhc2FMMW9nS1VpRDJSdlY2alZVUENBbnBQQnNPVUVQc2FfNm8?oc=5",
+          "publisher": "The Hill",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T15:28:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "US to Indict Chinese Woman Nvidia CEO Had an Affair With 'Soon,' Lutnick Says - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXZCS3RfOU9BeWdFYVA0b1JlSWtBZnVHSU93c2JqNDljOFY3SXczeXg4cVNqb0lOQ09kWFFHbUhpMXpGUzh2b09ZVjVSR3ZfTUZyRWJ0UzFSOF9BQ2ZTZU5SeWNLQy1fZ1l2LXdudEtuUUQzdTZzWFVIeUFfWjNsaFg0ZGdPc293MzM2MDgzRXFqOWwtR1lqVzdQaDh3bkRjdHpr?oc=5",
+          "publisher": "PCMag",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T16:42:01Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5ca98f4a4e61",
+      "ticker": "MSFT",
       "event_type": "Other",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 35,
       "tier": "Low",
-      "headline": "Anthropic Stock Outlook as $1.78T Market Cap Surpasses Meta and Broadcom",
-      "what_happened": "Anthropic Stock Outlook as $1.78T Market Cap Surpasses Meta and Broadcom.",
+      "headline": "Classic Outlook gets a lifeline, Microsoft will let you use it until 2035",
+      "what_happened": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035.",
       "key_numbers": [],
       "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T04:17:20Z",
+      "published_at": "2026-12-17T13:28:02Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 4,
       "score_breakdown": [
         "base other 30",
-        "+5 contains a quantified figure"
+        "+5 corroborated by 3+ distinct publishers"
       ],
       "sources": [
         {
-          "title": "Anthropic Stock Outlook as $1.78T Market Cap Surpasses Meta and Broadcom - CoinGape",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVZLbEtsTGdRMnZnTlNta1JWU3ZDYU45U0xXcThCT2JqRHMxbml1MGEwR3hOVGhiTnBhWU1sMkhjcENwQVhNNjVfSDZxNWdnS0JjRDdWdWhGS1ozYUhobU56d1g4b1RfTmk3YmMxYTBTR2lDaHhpdGtyb3lXZ25IRnVNT3FMcWptWFdBWWtKRldEMDVxSXpKRUxTQ0JzS3k3VzFz?oc=5",
-          "publisher": "CoinGape",
+          "title": "Classic Outlook gets a lifeline, Microsoft will let you use it until 2035 - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSVpUYzNET3dpZXVzSGxsVGZ4MnhSdkdqLUthb09ZVWhhTVpxT3RJbE5WRWRMM0ZkU0pfZ292bDNuc285N2I2blhuWlFtZ0lTNmFYWG5qaVpIOFhQeXB6WU1qUlFQS1VSYXNnN0VQU1AxRlBmZnpSTGJNV0xoYkxhNllocUtGdXBIVnkwY0JUSmpKLXVhQ0lxeUhmemxPeHhidEE1RHR2N1ZEa1haY05kRHc3bXZtZmxwOUNuTGtuSHN2YWZqLTNuTVVkT2FZNjRySEpnbktOT0FGckc4UnVXSmVQd9IB6AFBVV95cUxQNFFUNHR0NUd2eE5JMU0tUlNJQVBLeHZwSWxBNl9SQTBBSjl3U3lpS3BmUVNBU1RkZGc1UGFzY0lpRkR3cDdlN1VpaXNHQVVDdUZfTUFjV3g4cjhIQTlVbW5RYktnV2VacHpreFYyVnJJZ0tGbFgwS2lDejNUcFdfU3RyaWJ6a1J0UW1pNzNCS3BmVjdZRUJ1R3lRSC1hVWlTWWtYM0EwYnVMRUoyRXFycWtlQ0x2ZDBPbXRUYVh2cTJjSTVpOXp4TUxyeUZZWmVxX1hoMFJ2bS0xXzdKVzZ3T1VkVE1OTHdE?oc=5",
+          "publisher": "India Today",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-17T04:17:20Z",
+          "published_at": "2026-12-17T13:28:02Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Good news Outlook Classic fans — Microsoft extends support to 2035, adds button to launch new version without closing the other - TechRadar",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU3V0OGx4V2VEMnptQm15dmZfQzNkbkxZYVByVWVVdG9zaW5BY2JmUC1xY3VzRzRMaGNYMzN4NllkenFnZjl0cVRkT1I4bi1iTkt5dWRYNGdSdVVLUC1qaExMMng3djZpTnZNSDlxa0lfM29fOTk3QzF5U29WZVZYTFd0bkRmVm5Pa2VRWU1aSXd4M2pJcF82Z3o3cE1PNi1KNlZTbWRTNG1YWDNFRmQ3S2txZ2lIblI2TlZKc0dLT2FLa20tVWVkT0RoelFpVEFwaTdLdzczOEhaby00amVNcTU5Y25PUU5wZHc?oc=5",
+          "publisher": "TechRadar",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T14:05:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft Extends Support for Classic Outlook Until 2035 - Mezha",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYU4zRVJTbWxDT0xJRzB3TG9hdHd3OE5hUzBNaExtT3VrMk1ZN3QxVUEtX2EtbV94RDJYdVgzYmQtRUZOZW1iRVhWQWVQY20yLTJHOUotZmkwTmZwV0JTemdweGRRcjU2cjJVR2stMEI4OGpFUU1laTgybXBsRE9Qb0xnMWdtdEl4dXfSAY8BQVVfeXFMTUI2VGZ2bi01M3Y3emJmX1d3X1BYZWlkcHU1R3FaX3lLaFVETjN6VGptSWJqenBhWDNUMlZGMUFaVWFnMi05UWxDd1Z6dV83bWJLTEU1WWNkaGJxUmJ1VnJXZUt1VU1KUlZKVkwzd3Z3NEZhWFdNb3VDVG5qd3VFUG1wc3FLV1dnZEt1ZnhZWGs?oc=5",
+          "publisher": "Mezha",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T14:55:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035 - PCWorld",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNektVX2xXX1Y3dVpBOUxjMDlWdG1sQnJnblFHV09Zd2tDZ1kzWUVXUUxDTWk2OWhXeHNtcmhYdlRlM2RaWkVkSExHVXlnaW10cHltZUFwRXdXeDRWNG1VckhwSUF1YVJLNXZiQVV1azBGaEl6UjktSjZ3Rng3WFlhemZOb1ZOYnd3S3pNeENleDJyRU1IQjVuSU9obWJGa184dnNuRFBJTzVLNzktR3VydA?oc=5",
+          "publisher": "PCWorld",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T18:43:57Z",
           "form": null,
           "accession": null
         }
@@ -1510,118 +1439,6 @@
       ]
     },
     {
-      "id": "203ee257946c",
-      "ticker": "NET",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Cloudflare’s CEO says banks are facing ‘Y2K every single day’ as AI uncovers security flaws",
-      "what_happened": "Cloudflare’s CEO says banks are facing ‘Y2K every single day’ as AI uncovers security flaws.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T06:29:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cloudflare’s CEO says banks are facing ‘Y2K every single day’ as AI uncovers security flaws - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmc3SGNwdzB3NmlUMUl0amZhcW9HdXlRUzFYSVN3S2s4ZEdlOE5pZzJIanJBaDZXeGpUeGtKUHM3TDl1emZIR0FicS1YbXk4LUJwUjQtQjYxZk42dm54SC1RLUV0eHg0SGRCVHJYRVFTU2VGT25RQ2E4WG90UXNadlJ5QWZoNFpIM2dYZ25pMXdRZklCblJHdW1SOGU2blFwTVRURDJB?oc=5",
-          "publisher": "Business Insider",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T06:29:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "85392e86a39c",
-      "ticker": "NET",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Cloudflare CEO Matthew Prince sees 'very bad stories coming out from the internet over the next few years",
-      "what_happened": "Cloudflare CEO Matthew Prince sees 'very bad stories coming out from the internet over the next few years.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T04:25:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cloudflare CEO Matthew Prince sees 'very bad stories coming out from the internet over the next few years - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSVlMeGd1TUJHMUJXUnB2UTFQcjZ0TTh5dExlcS1GRFNpQmZ3MkNXY2o1TGNvQXdkcVBPU0N1cUdqRm1Hc1p0Y2s5NmsxMktFNV9keWZwT0dUNmZ1aDNJd1hRS2xGMy0yMG1xMVh3WmNPdHRYdGttSmF5Z1M4ZGRLMHdvVE1DQUFwbXlMa1BRTTdyUUMteGw1NWVYY2tnQ3NEUkRIeS1xTDlkUDc5T01XUS1oMWpYcURHZ21Ra2stR0JQSVdnOUQtTHRkSzFVLXhVSld1YTBCb1JtX2ppZkRPSGNDZXBnd2JsZTVMc1QtbThmbDl2d2V1U1g0LWgyRldoVDFtdU5qYnJIbWJhTzhHNGd0LXgzU19NUlNJVDlR0gGjAkFVX3lxTE9XRnRCRG5ndjljMzBkb0JpT29yeDFLMlQxUzczbVh6TnBvRVdLVzJab1F5bTJMLWEtd0lISTZwR1NDZUl4a1JXdFE2dEVXY2RJWF9jSmVpVmJFNEhxZXpWUklZaC1nZjNrcHczUUdjUzAwUjUzZkNSdVhEQlpzMk1jRTBkSzFiSVFZdk5Pb0Z3ZFJQeG54U1plUU9WdVJZdG94YUUtTVd6bEZwOVFTZ0NfaDIxSHNJclVQdm5yUjJDX3dVMTZiUmw1bWgzMXdMeTJURHpMLUgyY0lTT29iTllkdkM2Uk1qYjhkVThYU0xQSTBUTXVvVE9xVm0tWkFFXzF6SkI1UHlGV3JZVktraGptcl9RcHpaSkQzLXU0WXZtZGdEcw?oc=5",
-          "publisher": "The Times of India",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T04:25:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "4918febb9068",
-      "ticker": "NET",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "After Bitcoin Quantum Scare, Cloudflare CEO Says AI Is Making Internet Safer",
-      "what_happened": "After Bitcoin Quantum Scare, Cloudflare CEO Says AI Is Making Internet Safer.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T03:45:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "After Bitcoin Quantum Scare, Cloudflare CEO Says AI Is Making Internet Safer - BeInCrypto",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OWGhqeUhRVUNSdUM4d3N6OXBHOE51VEhteVl2cGx6YnFxZktzUUVfdUVQYjBzeENDb25KS1BfdFEtRG9jMGlWOXVpR0ZoZEJrLWlBSGlZbVZIYW9DdGFzdmpURjU2aXJOTUl5VUVoQkI?oc=5",
-          "publisher": "BeInCrypto",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T03:45:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "After Bitcoin Quantum Scare, Cloudflare CEO Says AI Is Making Internet Safer - Yahoo Tech",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSjhuMThLcHVlNzVZNlE2NVVidGRKbnhVOGZnVWpwekx0eEZRazVranhUYm1XS3c1SXdCMFZoUWU5dDFDdVNsckVnSG1mSk1pWXNTSWoxbTlSclFyOC0tejVkRmNnbHphdml6R3kzaHI4dkZ0Um9oc0ctcEpFS1Y3M2RFU3c0TktBQ2ZaSG9tbnZSazgxS214bTNnOUZRQQ?oc=5",
-          "publisher": "Yahoo Tech",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-15T03:45:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -1630,11 +1447,8 @@
       "materiality": 35,
       "tier": "Low",
       "headline": "Rigetti Computing files 8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
-      "what_happened": "false 0001838359 0001838359 2026-12-05 2026-12-05 0001838359 us-gaap:CommonStockMember 2026-12-05 2026-12-05 0001838359 us-gaap:WarrantMember 2026-12-05 2026-12-05 iso4217:USD xbrli:shares iso4217:USD xbrli:shares . Date of Report (Date of earliest event reported): December 5, 2026 .",
-      "key_numbers": [
-        "Common Stock, $0.0001 par value per share RGTI The Nasdaq Capital Market .",
-        "Warrants, each whole warrant exercisable for one share of Common Stock at an exercise price of $11.50 per share RGTIW The Nasdaq Capital Market ."
-      ],
+      "what_happened": "Rigetti Computing files 8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events.",
+      "key_numbers": [],
       "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
       "summary_method": "extractive",
       "published_at": "2026-12-07T18:00:34Z",
@@ -1737,39 +1551,6 @@
       ]
     },
     {
-      "id": "c83836ebf90d",
-      "ticker": "CRWD",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Zscaler Discusses Proposed Acquisition by CrowdStrike | ZS SEC Filing - Form 425",
-      "what_happened": "Zscaler Discusses Proposed Acquisition by CrowdStrike | ZS SEC Filing - Form 425.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T21:01:49Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Zscaler Discusses Proposed Acquisition by CrowdStrike | ZS SEC Filing - Form 425 - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWUI4OFFaZ0NUMmozM0FUanJIaWQxWlJTM1FPbi1Hemd1dHI2dFhKWjdCTFktQmd0TmVibnRsWk1nWmRFNjFUeUtORWxBUmYwWUdfTFdlS1Qtekt1RnduNzRRT09IZnBkTjZyMG54NXUzTUNqMDRvbGZMaU1nS0dITVhIelRQWW43TWxlaTFhS1E2NFl6Y1B0MTVBZ3JVY1BTc25hNGJXc2M4aDRyQmhn?oc=5",
-          "publisher": "StockTitan",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T21:01:49Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "1185f369003b",
       "ticker": "NVDA",
       "event_type": "Other",
@@ -1863,39 +1644,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T18:50:03Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "5ca98f4a4e61",
-      "ticker": "MSFT",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035",
-      "what_happened": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T18:43:57Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035 - PCWorld",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNektVX2xXX1Y3dVpBOUxjMDlWdG1sQnJnblFHV09Zd2tDZ1kzWUVXUUxDTWk2OWhXeHNtcmhYdlRlM2RaWkVkSExHVXlnaW10cHltZUFwRXdXeDRWNG1VckhwSUF1YVJLNXZiQVV1azBGaEl6UjktSjZ3Rng3WFlhemZOb1ZOYnd3S3pNeENleDJyRU1IQjVuSU9obWJGa184dnNuRFBJTzVLNzktR3VydA?oc=5",
-          "publisher": "PCWorld",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T18:43:57Z",
           "form": null,
           "accession": null
         }
@@ -2041,246 +1789,15 @@
       "watch": false,
       "materiality": 30,
       "tier": "Low",
-      "headline": "US lawmaker demands briefing over alleged failure to investigate Nvidia CEO, chip smuggling to China",
-      "what_happened": "US lawmaker demands briefing over alleged failure to investigate Nvidia CEO, chip smuggling to China.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T15:50:46Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "US lawmaker demands briefing over alleged failure to investigate Nvidia CEO, chip smuggling to China - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd21KUEFaZUZ5MFJGT0V2NE9VX3M5cVZWUVAzN3FwTzk2ZGM1U2hNM0l1bGhJM0FWXzNZT0RoTGdMdjN1MUtDRlhTSzlRekdiMWZoc3c4eWZzTDc3WktIQmt3U1gybW5TcThVSGMwbURvbUJFdGxLN3IxUVFhZy1PQ1ZaNFAwNnM4b1hNcnNDY1BpbGwyUWFpYXItN0MtNFJNMU5qWk5sZ3Y1V1UxVUpLUmJOMDY3eFl6OEp4MENQY2xsWmw1N2hMU0h0bWFMaU82UzRZcXJ6Nlk?oc=5",
-          "publisher": "Anadolu Ajansı",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:50:46Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "46c77b49164f",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted",
-      "what_happened": "Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T15:28:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted - The Hill",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODVLN2paaHNsbUllU3VsbWJTY2tnOEs3cVlwMmY5ekZFd2lmUXJZb3VwVTZQQUwyMWNKcTZaRWxpS3RYVlZfLUlIZE1FRUE2N2NjYlNid0Y5dzNIYVJoeXlSOTcyYmd5TGUxR0x3RnRTNUxPcG1ycGFYNktrX0NLY3pUTmRjZmFfQTh0S0paSHJYb0sxVFHSAZsBQVVfeXFMT25aNWU1aWZpZnlrSHV2Y3JNRTE0ODJmUTNweW00cFFrWk5tSzZFVERKN1NVZDFoQzUzaEVRMlAwQmRHdHBmMGd5VVhZU1ZaTVNfbG1lQXJBZzZCZThvMW96S0R2OXdKQjNnaXhUbmppeksxUDdjT2Zhc2FMMW9nS1VpRDJSdlY2alZVUENBbnBQQnNPVUVQc2FfNm8?oc=5",
-          "publisher": "The Hill",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:28:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "ea96e7450968",
-      "ticker": "MSFT",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Microsoft Extends Support for Classic Outlook Until 2035",
-      "what_happened": "Microsoft Extends Support for Classic Outlook Until 2035.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T14:55:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft Extends Support for Classic Outlook Until 2035 - Mezha",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYU4zRVJTbWxDT0xJRzB3TG9hdHd3OE5hUzBNaExtT3VrMk1ZN3QxVUEtX2EtbV94RDJYdVgzYmQtRUZOZW1iRVhWQWVQY20yLTJHOUotZmkwTmZwV0JTemdweGRRcjU2cjJVR2stMEI4OGpFUU1laTgybXBsRE9Qb0xnMWdtdEl4dXfSAY8BQVVfeXFMTUI2VGZ2bi01M3Y3emJmX1d3X1BYZWlkcHU1R3FaX3lLaFVETjN6VGptSWJqenBhWDNUMlZGMUFaVWFnMi05UWxDd1Z6dV83bWJLTEU1WWNkaGJxUmJ1VnJXZUt1VU1KUlZKVkwzd3Z3NEZhWFdNb3VDVG5qd3VFUG1wc3FLV1dnZEt1ZnhZWGs?oc=5",
-          "publisher": "Mezha",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:55:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "67aa114e9ca5",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Lutnick expects woman in Nvidia CEO's affair scandal to be indicted 'very soon'",
-      "what_happened": "Lutnick expects woman in Nvidia CEO's affair scandal to be indicted 'very soon'.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T14:51:34Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Lutnick expects woman in Nvidia CEO's affair scandal to be indicted 'very soon' - Washington Times",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTVVdnU5WWU1ak9qcGpiNFhVNEpWQWhWc0lsekt2WjJGWlhkaXZvdzMtVEszN0RSbFFVcFRkdEpCZlJDSVVlR1ZtamdhVjd3X2FUUzNSZHFLakxyNHhmRmJvdVNESmIwbXR1aWFMQ0tNNnJsYXVBQll2WTc4dFUtUnh4S3o0bzlMTExiNmFSZUZXWHBqMEJXaA?oc=5",
-          "publisher": "Washington Times",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:51:34Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "d07a4ed14314",
-      "ticker": "MSFT",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Good news Outlook Classic fans — Microsoft extends support to 2035, adds button to launch new version without closing the other",
-      "what_happened": "Good news Outlook Classic fans — Microsoft extends support to 2035, adds button to launch new version without closing the other.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T14:05:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Good news Outlook Classic fans — Microsoft extends support to 2035, adds button to launch new version without closing the other - TechRadar",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU3V0OGx4V2VEMnptQm15dmZfQzNkbkxZYVByVWVVdG9zaW5BY2JmUC1xY3VzRzRMaGNYMzN4NllkenFnZjl0cVRkT1I4bi1iTkt5dWRYNGdSdVVLUC1qaExMMng3djZpTnZNSDlxa0lfM29fOTk3QzF5U29WZVZYTFd0bkRmVm5Pa2VRWU1aSXd4M2pJcF82Z3o3cE1PNi1KNlZTbWRTNG1YWDNFRmQ3S2txZ2lIblI2TlZKc0dLT2FLa20tVWVkT0RoelFpVEFwaTdLdzczOEhaby00amVNcTU5Y25PUU5wZHc?oc=5",
-          "publisher": "TechRadar",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:05:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "09e461a18001",
-      "ticker": "MSFT",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Classic Outlook gets a lifeline, Microsoft will let you use it until 2035",
-      "what_happened": "Classic Outlook gets a lifeline, Microsoft will let you use it until 2035.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T13:28:02Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Classic Outlook gets a lifeline, Microsoft will let you use it until 2035 - India Today",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSVpUYzNET3dpZXVzSGxsVGZ4MnhSdkdqLUthb09ZVWhhTVpxT3RJbE5WRWRMM0ZkU0pfZ292bDNuc285N2I2blhuWlFtZ0lTNmFYWG5qaVpIOFhQeXB6WU1qUlFQS1VSYXNnN0VQU1AxRlBmZnpSTGJNV0xoYkxhNllocUtGdXBIVnkwY0JUSmpKLXVhQ0lxeUhmemxPeHhidEE1RHR2N1ZEa1haY05kRHc3bXZtZmxwOUNuTGtuSHN2YWZqLTNuTVVkT2FZNjRySEpnbktOT0FGckc4UnVXSmVQd9IB6AFBVV95cUxQNFFUNHR0NUd2eE5JMU0tUlNJQVBLeHZwSWxBNl9SQTBBSjl3U3lpS3BmUVNBU1RkZGc1UGFzY0lpRkR3cDdlN1VpaXNHQVVDdUZfTUFjV3g4cjhIQTlVbW5RYktnV2VacHpreFYyVnJJZ0tGbFgwS2lDejNUcFdfU3RyaWJ6a1J0UW1pNzNCS3BmVjdZRUJ1R3lRSC1hVWlTWWtYM0EwYnVMRUoyRXFycWtlQ0x2ZDBPbXRUYVh2cTJjSTVpOXp4TUxyeUZZWmVxX1hoMFJ2bS0xXzdKVzZ3T1VkVE1OTHdE?oc=5",
-          "publisher": "India Today",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T13:28:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "adc818646bff",
-      "ticker": "MSFT",
-      "event_type": "Other",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Microsoft 365 outage: Users hit by Outlook, Teams sign-in errors, company issues update",
-      "what_happened": "Microsoft 365 outage: Users hit by Outlook, Teams sign-in errors, company issues update.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T12:59:46Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft 365 outage: Users hit by Outlook, Teams sign-in errors, company issues update - Storyboard18",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTGFXMkdPVUNNYjZiem1uSkdqX19iM1F0VF8xcTJaV1pOOGFlTk9RS1JUa1k1M2RIUmRROFJFN1BUdWRHTjZmNGNKSnI0TktZTFRhX1ZaUnFLeGFPdHU3c3lBWlVTY2xRR2J6NmJ3VENJdWFEZ0VkYmFLSVBCb1JJN1VjTTdhT19zVUN5UFFNRC1wdFhaQWwtYTRDVHdSM1lYZ0ZWMGllYzg1dVJQc0ZYc2EyV1czZVFialFCeGI0bHo1TkhYZ0h2U0liWWXSAdIBQVVfeXFMTkxvTUxMZmwxM21jdFpZdURaZ0UxOVpFZzZwOUNCZHNIS0duQ1ZCazZ4TE13Um16Q3VMRWdMcjlZRkxCbElSakNCdUhMTGk2dWh4OUlkV0hnQWZlTGx1dmtTb1FTWGkzZ1l4QnpjamdyOUlpQzktYW5jT3hWMDFENEpzb0E1MmM4TlhkamNZNFlqSERyNFo3RUQwQ3ZFcTFERGxCcnZqQ3RxUnRkVi01VXF5VzR1Z2U5MU11dnNvY0VQTGdCMDVRbThZS2xBNFJ4dkJ3?oc=5",
-          "publisher": "Storyboard18",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T12:59:46Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "914b9f8241c2",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
       "headline": "New York probes Nvidia board over CEO’s affairs, suspected chip smuggling to China",
-      "what_happened": "New York probes Nvidia board over CEO’s affairs, suspected chip smuggling to China.",
+      "what_happened": "US lawmaker demands briefing over alleged failure to investigate Nvidia CEO, chip smuggling to China.",
       "key_numbers": [],
       "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T12:57:59Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base other 30"
       ],
@@ -2292,6 +1809,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T12:57:59Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "US lawmaker demands briefing over alleged failure to investigate Nvidia CEO, chip smuggling to China - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd21KUEFaZUZ5MFJGT0V2NE9VX3M5cVZWUVAzN3FwTzk2ZGM1U2hNM0l1bGhJM0FWXzNZT0RoTGdMdjN1MUtDRlhTSzlRekdiMWZoc3c4eWZzTDc3WktIQmt3U1gybW5TcThVSGMwbURvbUJFdGxLN3IxUVFhZy1PQ1ZaNFAwNnM4b1hNcnNDY1BpbGwyUWFpYXItN0MtNFJNMU5qWk5sZ3Y1V1UxVUpLUmJOMDY3eFl6OEp4MENQY2xsWmw1N2hMU0h0bWFMaU82UzRZcXJ6Nlk?oc=5",
+          "publisher": "Anadolu Ajansı",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T15:50:46Z",
           "form": null,
           "accession": null
         }
@@ -2331,123 +1858,81 @@
       ]
     },
     {
-      "id": "60268358c8ba",
-      "ticker": "MSFT",
-      "event_type": "Other",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Microsoft 365 Outage Disrupts Sign-Ins To Outlook, Teams And Other Apps",
-      "what_happened": "Microsoft 365 Outage Disrupts Sign-Ins To Outlook, Teams And Other Apps.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T11:34:24Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft 365 Outage Disrupts Sign-Ins To Outlook, Teams And Other Apps - News18",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcGdCUkd2V25KdDBKY2M4UklETTJZV3lZT2s1R3NHR3o3QTNmaXNPNUlkNm9BV0JaQ1lfUHdyR2c1RnpUX1hEUktWd3NpSkl3cTMxY3hsZnNZQllJZXZRSnpudHplS3RHTzJiU05jVDBTMmxubjA4T0puOFZyQllHQWdVY2Jfd2p5ajJRRHViUHFRdEpJWFVFQXNxSnUyTm1Ed1JBX25lTlBJcUI5d2NvYWRGMUhPdXpjb3BF0gHAAUFVX3lxTE1IazFGWkZDRlNJa2EyQzVYSkJabTZzV1Z0LXNsZV96ZFRTQWZpSlQ2X0NGS1JCRmY5OXg4MWRIMDZYODBKeGZQQmxMYWhHdEZnbk9WOG9mLWtCNzNabU52ZGpRb3gycHVwOWYyVlM5a0RsOTFLemU2TFhSYU5HSUxFdTN6Mkd1Qm9DZWU4YXgwTnJ2QUdUaUQwUWVBa0FELVF6Y3RiZEhkWU5SNi1SdVpkREZjNGY4WlV4ZXNka1RkaA?oc=5",
-          "publisher": "News18",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T11:34:24Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "3b3f5d266fc0",
-      "ticker": "MSFT",
-      "event_type": "Other",
+      "id": "4918febb9068",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 30,
       "tier": "Low",
-      "headline": "Outlook, Teams, Other Microsoft 365 Apps Face Sign-In Issues",
-      "what_happened": "Outlook, Teams, Other Microsoft 365 Apps Face Sign-In Issues.",
+      "headline": "After Bitcoin Quantum Scare, Cloudflare CEO Says AI Is Making Internet Safer",
+      "what_happened": "After Bitcoin Quantum Scare, Cloudflare CEO Says AI Is Making Internet Safer.",
       "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T11:06:41Z",
+      "published_at": "2026-12-15T03:45:00Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 3,
       "score_breakdown": [
-        "base other 30"
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers",
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Outlook, Teams, Other Microsoft 365 Apps Face Sign-In Issues - NDTV",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1B0WnIzVkRiQmJhdDJORzBBc3BiTTQ0Q2E3ZEVRYktUUGZBamlCVjZCNDBxZlNRcmZBMWU4SjhlbE1NMXQ0MEhwREl6aXRzTmNpXzZrTmRUWW1RWEp4ZVZRZFBOdmpFcWlENnVvUHhHUUY3aTFLWUdTUEFQRXlZZ1pENjA5YjlzaEhJTFNyMFlEa1JXUjVHVl95bVpRVWZnYUpuNHo2ajZrM0l0bjFpc0V2TjRFNDjSAb8BQVVfeXFMTXFjNnZ2NkV1eXlMbHZRc0JRN0tsMEhHbkI5XzQxV3I0cVBQQ1pBVTlfcGtoTG5QZnotQUVUcVhpSnFUNGtGNDIzcW10QzNFT0Z5Si05OE1GblNtdWxMcTNxMTRHUEF6MW1YZ0lLcGhPT09rbGd1TTdLU1dMSWNMTTVPWVNkVjZ3RjI1cWhBLUFzcHpNQThsUjZ6NlhxVVRlXzYxUldzeHp6QzJPcE1uZjY0Ykt3RjFvSzFyVDF4YXc?oc=5",
-          "publisher": "NDTV",
+          "title": "After Bitcoin Quantum Scare, Cloudflare CEO Says AI Is Making Internet Safer - BeInCrypto",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OWGhqeUhRVUNSdUM4d3N6OXBHOE51VEhteVl2cGx6YnFxZktzUUVfdUVQYjBzeENDb25KS1BfdFEtRG9jMGlWOXVpR0ZoZEJrLWlBSGlZbVZIYW9DdGFzdmpURjU2aXJOTUl5VUVoQkI?oc=5",
+          "publisher": "BeInCrypto",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-17T11:06:41Z",
+          "published_at": "2026-12-15T03:45:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "After Bitcoin Quantum Scare, Cloudflare CEO Says AI Is Making Internet Safer - Yahoo Tech",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSjhuMThLcHVlNzVZNlE2NVVidGRKbnhVOGZnVWpwekx0eEZRazVranhUYm1XS3c1SXdCMFZoUWU5dDFDdVNsckVnSG1mSk1pWXNTSWoxbTlSclFyOC0tejVkRmNnbHphdml6R3kzaHI4dkZ0Um9oc0ctcEpFS1Y3M2RFU3c0TktBQ2ZaSG9tbnZSazgxS214bTNnOUZRQQ?oc=5",
+          "publisher": "Yahoo Tech",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-15T03:45:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cloudflare CEO Says AI Will Make the Internet Safer, After Two Years of Disruption - Android Headlines",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmlINEdRY2hPWWNMOUIxS3J6YWxya2JPdXRzZl80b3NTNlFrOHBzanNEY1lYVHVtWkZqRmppZ2pIeDEzVGZDbVVCdWt6Y3lsMFZXUE83RWc4RUFUTHUwY3lPTzdQODJ3ODZBdnhpdzhVNVJpelhLY0liM1llbldjNkZvcnRrU2NCeDJGSGVQa2ZSN3p2b2JMM3Y0Z24xb05k?oc=5",
+          "publisher": "Android Headlines",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-15T13:57:41Z",
           "form": null,
           "accession": null
         }
       ]
     },
     {
-      "id": "2d405737c7ae",
-      "ticker": "AVGO",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher",
-      "what_happened": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T11:00:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher - Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcF9pV20yYUJ0cExQRjhGVm5VaFN0WmtlQzJiRkYwbGRwekRvZmJCOFRJX05EdHhFZkZ6N00zLWZuMnhWTTZEaXFaTjJROTlqNE9CNm1XTnB2S3c4bUNxel9IVFRnZUJTaEczLUVCOUpRSlRRMnZqd1hqOHJYLWN6SGM5a1VJd21TUld2VEVIbm5jdHltVnhwaGYxcTkybFBfNlhIU2RjMEdjYUlUMlE?oc=5",
-          "publisher": "Morningstar",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T11:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "e5a276851415",
+      "id": "adc818646bff",
       "ticker": "MSFT",
       "event_type": "Other",
       "sentiment": "Negative",
       "watch": false,
-      "materiality": 30,
+      "materiality": 25,
       "tier": "Low",
       "headline": "Microsoft 365 Hit By Another Outage, Users Report Repeated Login Failures",
-      "what_happened": "Microsoft 365 Hit By Another Outage, Users Report Repeated Login Failures.",
+      "what_happened": "Microsoft 365 outage: Users hit by Outlook, Teams sign-in errors, company issues update.",
       "key_numbers": [],
       "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T10:25:30Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 4,
       "score_breakdown": [
-        "base other 30"
+        "base other 30",
+        "+5 corroborated by 3+ distinct publishers",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
@@ -2459,103 +1944,69 @@
           "published_at": "2026-12-17T10:25:30Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "614b10027c13",
-      "ticker": "IBM",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "IBM Forecasts Five Major Changes for Companies in 2027",
-      "what_happened": "IBM Forecasts Five Major Changes for Companies in 2027.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T04:46:47Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
+        },
         {
-          "title": "IBM Forecasts Five Major Changes for Companies in 2027 - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGJ6V1lSYmVPeDViNl9jUHpiUEpuNW0xZHU0c3IzQ3RGVnBxR3h5UWlFMVd5V2hHZzBzMHRNcDg5TmRVODhHZHBMdUk2c3FDSnB3bGhkdzg5UnhWb1FrRk1sb3lVbVlZVHdab1Vqd1I3R3ZzLW1pYWJOSVBGLVFrMWhLMDktMlFE?oc=5",
-          "publisher": "조선일보",
-          "role": "primary",
+          "title": "Outlook, Teams, Other Microsoft 365 Apps Face Sign-In Issues - NDTV",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1B0WnIzVkRiQmJhdDJORzBBc3BiTTQ0Q2E3ZEVRYktUUGZBamlCVjZCNDBxZlNRcmZBMWU4SjhlbE1NMXQ0MEhwREl6aXRzTmNpXzZrTmRUWW1RWEp4ZVZRZFBOdmpFcWlENnVvUHhHUUY3aTFLWUdTUEFQRXlZZ1pENjA5YjlzaEhJTFNyMFlEa1JXUjVHVl95bVpRVWZnYUpuNHo2ajZrM0l0bjFpc0V2TjRFNDjSAb8BQVVfeXFMTXFjNnZ2NkV1eXlMbHZRc0JRN0tsMEhHbkI5XzQxV3I0cVBQQ1pBVTlfcGtoTG5QZnotQUVUcVhpSnFUNGtGNDIzcW10QzNFT0Z5Si05OE1GblNtdWxMcTNxMTRHUEF6MW1YZ0lLcGhPT09rbGd1TTdLU1dMSWNMTTVPWVNkVjZ3RjI1cWhBLUFzcHpNQThsUjZ6NlhxVVRlXzYxUldzeHp6QzJPcE1uZjY0Ykt3RjFvSzFyVDF4YXc?oc=5",
+          "publisher": "NDTV",
+          "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-17T04:46:47Z",
+          "published_at": "2026-12-17T11:06:41Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft 365 Outage Disrupts Sign-Ins To Outlook, Teams And Other Apps - News18",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcGdCUkd2V25KdDBKY2M4UklETTJZV3lZT2s1R3NHR3o3QTNmaXNPNUlkNm9BV0JaQ1lfUHdyR2c1RnpUX1hEUktWd3NpSkl3cTMxY3hsZnNZQllJZXZRSnpudHplS3RHTzJiU05jVDBTMmxubjA4T0puOFZyQllHQWdVY2Jfd2p5ajJRRHViUHFRdEpJWFVFQXNxSnUyTm1Ed1JBX25lTlBJcUI5d2NvYWRGMUhPdXpjb3BF0gHAAUFVX3lxTE1IazFGWkZDRlNJa2EyQzVYSkJabTZzV1Z0LXNsZV96ZFRTQWZpSlQ2X0NGS1JCRmY5OXg4MWRIMDZYODBKeGZQQmxMYWhHdEZnbk9WOG9mLWtCNzNabU52ZGpRb3gycHVwOWYyVlM5a0RsOTFLemU2TFhSYU5HSUxFdTN6Mkd1Qm9DZWU4YXgwTnJ2QUdUaUQwUWVBa0FELVF6Y3RiZEhkWU5SNi1SdVpkREZjNGY4WlV4ZXNka1RkaA?oc=5",
+          "publisher": "News18",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T11:34:24Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft 365 outage: Users hit by Outlook, Teams sign-in errors, company issues update - Storyboard18",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTGFXMkdPVUNNYjZiem1uSkdqX19iM1F0VF8xcTJaV1pOOGFlTk9RS1JUa1k1M2RIUmRROFJFN1BUdWRHTjZmNGNKSnI0TktZTFRhX1ZaUnFLeGFPdHU3c3lBWlVTY2xRR2J6NmJ3VENJdWFEZ0VkYmFLSVBCb1JJN1VjTTdhT19zVUN5UFFNRC1wdFhaQWwtYTRDVHdSM1lYZ0ZWMGllYzg1dVJQc0ZYc2EyV1czZVFialFCeGI0bHo1TkhYZ0h2U0liWWXSAdIBQVVfeXFMTkxvTUxMZmwxM21jdFpZdURaZ0UxOVpFZzZwOUNCZHNIS0duQ1ZCazZ4TE13Um16Q3VMRWdMcjlZRkxCbElSakNCdUhMTGk2dWh4OUlkV0hnQWZlTGx1dmtTb1FTWGkzZ1l4QnpjamdyOUlpQzktYW5jT3hWMDFENEpzb0E1MmM4TlhkamNZNFlqSERyNFo3RUQwQ3ZFcTFERGxCcnZqQ3RxUnRkVi01VXF5VzR1Z2U5MU11dnNvY0VQTGdCMDVRbThZS2xBNFJ4dkJ3?oc=5",
+          "publisher": "Storyboard18",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T12:59:46Z",
           "form": null,
           "accession": null
         }
       ]
     },
     {
-      "id": "eb4c5e7acb99",
-      "ticker": "PLTR",
+      "id": "6f1061fd2c7d",
+      "ticker": "AVGO",
       "event_type": "Other",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 30,
+      "materiality": 25,
       "tier": "Low",
-      "headline": "Alex Karp, Palantir CEO and outspoken critic of Europe, builds a luxury villa in Liechtenstein",
-      "what_happened": "Alex Karp, Palantir CEO and outspoken critic of Europe, builds a luxury villa in Liechtenstein.",
+      "headline": "Anthropic Stock Outlook as $1.78T Market Cap Surpasses Meta and Broadcom",
+      "what_happened": "Anthropic Stock Outlook as $1.78T Market Cap Surpasses Meta and Broadcom.",
       "key_numbers": [],
       "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T02:21:45Z",
+      "published_at": "2026-12-17T04:17:20Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base other 30"
+        "base other 30",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Alex Karp, Palantir CEO and outspoken critic of Europe, builds a luxury villa in Liechtenstein - Le Monde.fr",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3lIMDV6XzNKaFZNYVh6Q210VHE5WEQ3N0NjaGdHNnVPVUpVbEk4MjFqTGJCblhNTXpfS1lZT2RyVTNkdVM0ckNVUXJkeUx2UG4tVExUXzZMTGpudUFCblpoRF9sYi1uV2RVcy1DbWlDZi1OSkpucHBNLWN3djRTb2x1WVVmVEd2RDFGWjFRMDAwTmNlM3BWZTY5c3dVbURwdHRsZ1UyOUFZaUZjbnlpRjRDdU9kYXkwUUw2SVZYMnphWW5DY3R0UlZORlhzdzhSYWNzWmtxcDBYSi1SZkw0QnFEOXE2ekhtREVRSG9fSzVRX0U?oc=5",
-          "publisher": "Le Monde.fr",
+          "title": "Anthropic Stock Outlook as $1.78T Market Cap Surpasses Meta and Broadcom - CoinGape",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVZLbEtsTGdRMnZnTlNta1JWU3ZDYU45U0xXcThCT2JqRHMxbml1MGEwR3hOVGhiTnBhWU1sMkhjcENwQVhNNjVfSDZxNWdnS0JjRDdWdWhGS1ozYUhobU56d1g4b1RfTmk3YmMxYTBTR2lDaHhpdGtyb3lXZ25IRnVNT3FMcWptWFdBWWtKRldEMDVxSXpKRUxTQ0JzS3k3VzFz?oc=5",
+          "publisher": "CoinGape",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-17T02:21:45Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "1273a4ba8925",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Nvidia CEO’s relationships with foreign women spark security concerns",
-      "what_happened": "Nvidia CEO’s relationships with foreign women spark security concerns.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T01:13:10Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO’s relationships with foreign women spark security concerns - CNN",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmFUbWpJTURoNHNjd1EyWHhPLTZLVVFmeWFMZFJXZjJFcGpWR0tXOWVCZUEwdXdoY0JFb05hZ0NNWlFieXJGLUVBeFd1NWFrMVFYMVE3TlpWbkJPclowZ0QzNDNYb1pXRjBMYkw5UXRaYTFrS3FuX1dGOGIwQTNJRUg0U3B6NHBrZm4wcXJJWQ?oc=5",
-          "publisher": "CNN",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T01:13:10Z",
+          "published_at": "2026-12-17T04:17:20Z",
           "form": null,
           "accession": null
         }
@@ -2591,6 +2042,210 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T15:00:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "203ee257946c",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Cloudflare’s CEO says banks are facing ‘Y2K every single day’ as AI uncovers security flaws",
+      "what_happened": "Cloudflare’s CEO says banks are facing ‘Y2K every single day’ as AI uncovers security flaws.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-15T06:29:00Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cloudflare’s CEO says banks are facing ‘Y2K every single day’ as AI uncovers security flaws - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmc3SGNwdzB3NmlUMUl0amZhcW9HdXlRUzFYSVN3S2s4ZEdlOE5pZzJIanJBaDZXeGpUeGtKUHM3TDl1emZIR0FicS1YbXk4LUJwUjQtQjYxZk42dm54SC1RLUV0eHg0SGRCVHJYRVFTU2VGT25RQ2E4WG90UXNadlJ5QWZoNFpIM2dYZ25pMXdRZklCblJHdW1SOGU2blFwTVRURDJB?oc=5",
+          "publisher": "Business Insider",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-15T06:29:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "85392e86a39c",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Cloudflare CEO Matthew Prince sees 'very bad stories coming out from the internet over the next few years",
+      "what_happened": "Cloudflare CEO Matthew Prince sees 'very bad stories coming out from the internet over the next few years.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-15T04:25:00Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cloudflare CEO Matthew Prince sees 'very bad stories coming out from the internet over the next few years - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSVlMeGd1TUJHMUJXUnB2UTFQcjZ0TTh5dExlcS1GRFNpQmZ3MkNXY2o1TGNvQXdkcVBPU0N1cUdqRm1Hc1p0Y2s5NmsxMktFNV9keWZwT0dUNmZ1aDNJd1hRS2xGMy0yMG1xMVh3WmNPdHRYdGttSmF5Z1M4ZGRLMHdvVE1DQUFwbXlMa1BRTTdyUUMteGw1NWVYY2tnQ3NEUkRIeS1xTDlkUDc5T01XUS1oMWpYcURHZ21Ra2stR0JQSVdnOUQtTHRkSzFVLXhVSld1YTBCb1JtX2ppZkRPSGNDZXBnd2JsZTVMc1QtbThmbDl2d2V1U1g0LWgyRldoVDFtdU5qYnJIbWJhTzhHNGd0LXgzU19NUlNJVDlR0gGjAkFVX3lxTE9XRnRCRG5ndjljMzBkb0JpT29yeDFLMlQxUzczbVh6TnBvRVdLVzJab1F5bTJMLWEtd0lISTZwR1NDZUl4a1JXdFE2dEVXY2RJWF9jSmVpVmJFNEhxZXpWUklZaC1nZjNrcHczUUdjUzAwUjUzZkNSdVhEQlpzMk1jRTBkSzFiSVFZdk5Pb0Z3ZFJQeG54U1plUU9WdVJZdG94YUUtTVd6bEZwOVFTZ0NfaDIxSHNJclVQdm5yUjJDX3dVMTZiUmw1bWgzMXdMeTJURHpMLUgyY0lTT29iTllkdkM2Uk1qYjhkVThYU0xQSTBUTXVvVE9xVm0tWkFFXzF6SkI1UHlGV3JZVktraGptcl9RcHpaSkQzLXU0WXZtZGdEcw?oc=5",
+          "publisher": "The Times of India",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-15T04:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2d405737c7ae",
+      "ticker": "AVGO",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher",
+      "what_happened": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T11:00:00Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher - Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcF9pV20yYUJ0cExQRjhGVm5VaFN0WmtlQzJiRkYwbGRwekRvZmJCOFRJX05EdHhFZkZ6N00zLWZuMnhWTTZEaXFaTjJROTlqNE9CNm1XTnB2S3c4bUNxel9IVFRnZUJTaEczLUVCOUpRSlRRMnZqd1hqOHJYLWN6SGM5a1VJd21TUld2VEVIbm5jdHltVnhwaGYxcTkybFBfNlhIU2RjMEdjYUlUMlE?oc=5",
+          "publisher": "Morningstar",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T11:00:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "614b10027c13",
+      "ticker": "IBM",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "IBM Forecasts Five Major Changes for Companies in 2027",
+      "what_happened": "IBM Forecasts Five Major Changes for Companies in 2027.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T04:46:47Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "IBM Forecasts Five Major Changes for Companies in 2027 - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGJ6V1lSYmVPeDViNl9jUHpiUEpuNW0xZHU0c3IzQ3RGVnBxR3h5UWlFMVd5V2hHZzBzMHRNcDg5TmRVODhHZHBMdUk2c3FDSnB3bGhkdzg5UnhWb1FrRk1sb3lVbVlZVHdab1Vqd1I3R3ZzLW1pYWJOSVBGLVFrMWhLMDktMlFE?oc=5",
+          "publisher": "조선일보",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T04:46:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "eb4c5e7acb99",
+      "ticker": "PLTR",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "Alex Karp, Palantir CEO and outspoken critic of Europe, builds a luxury villa in Liechtenstein",
+      "what_happened": "Alex Karp, Palantir CEO and outspoken critic of Europe, builds a luxury villa in Liechtenstein.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:21:45Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Alex Karp, Palantir CEO and outspoken critic of Europe, builds a luxury villa in Liechtenstein - Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3lIMDV6XzNKaFZNYVh6Q210VHE5WEQ3N0NjaGdHNnVPVUpVbEk4MjFqTGJCblhNTXpfS1lZT2RyVTNkdVM0ckNVUXJkeUx2UG4tVExUXzZMTGpudUFCblpoRF9sYi1uV2RVcy1DbWlDZi1OSkpucHBNLWN3djRTb2x1WVVmVEd2RDFGWjFRMDAwTmNlM3BWZTY5c3dVbURwdHRsZ1UyOUFZaUZjbnlpRjRDdU9kYXkwUUw2SVZYMnphWW5DY3R0UlZORlhzdzhSYWNzWmtxcDBYSi1SZkw0QnFEOXE2ekhtREVRSG9fSzVRX0U?oc=5",
+          "publisher": "Le Monde.fr",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T02:21:45Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "1273a4ba8925",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "Nvidia CEO’s relationships with foreign women spark security concerns",
+      "what_happened": "Nvidia CEO’s relationships with foreign women spark security concerns.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T01:13:10Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO’s relationships with foreign women spark security concerns - CNN",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmFUbWpJTURoNHNjd1EyWHhPLTZLVVFmeWFMZFJXZjJFcGpWR0tXOWVCZUEwdXdoY0JFb05hZ0NNWlFieXJGLUVBeFd1NWFrMVFYMVE3TlpWbkJPclowZ0QzNDNYb1pXRjBMYkw5UXRaYTFrS3FuX1dGOGIwQTNJRUg0U3B6NHBrZm4wcXJJWQ?oc=5",
+          "publisher": "CNN",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T01:13:10Z",
           "form": null,
           "accession": null
         }
