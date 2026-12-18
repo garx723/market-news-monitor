@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T22:17:38Z",
+  "generated_at": "2026-12-18T22:55:47Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-18T22:17:38Z"
+    "end": "2026-12-18T22:55:47Z"
   },
   "source_health": [
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 325,
+      "items_fetched": 323,
       "errors": []
     },
     {
@@ -702,7 +702,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T17:59:00Z",
-      "first_seen_at": "2026-12-18T22:17:38Z",
+      "first_seen_at": "2026-12-18T22:55:47Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -885,7 +885,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T22:17:38Z",
+      "first_seen_at": "2026-12-18T22:55:47Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1585,49 +1585,6 @@
       ]
     },
     {
-      "id": "c66124422902",
-      "ticker": "NET",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
-      "what_happened": "CPU demand looks set to soar",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T22:44:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelRnZFpORWdycFQ3QmdaMEtiTVRlSm1VVnY0SkNuczE5ckdreHgyczRIQ21uMFVBQ2NHNUVyWVRTUldTaVM3TExrSGFKMFpFQVg0VHBuQWpQcFRZZ2tNQ2ZNbGx2bmVtdVlwT2NmWkJUcGtJRFBfVmhUZ0J1N2xNdXRRUTl0Rjc0bnh3VW9MRk9pM1NQeHhBTEZMcS1UREdqcm92SXpjU3I?oc=5",
-          "publisher": "Nasdaq",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T22:44:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
-          "url": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T22:44:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "4918febb9068",
       "ticker": "NET",
       "event_type": "Executive Statement",
@@ -2084,6 +2041,50 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T04:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "c66124422902",
+      "ticker": "NET",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+      "what_happened": "CPU demand looks set to soar",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T22:44:00Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelRnZFpORWdycFQ3QmdaMEtiTVRlSm1VVnY0SkNuczE5ckdreHgyczRIQ21uMFVBQ2NHNUVyWVRTUldTaVM3TExrSGFKMFpFQVg0VHBuQWpQcFRZZ2tNQ2ZNbGx2bmVtdVlwT2NmWkJUcGtJRFBfVmhUZ0J1N2xNdXRRUTl0Rjc0bnh3VW9MRk9pM1NQeHhBTEZMcS1UREdqcm92SXpjU3I?oc=5",
+          "publisher": "Nasdaq",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T22:44:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+          "url": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T22:44:01Z",
           "form": null,
           "accession": null
         }
