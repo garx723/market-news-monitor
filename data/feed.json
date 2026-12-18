@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T15:21:55Z",
+  "generated_at": "2026-12-18T16:04:05Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-17T21:00:00Z",
-    "end": "2026-12-18T15:21:55Z"
+    "end": "2026-12-18T16:04:05Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 112,
+      "items_fetched": 115,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 327,
+      "items_fetched": 329,
       "errors": []
     },
     {
@@ -635,6 +635,41 @@
       ]
     },
     {
+      "id": "4ecd6dd34e73",
+      "ticker": "QBTS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
+      "what_happened": "D-Wave's bookings are exploding and analysts see more than double the upside, yet the cash pile keeps shrinking and shares keep multiplying. One fourth-quarter delivery could tip the stock toward a very different verdict",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T15:27:33Z",
+      "first_seen_at": "2026-12-18T16:04:05Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
+          "url": "https://247wallst.com/investing/2026/12/18/hold-d-wave-quantum-near-current-levels-503-4m-in-cash-buys-time-but-55-9m-in-quarterly-opex-bites/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T15:27:33Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "55c01c6ae35b",
       "ticker": "IBM",
       "event_type": "Earnings",
@@ -726,7 +761,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T15:21:55Z",
+      "first_seen_at": "2026-12-18T16:04:05Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -796,7 +831,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T13:18:56Z",
-      "first_seen_at": "2026-12-18T15:21:55Z",
+      "first_seen_at": "2026-12-18T16:04:05Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -893,41 +928,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-16T20:10:04Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "fcd4b8fc5344",
-      "ticker": "CRWD",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "CrowdStrike (CRWD) Brings Falcon Protection to Autonomous AI Agents",
-      "what_happened": "CrowdStrike Holdings (NasdaqGS:CRWD) is integrating its Falcon cybersecurity platform with Perplexity Computer to secure autonomous AI agents. The partnership focuses on protecting AI workloads that run in isolated execution environments used by enterprises deploying agentic AI systems.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T17:13:51Z",
-      "first_seen_at": "2026-12-18T15:21:55Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "CrowdStrike (CRWD) Brings Falcon Protection to Autonomous AI Agents",
-          "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-crwd-brings-falcon-protection-171351317.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T17:13:51Z",
           "form": null,
           "accession": null
         }
@@ -1232,6 +1232,39 @@
           "published_at": "2026-12-09T02:08:35Z",
           "form": "10-Q",
           "accession": "0001734722-26-000058"
+        }
+      ]
+    },
+    {
+      "id": "30673faddf1e",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments",
+      "what_happened": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T15:34:47Z",
+      "first_seen_at": "2026-12-18T16:04:05Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekk0RE1uRlVnOTExRlZWanl5cWJuYjlUc1ZUNzlnNVduOWFNSmJBVUpuT2VfcWZ4YTFSVG4yUk5jVzBWb045OFJTRnJ4UEljbVlTZDlOa3dFODkwc1E4dHhKQmJXMEhGY1d0LW5FX29LRm5CbWlJWXdwbXpzUjZkenJuUmN5WEpIT1dYcG5URk5zelR4WGFkU0VpM0JRMkZLdWQ3T0hWTGJwbHlZbkNLckRlQi1UTUNoVXNrMWFFUDdsbWc?oc=5",
+          "publisher": "TipRanks",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T15:34:47Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
