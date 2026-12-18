@@ -14,7 +14,7 @@ import {
   RefreshCw, Search, Sun, Moon, List, LayoutGrid, X, Plus, Trash2, Download, AlertTriangle, CheckCircle2,
   Circle, Eye, ExternalLink, TrendingUp, TrendingDown, Minus, Activity, Clock, ChevronRight, Pencil, Check,
   Info, Calendar, FileText, Link2, RotateCcw, Copy, XCircle, Loader2, Presentation,
-  BarChart3, Inbox, ChevronDown, SlidersHorizontal, Keyboard,
+  BarChart3, Inbox, ChevronDown, SlidersHorizontal, Keyboard, HelpCircle,
 } from "lucide-react";
 
 /* ------------------------------------------------------------------------------------------------
@@ -3304,6 +3304,17 @@ export default function App() {
                   {watchlist.tickers.length}/{MAX_TICKERS}
                 </span>
               </Button>
+              <a
+                href="./guide.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="User guide (opens in a new tab)"
+                aria-label="User guide (opens in a new tab)"
+                className={cx("inline-flex items-center justify-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-sm font-medium transition-colors", t.btn, t.focus)}
+              >
+                <HelpCircle className="w-4 h-4" aria-hidden="true" />
+                <span className="hidden md:inline">Guide</span>
+              </a>
               <Button
                 t={t}
                 onClick={() => setPref("theme", theme === "dark" ? "light" : "dark")}
@@ -3689,7 +3700,13 @@ export default function App() {
             </span>
           ))}
         </p>
-        <p>Summaries are automated and not investment advice. Verify against primary sources.</p>
+        <p>
+          Summaries are automated and not investment advice. Verify against primary sources.{" "}
+          <a href="./guide.html" target="_blank" rel="noopener noreferrer" className={cx("underline underline-offset-2", t.link, t.focus)}>
+            Read the user guide
+          </a>
+          .
+        </p>
         <p className="tabular-nums">
           All times ET (America/New_York). Feed schema v{SCHEMA_VERSION}. Watchlist version {watchlist.version}.
         </p>

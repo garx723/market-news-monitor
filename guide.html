@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User Guide · Material News Monitor</title>
+<meta name="description" content="How to read, filter and customize the Material News Monitor: a daily, importance-ranked news digest for your stock watchlist.">
+<style>
+  :root {
+    --bg: #f8fafc; --surface: #ffffff; --text: #0f172a; --body: #334155; --muted: #64748b;
+    --border: #e2e8f0; --accent: #1d4ed8; --accent-soft: #eff6ff; --code: #f1f5f9;
+    --crit: #dc2626; --high: #f97316; --med: #3b82f6; --low: #94a3b8;
+    --tip-bg: #ecfdf5; --tip-border: #10b981; --warn-bg: #fffbeb; --warn-border: #f59e0b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #020617; --surface: #0f172a; --text: #f1f5f9; --body: #cbd5e1; --muted: #94a3b8;
+      --border: #1e293b; --accent: #7dd3fc; --accent-soft: #0c1e33; --code: #1e293b;
+      --crit: #ef4444; --high: #fb923c; --med: #38bdf8; --low: #64748b;
+      --tip-bg: #052e22; --tip-border: #34d399; --warn-bg: #2b1d05; --warn-border: #fbbf24;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  img { max-width: 100%; height: auto; display: block; }
+  code, kbd { font: 0.88em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--code); border-radius: 5px; padding: 0.1em 0.4em; }
+  kbd { border: 1px solid var(--border); border-bottom-width: 2px; }
+
+  .hero { background: var(--surface); border-bottom: 1px solid var(--border); }
+  .hero-inner { max-width: 72rem; margin: 0 auto; padding: 2.5rem 1.25rem 2rem; }
+  .eyebrow { display: inline-flex; align-items: center; gap: .5rem; font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+  .logo { width: 2rem; height: 2rem; border-radius: .6rem; background: var(--accent); display: inline-grid; place-items: center; }
+  .logo svg { width: 1.1rem; height: 1.1rem; stroke: var(--surface); }
+  h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.15; margin: .6rem 0 .6rem; letter-spacing: -.02em; }
+  .lede { font-size: 1.15rem; color: var(--body); max-width: 46rem; margin: 0; }
+  .cta { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.4rem; }
+  .btn { display: inline-flex; align-items: center; gap: .4rem; padding: .6rem 1rem; border-radius: .6rem; font-weight: 600; text-decoration: none; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+
+  .layout { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; display: grid; gap: 2.5rem; }
+  @media (min-width: 960px) { .layout { grid-template-columns: 15rem minmax(0, 1fr); } }
+  nav.toc { font-size: .92rem; }
+  @media (min-width: 960px) { nav.toc { position: sticky; top: 1rem; align-self: start; max-height: calc(100vh - 2rem); overflow: auto; } }
+  nav.toc details { background: var(--surface); border: 1px solid var(--border); border-radius: .8rem; padding: .7rem .9rem; }
+  nav.toc summary { font-weight: 700; cursor: pointer; }
+  nav.toc ol { margin: .6rem 0 0; padding-left: 1.3rem; }
+  nav.toc li { margin: .25rem 0; color: var(--muted); }
+  nav.toc a { color: var(--body); text-decoration: none; }
+  nav.toc a:hover { color: var(--accent); text-decoration: underline; }
+
+  main { min-width: 0; }
+  section { margin-bottom: 3.25rem; }
+  h2 { font-size: 1.55rem; letter-spacing: -.01em; margin: 0 0 .75rem; padding-top: .25rem; display: flex; align-items: baseline; gap: .6rem; }
+  h2 .num { flex: none; font-size: .85rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: .1rem .55rem; }
+  h3 { font-size: 1.12rem; margin: 1.6rem 0 .4rem; }
+  p, li { color: var(--body); }
+  ul, ol { padding-left: 1.3rem; }
+  li { margin: .3rem 0; }
+  strong { color: var(--text); }
+
+  figure { margin: 1.1rem 0 1.4rem; }
+  figure img { border: 1px solid var(--border); border-radius: .8rem; box-shadow: 0 1px 3px rgba(15,23,42,.08), 0 8px 24px rgba(15,23,42,.06); background: var(--surface); }
+  figcaption { font-size: .88rem; color: var(--muted); margin-top: .5rem; }
+  .phone-fig img { max-width: 20rem; }
+
+  .steps { counter-reset: step; list-style: none; padding: 0; margin: 1rem 0; }
+  .steps > li { counter-increment: step; position: relative; padding: .15rem 0 .15rem 2.75rem; margin: .9rem 0; }
+  .steps > li::before { content: counter(step); position: absolute; left: 0; top: .05rem; width: 1.9rem; height: 1.9rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: .9rem; color: var(--surface); background: var(--accent); }
+
+  .callout { border-left: 4px solid var(--tip-border); background: var(--tip-bg); border-radius: .6rem; padding: .8rem 1rem; margin: 1.1rem 0; }
+  .callout.warn { border-color: var(--warn-border); background: var(--warn-bg); }
+  .callout p { margin: .2rem 0; }
+  .callout .label { font-weight: 700; color: var(--text); }
+
+  .cards { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); margin: 1rem 0; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: .8rem; padding: .9rem 1rem; }
+  .card h4 { margin: 0 0 .25rem; font-size: 1rem; }
+  .card p { margin: 0; font-size: .94rem; }
+
+  .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: .8rem; background: var(--surface); margin: 1rem 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .94rem; }
+  th, td { text-align: left; padding: .6rem .85rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  tr:last-child td { border-bottom: 0; }
+  td { color: var(--body); }
+  .num-col { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .dot { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; margin-right: .45rem; vertical-align: baseline; }
+  .crit { background: var(--crit); } .high { background: var(--high); } .med { background: var(--med); } .low { background: var(--low); }
+
+  details.faq { background: var(--surface); border: 1px solid var(--border); border-radius: .8rem; padding: .2rem 1rem; margin: .6rem 0; }
+  details.faq summary { cursor: pointer; font-weight: 600; padding: .65rem 0; list-style-position: outside; }
+  details.faq[open] summary { border-bottom: 1px solid var(--border); margin-bottom: .4rem; }
+
+  dl.glossary { display: grid; grid-template-columns: minmax(7rem, auto) 1fr; gap: .5rem 1.2rem; margin: 1rem 0; }
+  dl.glossary dt { font-weight: 700; }
+  dl.glossary dd { margin: 0; color: var(--body); }
+  @media (max-width: 560px) { dl.glossary { grid-template-columns: 1fr; } dl.glossary dd { margin-bottom: .5rem; } }
+
+  footer { border-top: 1px solid var(--border); color: var(--muted); font-size: .88rem; }
+  footer .inner { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1.25rem 2.5rem; }
+  .back-top { font-size: .88rem; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow">
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+      User guide
+    </span>
+    <h1>How to use Material News Monitor</h1>
+    <p class="lede">Every weekday morning, the monitor reads SEC filings, company press releases and news for the stocks on your watchlist. It throws away the noise, groups repeat coverage into one story, and ranks what is left by how much it could matter. This guide shows you how to read it, filter it and make it your own.</p>
+    <div class="cta">
+      <a class="btn primary" href="./">Open the app →</a>
+      <a class="btn" href="#routine">Start with the 2-minute routine</a>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-label="Contents">
+    <details open>
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#what">What it does</a></li>
+        <li><a href="#routine">Your 2-minute routine</a></li>
+        <li><a href="#tour">A tour of the screen</a></li>
+        <li><a href="#card">Reading a story</a></li>
+        <li><a href="#scores">Scores and priority</a></li>
+        <li><a href="#labels">Labels you'll see</a></li>
+        <li><a href="#filters">Filters, search and shortcuts</a></li>
+        <li><a href="#dashboard">Ticker Dashboard</a></li>
+        <li><a href="#panel">The company panel</a></li>
+        <li><a href="#updates">When the data updates</a></li>
+        <li><a href="#watchlist">Changing your watchlist</a></li>
+        <li><a href="#refresh">Refreshing on demand</a></li>
+        <li><a href="#upgrades">Optional upgrades</a></li>
+        <li><a href="#health">Data health</a></li>
+        <li><a href="#faq">Troubleshooting</a></li>
+        <li><a href="#glossary">Glossary</a></li>
+      </ol>
+    </details>
+  </nav>
+
+  <main>
+
+    <section id="what">
+      <h2><span class="num">1</span>What it does</h2>
+      <p>Think of it as a research assistant that reads everything about your stocks overnight and hands you a short, ranked briefing.</p>
+      <div class="cards">
+        <div class="card"><h4>📥 Collects</h4><p>SEC filings (8-K, 10-Q, merger documents…), company press releases, and news headlines from Google News and Yahoo Finance.</p></div>
+        <div class="card"><h4>🧹 Filters</h4><p>Drops stock-move recaps, "best stocks to buy" lists, opinion pieces, question headlines and articles that don't name your company.</p></div>
+        <div class="card"><h4>🧩 Groups</h4><p>Puts a filing, its press release and the news about it on one card, so one event is one story.</p></div>
+        <div class="card"><h4>📊 Ranks</h4><p>Scores each story 0–100 for how material it is and sorts it into Critical, High, Medium or Low.</p></div>
+      </div>
+      <div class="callout warn">
+        <p><span class="label">Good to know.</span> Summaries are automated and are not investment advice. The monitor never opens paywalled articles; it works from headlines, public filings and press releases. Always check the original source (every card links to it) before acting.</p>
+      </div>
+    </section>
+
+    <section id="routine">
+      <h2><span class="num">2</span>Your 2-minute morning routine</h2>
+      <ol class="steps">
+        <li><strong>Open the app</strong> (bookmark it, or add it to your phone's home screen). It shows <strong>Morning Digest</strong>, set to <strong>Since last close</strong>: everything new since 4:00 PM ET on the last trading day.</li>
+        <li><strong>Read the Critical and High stories first.</strong> They're at the top, with a red or orange bar on the left. The headline and two-line summary are usually enough to know if you care.</li>
+        <li><strong>Click Details</strong> on anything that matters to see the key numbers, why it matters, and links to every source.</li>
+        <li><strong>Mark read</strong> as you go (or press <kbd>m</kbd>). When you're done, click <strong>Mark all read</strong>. Tomorrow, the <strong>New</strong> label will only appear on stories you haven't seen.</li>
+        <li><strong>Glance at the Ticker Dashboard</strong> if you want a per-company view of the last 30 days.</li>
+      </ol>
+      <div class="callout">
+        <p><span class="label">Tip.</span> Medium stories are worth a skim. Low-priority stories (background coverage) are folded away at the bottom; click <strong>Show</strong> if you want them.</p>
+      </div>
+    </section>
+
+    <section id="tour">
+      <h2><span class="num">3</span>A tour of the screen</h2>
+      <h3>The header</h3>
+      <figure>
+        <img src="guide/header.jpg" alt="The app header: title, last updated time, source status, Check for Updates, Watchlist and theme buttons, the two view tabs and the search box." width="1280" height="114" loading="lazy">
+        <figcaption>The header stays at the top on a computer.</figcaption>
+      </figure>
+      <ul>
+        <li><strong>Last Updated</strong>: when the latest data was built, always in Eastern Time (ET).</li>
+        <li><strong>All sources OK</strong>: click it to see each data source's status (see <a href="#health">Data health</a>).</li>
+        <li><strong>Check for Updates</strong>: loads the newest data without reloading the page.</li>
+        <li><strong>Watchlist 19/25</strong>: opens the watchlist manager. You can follow up to 25 stocks.</li>
+        <li><strong>Moon/sun button</strong>: switches between light and dark mode.</li>
+        <li><strong>Morning Digest / Ticker Dashboard</strong>: the two views. The number shows how many stories are new, or how many tickers you follow.</li>
+        <li><strong>Search</strong>: press <kbd>/</kbd> to jump to it. It searches headlines, tickers, company names, publishers and summaries.</li>
+      </ul>
+
+      <h3>The Morning Digest</h3>
+      <figure>
+        <img src="guide/digest.jpg" alt="The digest: a summary line, priority pills with counts, a filter bar, and the first Critical story card." width="1280" height="439" loading="lazy">
+        <figcaption>The summary line, priority pills, filter bar and the first story.</figcaption>
+      </figure>
+      <ul>
+        <li><strong>Summary line</strong>: how many stories match, for what time range, and how many are new since your last visit.</li>
+        <li><strong>Priority pills</strong> (All, Critical, High, Medium, Low): each shows a count. Click one to show only that tier; click it again to go back to All.</li>
+        <li><strong>Filter bar</strong>: time range, event type, sentiment, unread only, and group by ticker. See <a href="#filters">Filters</a>.</li>
+        <li><strong>Expand all / Mark all read</strong>: act on everything currently shown.</li>
+      </ul>
+      <figure class="phone-fig">
+        <img src="guide/phone.jpg" alt="The app on a phone: compact header, tabs, priority pills and a Filters button." width="390" height="664" loading="lazy">
+        <figcaption>On a phone, the filters fold behind a <strong>Filters</strong> button to save space.</figcaption>
+      </figure>
+    </section>
+
+    <section id="card">
+      <h2><span class="num">4</span>Reading a story</h2>
+      <p>Each card is one event. Folded, it shows just enough to decide whether to read on. Click the headline or <strong>Details</strong> to open it.</p>
+      <figure>
+        <img src="guide/card-expanded.jpg" alt="An opened story card showing what happened, why it matters, three sources with the press release marked Primary, and the score." width="1104" height="496" loading="lazy">
+        <figcaption>An opened card. The colored bar on the left matches the priority.</figcaption>
+      </figure>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Part of the card</th><th>What it tells you</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Ticker chip</strong> (e.g. PANW)</td><td>Click it to open that company's panel with its 30-day history.</td></tr>
+            <tr><td><strong>Event type</strong></td><td>What kind of news it is, such as Earnings or M&amp;A / Contract (<a href="#labels">full list</a>).</td></tr>
+            <tr><td><strong>Score badge</strong> (e.g. 100 Critical)</td><td>How material it is. Hover over it on a computer to see how the score was built.</td></tr>
+            <tr><td><strong>Age</strong> (e.g. 11h ago)</td><td>Time since the first source published. The exact ET time is at the bottom of the card.</td></tr>
+            <tr><td><strong>What happened</strong></td><td>One or two sentences taken from the source text.</td></tr>
+            <tr><td><strong>Key numbers</strong></td><td>Figures such as revenue, EPS, guidance or deal value, copied exactly as the source wrote them. Hidden when there are none.</td></tr>
+            <tr><td><strong>Why it matters</strong></td><td>A one-line note on why this type of event is relevant to an investor.</td></tr>
+            <tr><td><strong>Sources</strong></td><td>Every filing, release and article in the story, with links. <strong>Primary</strong> marks the most authoritative one (an SEC filing or the company's own release beats a news article).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <p><span class="label">SEC filings in plain English.</span> A filing headline like "Broadcom files 8-K: Item 2.02 Results of Operations…" is shown as <strong>"Broadcom: Quarterly results (8-K)"</strong>. Hover over the headline to see the original wording.</p>
+      </div>
+    </section>
+
+    <section id="scores">
+      <h2><span class="num">5</span>Scores and priority</h2>
+      <p>Every story gets a <strong>materiality score</strong> from 0 to 100, meaning roughly "how likely is this to matter for the stock?" The score decides the priority tier:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Tier</th><th class="num-col">Score</th><th>What it means</th><th>Typical examples</th></tr></thead>
+          <tbody>
+            <tr><td><span class="dot crit"></span><strong>Critical</strong></td><td class="num-col">85–100</td><td>Act now: confirmed, high-impact events.</td><td>Quarterly results, guidance changes, signed acquisitions, going-concern or restatement warnings.</td></tr>
+            <tr><td><span class="dot high"></span><strong>High</strong></td><td class="num-col">65–84</td><td>Important: read today.</td><td>CEO or CFO changes, major contracts, investor days, large buybacks.</td></tr>
+            <tr><td><span class="dot med"></span><strong>Medium</strong></td><td class="num-col">45–64</td><td>Worth a look.</td><td>Quarterly reports (10-Q), share offerings, partnerships, conference talks.</td></tr>
+            <tr><td><span class="dot low"></span><strong>Low</strong></td><td class="num-col">25–44</td><td>Background coverage.</td><td>Executive interviews, routine dividends, general company news.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>How a score is built</h3>
+      <ol>
+        <li><strong>Start with the event.</strong> Each kind of event has a starting value: for example, earnings or guidance 90, a signed acquisition 85, a C-suite change 80, a major contract 70, a 10-Q 60, a CEO's comments 45, other news 30.</li>
+        <li><strong>Add points for confidence and substance:</strong>
+          <ul>
+            <li>+10 if it comes from an SEC filing or the company's own press release.</li>
+            <li>+5 if three or more independent publishers report it.</li>
+            <li>+5 if it includes hard figures (dollars, percentages, EPS).</li>
+            <li>+5 for a deal worth more than 5% of the company's value (or over $1 billion when market value isn't available).</li>
+            <li>+10 if a 10-K or 10-Q contains a red flag, such as a material weakness or going-concern doubt.</li>
+          </ul>
+        </li>
+        <li><strong>Subtract for age:</strong> −10 once it's over a day old, −20 once it's over three days old.</li>
+        <li><strong>Apply the news-only limit.</strong> A story backed only by news articles, with no filing or company release, can't go above <strong>60</strong>, or <strong>80</strong> if Reuters, AP, Bloomberg, the Wall Street Journal or the Financial Times reports it. This keeps commentary from outranking confirmed events.</li>
+      </ol>
+      <p>Scores are capped at 100. Stories under 25 are dropped. A story kept from an earlier day can fall below 25 as it ages; it stays in the Low tier until it expires after 30 days.</p>
+    </section>
+
+    <section id="labels">
+      <h2><span class="num">6</span>Labels you'll see</h2>
+      <h3>Event types</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Event type</th><th>Covers</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Earnings</strong></td><td>Quarterly or annual results.</td></tr>
+            <tr><td><strong>Guidance</strong></td><td>Forecasts being raised, cut, set or withdrawn.</td></tr>
+            <tr><td><strong>M&amp;A / Contract</strong></td><td>Acquisitions, mergers, material agreements, big contracts and partnerships.</td></tr>
+            <tr><td><strong>Executive Change</strong></td><td>Officers or directors joining or leaving; shareholder vote results.</td></tr>
+            <tr><td><strong>Executive Statement</strong></td><td>Interviews and public comments by company leaders.</td></tr>
+            <tr><td><strong>Capital Return</strong></td><td>Buybacks and dividends.</td></tr>
+            <tr><td><strong>Investor Event</strong></td><td>Investor days and conference presentations.</td></tr>
+            <tr><td><strong>SEC Filing</strong></td><td>Other filings, such as 10-Q and 10-K reports, offerings and proxies.</td></tr>
+            <tr><td><strong>Other</strong></td><td>Relevant company news that doesn't fit the types above.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Other labels</h3>
+      <div class="cards">
+        <div class="card"><h4>📈 Positive / 📉 Negative</h4><p>The tone of the event from wording such as "beats", "raises", "cuts" or "misses". Neutral is the default and isn't shown on cards.</p></div>
+        <div class="card"><h4>👁 Watch</h4><p>Ambiguous or still developing ("under review", "exploring", "proposed"). Check back later.</p></div>
+        <div class="card"><h4>New</h4><p>You haven't seen it before: it arrived after your last visit and isn't marked read.</p></div>
+        <div class="card"><h4>Read</h4><p>You marked it read. Read status is saved in this browser only, so your phone and computer track it separately.</p></div>
+      </div>
+    </section>
+
+    <section id="filters">
+      <h2><span class="num">7</span>Filters, search and shortcuts</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Control</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Since last close / Last 30 days</strong></td><td>Show only what's new since the last 4:00 PM ET close (1:00 PM on early-close days), or everything kept from the past 30 days.</td></tr>
+            <tr><td><strong>Priority pills</strong></td><td>Show one tier only. The counts update as you change other filters.</td></tr>
+            <tr><td><strong>Event</strong></td><td>Show one event type, e.g. only Earnings.</td></tr>
+            <tr><td><strong>Sentiment</strong></td><td>Show Positive, Neutral or Negative stories, or only stories with the Watch flag.</td></tr>
+            <tr><td><strong>Unread only</strong></td><td>Hide everything you've marked read.</td></tr>
+            <tr><td><strong>Group by ticker</strong></td><td>Group stories by company instead of by priority.</td></tr>
+            <tr><td><strong>Clear filters</strong></td><td>Appears when any filter is on; resets them all.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Your view, filters and theme are remembered in this browser the next time you open the app.</p>
+      <h3>Keyboard shortcuts (computer)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Key</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>j</kbd> or <kbd>↓</kbd></td><td>Next story (next row of tiles on the dashboard)</td></tr>
+            <tr><td><kbd>k</kbd> or <kbd>↑</kbd></td><td>Previous story</td></tr>
+            <tr><td><kbd>Enter</kbd></td><td>Open or close the selected story's details</td></tr>
+            <tr><td><kbd>m</kbd></td><td>Mark the selected story read or unread</td></tr>
+            <tr><td><kbd>/</kbd></td><td>Jump to search</td></tr>
+            <tr><td><kbd>Esc</kbd></td><td>Close a panel or pop-up</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="dashboard">
+      <h2><span class="num">8</span>Ticker Dashboard</h2>
+      <p>One tile per stock on your watchlist, covering the last 30 days.</p>
+      <figure>
+        <img src="guide/dashboard.jpg" alt="The Ticker Dashboard: tiles for each ticker with a colored bar, new-story count, top score, top story headline and story count." width="1280" height="600" loading="lazy">
+        <figcaption>Tiles are sorted with the most important news first.</figcaption>
+      </figure>
+      <ul>
+        <li>The <strong>colored bar and score</strong> show the company's most important story in the last 30 days.</li>
+        <li><strong>Top story</strong> is that story's headline and type. <strong>"6 new"</strong> counts stories you haven't seen.</li>
+        <li>The footer shows how many stories there are and how recent the latest one is. If an earnings date is known, it appears there too.</li>
+        <li>Use <strong>Most important first</strong> or <strong>Watchlist order</strong> to change the sort.</li>
+        <li>Quiet companies say "No material news in the last 30 days." The <strong>Add a ticker</strong> tile opens the watchlist manager.</li>
+        <li>Click any tile to open the <a href="#panel">company panel</a>.</li>
+      </ul>
+    </section>
+
+    <section id="panel">
+      <h2><span class="num">9</span>The company panel</h2>
+      <p>Open it by clicking a dashboard tile, or a ticker chip on any story. It slides in from the right (from the bottom on a phone).</p>
+      <figure>
+        <img src="guide/panel.jpg" alt="The company panel for Palo Alto Networks: SEC filings and Quartr buttons, then the news history with the newest story opened." width="672" height="860" loading="lazy">
+        <figcaption>The company panel: quick links at the top, then the news history.</figcaption>
+      </figure>
+      <ul>
+        <li><strong>SEC filings</strong> opens the company's filing list on the SEC's EDGAR website.</li>
+        <li><strong>Quartr search</strong> opens a Quartr search for the ticker (Quartr hosts transcripts and earnings decks). It's marked <em>unverified</em> because it's a general search, not a confirmed company page.</li>
+        <li><strong>News, last 30 days</strong> lists every story for the company, newest first, with the newest one already open.</li>
+        <li><strong>Your research links</strong>: open this section to save links to the latest earnings deck, call transcript or charts. Saved links appear as buttons at the top. They're stored in this browser only.</li>
+        <li>At the bottom: the next earnings date (if known) and the company's SEC ID number (CIK).</li>
+      </ul>
+    </section>
+
+    <section id="updates">
+      <h2><span class="num">10</span>When the data updates</h2>
+      <p>The data is rebuilt automatically by GitHub (where the app lives) every weekday. Weekends are skipped. Runs still happen on market holidays, and "Since last close" correctly reaches back to the last trading day.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Time (ET)</th><th>Run</th></tr></thead>
+          <tbody>
+            <tr><td class="num-col">~6:00 AM</td><td><strong>Main run.</strong> Builds the Morning Digest for the day.</td></tr>
+            <tr><td class="num-col">~10:00 AM</td><td>Refresh: adds anything new from the morning.</td></tr>
+            <tr><td class="num-col">~1:00 PM</td><td>Refresh: adds anything new from midday.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li>GitHub may start a run up to about 15–30 minutes late at busy times.</li>
+        <li>After a run, the site can take up to about <strong>10 minutes</strong> to show the new data, because the web host caches files. Click <strong>Check for Updates</strong> to fetch it without reloading.</li>
+        <li>Stories are kept for <strong>30 days</strong>, then removed. When the same event gets more coverage later, the new sources are added to the existing card rather than creating a new one.</li>
+        <li>If no run has happened when one should have, a yellow <strong>"Data may be stale"</strong> banner appears. See <a href="#faq">Troubleshooting</a>.</li>
+      </ul>
+    </section>
+
+    <section id="watchlist">
+      <h2><span class="num">11</span>Changing your watchlist</h2>
+      <p>You can follow up to 25 stocks. Changing the list takes two parts: edit it in the app, then save the file to GitHub so the daily run picks it up.</p>
+      <figure>
+        <img src="guide/watchlist.jpg" alt="The Manage Watchlist window: the list of tickers with edit and remove buttons, and Download watchlist.json, Reset to default, Close and Save buttons." width="768" height="792" loading="lazy">
+        <figcaption>The watchlist manager. Open it with the <strong>Watchlist</strong> button in the header.</figcaption>
+      </figure>
+      <h3>Part 1: edit in the app</h3>
+      <ol class="steps">
+        <li>Click <strong>Watchlist</strong> in the header.</li>
+        <li><strong>To add</strong> a stock: scroll to the form at the bottom, type the <strong>ticker</strong> (e.g. <code>AMD</code>) and the <strong>company name</strong> (e.g. <code>Advanced Micro Devices, Inc.</code>), then click <strong>Add</strong>. Leave the CIK box empty; it's looked up automatically.</li>
+        <li><strong>To remove</strong> a stock, click its trash icon. <strong>To fix</strong> a name, click the pencil.</li>
+        <li>Click <strong>Save</strong>. The app now shows your new list, but only in this browser.</li>
+        <li>Click <strong>Download watchlist.json</strong>. A file is saved to your downloads. (If the download is blocked, the app shows the text with a <strong>Copy</strong> button instead.)</li>
+      </ol>
+      <h3>Part 2: save it to GitHub</h3>
+      <ol class="steps">
+        <li>Go to your repository on github.com, open the <strong>data</strong> folder, and click <strong>watchlist.json</strong>.</li>
+        <li>Click the <strong>pencil icon</strong> ("Edit this file") at the top right of the file.</li>
+        <li>Select all the existing text, delete it, and paste the contents of your downloaded file (open it in any text editor, or use the copied text).</li>
+        <li>Click <strong>Commit changes…</strong>, then <strong>Commit changes</strong> again in the pop-up.</li>
+        <li>Saving the file updates the app's default watchlist within a few minutes, but news for new tickers is only fetched by the next data run. To get it right away, <a href="#refresh">run an update by hand</a>.</li>
+      </ol>
+      <div class="callout">
+        <p><span class="label">What you'll see in between.</span> Until a run uses the new list, a new ticker shows "Not in last run yet", and a yellow banner reminds you to save watchlist.json. Both go away after the next run.</p>
+      </div>
+    </section>
+
+    <section id="refresh">
+      <h2><span class="num">12</span>Refreshing on demand</h2>
+      <p>Don't want to wait for the next scheduled run? You can start one yourself:</p>
+      <ol class="steps">
+        <li>In your GitHub repository, click the <strong>Actions</strong> tab.</li>
+        <li>Click <strong>Daily news</strong> in the left sidebar.</li>
+        <li>Click <strong>Run workflow</strong> on the right, make sure <strong>force</strong> is ticked, and click the green <strong>Run workflow</strong> button.</li>
+        <li>Wait for the run to show a green check mark (usually 2–6 minutes).</li>
+        <li>Open the app and click <strong>Check for Updates</strong>. If nothing changed yet, wait a few minutes and try again.</li>
+      </ol>
+      <div class="callout">
+        <p><span class="label">What does "force" do?</span> A run you start by hand always runs, at any time of day. With <strong>force</strong> ticked, it also saves the data even if no news changed, so the app's <strong>Last Updated</strong> time moves to now. Leave it ticked.</p>
+      </div>
+    </section>
+
+    <section id="upgrades">
+      <h2><span class="num">13</span>Optional upgrades</h2>
+      <p>The app works without these. Each one is a free key that you add once as a GitHub <strong>secret</strong>: a private setting that's encrypted and never shown on the site.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Secret name</th><th>What it adds</th><th>Where to get it</th></tr></thead>
+          <tbody>
+            <tr><td><code>GEMINI_API_KEY</code> and <code>GEMINI_MODEL</code></td><td>Readable AI-written titles and summaries instead of quoted text. Every number it writes is checked against the source, and any it can't find is removed.</td><td>A free key from Google AI Studio (aistudio.google.com → Get API key). For the model, use a current "Flash" model name from AI Studio, e.g. <code>gemini-2.5-flash</code>.</td></tr>
+            <tr><td><code>FINNHUB_API_KEY</code></td><td>An extra company-news source, next earnings dates on the dashboard, and company size for the "large deal" score bonus.</td><td>A free key from finnhub.io.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>How to add a secret</h3>
+      <ol class="steps">
+        <li>In your repository, go to <strong>Settings → Secrets and variables → Actions</strong>.</li>
+        <li>Click <strong>New repository secret</strong>.</li>
+        <li>In <strong>Name</strong>, type the secret name exactly as shown above (e.g. <code>GEMINI_API_KEY</code>). In <strong>Secret</strong>, paste the key. Click <strong>Add secret</strong>.</li>
+        <li>The next run uses it. In the app, that source changes from <em>Disabled</em> to <em>OK</em> under <a href="#health">Data health</a>.</li>
+      </ol>
+      <div class="callout warn">
+        <p><span class="label">Keep keys private.</span> Only ever paste a key into the GitHub secret box. Never put it in a file in the repository, because the repository is public.</p>
+      </div>
+    </section>
+
+    <section id="health">
+      <h2><span class="num">14</span>Data health</h2>
+      <p>Click <strong>All sources OK</strong> (or the warning shown in its place) under the app's title to see how the last run went.</p>
+      <figure>
+        <img src="guide/health.jpg" alt="The Data health pop-up listing SEC EDGAR, Google News, Yahoo Finance as OK and Finnhub and Gemini as Disabled, with the digest window and watchlist version." width="321" height="479" loading="lazy" style="max-width: 22rem">
+        <figcaption>Each source with its status and how many items it returned.</figcaption>
+      </figure>
+      <ul>
+        <li><strong>OK</strong>: the source worked.</li>
+        <li><strong>Partial</strong>: some requests failed; the rest of the data is fine.</li>
+        <li><strong>Failed</strong>: the source didn't respond. The other sources still work.</li>
+        <li><strong>Disabled</strong>: no key has been added (normal for the <a href="#upgrades">optional upgrades</a>).</li>
+      </ul>
+      <p>The status line shows <strong>Source issues</strong> when any source failed, and <strong>Some sources degraded</strong> when one only partly worked. If every source fails in a run, the previous data is kept rather than replaced with an empty page.</p>
+    </section>
+
+    <section id="faq">
+      <h2><span class="num">15</span>Troubleshooting</h2>
+      <details class="faq">
+        <summary>A yellow "Data may be stale" banner appears</summary>
+        <p>A scheduled weekday run didn't produce new data. In GitHub, open the <strong>Actions</strong> tab and look at the latest <strong>Daily news</strong> run. A red ✗ means it failed: click it to see which step. Most often it's a temporary outage at a data source. <a href="#refresh">Run it by hand</a> to retry.</p>
+      </details>
+      <details class="faq">
+        <summary>It says "Not in last batch" or "Not in last run yet"</summary>
+        <p>You changed your watchlist in the app, but the daily run hasn't used the new list yet. Finish <a href="#watchlist">Part 2 of changing your watchlist</a> (save watchlist.json to GitHub), then wait for the next run or start one by hand.</p>
+      </details>
+      <details class="faq">
+        <summary>"Check for Updates" says I'm already up to date, but a run just finished</summary>
+        <p>The web host caches files for up to about 10 minutes. Wait a few minutes and try again.</p>
+      </details>
+      <details class="faq">
+        <summary>The digest says "You're all caught up"</summary>
+        <p>Nothing material has happened since the last close. Click <strong>Show last 30 days</strong> to browse older stories, or check the Ticker Dashboard.</p>
+      </details>
+      <details class="faq">
+        <summary>A story I expected isn't there</summary>
+        <p>The filters are strict on purpose. Stories are dropped if they don't name the company in the headline, are about stock moves or "stocks to buy" lists, are opinion pieces, or score under 25. Check that no filters are on (click <strong>Clear filters</strong>) and that the time range is <strong>Last 30 days</strong>. Remember that Low-priority stories are folded at the bottom.</p>
+      </details>
+      <details class="faq">
+        <summary>A banner says "Sample data" or "Couldn't load ./data/feed.json"</summary>
+        <p>The app couldn't reach its data file, so it's showing built-in example stories. Check your internet connection and click <strong>Retry</strong>. On the real site this usually clears up within minutes.</p>
+      </details>
+      <details class="faq">
+        <summary>My read marks and links are missing on another device</summary>
+        <p>Read status, saved research links, filters and theme are stored in each browser separately. Nothing personal is sent anywhere. Private or incognito windows forget them when closed.</p>
+      </details>
+      <details class="faq">
+        <summary>Some summaries just repeat the headline</summary>
+        <p>Without the optional Gemini key, summaries are quoted directly from the source. When the source has no usable text (some short filings), only the headline is shown. Adding the <a href="#upgrades">Gemini key</a> gives fuller summaries.</p>
+      </details>
+      <details class="faq">
+        <summary>Are the times in my time zone?</summary>
+        <p>No. Every time is shown in US Eastern Time (ET), the market's time zone, and it adjusts automatically for daylight saving.</p>
+      </details>
+    </section>
+
+    <section id="glossary">
+      <h2><span class="num">16</span>Glossary</h2>
+      <dl class="glossary">
+        <dt>Materiality</dt><dd>How likely a piece of news is to matter to the stock's value. Shown as the 0–100 score.</dd>
+        <dt>Primary source</dt><dd>The most authoritative source for a story: an SEC filing or the company's own press release.</dd>
+        <dt>8-K</dt><dd>A "current report" companies file with the SEC within days of a major event. Its numbered items say what happened: 2.02 is results, 5.02 is an executive change, 1.01 is a material agreement, and so on.</dd>
+        <dt>10-Q / 10-K</dt><dd>Quarterly and annual financial reports filed with the SEC.</dd>
+        <dt>Form 425</dt><dd>Communications about a pending merger or acquisition. They're filed often during a deal, so the monitor keeps them on one card per company.</dd>
+        <dt>Guidance</dt><dd>A company's own forecast of future results, such as next quarter's revenue.</dd>
+        <dt>EPS</dt><dd>Earnings per share: profit divided by the number of shares.</dd>
+        <dt>CIK</dt><dd>The SEC's ID number for a company, used to look up its filings.</dd>
+        <dt>Last close</dt><dd>4:00 PM ET on the most recent trading day (1:00 PM on early-close days). "Since last close" means news since then.</dd>
+        <dt>Tier-1 outlet</dt><dd>Reuters, AP, Bloomberg, The Wall Street Journal or the Financial Times. A news-only story they report can score higher.</dd>
+        <dt>ET</dt><dd>US Eastern Time, the New York market's time zone.</dd>
+      </dl>
+      <p class="back-top"><a href="#">↑ Back to top</a> · <a href="./">Open the app →</a></p>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <div class="inner">
+    Material News Monitor user guide. Summaries are automated and not investment advice; always verify against the primary source.
+  </div>
+</footer>
+
+</body>
+</html>
