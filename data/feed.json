@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T00:48:51Z",
+  "generated_at": "2026-12-18T00:58:29Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
-    "start": "2026-12-16T21:00:00Z",
-    "end": "2026-12-18T00:48:51Z"
+    "start": "2026-12-17T21:00:00Z",
+    "end": "2026-12-18T00:58:29Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 14,
+      "items_fetched": 27,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 103,
+      "items_fetched": 97,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 348,
+      "items_fetched": 347,
       "errors": []
     },
     {
@@ -95,243 +95,36 @@
       ]
     },
     {
-      "id": "ab9230fc7981",
-      "ticker": "NVDA",
+      "id": "62d5933b61a8",
+      "ticker": "CRWD",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 95,
       "tier": "Critical",
-      "headline": "Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar",
-      "what_happened": "A violent snapback in tech and AI stocks, led by a near 4% jump in the Nasdaq and double digit gains in Nvidia after Anthropic’s reported plan to buy US$17b of its chips, has pulled semiconductor heavyweights back into the spotlight. That kind of broad risk-on mood can reward or punish stock pickers quickly.",
+      "headline": "CrowdStrike files 425: Business combination communication",
+      "what_happened": "CrowdStrike files 425: Business combination communication.",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T23:17:23Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
+      "published_at": "2026-12-17T16:03:20Z",
+      "first_seen_at": "2026-12-18T00:58:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company"
+        "+10 primary source (SEC filing or company release)"
       ],
       "sources": [
         {
-          "title": "Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rally-puts-3-231723333.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926138010/tm2630454d24_425.htm",
+          "publisher": "SEC EDGAR",
           "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T23:17:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "3c381fd7ca92",
-      "ticker": "VRT",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 95,
-      "tier": "Critical",
-      "headline": "Vertiv (VRT) Stock Gets Fair Value Trim As Analysts Rework AI Data Center Outlook",
-      "what_happened": "The analyst fair value estimate for Vertiv Holdings Co. has eased from US$326.89 to US$318.15, signalling a modest trim in what the stock is considered worth on updated assumptions. This shift lines up with recent Street commentary, where analysts are reworking long term expectations for AI and data center exposed industrials and arriving at a wider range of views on Vertiv’s risk and reward.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T19:18:04Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Vertiv (VRT) Stock Gets Fair Value Trim As Analysts Rework AI Data Center Outlook",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-vrt-stock-gets-fair-191804868.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T19:18:04Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "7fc7a391f4f3",
-      "ticker": "VRT",
-      "event_type": "Guidance",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 95,
-      "tier": "Critical",
-      "headline": "Vertiv Stocks Rise 6.2% as Data Center Infrastructure Names Bounce",
-      "what_happened": "Doubling orders and a raised 2026 outlook keep the data-center cooling and power supplier tied to AI spending",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T17:55:25Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Vertiv Stocks Rise 6.2% as Data Center Infrastructure Names Bounce",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-stocks-rise-6-2-175525008.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T17:55:25Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "fa88001194a2",
-      "ticker": "NBIS",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 95,
-      "tier": "Critical",
-      "headline": "Nebius Group Stocks Climb 10.2% as AI Cloud Rally Broadens",
-      "what_happened": "Shares rally with AI cloud peers despite a trimmed 2026 outlook and roughly $27 billion of planned capital spending",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T17:54:23Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Nebius Group Stocks Climb 10.2% as AI Cloud Rally Broadens",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-stocks-climb-10-175423155.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T17:54:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "1415e99ea90d",
-      "ticker": "CRWV",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 95,
-      "tier": "Critical",
-      "headline": "CoreWeave Soars 9%, Nebius Up 10% on Anthropic’s $17 Billion Nvidia Chip Hunt",
-      "what_happened": "Key TakeawaysCoreWeave rose 9% after Bloomberg reported that Anthropic is talking to lenders, including Blackstone, about raising $17 billion to buy Nvidia chips, and Nebius and Core Scientific rose too. A lab lining up $17 billion of chip debt is a good sign for every company borrowing against GPUs",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T15:35:41Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company"
-      ],
-      "sources": [
-        {
-          "title": "CoreWeave Soars 9%, Nebius Up 10% on Anthropic’s $17 Billion Nvidia Chip Hunt",
-          "url": "https://www.tikr.com/blog/coreweave-soars-9-nebius-up-10-on-anthropics-17-billion-nvidia-chip-hunt?ref=yahoofinance&tlnk=yf-261217-wcpqphq2&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:35:41Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "1f5f6fd3c366",
-      "ticker": "NBIS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 95,
-      "tier": "Critical",
-      "headline": "Nebius’ ClickHouse stake is worth ~$6.5B. Here’s why that doesn’t matter yet",
-      "what_happened": "A Nebius (NBIS) spinoff, ClickHouse, just raised $500 million in a Series E at a $25 billion valuation. Nebius owns roughly 25% of ClickHouse, a stake worth about $6.5 billion,…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T03:00:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company"
-      ],
-      "sources": [
-        {
-          "title": "Nebius’ ClickHouse stake is worth ~$6.5B. Here’s why that doesn’t matter yet",
-          "url": "https://blockspace.media/short/nebius-clickhouse-stake-is-worth-6-5b-heres-why-that-doesnt-matter-yet/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T03:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "fce6f9421869",
-      "ticker": "QBTS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 90,
-      "tier": "Critical",
-      "headline": "How First Gate Model Sale Will Impact D Wave Quantum Stock",
-      "what_happened": "D-Wave Quantum announced that QuantumCT agreed to buy its first commercial 17-qubit gate-model quantum computer for US$15 million, with deployment and maintenance in New Haven and bundled access to D-Wave’s annealing systems. The QuantumCT deal gives D-Wave Quantum a live reference customer for both gate-model and annealing technology in one hub for research, education and early commercialization, which directly…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T07:09:01Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "How First Gate Model Sale Will Impact D Wave Quantum Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/first-gate-model-sale-impact-070901542.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T07:09:01Z",
-          "form": null,
-          "accession": null
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T16:03:20Z",
+          "form": "425",
+          "accession": "0001104659-26-138010"
         }
       ]
     },
@@ -407,215 +200,67 @@
       ]
     },
     {
-      "id": "2ba774664444",
-      "ticker": "NVDA",
+      "id": "6ae21feab62e",
+      "ticker": "ZS",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 85,
       "tier": "Critical",
-      "headline": "Opinion: Nvidia Has “the Best Chip in the World” at 9.6x Forward Earnings, per David Katz. Time to Buy?",
-      "what_happened": "Key TakeawaysNvidia closed at its lowest level since May 2025 on Dec. 14, erasing the rally after Jensen Huang’s return as CEO",
+      "headline": "Zscaler files 425: Business combination communication",
+      "what_happened": "Zscaler files 425: Business combination communication.",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T23:08:06Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
+      "published_at": "2026-12-16T02:30:27Z",
+      "first_seen_at": "2026-12-18T00:58:29Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 4,
       "score_breakdown": [
-        "base ma_definitive 85"
+        "base ma_definitive 85",
+        "+10 primary source (SEC filing or company release)",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Opinion: Nvidia Has “the Best Chip in the World” at 9.6x Forward Earnings, per David Katz. Time to Buy?",
-          "url": "https://www.tikr.com/blog/opinion-nvidia-has-the-best-chip-in-the-world-at-9-6x-forward-earnings-per-david-katz-time-to-buy?ref=yahoofinance&tlnk=yf-261217-hwf5m5h2&.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000269/jconbloomberg121426.htm",
+          "publisher": "SEC EDGAR",
           "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T23:08:06Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "118c1a07c32c",
-      "ticker": "AVGO",
-      "event_type": "Executive Change",
-      "sentiment": "Positive",
-      "watch": true,
-      "materiality": 85,
-      "tier": "Critical",
-      "headline": "Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch 'Will Likely Scale Even Faster' - 24/7 Wall St",
-      "what_happened": "Broadcom is the one chip stock two major banks agree on for 2027, yet one of them warns the sector could sink further first. Hock Tan's bold claim about what comes next may explain why investors are still piling in",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T17:54:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base exec_change_c_suite 80",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch 'Will Likely Scale Even Faster' - 24/7 Wall St",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcER3X3dTUkVzcHF6Q1Yzbjl1Wmd3U1hBNHFVOWRheERVUVNVNnNUcUZSdDE5QlZzMUVsNW93TG52VWJLbExXaG9BQnhSSHpLQjI1UmRBUnFFRHhCUjhGMHM1X3JZUnhQUnVxN1BwQk90N0lqU3RGdW9vZkt2TXRVU0FGS1dFNGFXX3Fha3dCcndISENzeUtMMnZ0bFNhS2RkT3kxTlBxZDQ2VkRIa1Z6VHRZZjR0cUdOb2JXNm1jUXdVSGtGVlctd05sRlVxLXdTLVFMSUQ4N0QybmpqOEtnYnRSQlRpdk9vUE1sckgxUDFZSC1NTkhTVE9qWDdOOFc1VmptNA?oc=5",
-          "publisher": "24/7 Wall St.",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T17:54:00Z",
-          "form": null,
-          "accession": null
+          "kind": "sec_filing",
+          "published_at": "2026-12-16T02:30:27Z",
+          "form": "425",
+          "accession": "0001713683-26-000269"
         },
         {
-          "title": "Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’",
-          "url": "https://247wallst.com/investing/2026/12/17/broadcom-rises-6-as-wells-fargo-names-it-a-top-chip-stock-for-2027-ceo-hock-tan-said-its-next-switch-will-likely-scale-even-faster/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000272/employeefaqupdate2121526.htm",
+          "publisher": "SEC EDGAR",
           "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T17:54:20Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f8f044369154",
-      "ticker": "IREN",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 85,
-      "tier": "Critical",
-      "headline": "IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live",
-      "what_happened": "The launch marks IREN’s first joint customer delivery with Mirantis, which it acquired in August to expand its cloud software capabilities",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T14:12:36Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85"
-      ],
-      "sources": [
+          "kind": "sec_filing",
+          "published_at": "2026-12-16T02:34:49Z",
+          "form": "425",
+          "accession": "0001713683-26-000272"
+        },
         {
-          "title": "IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live",
-          "url": "https://stocktwits.com/news-articles/markets/equity/iren-stock-surges-premarket-neocloud-firm-s-first-nvidia-b300-powered-managed-ai-cloud-deployment-goes-live/cNdcSJXRa2i?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:12:36Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "1a0e4d4b798d",
-      "ticker": "IREN",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 85,
-      "tier": "Critical",
-      "headline": "IREN Deploys First Managed Kubernetes Cluster at Mackenzie Data Centre in Canada",
-      "what_happened": "IREN (NASDAQ:IREN) has brought its first managed services capacity into operation at its Mackenzie data centre campus in British Columbia, Canada, delivering a managed Kubernetes cluster to a customer through its IREN AI Cloud platform. The deployment uses NVIDIA B300 graphics processing units (GPUs) and operates through the k0rdent AI control plane developed by Mirantis, which IREN previously acquired",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T13:18:56Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85"
-      ],
-      "sources": [
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926138010/tm2630454d24_425.htm",
+          "publisher": "SEC EDGAR",
+          "role": "secondary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T16:03:20Z",
+          "form": "425",
+          "accession": "0001104659-26-138010"
+        },
         {
-          "title": "IREN Deploys First Managed Kubernetes Cluster at Mackenzie Data Centre in Canada",
-          "url": "https://investorshub.advfn.com/market-news/article/42081/iren-deploys-first-managed-kubernetes-cluster-at-mackenzie-data-centre-in-canada?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T13:18:56Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a66523b7f27a",
-      "ticker": "NBIS",
-      "event_type": "Guidance",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 85,
-      "tier": "Critical",
-      "headline": "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird’s Target Cut",
-      "what_happened": "Key TakeawaysNebius shares rose 8% today as AI stocks rebounded, after Jabil raised its outlook and now expects about $27. 6 billion of AI-related revenue, up 92%",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T19:38:58Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird’s Target Cut",
-          "url": "https://www.tikr.com/blog/nebius-soars-8-ase-technology-holding-co-up-8-as-ai-stocks-rebound-shrugging-off-bairds-target-cut?ref=yahoofinance&tlnk=yf-261216-2vqvf77j&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T19:38:58Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "eda472a5fa45",
-      "ticker": "VRT",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 85,
-      "tier": "Critical",
-      "headline": "How Sales Outlook Hike Will Impact Vertiv Stock Investors",
-      "what_happened": "Vertiv Holdings Co recently opened a second manufacturing facility in Ras Al Khaimah, UAE, to scale production of PowerBar modular busbar systems and other critical power distribution gear for AI, cloud, hyperscale and telecom data centers. The company also reported strong third-quarter sales growth and a higher 2026 sales outlook.",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T14:09:41Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "How Sales Outlook Hike Will Impact Vertiv Stock Investors",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sales-outlook-hike-impact-vertiv-140941491.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T14:09:41Z",
-          "form": null,
-          "accession": null
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000286/zscrwdcustomerwebinar121626.htm",
+          "publisher": "SEC EDGAR",
+          "role": "secondary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-18T00:58:29Z",
+          "form": "425",
+          "accession": "0001713683-26-000286"
         }
       ]
     },
@@ -702,41 +347,6 @@
       ]
     },
     {
-      "id": "9d1a1135b340",
-      "ticker": "IREN",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 80,
-      "tier": "High",
-      "headline": "Nebius vs. IREN: A 65% AI-Cloud Wipeout Exposes Who Actually Survives the Compute Crunch",
-      "what_happened": "Two AI cloud rivals have shed billions in market value since September, yet one has customers paying for its buildout in advance while the other still has a $6 billion hole to fill. Which contract book can actually fund the race for compute?",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T13:57:37Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company"
-      ],
-      "sources": [
-        {
-          "title": "Nebius vs. IREN: A 65% AI-Cloud Wipeout Exposes Who Actually Survives the Compute Crunch",
-          "url": "https://247wallst.com/investing/2026/12/17/nebius-vs-iren-a-65-ai-cloud-wipeout-exposes-who-actually-survives-the-compute-crunch/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T13:57:37Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -768,110 +378,6 @@
           "published_at": "2026-12-17T02:55:54Z",
           "form": "10-K",
           "accession": "0001730168-26-000094"
-        }
-      ]
-    },
-    {
-      "id": "42b3de31f328",
-      "ticker": "AVGO",
-      "event_type": "Guidance",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 80,
-      "tier": "High",
-      "headline": "Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.",
-      "what_happened": "Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T18:45:02Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally. - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ1QwbGI1WXZRVHd3Z1FlMzh4R2psNEhYT3RROXM2QnJiejNlaVBiSHltVTFqWkVRQ2k1dUI1cjg0eHFxU1VmVGxTN3lnQ0g0bzZZek1KVmJJTzBfajZPM2g3V2NZRE1rbjlUX3ZVYzNHX19hMWwyaV9XOV9zelpLOVdLc1VmWXpnZUtCSks2VnQzTjdIQjZWQkhQdHJ6T3RiWEsxajVhaGtoOWlMM3ZoTDZzVUxqTEI4MWpBQURxWFFtdw?oc=5",
-          "publisher": "The Motley Fool",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T18:45:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2cf8a7bd8b4f",
-      "ticker": "RGTI",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 80,
-      "tier": "High",
-      "headline": "Does Rigetti Stock Still Have A Future?",
-      "what_happened": "Rigetti Computing stock lost about 59% of its value over the past year, while the S&P 500 gained about 2%. But the most important thing Rigetti is working on hasn't arrived yet, and it could change who buys its quantum computers.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T11:31:59Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Does Rigetti Stock Still Have A Future?",
-          "url": "https://www.trefis.com/stock/rgti/articles/635230/does-rigetti-stock-still-have-a-future/2026-12-16?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T11:31:59Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "dabeaffbac87",
-      "ticker": "PATH",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 80,
-      "tier": "High",
-      "headline": "Can PATH Stock Bounce 30% After This Drop?",
-      "what_happened": "If you've been watching UiPath (PATH), you may be wondering whether this is your chance to buy. The shares have lost nearly a third of their value in a month and about half since the end of August.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T11:04:17Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Can PATH Stock Bounce 30% After This Drop?",
-          "url": "https://www.trefis.com/stock/path/articles/635208/can-path-stock-bounce-30-after-this-drop/2026-12-16?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T11:04:17Z",
-          "form": null,
-          "accession": null
         }
       ]
     },
@@ -996,6 +502,76 @@
       ]
     },
     {
+      "id": "37c2bead3c84",
+      "ticker": "CRWD",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 75,
+      "tier": "High",
+      "headline": "CrowdStrike files 425: Business combination communication",
+      "what_happened": "CrowdStrike files 425: Business combination communication.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-11T22:04:48Z",
+      "first_seen_at": "2026-12-18T00:58:29Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+10 primary source (SEC filing or company release)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926136484/tm2630454d23_425.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-11T22:04:48Z",
+          "form": "425",
+          "accession": "0001104659-26-136484"
+        }
+      ]
+    },
+    {
+      "id": "10134dacbe38",
+      "ticker": "ZS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 75,
+      "tier": "High",
+      "headline": "Zscaler files 425: Business combination communication",
+      "what_happened": "Zscaler files 425: Business combination communication.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-11T22:04:48Z",
+      "first_seen_at": "2026-12-18T00:58:29Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+10 primary source (SEC filing or company release)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926136484/tm2630454d23_425.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-11T22:04:48Z",
+          "form": "425",
+          "accession": "0001104659-26-136484"
+        }
+      ]
+    },
+    {
       "id": "784d061627e9",
       "ticker": "NVDA",
       "event_type": "Executive Change",
@@ -1037,35 +613,137 @@
       ]
     },
     {
-      "id": "b8053ed81089",
-      "ticker": "NVDA",
+      "id": "e74e178b4a31",
+      "ticker": "CRWD",
       "event_type": "M&A / Contract",
-      "sentiment": "Positive",
+      "sentiment": "Neutral",
       "watch": false,
-      "materiality": 70,
+      "materiality": 75,
       "tier": "High",
-      "headline": "Could Cerebras Systems (CBRS) Change Its AI Positioning With This New Partnership?",
-      "what_happened": "Cerebras Systems (NasdaqGS:CBRS) announced a multi-year partnership with Nvidia to combine their technologies for accelerated AI workloads. The joint offerings are planned to be available on Cerebras Cloud by the end of 2026, with deeper integrations targeted for 2027.",
+      "headline": "CrowdStrike files 425: Business combination communication",
+      "what_happened": "CrowdStrike files 425: Business combination communication.",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-18T00:14:53Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
+      "published_at": "2026-12-09T03:08:05Z",
+      "first_seen_at": "2026-12-18T00:58:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base major_contract 70"
+        "base ma_definitive 85",
+        "+10 primary source (SEC filing or company release)",
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Could Cerebras Systems (CBRS) Change Its AI Positioning With This New Partnership?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/could-cerebras-systems-cbrs-change-001453126.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926135628/tm2630454d22_425.htm",
+          "publisher": "SEC EDGAR",
           "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T00:14:53Z",
-          "form": null,
-          "accession": null
+          "kind": "sec_filing",
+          "published_at": "2026-12-09T03:08:05Z",
+          "form": "425",
+          "accession": "0001104659-26-135628"
+        }
+      ]
+    },
+    {
+      "id": "a7e67e5498ac",
+      "ticker": "ZS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 75,
+      "tier": "High",
+      "headline": "Zscaler files 425: Business combination communication",
+      "what_happened": "Zscaler files 425: Business combination communication.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-09T03:08:05Z",
+      "first_seen_at": "2026-12-18T00:58:29Z",
+      "is_new": true,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+10 primary source (SEC filing or company release)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926135628/tm2630454d22_425.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-09T03:08:05Z",
+          "form": "425",
+          "accession": "0001104659-26-135628"
+        },
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000263/jcontitvmedia12926.htm",
+          "publisher": "SEC EDGAR",
+          "role": "secondary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-10T03:16:23Z",
+          "form": "425",
+          "accession": "0001713683-26-000263"
+        },
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000266/zsemltocustomers12926.htm",
+          "publisher": "SEC EDGAR",
+          "role": "secondary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-10T05:19:20Z",
+          "form": "425",
+          "accession": "0001713683-26-000266"
+        }
+      ]
+    },
+    {
+      "id": "47c800bf8e34",
+      "ticker": "ZS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 75,
+      "tier": "High",
+      "headline": "Zscaler files 425: Business combination communication",
+      "what_happened": "Zscaler files 425: Business combination communication.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-04T02:40:24Z",
+      "first_seen_at": "2026-12-18T00:58:29Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+10 primary source (SEC filing or company release)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000259/jcontime12126.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-04T02:40:24Z",
+          "form": "425",
+          "accession": "0001713683-26-000259"
+        },
+        {
+          "title": "425: Business combination communication",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000261/jconfoxclamancountdown12326.htm",
+          "publisher": "SEC EDGAR",
+          "role": "secondary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-05T03:12:34Z",
+          "form": "425",
+          "accession": "0001713683-26-000261"
         }
       ]
     },
@@ -1075,19 +753,20 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 70,
-      "tier": "High",
+      "materiality": 60,
+      "tier": "Medium",
       "headline": "IonQ (IONQ) Expands Into India With A Quantum Computing Centre",
       "what_happened": "IonQ (NYSE: IONQ) and the Indian Institute of Science agreed to create a joint Centre of Excellence for quantum computing in Bengaluru. The collaboration supports India’s National Quantum Mission by combining IonQ hardware access with academic research and application development at IISc.",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
+      "first_seen_at": "2026-12-18T00:58:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base major_contract 70"
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
       ],
       "sources": [
         {
@@ -1103,602 +782,34 @@
       ]
     },
     {
-      "id": "12c8c710f87b",
-      "ticker": "MSFT",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 70,
-      "tier": "High",
-      "headline": "How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story",
-      "what_happened": "Chevron and partner Joulent have secured Texas environmental approvals for the 2.7 gigawatt Project Kilby gas plant in the Permian Basin, backed by a 20 year power contract to supply electricity to a Microsoft data center campus starting from expected first power in 2028. The move expands Chevron beyond traditional oil and gas into contracted power generation for data infrastructure.",
-      "key_numbers": [
-        "This adds a new revenue stream that is less tied to crude price swings and more closely linked to long term"
-      ],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T19:22:57Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70"
-      ],
-      "sources": [
-        {
-          "title": "How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story",
-          "url": "https://finance.yahoo.com/energy/articles/power-plant-approval-chevron-cvx-192257858.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T19:22:57Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "0ef95983175d",
-      "ticker": "IBM",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 70,
-      "tier": "High",
-      "headline": "What IBM's AWS Partnership Means For Shareholders",
-      "what_happened": "What IBM's AWS Partnership Means For Shareholders.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T05:13:53Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70"
-      ],
-      "sources": [
-        {
-          "title": "What IBM's AWS Partnership Means For Shareholders - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd2JEbG90REhiRy1ld1FHa1dBSnBWb25TZXFPb3pRWTNOQ0JlT3Y2WUVZNzJSVkxxYjNUVDlSNFpIOGdrdFU3UzhCalJPNmJZVVhYZWJ4cTVQVVVnc2xBWmdXVFM5aHlPRGtqVW92d0d1d3BrR0oydVpFU2FDR09qT3ZDalFvMnR2N2J5NXpFbVA4bm1QRWxycjRoZU9zNlpoUUtmSm1pREpUdDZmSDMyb0sxNzZSTUI5RUdrdnNzOG9FMG94ZmhMUEo3V0U2QVow0gHWAUFVX3lxTE5XZVV1VzNsVmdJZVpNbmZVLXBoWnRzQ3oxVWhpVk43X3NKOE5XUWNoYWRIdExmajN4eGIyMFVDZVI3RjhPQVhEOXl0ZEIzcGstNElUak14MTdkempodm92Si1LeGRnLUwyS2x6RHFsSnBnREZ2anh4ZC1LMEVhekU5b1lCY203Z2EwRDJpdFV4VnBldUFzbC1YV1otSmRaZUVxQ2xOZThrQ1FNX1RxSHhLaFRqSTVWaUxrUUY4TVVqTC1jMEtHUHNPUzdqMHQzbmNtRmN0OUE?oc=5",
-          "publisher": "Simply Wall St",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T05:13:53Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "874a3c206abc",
-      "ticker": "PLTR",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 70,
-      "tier": "High",
-      "headline": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere",
-      "what_happened": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T15:54:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base exec_change_c_suite 80",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWwxWTFubEdrek9ldHZuWkZyN1plaG9pOHV5SmRGLWFOSFZMamlOaXF3U3hvVkFVY0ZYYjBBa21CVXZlTUlHaVdiNnpJbGpuVDJzRTV3czF1YTJ0NWdJYmRMcnR0Y29fRmRJZl9odWQwaGh0eHY5Um9JOGsxUTNTY0dYNlctTHV0cXFzaTB4TEFkMFBSUTQ1WVQwWXFEQ3l1YnlMWktUYXNrNEItNnJiYi1SbTY0RHlyTGs3ZzlLd3YzY3V4WTJCcXdMMFRBZw?oc=5",
-          "publisher": "Fortune",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T15:54:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "8bdabca52e88",
-      "ticker": "NET",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 70,
-      "tier": "High",
-      "headline": "Cloudflare (NET) Gets Boost From New Multi-Billion-Dollar Deal",
-      "what_happened": "Cloudflare Inc. (NYSE:NET) is one of the 10 Stocks Stealing the Spotlight. Cloudflare saw its share price jump by 10.27 percent on Tuesday to close at $343.54 apiece after bagging an $8.6 billion deal with an unnamed US artificial intelligence company.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T05:35:46Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cloudflare (NET) Gets Boost From New Multi-Billion-Dollar Deal",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-gets-boost-multi-053546952.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T05:35:46Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "d0dcebc1a165",
-      "ticker": "NET",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 65,
-      "tier": "High",
-      "headline": "Why Cloudflare Stock Zoomed More Than 10% Higher Today",
-      "what_happened": "It announced a large-scale contract with an existing client",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T00:36:06Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Why Cloudflare Stock Zoomed More Than 10% Higher Today",
-          "url": "https://www.fool.com/investing/2026/12/15/why-cloudflare-stock-zoomed-more-than-10-higher-today/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T00:36:06Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "9b5e3d404bb3",
-      "ticker": "SHOP",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 65,
-      "tier": "High",
-      "headline": "Shopify Stocks Rise 3.66% as Rally Extends on JPMorgan's 2027 Top-Pick Call",
-      "what_happened": "JPMorgan named Shopify among three top internet picks and Morningstar awarded a wide moat rating, Investing.com reported",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T19:52:54Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Shopify Stocks Rise 3.66% as Rally Extends on JPMorgan's 2027 Top-Pick Call",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-stocks-rise-3-66-195254091.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T19:52:54Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "baaf722d2e44",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
-      "what_happened": "Zeta Global recently announced an expanded partnership with Palantir Technologies that integrates Tealium’s first-party customer data into Foundry and supports planned post-training AI capabilities, while preserving data and model sovereignty for eligible enterprise clients. The collaboration shifts Palantir’s AI story further toward real-time, first-party data infrastructure.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T20:10:04Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR) - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjNrQlYxQ0ZSNlE1U0RybEFSZjBJc3EzLVBwR2lUUDZ2R1Nqa3RVVzZlNmlLWl9TUEd2NDVQTXRseUdRaHB5MmVNejV1cFZfbXJETHpsU280MWs2YzZfYXZPLUszUWRYelJPTHFsekRhSDlYdVVPQW04bUMtNUhlSF9KM0sxa0VNaTFlVnJiZjJmZWl5cW1SR3pWeWtuXzJ6MlBj?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T20:10:04Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/data-partnership-expansion-could-big-201004736.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-16T20:10:04Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "cdd663cb41d5",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "What a Bigger Palantir Partnership Means for Zeta Global Stock",
-      "what_happened": "Zeta Global announced an expanded partnership with Palantir. But does that make ZETA stock worth buying heading into 2027?",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T19:34:06Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "What a Bigger Palantir Partnership Means for Zeta Global Stock",
-          "url": "https://www.barchart.com/story/news/9316411/what-a-bigger-palantir-partnership-means-for-zeta-global-stock?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T19:34:06Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "cdf8712840b1",
-      "ticker": "PLTR",
+      "id": "1a0e4d4b798d",
+      "ticker": "IREN",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 60,
       "tier": "Medium",
-      "headline": "Michael Burry Says Anthropic Is ‘Eating Palantir’s Lunch.’ Alex Karp Just Made the Case Against Anthropic. What It Means for PLTR Stock",
-      "what_happened": "Karp is pushing companies to own their AI rather than rely on Anthropic. Palantir needs contract growth to pick up in order to prove it can hold off the competition",
+      "headline": "IREN Deploys First Managed Kubernetes Cluster at Mackenzie Data Centre in Canada",
+      "what_happened": "IREN (NASDAQ:IREN) has brought its first managed services capacity into operation at its Mackenzie data centre campus in British Columbia, Canada, delivering a managed Kubernetes cluster to a customer through its IREN AI Cloud platform. The deployment uses NVIDIA B300 graphics processing units (GPUs) and operates through the k0rdent AI control plane developed by Mirantis, which IREN previously acquired",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-16T17:53:52Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
+      "published_at": "2026-12-17T13:18:56Z",
+      "first_seen_at": "2026-12-18T00:58:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base major_contract 70",
-        "-10 older than 24 hours"
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
       ],
       "sources": [
         {
-          "title": "Michael Burry Says Anthropic Is ‘Eating Palantir’s Lunch.’ Alex Karp Just Made the Case Against Anthropic. What It Means for PLTR Stock",
-          "url": "https://www.barchart.com/story/news/9314870/michael-burry-says-anthropic-is-eating-palantirs-lunch-alex-karp-just-made-the-case-against-anthropic-what-it-means-for-pltr-stock?.tsrc=rss",
+          "title": "IREN Deploys First Managed Kubernetes Cluster at Mackenzie Data Centre in Canada",
+          "url": "https://investorshub.advfn.com/market-news/article/42081/iren-deploys-first-managed-kubernetes-cluster-at-mackenzie-data-centre-in-canada?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-16T17:53:52Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "fcd4b8fc5344",
-      "ticker": "CRWD",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "CrowdStrike (CRWD) Brings Falcon Protection to Autonomous AI Agents",
-      "what_happened": "CrowdStrike Holdings (NasdaqGS:CRWD) is integrating its Falcon cybersecurity platform with Perplexity Computer to secure autonomous AI agents. The partnership focuses on protecting AI workloads that run in isolated execution environments used by enterprises deploying agentic AI systems.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T17:13:51Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "CrowdStrike (CRWD) Brings Falcon Protection to Autonomous AI Agents",
-          "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-crwd-brings-falcon-protection-171351317.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T17:13:51Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "5c909e5e2fa8",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Palantir and Zeta add Tealium data to expanded partnership",
-      "what_happened": "Palantir and Zeta add Tealium data to expanded partnership.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T13:23:52Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir and Zeta add Tealium data to expanded partnership - Verdict",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1QUpSVThHTU5yV2l5RDh4eXhJd0pYZ2t0YWt3d09nTVJkV1RSMUdKenNiMTE5T1NqX2hGZU5EUjhhYzBOUFJrT2ppaWp2dVNvVmZ3TFNobVlXWUROQzF4RHFvelQzdUI2?oc=5",
-          "publisher": "Verdict",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T13:23:52Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "05ffdad0f991",
-      "ticker": "IONQ",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "IonQ Deepens Partnership With Honeywell on Quantum Navigation",
-      "what_happened": "IONQ's Honeywell MOU builds on flight tests and aims to move quantum navigation toward real-world aircraft testing",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T12:21:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "IonQ Deepens Partnership With Honeywell on Quantum Navigation - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNExPX01feGxlV2ROcGxqQ0pEZ1ZKWEV1Q0s0aExMN3B2eG5HZ0V0cDhPY3J5Q0F1QTE3bTN0LWtydy1pRWJ6TDlHXzB5bTlLUkJCZjdNVkx3elFJajJrOFkxMWdES3JwWUN4OEtYZnFxUGh0Yk1haTNuU0J6MUFmMGhfbElGWGVLc1UyeFQ0TzU3Mm41d2J6MXVSLU5BRjhWRzA5eFlnSEI3UQ?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T12:21:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "IonQ Deepens Partnership With Honeywell on Quantum Navigation",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-deepens-partnership-honeywell-quantum-122100583.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-16T12:21:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "7c1bf3523086",
-      "ticker": "NET",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Did Cloudflare Partnership Just Shift Nebius Group (NBIS) Investment Narrative?",
-      "what_happened": "Did Cloudflare Partnership Just Shift Nebius Group (NBIS) Investment Narrative?.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T03:13:50Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Did Cloudflare Partnership Just Shift Nebius Group (NBIS) Investment Narrative? - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHBFamc2c0hsQU9Ec3RtdlpIQTNqOXJkRVpsUlZ0aVJSNTJ6akhUbUpRWExkc0ZOZFduTm81Nm03dUpOMzYwSDVhdW05WW9CRU9TYlZXWFlmTURSeUJjOWxpTUQzSUpiMHpDYWlmemlvWjNFRHRETWxlVFpJSVgtRzcxYmhYT1lIQWstRjZ3WWdJVTlaeURtSmFVT3ZIZFo5Znoxd21MZUt4OUlITlREV0FidWt6Z2kxQzJQUWtMVVU3V3dWWEtrSGdQTdIB0AFBVV95cUxNU29hWkR3UnhpY280OGJlU2tpTVJQMTNNbHZQQ3pqSUNCUWdNUmxtT1plQ25pdTNJQmtDbnJQMWVHcDE5X3IwUHRKMGE3MjJmOGtqWVoyQnFpMnhlTE44S0lWQ2swUXdTejA1UHUtWXZiYXZIUG9tODNpUHNsSVRVWkhIQlF5LXpVb085ZVo3UzBTaVYyODFKODU5UXYtOERfeHpVaWZ3N0wxNHFJckdNVVJLMms3M0YzSHBUalZ5cmV1dW9oSW9SSWtBWHhLX0dv?oc=5",
-          "publisher": "Simply Wall St",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T03:13:50Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6df887d4eee0",
-      "ticker": "MSFT",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "CSU students turn AI innovation into real-world impact through Microsoft partnership",
-      "what_happened": "CSU students turn AI innovation into real-world impact through Microsoft partnership.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T23:02:02Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "CSU students turn AI innovation into real-world impact through Microsoft partnership - Colorado State University",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPckg3Q2tybWRGN1pSc0NJOW8zSDVPTW9tM0RJV1RPdDZhcGlUNVJPZG9uTk1nbXlwYnk4WXN2dGd2UnUza0psTTFvV05xT1ZSZGh6dl9LLTl0eFRYa05PMXR1aUF6SXFHd0dxRkItYzhLOW03UkxDTDI3OThmN09weHpZWUYyR3V3cEV6Ny1HNEJjd2dqbGRjVUp1RHhid01vUWhmRkRtcUtTeC1ySlJsOWZMU2M?oc=5",
-          "publisher": "Colorado State University",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T23:02:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "54ff793509de",
-      "ticker": "NET",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Daily Digest: Cloudflare's record contract with AI lab spurs stock, biotech slashes jobs - San Francisco Business Times",
-      "what_happened": "Daily Digest: Cloudflare's record contract with AI lab spurs stock, biotech slashes jobs - San Francisco Business Times.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T22:31:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Daily Digest: Cloudflare's record contract with AI lab spurs stock, biotech slashes jobs - San Francisco Business Times - The Business Journals",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdTlWNnRqVGhUOENqQXNiMTMzVFBUc0M0NzJCblFBcWd3LU5zV1hsWEtjSmU2X2NXb3puNm40Z3g0b2JTcm1HR2xqMXk2WG43dFJPbmh6SVJSdzE2UGFBNVhvd0NOVDVNbGxua04tSjVCMlZ1V093ZzlkemdUcUpSSG9VOEk2YkJVODVYTExpVC14dS1WWmtKZ29WOTFjYkllRERPSFNqQzI?oc=5",
-          "publisher": "The Business Journals",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T22:31:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "d13d8caf8489",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Zeta Global And Palantir Technologies Expand Strategic Partnership To Include Tealium",
-      "what_happened": "Zeta Global And Palantir Technologies Expand Strategic Partnership To Include Tealium.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T16:07:20Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Zeta Global And Palantir Technologies Expand Strategic Partnership To Include Tealium - marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVUpUX0hzTmw2ZGVXRXBJV3d2dmxFWFh2WDdmblhUV3lwYmRkV1E2YTBiUWhmdm5wWU9QSDNOcmd0dXA3RjI0LTB4Zzc1bEg3UE81MjI3blBsejJXS2FsR1hoMEdvUjFLMHBhUzRMWnJINk1KR2JkWVExd0lHakxDQ0M0MXRNMWd4ckxjTmFULVZ5R2praE1adE5kT2hXZW5jZF9XVk82MkdVcUxIMnhhMnJqRlZ2UklSbEFfOFB4aVRSVGdLbThvVENyMWdrRnpHMGpZbg?oc=5",
-          "publisher": "marketscreener.com",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T16:07:20Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "79dfe72c97b5",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets",
-      "what_happened": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T11:59:34Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets - Naval News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWM1WVpKWldIMUlBdzVxY3VvT2tjX2xYeFIxQ2RtZ294czlrcGNleTNqM1hCSHI1NTVjT05mSTA1b3FvR2dlaUJFUmFLTXlmNkxHQ19fMEJvRk9zWlFObmlYdDl4RjdYVG9HRkg2d002OG01SFJ4Nndvd0ViaE5RMkdPbnhiNlpfLUR0WHNuY3RwYTlpNTVv?oc=5",
-          "publisher": "Naval News",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T11:59:34Z",
+          "published_at": "2026-12-17T13:18:56Z",
           "form": null,
           "accession": null
         }
@@ -1746,68 +857,337 @@
       ]
     },
     {
-      "id": "72437d8f4d57",
+      "id": "baaf722d2e44",
       "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats’ Products “Will Never Work”",
-      "what_happened": "Key TakeawaysPalantir shares rose 6% today in a broad AI and chip rally that also lifted SiTime, Arm and Monolithic Power Systems. CEO Alex Karp said rivals copying Palantir’s sovereign AI strategy don’t understand it, and its third quarter backs his confidence",
+      "headline": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
+      "what_happened": "Zeta Global recently announced an expanded partnership with Palantir Technologies that integrates Tealium’s first-party customer data into Foundry and supports planned post-training AI capabilities, while preserving data and model sovereignty for eligible enterprise clients. The collaboration shifts Palantir’s AI story further toward real-time, first-party data infrastructure.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T22:04:45Z",
+      "published_at": "2026-12-16T20:10:04Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
-        "base executive_statement 45",
-        "+5 contains a quantified figure"
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats’ Products “Will Never Work”",
-          "url": "https://www.tikr.com/blog/palantir-soars-6-in-ai-rally-as-karp-says-sovereign-ai-copycats-products-will-never-work?ref=yahoofinance&tlnk=yf-261217-x958wj2w&.tsrc=rss",
+          "title": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR) - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjNrQlYxQ0ZSNlE1U0RybEFSZjBJc3EzLVBwR2lUUDZ2R1Nqa3RVVzZlNmlLWl9TUEd2NDVQTXRseUdRaHB5MmVNejV1cFZfbXJETHpsU280MWs2YzZfYXZPLUszUWRYelJPTHFsekRhSDlYdVVPQW04bUMtNUhlSF9KM0sxa0VNaTFlVnJiZjJmZWl5cW1SR3pWeWtuXzJ6MlBj?oc=5",
           "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-17T22:04:45Z",
+          "published_at": "2026-12-16T20:10:04Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/data-partnership-expansion-could-big-201004736.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T20:10:04Z",
           "form": null,
           "accession": null
         }
       ]
     },
     {
-      "id": "6a94573be5dc",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
+      "id": "fcd4b8fc5344",
+      "ticker": "CRWD",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "Databricks Is Now Worth $236 Billion, and Its CEO Says “We Will Be Public”",
-      "what_happened": "Databricks just promised Wall Street a listing, and nobody outside the company can check its books. Palantir and Snowflake investors face a new rival, a very different yardstick, and a CEO who admits the AI boom looks like a circle",
+      "headline": "CrowdStrike (CRWD) Brings Falcon Protection to Autonomous AI Agents",
+      "what_happened": "CrowdStrike Holdings (NasdaqGS:CRWD) is integrating its Falcon cybersecurity platform with Perplexity Computer to secure autonomous AI agents. The partnership focuses on protecting AI workloads that run in isolated execution environments used by enterprises deploying agentic AI systems.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T13:22:08Z",
+      "published_at": "2026-12-16T17:13:51Z",
+      "first_seen_at": "2026-12-18T00:58:29Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike (CRWD) Brings Falcon Protection to Autonomous AI Agents",
+          "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-crwd-brings-falcon-protection-171351317.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-16T17:13:51Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "874a3c206abc",
+      "ticker": "PLTR",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere",
+      "what_happened": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere.",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T15:54:00Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base executive_statement 45",
-        "+5 contains a quantified figure"
+        "base exec_change_c_suite 80",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Databricks Is Now Worth $236 Billion, and Its CEO Says “We Will Be Public”",
-          "url": "https://247wallst.com/investing/2026/12/17/databricks-is-now-worth-236-billion-and-its-ceo-says-we-will-be-public/?.tsrc=rss",
+          "title": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWwxWTFubEdrek9ldHZuWkZyN1plaG9pOHV5SmRGLWFOSFZMamlOaXF3U3hvVkFVY0ZYYjBBa21CVXZlTUlHaVdiNnpJbGpuVDJzRTV3czF1YTJ0NWdJYmRMcnR0Y29fRmRJZl9odWQwaGh0eHY5Um9JOGsxUTNTY0dYNlctTHV0cXFzaTB4TEFkMFBSUTQ1WVQwWXFEQ3l1YnlMWktUYXNrNEItNnJiYi1SbTY0RHlyTGs3ZzlLd3YzY3V4WTJCcXdMMFRBZw?oc=5",
+          "publisher": "Fortune",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-16T15:54:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5c909e5e2fa8",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palantir and Zeta add Tealium data to expanded partnership",
+      "what_happened": "Palantir and Zeta add Tealium data to expanded partnership.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T13:23:52Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir and Zeta add Tealium data to expanded partnership - Verdict",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1QUpSVThHTU5yV2l5RDh4eXhJd0pYZ2t0YWt3d09nTVJkV1RSMUdKenNiMTE5T1NqX2hGZU5EUjhhYzBOUFJrT2ppaWp2dVNvVmZ3TFNobVlXWUROQzF4RHFvelQzdUI2?oc=5",
+          "publisher": "Verdict",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-16T13:23:52Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "05ffdad0f991",
+      "ticker": "IONQ",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "IonQ Deepens Partnership With Honeywell on Quantum Navigation",
+      "what_happened": "IONQ's Honeywell MOU builds on flight tests and aims to move quantum navigation toward real-world aircraft testing",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T12:21:00Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "IonQ Deepens Partnership With Honeywell on Quantum Navigation - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNExPX01feGxlV2ROcGxqQ0pEZ1ZKWEV1Q0s0aExMN3B2eG5HZ0V0cDhPY3J5Q0F1QTE3bTN0LWtydy1pRWJ6TDlHXzB5bTlLUkJCZjdNVkx3elFJajJrOFkxMWdES3JwWUN4OEtYZnFxUGh0Yk1haTNuU0J6MUFmMGhfbElGWGVLc1UyeFQ0TzU3Mm41d2J6MXVSLU5BRjhWRzA5eFlnSEI3UQ?oc=5",
           "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-17T13:22:08Z",
+          "published_at": "2026-12-16T12:21:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "IonQ Deepens Partnership With Honeywell on Quantum Navigation",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-deepens-partnership-honeywell-quantum-122100583.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T12:21:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "8bdabca52e88",
+      "ticker": "NET",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Cloudflare (NET) Gets Boost From New Multi-Billion-Dollar Deal",
+      "what_happened": "Cloudflare Inc. (NYSE:NET) is one of the 10 Stocks Stealing the Spotlight. Cloudflare saw its share price jump by 10.27 percent on Tuesday to close at $343.54 apiece after bagging an $8.6 billion deal with an unnamed US artificial intelligence company.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T05:35:46Z",
+      "first_seen_at": "2026-12-18T00:58:29Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cloudflare (NET) Gets Boost From New Multi-Billion-Dollar Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-gets-boost-multi-053546952.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-16T05:35:46Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "6df887d4eee0",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "CSU students turn AI innovation into real-world impact through Microsoft partnership",
+      "what_happened": "CSU students turn AI innovation into real-world impact through Microsoft partnership.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-15T23:02:02Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "CSU students turn AI innovation into real-world impact through Microsoft partnership - Colorado State University",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPckg3Q2tybWRGN1pSc0NJOW8zSDVPTW9tM0RJV1RPdDZhcGlUNVJPZG9uTk1nbXlwYnk4WXN2dGd2UnUza0psTTFvV05xT1ZSZGh6dl9LLTl0eFRYa05PMXR1aUF6SXFHd0dxRkItYzhLOW03UkxDTDI3OThmN09weHpZWUYyR3V3cEV6Ny1HNEJjd2dqbGRjVUp1RHhid01vUWhmRkRtcUtTeC1ySlJsOWZMU2M?oc=5",
+          "publisher": "Colorado State University",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-15T23:02:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "d13d8caf8489",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Zeta Global And Palantir Technologies Expand Strategic Partnership To Include Tealium",
+      "what_happened": "Zeta Global And Palantir Technologies Expand Strategic Partnership To Include Tealium.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-15T16:07:20Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Zeta Global And Palantir Technologies Expand Strategic Partnership To Include Tealium - marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVUpUX0hzTmw2ZGVXRXBJV3d2dmxFWFh2WDdmblhUV3lwYmRkV1E2YTBiUWhmdm5wWU9QSDNOcmd0dXA3RjI0LTB4Zzc1bEg3UE81MjI3blBsejJXS2FsR1hoMEdvUjFLMHBhUzRMWnJINk1KR2JkWVExd0lHakxDQ0M0MXRNMWd4ckxjTmFULVZ5R2praE1adE5kT2hXZW5jZF9XVk82MkdVcUxIMnhhMnJqRlZ2UklSbEFfOFB4aVRSVGdLbThvVENyMWdrRnpHMGpZbg?oc=5",
+          "publisher": "marketscreener.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-15T16:07:20Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "79dfe72c97b5",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets",
+      "what_happened": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-15T11:59:34Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets - Naval News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWM1WVpKWldIMUlBdzVxY3VvT2tjX2xYeFIxQ2RtZ294czlrcGNleTNqM1hCSHI1NTVjT05mSTA1b3FvR2dlaUJFUmFLTXlmNkxHQ19fMEJvRk9zWlFObmlYdDl4RjdYVG9HRkg2d002OG01SFJ4Nndvd0ViaE5RMkdPbnhiNlpfLUR0WHNuY3RwYTlpNTVv?oc=5",
+          "publisher": "Naval News",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-15T11:59:34Z",
           "form": null,
           "accession": null
         }
@@ -1994,107 +1374,6 @@
       ]
     },
     {
-      "id": "1716428292be",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’",
-      "what_happened": "Palantir CEO said CEO Alex Karp said sovereign AI is gaining wider acceptance, with rivals copying its model",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T08:37:45Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’",
-          "url": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-alex-karp-palantir-sovereign-ai-defense-open-model/cNdcBa2Racy?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T08:37:45Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2280cac8ff85",
-      "ticker": "PANW",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Micas Networks Appoints Alley Hasan as Vice President of Sales",
-      "what_happened": "Open networking leader with experience at Palo Alto Networks, AWS and Dell joins the executive team to scale customer adoption of Micas’ portfolio for AI fabricsSAN JOSE, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Micas Networks, a pioneer in co-packaged optics (CPO) switches for AI fabrics, today announced that Alley Hasan has joined the company as Vice President of Sales.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T16:00:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base officer_director_change 55",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Micas Networks Appoints Alley Hasan as Vice President of Sales",
-          "url": "https://finance.yahoo.com/technology/ai/articles/micas-networks-appoints-alley-hasan-160000866.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T16:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "4d7721b332bc",
-      "ticker": "AVGO",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
-      "what_happened": "There's a lot to like here, including a lower valuation, a growing dividend, and surging revenue",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T21:20:02Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
-          "url": "https://www.fool.com/investing/2026/12/17/if-buy-broadcom-avgo-stock-below-usd400-per-share-make-you-millionaire/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T21:20:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "f0f60ab902e5",
       "ticker": "AVGO",
       "event_type": "Other",
@@ -2123,458 +1402,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T19:14:31Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a6caffcf4360",
-      "ticker": "IREN",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
-      "what_happened": "14 earnings call, Oracle said Microsoft didn’t renew a GPU cluster, and Oracle resold it at a 12% premium",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T17:53:40Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
-          "url": "https://www.tikr.com/blog/forget-oracle-iren-has-more-to-lose-if-microsoft-keeps-handing-back-gpus?ref=yahoofinance&tlnk=yf-261217-6ccpp6qf&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T17:53:40Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "503238d52425",
-      "ticker": "NET",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "DDoS Protection and Mitigation Market Forecast to Grow from $6.90 Billion (2026) to $13.01 Billion by 2031, Profiling Akamai, Cloudflare, NETSCOUT & 30 Other Key Players",
-      "what_happened": "Network traffic analyzers lead the market while web application and API protection grows fastest, as AI-driven, application-layer and IoT botnet attacks intensify.Dublin, Dec. 17, 2026 (GLOBE NEWSWIRE) -- \"DDoS Protection and Mitigation Market: Global Forecast to 2031\" has been added to ResearchAndMarkets.com's offering.",
-      "key_numbers": [
-        "The global DDoS protection and mitigation market is projected to grow from USD 6.90 billion in 2026 to USD 13.01 billion by 2031, registering a CAGR of 13.5% during the forecast"
-      ],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T16:45:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "DDoS Protection and Mitigation Market Forecast to Grow from $6.90 Billion (2026) to $13.01 Billion by 2031, Profiling Akamai, Cloudflare, NETSCOUT & 30 Other Key Players",
-          "url": "https://finance.yahoo.com/technology/articles/ddos-protection-mitigation-market-forecast-164500035.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T16:45:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "90403d936295",
-      "ticker": "CRWD",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Trends & Strategies Shaping the $40+ Billion Extended Detection and Response (XDR) Market, 2026-2036 | Featuring Analysis of CrowdStrike, Microsoft, Palo Alto Networks, SentinelOne, Trend Micro and Others",
-      "what_happened": "Benchmarks leading vendors based on portfolios, market positioning, AI capabilities, managed services, and strategic developmentsDublin, Dec. 17, 2026 (GLOBE NEWSWIRE) -- \"Extended Detection and Response (XDR) Market - Global Forecast (2026-2036)\" has been added to ResearchAndMarkets.com's offering.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T16:37:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Trends & Strategies Shaping the $40+ Billion Extended Detection and Response (XDR) Market, 2026-2036 | Featuring Analysis of CrowdStrike, Microsoft, Palo Alto Networks, SentinelOne, Trend Micro and Others",
-          "url": "https://finance.yahoo.com/technology/ai/articles/trends-strategies-shaping-40-billion-163700859.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T16:37:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "beb05943795f",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Nvidia (NVDA) Down 18.3% Since Last Earnings Report: Can It Rebound?",
-      "what_happened": "Nvidia (NVDA) Down 18.3% Since Last Earnings Report: Can It Rebound?.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T15:30:04Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia (NVDA) Down 18.3% Since Last Earnings Report: Can It Rebound? - Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80VFZqSjJkUC1OOEQ5cWVnQVR4bUh0UFVyZk1GNS05Z1dPS2pIamk4NjZhdGRlWnQybkktMWRJcHQ5QlVESmJiNVRDcHNucWVpMlV5SUJ6UUE1Y2VOczE4S0RmNFhyWU83UUEwdk9uOHFRUHpPV3ZqZV9n?oc=5",
-          "publisher": "Yahoo Finance Australia",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:30:04Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "ac3e0656bf11",
-      "ticker": "IBM",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "AI Model Risk Management Market Outlook Report, 2032 | IBM, Microsoft, Accenture, C3.ai, and DataRobot Dominate",
-      "what_happened": "17, 2026 (GLOBE NEWSWIRE) -- \"AI Model Risk Management - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global AI Model Risk Management market, valued at US$6.8 billion in 2025, is projected to reach US$15.6 billion by 2032.",
-      "key_numbers": [
-        "The market is expected to expand at a compound annual growth rate of 12.7% during the 2025-2032 analysis period, supported by increasing artificial intelligence adoption, stricter regulatory oversight and growing"
-      ],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T15:12:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "AI Model Risk Management Market Outlook Report, 2032 | IBM, Microsoft, Accenture, C3.ai, and DataRobot Dominate",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-model-risk-management-market-151200815.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:12:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "81682da690b0",
-      "ticker": "IBM",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Global Agentic AI in Financial Services Market to Reach $49 Billion by 2032 | Microsoft, IBM, NVIDIA, Amazon Web Services, and Alphabet Dominate",
-      "what_happened": "17, 2026 (GLOBE NEWSWIRE) -- \"Agentic AI in Financial Services - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global agentic AI in financial services market was valued at US$5.3 billion in 2025 and is projected to reach US$49 billion by 2032, expanding at a compound annual growth rate (CAGR) of 37.4%.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T15:10:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Global Agentic AI in Financial Services Market to Reach $49 Billion by 2032 | Microsoft, IBM, NVIDIA, Amazon Web Services, and Alphabet Dominate",
-          "url": "https://finance.yahoo.com/technology/ai/articles/global-agentic-ai-financial-services-151000538.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:10:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "83d59fec823b",
-      "ticker": "IBM",
-      "event_type": "Other",
-      "sentiment": "Positive",
-      "watch": true,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Global AI Platform Lending Market to Reach $361.7 Billion by 2032 as Automated Credit Decisioning Accelerates | Google, IBM, Microsoft, LendingClub and Zest AI Dominate",
-      "what_happened": "17, 2026 (GLOBE NEWSWIRE) -- \"AI Platform Lending - Global Strategic Business Report\" has been added to ResearchAndMarkets.com's offering. The global artificial intelligence (AI) platform lending market was valued at US$106.4 billion in 2025 and is projected to reach US$361.7 billion by 2032, expanding at a compound annual growth rate (CAGR) of 19.1%.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T15:07:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Global AI Platform Lending Market to Reach $361.7 Billion by 2032 as Automated Credit Decisioning Accelerates | Google, IBM, Microsoft, LendingClub and Zest AI Dominate",
-          "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-platform-lending-market-150700885.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:07:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "9bd2c9a25e24",
-      "ticker": "IBM",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "The Global Market for AI Trust, Risk and Security Management 2026-2032: Track IBM, Google, Accenture, Darktrace and Other Key Players",
-      "what_happened": "17, 2026 (GLOBE NEWSWIRE) -- \"AI Trust, Risk and Security Management - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Artificial Intelligence Trust, Risk and Security Management (AI TRiSM) market was valued at US$2.7 billion in 2025 and is projected to reach US$10.2 billion by 2032, expanding at a compound annual growth rate (CAGR) of 20.7% during the forecast…",
-      "key_numbers": [
-        "The market outlook reflects growing enterprise demand for re"
-      ],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T15:06:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "The Global Market for AI Trust, Risk and Security Management 2026-2032: Track IBM, Google, Accenture, Darktrace and Other Key Players",
-          "url": "https://finance.yahoo.com/technology/ai/articles/global-market-ai-trust-risk-150600282.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:06:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6187b7c38859",
-      "ticker": "CRWD",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Enterprise Data Loss Prevention Software Market Report 2026-2030 | Capitalize on 11.8% CAGR with Microsoft, Palo Alto Networks and CrowdStrike",
-      "what_happened": "17, 2026 (GLOBE NEWSWIRE) -- \"Enterprise Data Loss Prevention Software Market Report 2026\" has been added to ResearchAndMarkets.com's offering. The global enterprise data loss prevention software market is experiencing rapid growth as organizations strengthen cybersecurity controls, expand cloud adoption, and respond to increasingly complex data protection requirements.",
-      "key_numbers": [
-        "The market is projected to grow from $11.77 billion in 2025 to $13.13 billion in 2026, representing a compound ann"
-      ],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T15:00:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Enterprise Data Loss Prevention Software Market Report 2026-2030 | Capitalize on 11.8% CAGR with Microsoft, Palo Alto Networks and CrowdStrike",
-          "url": "https://finance.yahoo.com/technology/articles/enterprise-data-loss-prevention-software-150000523.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "5f2035d885e1",
-      "ticker": "IBM",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Global Green Information Technology (IT) Services Market Report 2026 | Capitalize on 17.3% CAGR Through 2030 with Accenture, IBM, Deloitte and NTT DATA",
-      "what_happened": "17, 2026 (GLOBE NEWSWIRE) -- \"Green Information Technology (IT) Services Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. The global green information technology (IT) services market is experiencing rapid expansion as organizations prioritize energy efficiency, lower carbon emissions and environmentally responsible technology operations.",
-      "key_numbers": [
-        "The market is projected to grow from $28.71 billion in 2025 to $33.8 billion in 2026, representing a compound annual"
-      ],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T14:45:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Global Green Information Technology (IT) Services Market Report 2026 | Capitalize on 17.3% CAGR Through 2030 with Accenture, IBM, Deloitte and NTT DATA",
-          "url": "https://finance.yahoo.com/technology/articles/global-green-information-technology-services-144500828.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:45:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "d8918884f456",
-      "ticker": "VRT",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Bloom Energy Soars 9%, Vertiv Up 6% as AI Infrastructure Rally Extends Ahead of Micron Earnings",
-      "what_happened": "Key TakeawaysBloom Energy rose 9% today as the AI infrastructure rally carried on, with Vertiv and GE Vernova also higher. Bloomberg reported on Wednesday that Anthropic is in talks to borrow about $17 billion for Nvidia chips, which eases worries about who pays for the AI build-out",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T14:37:38Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Bloom Energy Soars 9%, Vertiv Up 6% as AI Infrastructure Rally Extends Ahead of Micron Earnings",
-          "url": "https://www.tikr.com/blog/bloom-energy-soars-9-vertiv-up-6-as-ai-infrastructure-rally-extends-ahead-of-micron-earnings?ref=yahoofinance&tlnk=yf-261217-9rh688g3&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:37:38Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "0ee867977818",
-      "ticker": "IBM",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Performance Management Systems - Global Strategic Business Report 2026: Capitalize on the $8.4 Billion Market by 2032 with Workday, Oracle, SAP SuccessFactors, ADP and IBM",
-      "what_happened": "17, 2026 (GLOBE NEWSWIRE) -- \"Performance Management Systems - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global performance management systems market was valued at US$3.6 billion in 2025 and is projected to reach US$8.4 billion by 2032, expanding at a compound annual growth rate (CAGR) of 12.8%.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T14:20:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Performance Management Systems - Global Strategic Business Report 2026: Capitalize on the $8.4 Billion Market by 2032 with Workday, Oracle, SAP SuccessFactors, ADP and IBM",
-          "url": "https://finance.yahoo.com/technology/articles/performance-management-systems-global-strategic-142000179.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:20:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6b42652b6890",
-      "ticker": "IREN",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "IREN stock rises as Mackenzie data center launches Kubernetes cluster",
-      "what_happened": "Investing.com -- IREN Ltd (NASDAQ:IREN) stock rose 7.2% in premarket trading Thursday after the company announced that its first managed services capacity is online at its Mackenzie data center campus in British Columbia, Canada",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T14:12:07Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "IREN stock rises as Mackenzie data center launches Kubernetes cluster",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-rises-mackenzie-data-141207816.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:12:07Z",
           "form": null,
           "accession": null
         }
@@ -2834,105 +1661,6 @@
       ]
     },
     {
-      "id": "7a0ad5f9c502",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
-      "what_happened": "Micron Technologies’ revenue forecasts for the upcoming second quarter failed to meet the higher end of Wall Street expectations",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T00:29:22Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
-          "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T00:29:22Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "7506eb2976f2",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Is Nvidia Stock a Bargain or a Falling Knife?",
-      "what_happened": "Nvidia's sell-off has pushed its valuation to remarkably low levels despite accelerating earnings growth",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T23:20:02Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Is Nvidia Stock a Bargain or a Falling Knife?",
-          "url": "https://www.fool.com/investing/2026/12/17/is-nvidia-stock-a-bargain-or-a-falling-knife/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T23:20:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "44b198858cab",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Apollo Stock And The AI Financing Wave What Comes Next",
-      "what_happened": "Apollo Global Management is reshaping its leadership and deal pipeline, with Scott Kleinman moving into a Vice Chair role focused on transformation and AI strategy, while the firm helps arrange multibillion dollar financing for Anthropic’s Nvidia chip purchases and other large AI and energy infrastructure transactions. The cluster of AI focused lending deals, cyber risk at Athene, and leadership moves around…",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T23:19:28Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Apollo Stock And The AI Financing Wave What Comes Next",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/apollo-stock-ai-financing-wave-231928391.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T23:19:28Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "33fe764e9739",
       "ticker": "NVDA",
       "event_type": "Other",
@@ -2960,39 +1688,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T23:12:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "84e944507030",
-      "ticker": "MSFT",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions",
-      "what_happened": "Investing.com -- The Federal Trade Commission and the U.S. Department of Justice issued a joint policy statement on Thursday requiring companies to submit certain \"reverse acquihire\" deals for mandatory federal antitrust review. The guidance closes a regulatory loophole that major technology firms, including Amazon.com Inc., Alphabet Inc.’s Google, Meta Platforms Inc., and Microsoft Corp., have increasingly…",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T22:53:50Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ftc-doj-tighten-antitrust-oversight-225350075.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T22:53:50Z",
           "form": null,
           "accession": null
         }
@@ -3036,39 +1731,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-17T22:44:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "326c42c363a6",
-      "ticker": "AVGO",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Stock Market Today, Dec. 17: SpaceX Rises as CEO Elon Musk Denies AI Chip Report",
-      "what_happened": "17, 2026, Musk's denial of an in-house AI chip with Broadcom and a broader AI rally lifted shares",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T22:30:43Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Stock Market Today, Dec. 17: SpaceX Rises as CEO Elon Musk Denies AI Chip Report",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-spacex-rises-as-ceo-elon-musk-denies-ai-chip-report/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T22:30:43Z",
           "form": null,
           "accession": null
         }
@@ -3174,39 +1836,6 @@
       ]
     },
     {
-      "id": "4fc232bfa29f",
-      "ticker": "IONQ",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "IonQ Stock Outlook: Should You Consider Buying Ahead of 2027?",
-      "what_happened": "IonQ's government deals, commercial expansion and strong liquidity support its 2027 prospects, but persistent losses and premium valuation warrant caution",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T19:00:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "IonQ Stock Outlook: Should You Consider Buying Ahead of 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-stock-outlook-consider-buying-190000181.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T19:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "f90c2c48f0c3",
       "ticker": "NVDA",
       "event_type": "Other",
@@ -3267,39 +1896,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T18:43:57Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "1335c9a2a4fe",
-      "ticker": "AVGO",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Broadcom vs. Dell Technologies: WhichTech Giant Is Seeing More Revenue Growth from AI?",
-      "what_happened": "Broadcom's revenue peaked in the quarter ended Nov. 1, 2026, while Dell's recent launches include the PowerRack for networking and the Dell Creator Edition Desktop",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T17:20:02Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom vs. Dell Technologies: WhichTech Giant Is Seeing More Revenue Growth from AI?",
-          "url": "https://www.fool.com/coverage/charts/2026/12/17/broadcom-vs-dell-technologies-whichtech-giant-is-seeing-more-revenue-growth-from-ai/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T17:20:02Z",
           "form": null,
           "accession": null
         }
@@ -3504,39 +2100,6 @@
       ]
     },
     {
-      "id": "d35b76204927",
-      "ticker": "MSFT",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Classic Outlook users can now expect support until \"at least 2035\" — Is Microsoft's confidence in the new Outlook eroding?",
-      "what_happened": "Classic Outlook users can now expect support until \"at least 2035\" — Is Microsoft's confidence in the new Outlook eroding?.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T15:19:36Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Classic Outlook users can now expect support until \"at least 2035\" — Is Microsoft's confidence in the new Outlook eroding? - Windows Central",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSUpRM0RST3F2dXNSSjhrREkxd1ZHMGNMVDcwODBIOFFINHN4djhidml4eGxTV0txekN2ZHZpckZMX0dKeEFEZlNkMHBkQ1JBaG8xM3paVnFnQUlodTBZNkNBMjFHZGxrcUxCY1IyWlo4MnhSa1Y1NWVyVDlveUNsVUVYVW00VGtrYUtsemt2WmxVN3pqTkduUWQzUldnOURU?oc=5",
-          "publisher": "Windows Central",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:19:36Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "ea96e7450968",
       "ticker": "MSFT",
       "event_type": "Other",
@@ -3630,39 +2193,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T14:05:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "0c7d98532c65",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Why Is the US Congress Investigating Nvidia CEO Jensen Huang’s Personal Relationships?",
-      "what_happened": "Why Is the US Congress Investigating Nvidia CEO Jensen Huang’s Personal Relationships?.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T13:37:59Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Why Is the US Congress Investigating Nvidia CEO Jensen Huang’s Personal Relationships? - Open Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZmxQSEczVks5REJ4S25RRGMzX2pITHZPQ0hPb2xpUzI0Y0p1bl9Rb1BFV3poUDFnZXMwNm5TT2RydUd5ZVBRYTJZZjVvMVZ6eWphZmJxX1NHU3BjVEdqSXA3Uk5BUWMxeF9yYUl0dk14S1pzUFVPSTdvczFyUk9XN3ZmdGgtU3J2UTNqeXcySGliZ3JNN1I2UndESzQtY2ZvWm15emxfUXlLaVZNNE5kTWZUSU9LWTNkbS0zQkQycGg?oc=5",
-          "publisher": "Open Magazine",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T13:37:59Z",
           "form": null,
           "accession": null
         }
@@ -3900,39 +2430,6 @@
       ]
     },
     {
-      "id": "78b532258385",
-      "ticker": "NBIS",
-      "event_type": "Other",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "GridCARE Hires Former Nebius and AIB Executive Eyal Rozen as Head of Sales to Scale Power Acceleration",
-      "what_happened": "REDWOOD CITY, Calif., December 17, 2026--AI infrastructure and cloud executive Eyal Rozen, formerly Chief Revenue Officer at Nebius and at Atlas Cloud, and Chief Operating Officer at AIB Data Centers, joins GridCARE as the company expands its work to bring power online faster for AI infrastructure and other large loads",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T11:00:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "GridCARE Hires Former Nebius and AIB Executive Eyal Rozen as Head of Sales to Scale Power Acceleration",
-          "url": "https://finance.yahoo.com/technology/ai/articles/gridcare-hires-former-nebius-aib-110000047.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T11:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "e5a276851415",
       "ticker": "MSFT",
       "event_type": "Other",
@@ -4065,185 +2562,6 @@
       ]
     },
     {
-      "id": "dbf9342964f9",
-      "ticker": "AVGO",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
-      "what_happened": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T20:57:31Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORFV1NmRocDhxU010bmg1SnU5S1p2dC1laUduNzQ4Y0tjN241bDFCSVFsVEF1b2dwRVkyckJSWnloRXJFZ1FDYTh5VVIxM1dnU1ViNmhHQWRaTkRfT21ySGFrbTdlRkhaYlVKcFQ4ZlY5bjFWUHE1RjIzUkktbU5RUTZxZVZjbGVoUW8yNENoUWwxRDljZTdYbUlXcFM?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T20:57:31Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "cc454e078a20",
-      "ticker": "SHOP",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth?",
-      "what_happened": "SHOP's Shop Pay GMV rises more than 50% year over year in Q3, with wider merchant adoption and AI-powered shopping offering new revenue opportunities",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T16:08:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Shopify's Shop Pay Gains Momentum: Can It Drive Revenue Growth?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/shopifys-shop-pay-gains-momentum-160800890.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T16:08:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "55ed9d256ba5",
-      "ticker": "PATH",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "AI-Powered Software Testing Tool Market Forecast to Grow from $3.73 Billion (2026) to $4.99 Billion by 2030, Profiling Tricentis, UiPath, SmartBear & 19 Other Key Players",
-      "what_happened": "AI-generated test cases, self-healing automation and continuous testing in CI/CD pipelines are driving adoption, with Asia-Pacific expected to grow fastest.Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE) -- \"Artificial Intelligence (AI) Powered Software Testing Tool Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering.",
-      "key_numbers": [
-        "Artificial Intelligence-Powered Software Testing Tool Market to Reach $4.99 Billion by 2030 The global artificial intelligence (AI)-powered software testing tool"
-      ],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T14:39:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "AI-Powered Software Testing Tool Market Forecast to Grow from $3.73 Billion (2026) to $4.99 Billion by 2030, Profiling Tricentis, UiPath, SmartBear & 19 Other Key Players",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-powered-software-testing-tool-143900472.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T14:39:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "8208975ad8f4",
-      "ticker": "PANW",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Palo Alto Networks (PANW) Gained on Customer Consolidation onto Unified Cybersecurity Platform",
-      "what_happened": "Brown Advisory, an investment management company, released its third-quarter 2026 investor letter for “Brown Advisory Large-Cap Growth Strategy.” The letter can be downloaded here. The Strategy outperformed its benchmark during the quarter, returning 3.2%, net of fees, compared to the Russell 1000® Growth Index, which returned 0.9%.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T14:17:13Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks (PANW) Gained on Customer Consolidation onto Unified Cybersecurity Platform",
-          "url": "https://finance.yahoo.com/technology/articles/palo-alto-networks-panw-gained-141713774.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T14:17:13Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "02827b200c6c",
-      "ticker": "PATH",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Hyper-Automation Market Forecast to Grow from $16.91 Billion (2026) to $39.40 Billion by 2030, Profiling IBM, Microsoft, UiPath & 12 Other Key Players",
-      "what_happened": "Robotic process automation is the largest technology segment at $5.8 billion in 2026, while artificial intelligence is forecast to reach $11.28 billion by 2030.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Hyper-Automation Market by Technologies, Solutions and Use Cases 2026-2030\" has been added to ResearchAndMarkets.com's offering.",
-      "key_numbers": [
-        "The global hyper-automation market is estimated at $16.91 billion in 2026 and is projected to reach $39.40 billion by 2030."
-      ],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T15:09:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Hyper-Automation Market Forecast to Grow from $16.91 Billion (2026) to $39.40 Billion by 2030, Profiling IBM, Microsoft, UiPath & 12 Other Key Players",
-          "url": "https://finance.yahoo.com/technology/ai/articles/hyper-automation-market-forecast-grow-150900548.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T15:09:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "526e110a72e5",
       "ticker": "QBTS",
       "event_type": "Other",
@@ -4273,41 +2591,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T15:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "cd18fd82b186",
-      "ticker": "ANET",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Continued Strength in AI and Cloud Networking Infrastructure Demand Fueled Arista Networks’ (ANET) Outperformance",
-      "what_happened": "Brown Advisory, an investment management company, released its third-quarter 2026 investor letter for “Brown Advisory Large-Cap Growth Strategy.” The letter can be downloaded here. The Strategy outperformed its benchmark during the quarter, returning 3.2%, net of fees, compared to the Russell 1000® Growth Index, which returned 0.9%.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T14:27:27Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Continued Strength in AI and Cloud Networking Infrastructure Demand Fueled Arista Networks’ (ANET) Outperformance",
-          "url": "https://finance.yahoo.com/technology/articles/continued-strength-ai-cloud-networking-142727410.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T14:27:27Z",
           "form": null,
           "accession": null
         }
