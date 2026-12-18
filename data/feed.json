@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T11:34:54Z",
+  "generated_at": "2026-12-18T13:42:39Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-17T21:00:00Z",
-    "end": "2026-12-18T11:34:54Z"
+    "end": "2026-12-18T13:42:39Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 104,
+      "items_fetched": 108,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 339,
+      "items_fetched": 333,
       "errors": []
     },
     {
@@ -55,7 +55,7 @@
       "published_at": "2026-12-17T14:00:00Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
-      "cluster_size": 5,
+      "cluster_size": 6,
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
@@ -91,6 +91,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-17T14:37:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Clutch Security to Track Agent Credentials - Security Boulevard",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV1pkbXpwRVFTRVhWdDBHSGtucTl2RUplTXJ1VV9rQmlKdFI2UzlOdjQ2OXRoYlB2d0hyWWxuSUp2dVBSOTVtM0lhMlVvdWhESVBRb1dJQUUyMUQwc0FLeEF3QVBEYWFoSTZXclRicWdndVFzZ19FSW9Kc00waEh3Z051TDNKTDZ4ZWIwSQ?oc=5",
+          "publisher": "Security Boulevard",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T00:36:50Z",
           "form": null,
           "accession": null
         },
@@ -638,7 +648,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T11:34:54Z",
+      "first_seen_at": "2026-12-18T13:42:39Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -653,40 +663,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T20:09:42Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "1a0e4d4b798d",
-      "ticker": "IREN",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "IREN Deploys First Managed Kubernetes Cluster at Mackenzie Data Centre in Canada",
-      "what_happened": "IREN (NASDAQ:IREN) has brought its first managed services capacity into operation at its Mackenzie data centre campus in British Columbia, Canada, delivering a managed Kubernetes cluster to a customer through its IREN AI Cloud platform. The deployment uses NVIDIA B300 graphics processing units (GPUs) and operates through the k0rdent AI control plane developed by Mirantis, which IREN previously acquired",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T13:18:56Z",
-      "first_seen_at": "2026-12-18T11:34:54Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "IREN Deploys First Managed Kubernetes Cluster at Mackenzie Data Centre in Canada",
-          "url": "https://investorshub.advfn.com/market-news/article/42081/iren-deploys-first-managed-kubernetes-cluster-at-mackenzie-data-centre-in-canada?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T13:18:56Z",
           "form": null,
           "accession": null
         }
@@ -725,6 +701,41 @@
           "published_at": "2026-12-10T02:05:42Z",
           "form": "8-K",
           "accession": "0001769628-26-000490"
+        }
+      ]
+    },
+    {
+      "id": "1a0e4d4b798d",
+      "ticker": "IREN",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "IREN Deploys First Managed Kubernetes Cluster at Mackenzie Data Centre in Canada",
+      "what_happened": "IREN (NASDAQ:IREN) has brought its first managed services capacity into operation at its Mackenzie data centre campus in British Columbia, Canada, delivering a managed Kubernetes cluster to a customer through its IREN AI Cloud platform. The deployment uses NVIDIA B300 graphics processing units (GPUs) and operates through the k0rdent AI control plane developed by Mirantis, which IREN previously acquired",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T13:18:56Z",
+      "first_seen_at": "2026-12-18T13:42:39Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "IREN Deploys First Managed Kubernetes Cluster at Mackenzie Data Centre in Canada",
+          "url": "https://investorshub.advfn.com/market-news/article/42081/iren-deploys-first-managed-kubernetes-cluster-at-mackenzie-data-centre-in-canada?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T13:18:56Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -823,7 +834,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-16T17:13:51Z",
-      "first_seen_at": "2026-12-18T11:34:54Z",
+      "first_seen_at": "2026-12-18T13:42:39Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -925,43 +936,6 @@
       ]
     },
     {
-      "id": "8bdabca52e88",
-      "ticker": "NET",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Cloudflare (NET) Gets Boost From New Multi-Billion-Dollar Deal",
-      "what_happened": "Cloudflare Inc. (NYSE:NET) is one of the 10 Stocks Stealing the Spotlight. Cloudflare saw its share price jump by 10.27 percent on Tuesday to close at $343.54 apiece after bagging an $8.6 billion deal with an unnamed US artificial intelligence company.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T05:35:46Z",
-      "first_seen_at": "2026-12-18T11:34:54Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cloudflare (NET) Gets Boost From New Multi-Billion-Dollar Deal",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-gets-boost-multi-053546952.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T05:35:46Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "6df887d4eee0",
       "ticker": "MSFT",
       "event_type": "M&A / Contract",
@@ -1036,41 +1010,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-16T13:23:52Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "79dfe72c97b5",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets",
-      "what_happened": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T11:59:34Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets - Naval News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWM1WVpKWldIMUlBdzVxY3VvT2tjX2xYeFIxQ2RtZ294czlrcGNleTNqM1hCSHI1NTVjT05mSTA1b3FvR2dlaUJFUmFLTXlmNkxHQ19fMEJvRk9zWlFObmlYdDl4RjdYVG9HRkg2d002OG01SFJ4Nndvd0ViaE5RMkdPbnhiNlpfLUR0WHNuY3RwYTlpNTVv?oc=5",
-          "publisher": "Naval News",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T11:59:34Z",
           "form": null,
           "accession": null
         }
@@ -1219,6 +1158,41 @@
       ]
     },
     {
+      "id": "79dfe72c97b5",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets",
+      "what_happened": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-15T11:59:34Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets - Naval News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWM1WVpKWldIMUlBdzVxY3VvT2tjX2xYeFIxQ2RtZ294czlrcGNleTNqM1hCSHI1NTVjT05mSTA1b3FvR2dlaUJFUmFLTXlmNkxHQ19fMEJvRk9zWlFObmlYdDl4RjdYVG9HRkg2d002OG01SFJ4Nndvd0ViaE5RMkdPbnhiNlpfLUR0WHNuY3RwYTlpNTVv?oc=5",
+          "publisher": "Naval News",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "f0f60ab902e5",
       "ticker": "AVGO",
       "event_type": "Other",
@@ -1268,7 +1242,7 @@
       "published_at": "2026-12-17T14:51:34Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": true,
-      "cluster_size": 3,
+      "cluster_size": 4,
       "score_breakdown": [
         "base other 30",
         "+5 corroborated by 3+ distinct publishers"
@@ -1303,68 +1277,14 @@
           "published_at": "2026-12-17T16:42:01Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "5ca98f4a4e61",
-      "ticker": "MSFT",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Classic Outlook gets a lifeline, Microsoft will let you use it until 2035",
-      "what_happened": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T13:28:02Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 4,
-      "score_breakdown": [
-        "base other 30",
-        "+5 corroborated by 3+ distinct publishers"
-      ],
-      "sources": [
-        {
-          "title": "Classic Outlook gets a lifeline, Microsoft will let you use it until 2035 - India Today",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSVpUYzNET3dpZXVzSGxsVGZ4MnhSdkdqLUthb09ZVWhhTVpxT3RJbE5WRWRMM0ZkU0pfZ292bDNuc285N2I2blhuWlFtZ0lTNmFYWG5qaVpIOFhQeXB6WU1qUlFQS1VSYXNnN0VQU1AxRlBmZnpSTGJNV0xoYkxhNllocUtGdXBIVnkwY0JUSmpKLXVhQ0lxeUhmemxPeHhidEE1RHR2N1ZEa1haY05kRHc3bXZtZmxwOUNuTGtuSHN2YWZqLTNuTVVkT2FZNjRySEpnbktOT0FGckc4UnVXSmVQd9IB6AFBVV95cUxQNFFUNHR0NUd2eE5JMU0tUlNJQVBLeHZwSWxBNl9SQTBBSjl3U3lpS3BmUVNBU1RkZGc1UGFzY0lpRkR3cDdlN1VpaXNHQVVDdUZfTUFjV3g4cjhIQTlVbW5RYktnV2VacHpreFYyVnJJZ0tGbFgwS2lDejNUcFdfU3RyaWJ6a1J0UW1pNzNCS3BmVjdZRUJ1R3lRSC1hVWlTWWtYM0EwYnVMRUoyRXFycWtlQ0x2ZDBPbXRUYVh2cTJjSTVpOXp4TUxyeUZZWmVxX1hoMFJ2bS0xXzdKVzZ3T1VkVE1OTHdE?oc=5",
-          "publisher": "India Today",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T13:28:02Z",
-          "form": null,
-          "accession": null
         },
         {
-          "title": "Good news Outlook Classic fans — Microsoft extends support to 2035, adds button to launch new version without closing the other - TechRadar",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU3V0OGx4V2VEMnptQm15dmZfQzNkbkxZYVByVWVVdG9zaW5BY2JmUC1xY3VzRzRMaGNYMzN4NllkenFnZjl0cVRkT1I4bi1iTkt5dWRYNGdSdVVLUC1qaExMMng3djZpTnZNSDlxa0lfM29fOTk3QzF5U29WZVZYTFd0bkRmVm5Pa2VRWU1aSXd4M2pJcF82Z3o3cE1PNi1KNlZTbWRTNG1YWDNFRmQ3S2txZ2lIblI2TlZKc0dLT2FLa20tVWVkT0RoelFpVEFwaTdLdzczOEhaby00amVNcTU5Y25PUU5wZHc?oc=5",
-          "publisher": "TechRadar",
+          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang - TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHJCNWZtRFdnblhmS1JqRm96bVdwMmxSY2R3SVV1UFdnVWNJNVdSamNQSmxpRUs5N0tycllLWHk5VGtQN0E3UkNwT2V2c0l1QmQwZW9EOHdOUjRfZVRHZzBBMjNMM2dkTlpxZDExYXhGcmFNYW9sMTRpUlQ4NnRyXzZCLXdYWm9sSXF1RkJ4TQ?oc=5",
+          "publisher": "TechCrunch",
           "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-17T14:05:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft Extends Support for Classic Outlook Until 2035 - Mezha",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYU4zRVJTbWxDT0xJRzB3TG9hdHd3OE5hUzBNaExtT3VrMk1ZN3QxVUEtX2EtbV94RDJYdVgzYmQtRUZOZW1iRVhWQWVQY20yLTJHOUotZmkwTmZwV0JTemdweGRRcjU2cjJVR2stMEI4OGpFUU1laTgybXBsRE9Qb0xnMWdtdEl4dXfSAY8BQVVfeXFMTUI2VGZ2bi01M3Y3emJmX1d3X1BYZWlkcHU1R3FaX3lLaFVETjN6VGptSWJqenBhWDNUMlZGMUFaVWFnMi05UWxDd1Z6dV83bWJLTEU1WWNkaGJxUmJ1VnJXZUt1VU1KUlZKVkwzd3Z3NEZhWFdNb3VDVG5qd3VFUG1wc3FLV1dnZEt1ZnhZWGs?oc=5",
-          "publisher": "Mezha",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:55:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035 - PCWorld",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNektVX2xXX1Y3dVpBOUxjMDlWdG1sQnJnblFHV09Zd2tDZ1kzWUVXUUxDTWk2OWhXeHNtcmhYdlRlM2RaWkVkSExHVXlnaW10cHltZUFwRXdXeDRWNG1VckhwSUF1YVJLNXZiQVV1azBGaEl6UjktSjZ3Rng3WFlhemZOb1ZOYnd3S3pNeENleDJyRU1IQjVuSU9obWJGa184dnNuRFBJTzVLNzktR3VydA?oc=5",
-          "publisher": "PCWorld",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T18:43:57Z",
+          "published_at": "2026-12-17T20:52:29Z",
           "form": null,
           "accession": null
         }
@@ -1399,40 +1319,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-16T16:50:48Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "09021475c155",
-      "ticker": "NET",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "The internet will get scarier before it gets safer, Cloudflare CEO says",
-      "what_happened": "The internet will get scarier before it gets safer, Cloudflare CEO says.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-15T12:11:23Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "The internet will get scarier before it gets safer, Cloudflare CEO says - Quartz",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KMVRsWGp2WlpfS1gtZ19mUzMxT08tV0xHNzFhSWhsa0FzSHMzU0FiY1NJSy0zOVFjc0U4MEtRZ2hLQ3BmUnI0My1lRG9RLUZ2RV9jWWJvN3BHMkJTekF1Z1UySzdoYjFvVjJxSzBfUXcyNUtY?oc=5",
-          "publisher": "Quartz",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-15T12:11:23Z",
           "form": null,
           "accession": null
         }
@@ -1545,39 +1431,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-17T22:44:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "1185f369003b",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "what_happened": "Lutnick stands by embattled Nvidia CEO Jensen Huang.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T20:52:29Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang - TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHJCNWZtRFdnblhmS1JqRm96bVdwMmxSY2R3SVV1UFdnVWNJNVdSamNQSmxpRUs5N0tycllLWHk5VGtQN0E3UkNwT2V2c0l1QmQwZW9EOHdOUjRfZVRHZzBBMjNMM2dkTlpxZDExYXhGcmFNYW9sMTRpUlQ4NnRyXzZCLXdYWm9sSXF1RkJ4TQ?oc=5",
-          "publisher": "TechCrunch",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T20:52:29Z",
           "form": null,
           "accession": null
         }
@@ -1782,82 +1635,6 @@
       ]
     },
     {
-      "id": "1ca77c59c5e1",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "New York probes Nvidia board over CEO’s affairs, suspected chip smuggling to China",
-      "what_happened": "US lawmaker demands briefing over alleged failure to investigate Nvidia CEO, chip smuggling to China.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T12:57:59Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "New York probes Nvidia board over CEO’s affairs, suspected chip smuggling to China - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQalJlanJKZS1XOGxyVEFZVWpPbFlBMjVSTkFWaVNiMVIyVnI3bGFESWhlNTAxMTNGWmpXbm1VTS1ZZHVNZWhGbGtJZGUwQkdaWkRUTVcyZTE3R0RvbjlWNmtYV0ZwX1d5dHExRHlkTEdYYkNMenhYc2xHSFUwNGdBcm1hZU5kUnpESXNva215ZWEzZTJaMWFhek90c0VlMFhfVE9pNVFzS2RWTUFiQUhKWlhXbXZiR09aMDc3NUpLRGw?oc=5",
-          "publisher": "Anadolu Ajansı",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T12:57:59Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "US lawmaker demands briefing over alleged failure to investigate Nvidia CEO, chip smuggling to China - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd21KUEFaZUZ5MFJGT0V2NE9VX3M5cVZWUVAzN3FwTzk2ZGM1U2hNM0l1bGhJM0FWXzNZT0RoTGdMdjN1MUtDRlhTSzlRekdiMWZoc3c4eWZzTDc3WktIQmt3U1gybW5TcThVSGMwbURvbUJFdGxLN3IxUVFhZy1PQ1ZaNFAwNnM4b1hNcnNDY1BpbGwyUWFpYXItN0MtNFJNMU5qWk5sZ3Y1V1UxVUpLUmJOMDY3eFl6OEp4MENQY2xsWmw1N2hMU0h0bWFMaU82UzRZcXJ6Nlk?oc=5",
-          "publisher": "Anadolu Ajansı",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:50:46Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "aed18ce1f3b0",
-      "ticker": "CRWD",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Software stock outlook for 2027: analysts bet on Snowflake, CrowdStrike and others",
-      "what_happened": "Software stock outlook for 2027: analysts bet on Snowflake, CrowdStrike and others.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T11:55:55Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30"
-      ],
-      "sources": [
-        {
-          "title": "Software stock outlook for 2027: analysts bet on Snowflake, CrowdStrike and others - Invezz",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZDVoVUJIY3I0OFlxR2laNkE2M09XVFYtRlBmS2l4eU5JYmE5dWd1OElEeXpZU0NtYVo0ZmduR1NJWUhIZU9uUWdZSUNKckM4Z3NtNUQ3SmJTd2c2aUNHdEUwek9HeTN6UURENDR2N2dQcHJ5WGJ0TzIxbHpoa1FZZ09SX1VINDNPQVU2Zlp0MnAyQXEtRE5POTVwWDRmclU2Y0lEZ3RfaXlKaE5kMFYxNUhycmNjR1k?oc=5",
-          "publisher": "Invezz",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T11:55:55Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "4918febb9068",
       "ticker": "NET",
       "event_type": "Executive Statement",
@@ -1907,6 +1684,71 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5ca98f4a4e61",
+      "ticker": "MSFT",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Classic Outlook gets a lifeline, Microsoft will let you use it until 2035",
+      "what_happened": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T13:28:02Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 4,
+      "score_breakdown": [
+        "base other 30",
+        "+5 corroborated by 3+ distinct publishers",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Classic Outlook gets a lifeline, Microsoft will let you use it until 2035 - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSVpUYzNET3dpZXVzSGxsVGZ4MnhSdkdqLUthb09ZVWhhTVpxT3RJbE5WRWRMM0ZkU0pfZ292bDNuc285N2I2blhuWlFtZ0lTNmFYWG5qaVpIOFhQeXB6WU1qUlFQS1VSYXNnN0VQU1AxRlBmZnpSTGJNV0xoYkxhNllocUtGdXBIVnkwY0JUSmpKLXVhQ0lxeUhmemxPeHhidEE1RHR2N1ZEa1haY05kRHc3bXZtZmxwOUNuTGtuSHN2YWZqLTNuTVVkT2FZNjRySEpnbktOT0FGckc4UnVXSmVQd9IB6AFBVV95cUxQNFFUNHR0NUd2eE5JMU0tUlNJQVBLeHZwSWxBNl9SQTBBSjl3U3lpS3BmUVNBU1RkZGc1UGFzY0lpRkR3cDdlN1VpaXNHQVVDdUZfTUFjV3g4cjhIQTlVbW5RYktnV2VacHpreFYyVnJJZ0tGbFgwS2lDejNUcFdfU3RyaWJ6a1J0UW1pNzNCS3BmVjdZRUJ1R3lRSC1hVWlTWWtYM0EwYnVMRUoyRXFycWtlQ0x2ZDBPbXRUYVh2cTJjSTVpOXp4TUxyeUZZWmVxX1hoMFJ2bS0xXzdKVzZ3T1VkVE1OTHdE?oc=5",
+          "publisher": "India Today",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T13:28:02Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Good news Outlook Classic fans — Microsoft extends support to 2035, adds button to launch new version without closing the other - TechRadar",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU3V0OGx4V2VEMnptQm15dmZfQzNkbkxZYVByVWVVdG9zaW5BY2JmUC1xY3VzRzRMaGNYMzN4NllkenFnZjl0cVRkT1I4bi1iTkt5dWRYNGdSdVVLUC1qaExMMng3djZpTnZNSDlxa0lfM29fOTk3QzF5U29WZVZYTFd0bkRmVm5Pa2VRWU1aSXd4M2pJcF82Z3o3cE1PNi1KNlZTbWRTNG1YWDNFRmQ3S2txZ2lIblI2TlZKc0dLT2FLa20tVWVkT0RoelFpVEFwaTdLdzczOEhaby00amVNcTU5Y25PUU5wZHc?oc=5",
+          "publisher": "TechRadar",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T14:05:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft Extends Support for Classic Outlook Until 2035 - Mezha",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYU4zRVJTbWxDT0xJRzB3TG9hdHd3OE5hUzBNaExtT3VrMk1ZN3QxVUEtX2EtbV94RDJYdVgzYmQtRUZOZW1iRVhWQWVQY20yLTJHOUotZmkwTmZwV0JTemdweGRRcjU2cjJVR2stMEI4OGpFUU1laTgybXBsRE9Qb0xnMWdtdEl4dXfSAY8BQVVfeXFMTUI2VGZ2bi01M3Y3emJmX1d3X1BYZWlkcHU1R3FaX3lLaFVETjN6VGptSWJqenBhWDNUMlZGMUFaVWFnMi05UWxDd1Z6dV83bWJLTEU1WWNkaGJxUmJ1VnJXZUt1VU1KUlZKVkwzd3Z3NEZhWFdNb3VDVG5qd3VFUG1wc3FLV1dnZEt1ZnhZWGs?oc=5",
+          "publisher": "Mezha",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T14:55:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035 - PCWorld",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNektVX2xXX1Y3dVpBOUxjMDlWdG1sQnJnblFHV09Zd2tDZ1kzWUVXUUxDTWk2OWhXeHNtcmhYdlRlM2RaWkVkSExHVXlnaW10cHltZUFwRXdXeDRWNG1VckhwSUF1YVJLNXZiQVV1azBGaEl6UjktSjZ3Rng3WFlhemZOb1ZOYnd3S3pNeENleDJyRU1IQjVuSU9obWJGa184dnNuRFBJTzVLNzktR3VydA?oc=5",
+          "publisher": "PCWorld",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T18:43:57Z",
           "form": null,
           "accession": null
         }
@@ -2048,6 +1890,40 @@
       ]
     },
     {
+      "id": "09021475c155",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "The internet will get scarier before it gets safer, Cloudflare CEO says",
+      "what_happened": "The internet will get scarier before it gets safer, Cloudflare CEO says.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-15T12:11:23Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "The internet will get scarier before it gets safer, Cloudflare CEO says - Quartz",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KMVRsWGp2WlpfS1gtZ19mUzMxT08tV0xHNzFhSWhsa0FzSHMzU0FiY1NJSy0zOVFjc0U4MEtRZ2hLQ3BmUnI0My1lRG9RLUZ2RV9jWWJvN3BHMkJTekF1Z1UySzdoYjFvVjJxSzBfUXcyNUtY?oc=5",
+          "publisher": "Quartz",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-15T12:11:23Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "203ee257946c",
       "ticker": "NET",
       "event_type": "Executive Statement",
@@ -2110,6 +1986,84 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T04:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "1ca77c59c5e1",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "New York probes Nvidia board over CEO’s affairs, suspected chip smuggling to China",
+      "what_happened": "US lawmaker demands briefing over alleged failure to investigate Nvidia CEO, chip smuggling to China.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T12:57:59Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "New York probes Nvidia board over CEO’s affairs, suspected chip smuggling to China - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQalJlanJKZS1XOGxyVEFZVWpPbFlBMjVSTkFWaVNiMVIyVnI3bGFESWhlNTAxMTNGWmpXbm1VTS1ZZHVNZWhGbGtJZGUwQkdaWkRUTVcyZTE3R0RvbjlWNmtYV0ZwX1d5dHExRHlkTEdYYkNMenhYc2xHSFUwNGdBcm1hZU5kUnpESXNva215ZWEzZTJaMWFhek90c0VlMFhfVE9pNVFzS2RWTUFiQUhKWlhXbXZiR09aMDc3NUpLRGw?oc=5",
+          "publisher": "Anadolu Ajansı",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T12:57:59Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "US lawmaker demands briefing over alleged failure to investigate Nvidia CEO, chip smuggling to China - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd21KUEFaZUZ5MFJGT0V2NE9VX3M5cVZWUVAzN3FwTzk2ZGM1U2hNM0l1bGhJM0FWXzNZT0RoTGdMdjN1MUtDRlhTSzlRekdiMWZoc3c4eWZzTDc3WktIQmt3U1gybW5TcThVSGMwbURvbUJFdGxLN3IxUVFhZy1PQ1ZaNFAwNnM4b1hNcnNDY1BpbGwyUWFpYXItN0MtNFJNMU5qWk5sZ3Y1V1UxVUpLUmJOMDY3eFl6OEp4MENQY2xsWmw1N2hMU0h0bWFMaU82UzRZcXJ6Nlk?oc=5",
+          "publisher": "Anadolu Ajansı",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T15:50:46Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "aed18ce1f3b0",
+      "ticker": "CRWD",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "Software stock outlook for 2027: analysts bet on Snowflake, CrowdStrike and others",
+      "what_happened": "Software stock outlook for 2027: analysts bet on Snowflake, CrowdStrike and others.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T11:55:55Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Software stock outlook for 2027: analysts bet on Snowflake, CrowdStrike and others - Invezz",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZDVoVUJIY3I0OFlxR2laNkE2M09XVFYtRlBmS2l4eU5JYmE5dWd1OElEeXpZU0NtYVo0ZmduR1NJWUhIZU9uUWdZSUNKckM4Z3NtNUQ3SmJTd2c2aUNHdEUwek9HeTN6UURENDR2N2dQcHJ5WGJ0TzIxbHpoa1FZZ09SX1VINDNPQVU2Zlp0MnAyQXEtRE5POTVwWDRmclU2Y0lEZ3RfaXlKaE5kMFYxNUhycmNjR1k?oc=5",
+          "publisher": "Invezz",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T11:55:55Z",
           "form": null,
           "accession": null
         }
