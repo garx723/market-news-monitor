@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T21:41:02Z",
+  "generated_at": "2026-12-18T22:17:38Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-18T21:41:02Z"
+    "end": "2026-12-18T22:17:38Z"
   },
   "source_health": [
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 324,
+      "items_fetched": 325,
       "errors": []
     },
     {
@@ -655,6 +655,40 @@
       ]
     },
     {
+      "id": "51596e31a018",
+      "ticker": "CRWD",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+      "what_happened": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T21:41:58Z",
+      "first_seen_at": "2026-12-18T22:17:38Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T21:41:58Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "52e01e5d5b54",
       "ticker": "CRWD",
       "event_type": "Earnings",
@@ -668,7 +702,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T17:59:00Z",
-      "first_seen_at": "2026-12-18T21:41:02Z",
+      "first_seen_at": "2026-12-18T22:17:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -851,7 +885,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T21:41:02Z",
+      "first_seen_at": "2026-12-18T22:17:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -903,6 +937,41 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T09:21:17Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "134881025ac9",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "SpaceX Is Developing Its Own AI Chip in Partnership with Broadcom — Reuters",
+      "what_happened": "SpaceX Is Developing Its Own AI Chip in Partnership with Broadcom — Reuters.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T21:13:18Z",
+      "first_seen_at": "2026-12-18T22:17:38Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "SpaceX Is Developing Its Own AI Chip in Partnership with Broadcom — Reuters - Oninvest",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTm03REZRYURid0RZRVhBcU5IY0NUY0dNVlZBX1psUHhmdXkwZlhoci0xd3FVa051aGdlY05hY2o2SHBnc1BuUEJlV3U5Mk0zdDROMGdZeHlSQkI4TV9WNEQzMnBWNUNFQ2NITHMyN3J1N2hVTHUzS0FnUVRzRF9LcUg1b3RxV056b2Y4UXVwT0JUbDRXYXdyRFRGQ0ZNNlI5S09UNWZlZUg?oc=5",
+          "publisher": "Oninvest",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-16T21:13:18Z",
           "form": null,
           "accession": null
         }
@@ -1374,7 +1443,7 @@
       "published_at": "2026-12-16T16:50:48Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": false,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45",
         "-10 older than 24 hours"
@@ -1387,6 +1456,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-16T16:50:48Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang told lawmakers he had sex with additional foreign women, sources say - ABC7 Bay Area",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS0R3V3JMTVpkMjFTRVQwOGFDM0Q2d1NvdWJQcmxMTUU0dWh2czZfX3RhTjctdlVCVUd3ZlBBRV9GSERhV1FWVm5JcTY1alMwNldJM1RSSUJmZDZpc3pzMWpmanFac0V1bXpUenhpT2FoeF9IYkphN2NOOVl0a0NIRHRzaWRwUGJVRWhad2FxdTdJamJJOWVua2VmTlR3S1d4X3BYdUt4VnRTSzM0NUtuRzVLcl8zal9Gc0QyU0xZZ9IBxAFBVV95cUxPVDF5cDFDeUZrbG9aUGNvS1F6akNjSi14TURrNDRNaXQtUWJtNUpJZVpnSVJfS3MzYWdHTXQ5Q3BmU0RDY2E0aHJLaVNkb3Q3TmxIOUw3UXVvTk1Oa0ZCYXlNcE1MckhGMm5LZ2tyeGlZd2dyeXVvbzQwSjI4Ni1vZWU1MkNlX3dxMFAtdzk3TnJvSFduSnN4ZW5YcFNjYzRmV3N4VWw5Tm9GcFQ1Z3VPUzA5YU1FaDA2VTRSTE9QUG9pTUF0?oc=5",
+          "publisher": "ABC7 Bay Area",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T16:55:40Z",
           "form": null,
           "accession": null
         }
@@ -1408,7 +1487,7 @@
       "published_at": "2026-12-16T00:45:00Z",
       "first_seen_at": "2026-12-18T20:21:39Z",
       "is_new": false,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45",
         "-10 older than 24 hours"
@@ -1419,6 +1498,16 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeThDNkpDRnJBLXFyd0dGUkxJVmlCUXFQdF9EQlZtUWZtbktoQi1FRk82d3EwWTFwZHBpaTMxQV9rb3ZCREgtUFkzLVFqRGR0TVNOTnRFek5xZGo3cjlVZndJZGhUOGdWTU90dDBqa0lJQ1JOV0F6WThOd2tjeEloUHFsWW5ScHlteWgtRm1SNExrMzh6QklHZ21YVFd1dw?oc=5",
           "publisher": "The Spokesman-Review",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-16T00:45:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Huang Acknowledged More Affairs With Foreigners, Sources Say - U.S. News & World Report",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQelRiYUJkeEdPTHQ4dExmNFRPMHV5SHptWkt3RzhxbG93cTBjVFNOSVFNQ19QYUJBLXgyV0c5Qm1zcl9teHVlZ0hNaF9GQjFhUDVmZEtEWkZYUThYNmxWSHlaUkY1aG1wNGFWVm9ZUmdXOWRxTFZsWHpyYzh0ZHNCSGNnN1RYbkZMdE1TblkxQVlpWDZSelRlUW1xUm5ualNXUmNNQUF0c1Q5ellldHBBREVmbUEtczBCNnQwSENGZXdMaFBqcWtENWZjejdKcmZiRUsxX2FZTWE?oc=5",
+          "publisher": "U.S. News & World Report",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-16T00:45:00Z",
           "form": null,
