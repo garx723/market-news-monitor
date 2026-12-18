@@ -115,7 +115,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - name: Check out the latest commit (including the bot's feed commit)
         uses: actions/checkout@v7
@@ -130,6 +130,18 @@ jobs:
         with:
           path: .
 
+      # GitHub's Pages API occasionally fails to find a just-uploaded artifact ("Fetching artifact
+      # metadata failed"). With runs every 15 minutes that happens now and then, so retry once.
       - name: Deploy
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait before retrying the deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+
+      - name: Deploy (retry)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
