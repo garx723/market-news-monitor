@@ -98,7 +98,9 @@ The manual links (Earnings deck, Transcript, Charts) are **not** part of the fee
 
 - **Digest window `start`:** 4:00 PM ET on the previous NYSE trading day, or 1:00 PM ET on early-close days. Weekends and `config.digest.market_holidays` are skipped. On a Monday, the window starts Friday 4:00 PM ET. The conversion to UTC uses `zoneinfo`, so it is correct on either side of a DST change.
 - **Digest window `end`:** the moment the run starts.
+- **Runs after the close:** a manual run after 4:00 PM ET on a trading day uses *that day's* close as `start`.
 - **Retention:** the feed only keeps items with `published_at` within the last 30 days (`config.digest.retention_days`).
+- **Score caps:** a cluster with no primary source (SEC filing or company release) is capped at 80 if a tier-1 outlet reports it, otherwise at 60 (`config.scoring.caps`). This keeps commentary from outranking confirmed events.
 - **Age modifiers** are measured from `published_at` to `generated_at`, and are recomputed on every run. A retained item's score therefore decays over time.
 
 ## Stable IDs

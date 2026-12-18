@@ -95,7 +95,7 @@ SEC_FORM_NAMES = {
     "10-Q": "quarterly report", "10-K": "annual report", "10-K/A": "amended annual report",
     "20-F": "annual report (foreign issuer)", "40-F": "annual report (Canadian issuer)",
     "6-K": "current report (foreign issuer)", "DEF 14A": "definitive proxy statement",
-    "8-K": "current report", "8-K/A": "amended current report",
+    "8-K": "current report", "8-K/A": "amended current report", "425": "business combination communication",
 }
 SCORE_LABELS = {
     "primary_source": "+{v} primary source (SEC filing or company release)",
@@ -298,6 +298,8 @@ class Rules:
             self.min_materiality = int(flt["min_materiality"])
             self.require_keep = bool(flt.get("require_keep_match_for_news", True))
             self.primary_bypass = bool(flt.get("primary_sources_bypass_drop_patterns", True))
+            self.relevance_title_only = flt.get("relevance_scope", "title") == "title"
+            self.drop_unclassified = bool(flt.get("drop_unclassified_news_unless_tier1", True))
 
             cls = cfg["classification"]
             self.sec_8k = cls["sec_8k_items"]
@@ -325,6 +327,9 @@ class Rules:
             self.large_pct = float(sc["large_deal"]["pct_of_market_cap"])
             self.large_fallback = float(sc["large_deal"]["fallback_min_usd"])
             self.tiers = sc["tiers"]
+            caps = sc.get("caps", {})
+            self.cap_news_only = int(caps.get("news_only", 100))
+            self.cap_tier1_only = int(caps.get("tier1_news_only", 100))
 
             clu = cfg["clustering"]
             self.window_hours = float(clu["window_hours"])
@@ -425,11 +430,18 @@ def time_gate(now: datetime, cfg: dict, bypass_reason: str | None) -> tuple[bool
 
 
 def previous_close(now: datetime, cfg: dict) -> datetime:
-    """4:00 PM ET (1:00 PM on early-close days) of the previous NYSE trading day."""
+    """4:00 PM ET (1:00 PM on early-close days) of the most recent NYSE close: the previous trading
+    day's close for the morning and daytime runs, today's close for runs after today's close."""
     digest = cfg["digest"]
     holidays = set(digest.get("market_holidays", []))
     early = set(digest.get("market_early_closes", []))
-    day = now.astimezone(ET).date() - timedelta(days=1)
+    et_now = now.astimezone(ET)
+    today = et_now.date()
+    if today.weekday() < 5 and today.isoformat() not in holidays:
+        close_hour = int(digest["early_close_hour_et"]) if today.isoformat() in early else int(digest["market_close_hour_et"])
+        if et_now.hour >= close_hour:
+            return datetime(today.year, today.month, today.day, close_hour, 0, tzinfo=ET).astimezone(UTC)
+    day = today - timedelta(days=1)
     while day.weekday() >= 5 or day.isoformat() in holidays:
         day -= timedelta(days=1)
     hour = int(digest["early_close_hour_et"]) if day.isoformat() in early else int(digest["market_close_hour_et"])
@@ -712,7 +724,7 @@ def sec_title(form: str, items: list[str], description: str) -> str:
         parts = [f"Item {i} {SEC_8K_ITEM_NAMES.get(i, '')}".strip() for i in items if i != "9.01"]
         if parts:
             return f"{form}: " + "; ".join(parts)
-    label = description or SEC_FORM_NAMES.get(form, "filing")
+    label = description if description and description.strip().upper() != form.upper() else SEC_FORM_NAMES.get(form, "filing")
     return f"{form}: {label[:1].upper()}{label[1:]}"
 
 
@@ -1054,6 +1066,9 @@ def screen(ctx: Context, articles: list[Article]) -> tuple[list[Article], list[D
         def drop(reason: str, detail: str = "") -> None:
             drops.append(Drop(reason, art.ticker, art.origin, art.title, detail))
 
+        if art.ticker not in ctx.aliases:
+            drop("ticker_not_in_run")
+            continue
         if art.url in seen_urls:
             drop("duplicate_url")
             continue
@@ -1061,22 +1076,36 @@ def screen(ctx: Context, articles: list[Article]) -> tuple[list[Article], list[D
         if art.published_at < retention_cutoff:
             drop("older_than_retention", iso(art.published_at))
             continue
-        text = art.short_text()
-        if art.kind != "sec_filing" and rules.relevance_check and not is_relevant(text, art.ticker, ctx.aliases[art.ticker]):
-            drop("not_about_ticker")
-            continue
-        primary = art.kind in ("sec_filing", "press_release")
-        if not (primary and rules.primary_bypass):
-            hit = next((name for name, rx in rules.drop if rx.search(text)), None)
-            if hit:
-                drop(hit)
-                continue
-        if art.kind == "news" and rules.require_keep and not any(rx.search(text) for _, rx in rules.keep):
-            drop("no_keep_match")
+        reason = screen_reason(art, ctx)
+        if reason:
+            drop(reason)
             continue
         classify(art, rules)
+        if (art.kind == "news" and rules.drop_unclassified and art.rule.endswith("fallback")
+                and art.publisher.lower() not in rules.tier1):
+            drop("unclassified_news")
+            continue
         kept.append(art)
     return kept, drops
+
+
+def screen_reason(art: Article, ctx: Context) -> str | None:
+    """Return the name of the rule that drops this article, or None to keep it."""
+    rules = ctx.rules
+    text = art.short_text()
+    if art.kind != "sec_filing" and rules.relevance_check:
+        scope = strip_publisher_suffix(art.title, art.publisher, rules) if rules.relevance_title_only else text
+        if not is_relevant(scope, art.ticker, ctx.aliases[art.ticker]):
+            return "not_about_ticker"
+    primary = art.kind in ("sec_filing", "press_release")
+    if not (primary and rules.primary_bypass):
+        hit = next((name for name, rx in rules.drop if rx.search(strip_publisher_suffix(art.title, art.publisher, rules)) or rx.search(art.snippet)), None)
+        if hit:
+            return hit
+    if art.kind == "news" and rules.require_keep and not any(rx.search(text) for _, rx in rules.keep):
+        return "no_keep_match"
+    return None
+
 
 
 # ------------------------------------------------------------------------------------------------
@@ -1133,6 +1162,14 @@ def clusters_from_previous(ctx: Context, prev_feed: dict | None) -> list[Cluster
             ))
         if not articles:
             continue
+        if not any(a.kind in ("sec_filing", "press_release") for a in articles):
+            survivors = [a for a in articles if screen_reason(a, ctx) is None]
+            if not survivors:
+                log(logging.INFO, "rescreen_dropped", id=item.get("id"), ticker=item["ticker"],
+                    reason=screen_reason(articles[0], ctx), title=articles[0].title)
+                continue
+            if survivors[0] is not articles[0] or len(survivors) != len(articles):
+                articles = survivors
         cluster = Cluster(ticker=item["ticker"], articles=articles, prev=item, prev_flags=flags)
         if cluster.earliest() < retention_cutoff:
             log(logging.INFO, "retention_expired", id=item.get("id"), ticker=item["ticker"])
@@ -1272,6 +1309,13 @@ def score_cluster(cluster: Cluster, lead: Article, ctx: Context) -> tuple[int, l
     for key in FLAG_MODIFIERS:
         if key in flags and (key != "periodic_report_red_flag" or lead.base_key == "periodic_report"):
             add(key)
+
+    if not any(a.kind in ("sec_filing", "press_release") for a in cluster.articles):
+        tier1 = any(a.publisher.lower() in rules.tier1 for a in cluster.articles)
+        cap = rules.cap_tier1_only if tier1 else rules.cap_news_only
+        if total > cap:
+            lines.append(f"capped at {cap} (no primary source{'' if tier1 else ' or tier-1 outlet'})")
+            total = cap
 
     age_hours = (ctx.now - cluster.earliest()).total_seconds() / 3600
     if age_hours > 72:

@@ -60,7 +60,8 @@
         "10-Q",
         "10-K",
         "10-K/A",
-        "DEF 14A"
+        "DEF 14A",
+        "425"
       ],
       "include_foreign_issuer_forms": true,
       "foreign_issuer_forms": [
@@ -185,7 +186,7 @@
       },
       {
         "name": "m_and_a",
-        "pattern": "\\b(acquire[sd]?|acquisition|merger|merge[sd]?|definitive agreement|divest\\w*|spin[- ]?off|takeover|buyout|agree[sd]? to (buy|acquire|purchase)|to buy|buys|to sell (its|the) \\w+ (unit|business|division))\\b"
+        "pattern": "\\b(acquire[sd]?|acquisition by|to be acquired|proposed acquisition|form 425|acquisition|merger|merge[sd]?|definitive agreement|divest\\w*|spin[- ]?off|takeover|buyout|agree[sd]? to (buy|acquire|purchase)|to buy|buys|to sell (its|the) \\w+ (unit|business|division))\\b"
       },
       {
         "name": "contract_partnership",
@@ -227,11 +228,11 @@
       },
       {
         "name": "price_action_recap",
-        "pattern": "\\bwhy .{0,60}\\b(stock|shares)\\b.{0,30}\\b(up|down|soar\\w*|jump\\w*|plung\\w*|sink\\w*|fall\\w*|ris\\w*|mov\\w*|trading|rall\\w*|surg\\w*|tank\\w*|slid\\w*)\\b|\\b(stock|shares) (is |are )?(up|down) \\d+(\\.\\d+)?%|\\b(gains?|drops?|falls?|rises?|jumps?|slides?|sinks?) \\d+(\\.\\d+)?% (today|on|in)\\b|\\bstock (is )?(soaring|plunging|sinking|climbing) today\\b"
+        "pattern": "\\bwhy .{0,60}\\b(stock|shares)\\b.{0,40}\\b(up|down|higher|lower|soar\\w*|jump\\w*|plung\\w*|sink\\w*|fall\\w*|ris\\w*|mov\\w*|trading|rall\\w*|surg\\w*|tank\\w*|slid\\w*|zoom\\w*|climb\\w*)\\b|\\b(soar|jump|surg|ris|rise|climb|rall|fall|drop|sink|slid|plung|tumbl|gain|spik|pop|rebound|bounc|zoom|slump|dip|eas|sank|fell|rose|up|down|higher|lower)\\w*\\s+(more than |about |nearly |over |almost )?\\d+(\\.\\d+)?\\s?%|\\bstock rally\\b|\\b(stock|shares) (rises?|falls?|jumps?|surges?|soars?|climbs?|slides?|sinks?|drops?)\\b|\\bpremarket\\b|\\bafter[- ]hours\\b|\\bovernight\\b|\\bsince last earnings\\b|\\bstock (is )?(soaring|plunging|sinking|climbing|moving) today\\b"
       },
       {
         "name": "listicle",
-        "pattern": "\\b\\d+\\s+(reasons|things|ways|signs)\\b|\\b(must-own|unstoppable|millionaire-maker|no-brainer|screaming buy)\\b|\\b(should you buy|is it (a buy|too late)|buy (now|and hold)( forever)?)\\b"
+        "pattern": "\\b\\d+\\s+(reasons|things|ways|signs)\\b|\\b(must-own|unstoppable|millionaire|no-brainer|screaming buy|bargain|falling knife|top[- ]picks?|top (\\w+ )?stocks?|best (\\w+ )?stocks?|wipeout)\\b|\\b(should you (buy|sell|consider)|is it (a buy|too late)|buy (now|and hold)( forever)?|forget \\w+)\\b"
       },
       {
         "name": "analyst_pt_roundup",
@@ -244,8 +245,27 @@
       {
         "name": "earnings_preview",
         "pattern": "\\b(what to expect|earnings preview|ahead of earnings|options traders|whisper number)\\b"
+      },
+      {
+        "name": "question_headline",
+        "pattern": "\\?[”\"']?\\s*(\\s[-|–—]\\s[^-|]{2,60})?$"
+      },
+      {
+        "name": "opinion_analysis",
+        "pattern": "^(opinion|analysis|commentary|column|editorial)\\s*:|\\bhere'?s why\\b|\\bfair value\\b|\\bforward earnings\\b|\\bvaluation\\b|\\bon the radar\\b|\\bvs\\.?\\s|\\b(how|what|why)\\b.{0,90}\\b(will|could|would|means?|matters?|impact\\w*|changed?|shift\\w*)\\b.{0,60}\\b(stock|shares|investors|shareholders|investment|narrative|story|thesis)\\b|\\b(investment|bull|bear) (case|narrative|story|thesis)\\b"
+      },
+      {
+        "name": "market_research",
+        "pattern": "\\bmarket (report|forecast|outlook|size|share|analysis)\\b|\\bmarket (to|will|is expected to|forecast to) (reach|grow|hit)\\b|\\bCAGR\\b|\\bstrategic business report\\b|\\bglobal .{0,60} market\\b|\\b20\\d\\d[-–]20\\d\\d\\b.{0,40}\\b(market|report)\\b"
+      },
+      {
+        "name": "market_recap",
+        "pattern": "\\bstock market today\\b|\\b(nasdaq|dow|s&p|stock) futures\\b|\\bdaily digest\\b|\\bmarket (wrap|recap|movers)\\b|\\bstocks? (making|on the) (move|biggest moves)\\b|\\bmorning (brief|bid)\\b"
       }
-    ]
+    ],
+    "relevance_scope": "title",
+    "_relevance_scope_note": "News (not SEC filings) must name the company or show the ticker in the HEADLINE; mentions only in the snippet are usually other companies' news.",
+    "drop_unclassified_news_unless_tier1": true
   },
   "classification": {
     "sec_8k_items": {
@@ -349,6 +369,10 @@
       "DEF 14A": {
         "event_type": "SEC Filing",
         "base_key": "proxy"
+      },
+      "425": {
+        "event_type": "M&A / Contract",
+        "base_key": "ma_definitive"
       }
     },
     "event_rules": [
@@ -363,7 +387,7 @@
         "name": "guidance",
         "event_type": "Guidance",
         "base_key": "guidance",
-        "pattern": "\\b(rais\\w*|lower\\w*|cut\\w*|withdr[ae]w\\w*|suspend\\w*|boost\\w*|trim\\w*|reaffirm\\w*|lift\\w*|updat\\w*)\\b.{0,40}\\b(guidance|outlook|forecast)\\b|\\b(guidance|outlook|forecast)\\b.{0,20}\\b(raised|lowered|cut|withdrawn|suspended)\\b|\\b(forecasts?|projects?|sees|expects?)\\b.{0,40}\\b(revenue|sales|earnings|EPS|profit)\\b"
+        "pattern": "\\b(rais\\w*|lower\\w*|cut\\w*|withdr[ae]w\\w*|suspend\\w*|boost\\w*|trim\\w*|reaffirm\\w*|lift\\w*|updat\\w*)\\b.{0,40}\\b(guidance|outlook|forecast)\\b|\\b(guidance|outlook|forecast)\\b.{0,20}\\b(raised|lowered|cut|withdrawn|suspended|higher|lower)\\b|\\b(forecasts?|projects?|sees|expects?)\\b.{0,40}\\b(revenue|sales|earnings|EPS|profit)\\b"
       },
       {
         "name": "earnings",
@@ -375,7 +399,7 @@
         "name": "ma_definitive",
         "event_type": "M&A / Contract",
         "base_key": "ma_definitive",
-        "pattern": "\\b(to acquire|acquires|acquired|acquisition of|definitive (merger )?agreement|to merge|merger agreement|completes? (the )?acquisition|agree\\w* to (buy|purchase|acquire)|to buy|buys|divest\\w*|to sell (its|the)|spin[- ]?off)\\b"
+        "pattern": "\\b(to acquire|acquisition by|to be acquired|proposed acquisition|form 425|tender offer|acquires|acquired|acquisition of|definitive (merger )?agreement|to merge|merger agreement|completes? (the )?acquisition|agree\\w* to (buy|purchase|acquire)|to buy|buys|divest\\w*|to sell (its|the)|spin[- ]?off)\\b"
       },
       {
         "name": "exec_change_c_suite",
@@ -512,7 +536,12 @@
         "min": 25,
         "max": 44
       }
-    ]
+    ],
+    "caps": {
+      "_note": "Commentary must not outrank confirmed events. A cluster with no primary source (SEC filing or company release) is capped: at tier1_news_only when a tier-1 outlet (Reuters, AP, Bloomberg, WSJ, FT) reports it, otherwise at news_only.",
+      "news_only": 60,
+      "tier1_news_only": 80
+    }
   },
   "clustering": {
     "window_hours": 48,
