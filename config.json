@@ -693,6 +693,30 @@
         "hours": 24,
         "min_token_overlap": 0.25
       }
+    },
+    "deal_thread": {
+      "_note": "Merger filings repeat for weeks (Form 425 communications, tender offer documents, proxy and registration statements). For one ticker they form a single deal thread: a filing of these forms, or a headline matching headline_pattern, joins the ticker's existing cluster that already holds one of these forms, if that cluster is newer than `days`.",
+      "forms": [
+        "425",
+        "S-4",
+        "S-4/A",
+        "DEFM14A",
+        "PREM14A",
+        "DEFA14A",
+        "SC TO-T",
+        "SC TO-C",
+        "SC TO-T/A",
+        "SC 14D9",
+        "SC 14D9/A"
+      ],
+      "days": 30,
+      "headline_pattern": "\\bform\\s*425\\b|\\bbusiness combination\\b|\\b(?:proposed|pending) (?:acquisition|merger)\\b"
+    },
+    "story_rule": {
+      "_note": "Coverage of one story with no primary source (outages, product updates, controversies). A news article joins a news-only cluster for the same ticker within `hours` when the normalized titles, without the company's name and ticker, share at least `min_shared_tokens` words and `min_token_overlap` (Jaccard).",
+      "hours": 36,
+      "min_shared_tokens": 3,
+      "min_token_overlap": 0.25
     }
   },
   "summaries": {

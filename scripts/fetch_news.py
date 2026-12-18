@@ -337,6 +337,14 @@ class Rules:
             self.reprint_similarity = float(clu.get("wire_reprint_similarity", 0.7))
             self.event_groups = [set(g) for g in clu["similar_event_types"]]
             self.anchor_rules = {k: v for k, v in clu.get("anchor_rules", {}).items() if not k.startswith("_")}
+            deal = clu.get("deal_thread", {})
+            self.deal_forms = {f.upper() for f in deal.get("forms", [])}
+            self.deal_days = float(deal.get("days", 30))
+            self.deal_headline = re.compile(deal["headline_pattern"], re.I) if deal.get("headline_pattern") else None
+            story = clu.get("story_rule", {})
+            self.story_hours = float(story.get("hours", 0))
+            self.story_min_shared = int(story.get("min_shared_tokens", 3))
+            self.story_min_overlap = float(story.get("min_token_overlap", 1.0))
             self.wires = {p.lower() for p in clu["wire_publishers"]}
             self.aggregators = {p.lower() for p in clu["aggregator_publishers"]}
             self.tier1 = {p.lower() for p in clu["tier1_publishers"]}
@@ -1195,16 +1203,50 @@ def token_overlap(a: str, b: str) -> float:
     return len(sa & sb) / len(sa | sb) if sa and sb else 0.0
 
 
+def is_deal_filing(article: Article, rules: Rules) -> bool:
+    return article.kind == "sec_filing" and (article.form or "").upper() in rules.deal_forms
+
+
+def story_tokens(article: Article, ctx: Context) -> set[str]:
+    """Title words that describe the story: the company's own name and ticker say nothing about which story it is."""
+    rules = ctx.rules
+    name_words = {article.ticker.lower()}
+    for alias in ctx.aliases.get(article.ticker, []):
+        name_words |= set(normalize_title(alias, "", rules).split())
+    return {w for w in normalize_title(article.title, article.publisher, rules).split() if w not in name_words and len(w) > 1}
+
+
+def same_story(article: Article, cluster: Cluster, ctx: Context) -> bool:
+    rules = ctx.rules
+    if rules.story_hours <= 0 or article.kind != "news" or any(a.kind != "news" for a in cluster.articles):
+        return False
+    mine = story_tokens(article, ctx)
+    for other in cluster.articles:
+        if abs(article.published_at - other.published_at) > timedelta(hours=rules.story_hours):
+            continue
+        theirs = story_tokens(other, ctx)
+        shared = mine & theirs
+        if len(shared) >= rules.story_min_shared and len(shared) / len(mine | theirs) >= rules.story_min_overlap:
+            return True
+    return False
+
+
 def find_cluster(article: Article, clusters: list[Cluster], ctx: Context) -> Cluster | None:
     rules = ctx.rules
     window = timedelta(hours=rules.window_hours)
     norm = normalize_title(article.title, article.publisher, rules)
+    deal_like = is_deal_filing(article, rules) or bool(rules.deal_headline and rules.deal_headline.search(article.title))
     for cluster in clusters:
         if cluster.ticker != article.ticker:
             continue
         if article.accession and any(a.accession == article.accession for a in cluster.articles):
             return cluster
         if any(a.url == article.url for a in cluster.articles):
+            return cluster
+        if deal_like and any(is_deal_filing(a, rules) and abs(article.published_at - a.published_at) <= timedelta(days=rules.deal_days)
+                             for a in cluster.articles):
+            return cluster
+        if same_story(article, cluster, ctx):
             return cluster
         if abs(article.published_at - cluster.earliest()) > window:
             continue
@@ -1231,9 +1273,34 @@ def find_cluster(article: Article, clusters: list[Cluster], ctx: Context) -> Clu
     return None
 
 
+def merge_into(target: Cluster, other: Cluster) -> None:
+    """Fold one cluster into another. The target keeps its ID and event type; first_seen_at becomes the earlier of the two."""
+    target.articles.extend(a for a in other.articles if a.url not in {b.url for b in target.articles})
+    target.prev_flags |= other.prev_flags
+    if not other.prev:
+        return
+    if not target.prev:
+        target.prev = other.prev
+        return
+    seen = [x for x in (target.prev.get("first_seen_at"), other.prev.get("first_seen_at")) if x]
+    if seen:
+        target.prev = {**target.prev, "first_seen_at": min(seen)}
+
+
 def build_clusters(ctx: Context, articles: list[Article], prev_clusters: list[Cluster]) -> list[Cluster]:
     rules = ctx.rules
-    clusters = list(prev_clusters)
+    clusters: list[Cluster] = []
+    # Items kept from earlier runs can belong together under rules added since (one deal thread, one story).
+    def has_primary(c: Cluster) -> bool:
+        return any(a.kind in ("sec_filing", "press_release") for a in c.articles)
+    # Primary-source clusters go first, so the coverage that belongs with them has somewhere to join.
+    for prev in sorted(prev_clusters, key=lambda c: (not has_primary(c), (c.prev or {}).get("first_seen_at") or "~")):
+        target = next((t for a in prev.articles for t in [find_cluster(a, clusters, ctx)] if t), None)
+        if target:
+            merge_into(target, prev)
+            log(logging.INFO, "merged_previous", ticker=prev.ticker, id=(prev.prev or {}).get("id"), into=(target.prev or {}).get("id"))
+        else:
+            clusters.append(prev)
     known = {a.url for c in clusters for a in c.articles}
     for art in sorted(articles, key=lambda a: (source_rank(a, rules), a.published_at)):
         if art.url in known:

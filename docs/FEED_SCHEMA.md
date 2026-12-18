@@ -131,6 +131,12 @@ Two articles belong to the same cluster when they have the same ticker, event ty
 - **content match:** an 8-K or 6-K whose exhibit text contains at least 80% of a press release's normalized headline words (the filing *is* that release)
 - **anchor rule** (`config.clustering.anchor_rules`): the cluster holds a primary source (SEC filing or company release) and the article has an event type in the same group. The article must be published within the anchor's `hours`, and its normalized title must share at least `min_token_overlap` (Jaccard) with that primary source's title. Different outlets write different headlines for the same earnings release, so title similarity alone would split one event into several cards.
 
+Two rules apply without the 48 h window and event-type group check:
+- **deal thread** (`config.clustering.deal_thread`): merger documents repeat for weeks (Form 425 communications, S-4, merger proxies, tender offer documents). For one ticker, a filing of a listed form, or a headline that matches `headline_pattern` (for example "Form 425" or "proposed acquisition"), joins the ticker's cluster that already holds one of these forms and is within `days` (30). The deal shows as one card that gains sources over time.
+- **same story** (`config.clustering.story_rule`): news-only coverage of one story (an outage, a product update, a controversy) joins a news-only cluster for the same ticker within `hours` (36). The titles must share at least `min_shared_tokens` (3) words and `min_token_overlap` (0.25, Jaccard) once the company's name and ticker are removed.
+
+When a run loads the previous feed, it also checks the stored items against each other under these rules. It merges items that now belong together, primary-source items first. The merged item keeps the target's `id` and event type, and takes the earlier `first_seen_at`.
+
 ## Invariants (the script asserts these before writing)
 
 1. `tier` matches the `materiality` range. Scores below 25 are possible only for retained items, which stay `Low`.
