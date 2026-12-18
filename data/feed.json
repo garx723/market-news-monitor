@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T19:37:37Z",
+  "generated_at": "2026-12-18T20:21:39Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-17T21:00:00Z",
-    "end": "2026-12-18T19:37:37Z"
+    "end": "2026-12-18T20:21:39Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 114,
+      "items_fetched": 115,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 325,
+      "items_fetched": 324,
       "errors": []
     },
     {
@@ -655,6 +655,40 @@
       ]
     },
     {
+      "id": "52e01e5d5b54",
+      "ticker": "CRWD",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+      "what_happened": "Micron stock tumbles after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T17:59:00Z",
+      "first_seen_at": "2026-12-18T20:21:39Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+          "url": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T17:59:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "96e0ac5de35b",
       "ticker": "AVGO",
       "event_type": "M&A / Contract",
@@ -768,40 +802,6 @@
       ]
     },
     {
-      "id": "5e013cb5fba3",
-      "ticker": "IONQ",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "IonQ (IONQ) Expands Into India With A Quantum Computing Centre",
-      "what_happened": "IonQ (NYSE: IONQ) and the Indian Institute of Science agreed to create a joint Centre of Excellence for quantum computing in Bengaluru. The collaboration supports India’s National Quantum Mission by combining IonQ hardware access with academic research and application development at IISc.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T19:37:37Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "IonQ (IONQ) Expands Into India With A Quantum Computing Centre",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-ionq-expands-india-quantum-200942640.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T20:09:42Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "51ad50f996fb",
       "ticker": "CRWV",
       "event_type": "SEC Filing",
@@ -838,35 +838,35 @@
       ]
     },
     {
-      "id": "1a0e4d4b798d",
-      "ticker": "IREN",
+      "id": "5e013cb5fba3",
+      "ticker": "IONQ",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "IREN Deploys First Managed Kubernetes Cluster at Mackenzie Data Centre in Canada",
-      "what_happened": "IREN (NASDAQ:IREN) has brought its first managed services capacity into operation at its Mackenzie data centre campus in British Columbia, Canada, delivering a managed Kubernetes cluster to a customer through its IREN AI Cloud platform. The deployment uses NVIDIA B300 graphics processing units (GPUs) and operates through the k0rdent AI control plane developed by Mirantis, which IREN previously acquired",
+      "headline": "IonQ (IONQ) Expands Into India With A Quantum Computing Centre",
+      "what_happened": "IonQ (NYSE: IONQ) and the Indian Institute of Science agreed to create a joint Centre of Excellence for quantum computing in Bengaluru. The collaboration supports India’s National Quantum Mission by combining IonQ hardware access with academic research and application development at IISc.",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T13:18:56Z",
-      "first_seen_at": "2026-12-18T19:37:37Z",
+      "published_at": "2026-12-17T20:09:42Z",
+      "first_seen_at": "2026-12-18T20:21:39Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base ma_definitive 85",
+        "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
         "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "IREN Deploys First Managed Kubernetes Cluster at Mackenzie Data Centre in Canada",
-          "url": "https://investorshub.advfn.com/market-news/article/42081/iren-deploys-first-managed-kubernetes-cluster-at-mackenzie-data-centre-in-canada?.tsrc=rss",
+          "title": "IonQ (IONQ) Expands Into India With A Quantum Computing Centre",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-ionq-expands-india-quantum-200942640.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-17T13:18:56Z",
+          "published_at": "2026-12-17T20:09:42Z",
           "form": null,
           "accession": null
         }
@@ -1387,6 +1387,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-16T16:50:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "45b07ca4357a",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+      "what_happened": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T00:45:00Z",
+      "first_seen_at": "2026-12-18T20:21:39Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - The Spokesman-Review",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeThDNkpDRnJBLXFyd0dGUkxJVmlCUXFQdF9EQlZtUWZtbktoQi1FRk82d3EwWTFwZHBpaTMxQV9rb3ZCREgtUFkzLVFqRGR0TVNOTnRFek5xZGo3cjlVZndJZGhUOGdWTU90dDBqa0lJQ1JOV0F6WThOd2tjeEloUHFsWW5ScHlteWgtRm1SNExrMzh6QklHZ21YVFd1dw?oc=5",
+          "publisher": "The Spokesman-Review",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-16T00:45:00Z",
           "form": null,
           "accession": null
         }
