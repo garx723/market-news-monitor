@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:08:49Z",
+  "generated_at": "2026-12-19T00:50:15Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-19T00:08:49Z"
+    "end": "2026-12-19T00:50:15Z"
   },
   "source_health": [
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 327,
+      "items_fetched": 328,
       "errors": []
     },
     {
@@ -702,7 +702,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T21:36:39Z",
-      "first_seen_at": "2026-12-19T00:08:49Z",
+      "first_seen_at": "2026-12-19T00:50:15Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -920,7 +920,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-19T00:08:49Z",
+      "first_seen_at": "2026-12-19T00:50:15Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1507,50 +1507,6 @@
       ]
     },
     {
-      "id": "45b07ca4357a",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-      "what_happened": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T00:45:00Z",
-      "first_seen_at": "2026-12-18T20:21:39Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - The Spokesman-Review",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeThDNkpDRnJBLXFyd0dGUkxJVmlCUXFQdF9EQlZtUWZtbktoQi1FRk82d3EwWTFwZHBpaTMxQV9rb3ZCREgtUFkzLVFqRGR0TVNOTnRFek5xZGo3cjlVZndJZGhUOGdWTU90dDBqa0lJQ1JOV0F6WThOd2tjeEloUHFsWW5ScHlteWgtRm1SNExrMzh6QklHZ21YVFd1dw?oc=5",
-          "publisher": "The Spokesman-Review",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T00:45:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia CEO Huang Acknowledged More Affairs With Foreigners, Sources Say - U.S. News & World Report",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQelRiYUJkeEdPTHQ4dExmNFRPMHV5SHptWkt3RzhxbG93cTBjVFNOSVFNQ19QYUJBLXgyV0c5Qm1zcl9teHVlZ0hNaF9GQjFhUDVmZEtEWkZYUThYNmxWSHlaUkY1aG1wNGFWVm9ZUmdXOWRxTFZsWHpyYzh0ZHNCSGNnN1RYbkZMdE1TblkxQVlpWDZSelRlUW1xUm5ualNXUmNNQUF0c1Q5ellldHBBREVmbUEtczBCNnQwSENGZXdMaFBqcWtENWZjejdKcmZiRUsxX2FZTWE?oc=5",
-          "publisher": "U.S. News & World Report",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-16T00:45:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -1941,6 +1897,50 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T04:17:20Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "45b07ca4357a",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+      "what_happened": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T00:45:00Z",
+      "first_seen_at": "2026-12-18T20:21:39Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - The Spokesman-Review",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeThDNkpDRnJBLXFyd0dGUkxJVmlCUXFQdF9EQlZtUWZtbktoQi1FRk82d3EwWTFwZHBpaTMxQV9rb3ZCREgtUFkzLVFqRGR0TVNOTnRFek5xZGo3cjlVZndJZGhUOGdWTU90dDBqa0lJQ1JOV0F6WThOd2tjeEloUHFsWW5ScHlteWgtRm1SNExrMzh6QklHZ21YVFd1dw?oc=5",
+          "publisher": "The Spokesman-Review",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-16T00:45:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Huang Acknowledged More Affairs With Foreigners, Sources Say - U.S. News & World Report",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQelRiYUJkeEdPTHQ4dExmNFRPMHV5SHptWkt3RzhxbG93cTBjVFNOSVFNQ19QYUJBLXgyV0c5Qm1zcl9teHVlZ0hNaF9GQjFhUDVmZEtEWkZYUThYNmxWSHlaUkY1aG1wNGFWVm9ZUmdXOWRxTFZsWHpyYzh0ZHNCSGNnN1RYbkZMdE1TblkxQVlpWDZSelRlUW1xUm5ualNXUmNNQUF0c1Q5ellldHBBREVmbUEtczBCNnQwSENGZXdMaFBqcWtENWZjejdKcmZiRUsxX2FZTWE?oc=5",
+          "publisher": "U.S. News & World Report",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T00:45:00Z",
           "form": null,
           "accession": null
         }
