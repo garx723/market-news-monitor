@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T23:34:20Z",
+  "generated_at": "2026-12-19T00:08:49Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-18T23:34:20Z"
+    "end": "2026-12-19T00:08:49Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 115,
+      "items_fetched": 117,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 326,
+      "items_fetched": 327,
       "errors": []
     },
     {
@@ -702,7 +702,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T21:36:39Z",
-      "first_seen_at": "2026-12-18T23:34:20Z",
+      "first_seen_at": "2026-12-19T00:08:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -837,6 +837,40 @@
       ]
     },
     {
+      "id": "3ffb13f79d04",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks clutches ninth acquisition of the year",
+      "what_happened": "Palo Alto Networks clutches ninth acquisition of the year.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T12:02:14Z",
+      "first_seen_at": "2026-12-19T00:08:49Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks clutches ninth acquisition of the year - SDxCentral",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRk5lbWdmX3hudVE0UzkyVWZadTlaRnd6TDZMZEpUUGl0TDVDbmtMYTRwOGpSVHNPbm5YOFBXSHRscWIyOGgxVmRLMFd6U2lEY09lME5IVGlEWTY0bzBmVHJQemptTFNBX0VrSk5URUl6eTYxUzdRY2w1VXhId3A1Zk9sVzNwUmg0T0tNWGdGVXRYSlFU?oc=5",
+          "publisher": "SDxCentral",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T12:02:14Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "51ad50f996fb",
       "ticker": "CRWV",
       "event_type": "SEC Filing",
@@ -886,7 +920,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-18T23:34:20Z",
+      "first_seen_at": "2026-12-19T00:08:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
