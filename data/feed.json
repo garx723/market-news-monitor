@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T03:34:04Z",
+  "generated_at": "2026-12-20T04:05:48Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-20T03:34:04Z"
+    "end": "2026-12-20T04:05:48Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 97,
+      "items_fetched": 99,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 297,
+      "items_fetched": 298,
       "errors": []
     },
     {
@@ -34,10 +34,10 @@
     {
       "source": "gemini",
       "status": "partial",
-      "items_fetched": 3,
+      "items_fetched": 1,
       "errors": [
-        "http 503 after 4 retries: CRWV",
-        "http 429 after 4 retries: MSFT"
+        "http 503 after 4 retries: IBM",
+        "http 429 after 4 retries: QBTS"
       ]
     }
   ],
@@ -1005,7 +1005,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T21:36:39Z",
-      "first_seen_at": "2026-12-20T03:34:04Z",
+      "first_seen_at": "2026-12-20T04:05:48Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1051,7 +1051,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T17:59:00Z",
-      "first_seen_at": "2026-12-20T03:34:04Z",
+      "first_seen_at": "2026-12-20T04:05:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1293,7 +1293,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-20T03:34:04Z",
+      "first_seen_at": "2026-12-20T04:05:48Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1338,7 +1338,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-17T13:18:56Z",
-      "first_seen_at": "2026-12-20T03:34:04Z",
+      "first_seen_at": "2026-12-20T04:05:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1905,12 +1905,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "CrowdStrike (CRWD) Brings Falcon Protection to Autonomous AI Agents",
-      "what_happened": "CrowdStrike Holdings is integrating its Falcon cybersecurity platform with Perplexity Computer to secure autonomous AI agents. The partnership focuses on protecting AI workloads running in isolated execution environments used by enterprises deploying agentic AI systems.",
+      "what_happened": "CrowdStrike Holdings (NasdaqGS:CRWD) is integrating its Falcon cybersecurity platform with Perplexity Computer to secure autonomous AI agents. The partnership focuses on protecting AI workloads that run in isolated execution environments used by enterprises deploying agentic AI systems.",
       "key_numbers": [],
-      "why_it_matters": "The move links CrowdStrike more tightly into the NVIDIA AI ecosystem, targeting security for complex AI applications inside data centers.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-16T17:13:51Z",
-      "first_seen_at": "2026-12-20T03:34:04Z",
+      "first_seen_at": "2026-12-20T04:05:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2041,16 +2041,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Cloudflare (NET) Gets Boost From New Multi-Billion-Dollar Deal",
-      "what_happened": "Cloudflare Inc. entered into a seven-year, $8.6 billion deal with an unnamed US artificial intelligence company. Following the announcement, Cloudflare saw its share price jump 10.27 percent to close at $343.54.",
-      "key_numbers": [
-        "$8.6 billion",
-        "10.27 percent",
-        "$343.54"
-      ],
-      "why_it_matters": "Securing a multi-billion-dollar agreement with a US artificial intelligence company underscores Cloudflare's expanding market presence in the AI ecosystem.",
-      "summary_method": "gemini",
+      "what_happened": "Cloudflare Inc. (NYSE:NET) is one of the 10 Stocks Stealing the Spotlight. Cloudflare saw its share price jump by 10.27 percent on Tuesday to close at $343.54 apiece after bagging an $8.6 billion deal with an unnamed US artificial intelligence company.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-16T05:35:46Z",
-      "first_seen_at": "2026-12-20T03:34:04Z",
+      "first_seen_at": "2026-12-20T04:05:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2276,10 +2272,13 @@
       "materiality": 35,
       "tier": "Low",
       "headline": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment",
-      "what_happened": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
+      "what_happened": "LTC reached $1 billion in SHOP acquisitions for 2026 following a $48 million investment.",
+      "key_numbers": [
+        "$1 Billion",
+        "$48 Million"
+      ],
+      "why_it_matters": "The recent investment marks a key milestone in LTC's acquisition deployment strategy for 2026.",
+      "summary_method": "gemini",
       "published_at": "2026-12-18T14:15:00Z",
       "first_seen_at": "2026-12-18T17:57:38Z",
       "is_new": false,
@@ -2445,7 +2444,7 @@
       "published_at": "2026-12-17T14:51:34Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": false,
-      "cluster_size": 9,
+      "cluster_size": 10,
       "score_breakdown": [
         "base other 30",
         "+5 corroborated by 3+ distinct publishers",
@@ -2539,6 +2538,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-18T20:58:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia consulted Trump administration officials before reinstating Jensen Huang as CEO: What board told Congress - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeHRmZWRXU0ZoM3c4b3JlNEhGdWJhLXc1NGJvelg3N3FVY2tiQ28zT1ptOGpkekIwY2l0MW9mMVd4aE5xZ0s5V1hCY19zYXhmMnZjQ191amgtNl9SQUZrRzM1RGZPZHpoWjdQOF82NDBCRDlHa3M5bExoNWtqa2JBVUhxR2FYQU1MRG95NExWVFN1NFNYNV8ycUhfODdEV2t1Yjc5MHV1RlBQaFJLeDFGY3l4M2RhSnFsaGhJcUhzYk5jU0RMYmhaRUdIYjBkdVNLUmlmRHRkRHQ2a2J5M3JTTVNBdlIyVHlXeFk3a1pEV3N6b2s4NEtWTUxXOXVxUmNo0gGGAkFVX3lxTE92b1U4Tzd5cG5jMTNQa01tZXdyYnEyMHdsWXdmQjNmTWtkdGY0Z2RHbm95NDZuNHJGbUdPWXJ3RFVyQ29nNTZWeW44TkdtS0ZwVVdKcV9hRVhqQXNUYlJjdEo5OENscmwtODYxSFNQUWhDcDhZQmxTNHpKTEIzRV9abE1pSUlVWlNDNV9lWW1ZTzlFZGxKTnpHeGxjaVl4THVwTHQ1dmx0S0liREdsQWRDazc5OV82TEtJcU9Xc1RmUlVhV1piRWFjbWIxUEJyQ0I2REpkRHlGWmE3TjZKbHVSV1ltamZJUEhfejBhbm1PNk8wVi1pUkpTLWttck1GdDd0NzRCQmc?oc=5",
+          "publisher": "Livemint",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-20T03:33:53Z",
           "form": null,
           "accession": null
         }
@@ -2723,7 +2732,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-16T20:10:21Z",
-      "first_seen_at": "2026-12-20T03:34:04Z",
+      "first_seen_at": "2026-12-20T04:05:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
