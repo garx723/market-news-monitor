@@ -600,6 +600,8 @@ class Context:
     core_names: dict[str, str] = field(default_factory=dict)
     gemini_calls: int = 0
     gemini_stopped: bool = False
+    gemini_last_call: float = 0.0   # monotonic time of the last Gemini request (for pacing)
+    gemini_upgrades: int = 0        # older extractive summaries retried with Gemini this run
 
     def src_cfg(self, name: str) -> dict:
         return self.cfg["sources"][name]
@@ -1516,6 +1518,11 @@ def gemini_summary(ctx: Context, cluster: Cluster, lead: Article, source_text: s
     delay = float(cfg["backoff_base_seconds"])
     last_error = "unknown"
     for attempt in range(int(cfg["max_retries"]) + 1):
+        # Pace requests to stay under the free tier's requests-per-minute limit.
+        wait = float(cfg.get("min_seconds_between_calls", GEMINI_DEFAULT_MIN_INTERVAL)) - (time.monotonic() - ctx.gemini_last_call)
+        if wait > 0:
+            time.sleep(wait)
+        ctx.gemini_last_call = time.monotonic()
         try:
             resp = requests.post(url, json=body, headers=headers, timeout=float(cfg["timeout_seconds"]))
         except (requests.Timeout, requests.ConnectionError) as exc:
@@ -1594,16 +1601,49 @@ def init_gemini(ctx: Context) -> None:
         health.disable("GEMINI_MODEL not set")
 
 
+# Defaults for the pacing/upgrade settings. Each can be overridden in config.json under sources.gemini.
+GEMINI_DEFAULT_MIN_INTERVAL = 6.5   # seconds between requests (about 9 per minute)
+GEMINI_DEFAULT_MAX_UPGRADES = 10    # older extractive summaries to retry per run
+GEMINI_DEFAULT_UPGRADE_HOURS = 48   # only retry stories first seen within this many hours
+
+
+def wants_upgrade(ctx: Context, prev: dict) -> bool:
+    """True if a previous extractive summary should be retried with Gemini on this run."""
+    if prev.get("summary_method") == "gemini" or not gemini_available(ctx):
+        return False
+    cfg = ctx.src_cfg("gemini")
+    if ctx.gemini_upgrades >= int(cfg.get("max_upgrades_per_run", GEMINI_DEFAULT_MAX_UPGRADES)):
+        return False
+    # Keep a share of this run's calls for brand-new stories.
+    if ctx.gemini_calls >= int(cfg["max_calls_per_run"]) // 2:
+        return False
+    first_seen = parse_iso(prev.get("first_seen_at", ""))
+    max_age = timedelta(hours=float(cfg.get("upgrade_max_age_hours", GEMINI_DEFAULT_UPGRADE_HOURS)))
+    return bool(first_seen) and ctx.now - first_seen <= max_age
+
+
 def summarize(ctx: Context, cluster: Cluster, lead: Article, headline: str) -> dict:
     prev = cluster.prev
+    upgrade = False
     if (prev and prev.get("what_happened") and not looks_like_cover_page(prev["what_happened"])
             and not any(not a.from_prev and a is lead for a in cluster.articles)):
-        return {k: prev.get(k) for k in ("what_happened", "key_numbers", "why_it_matters", "summary_method")}
-    fallback = extractive_summary(cluster, lead, headline, ctx)
-    if not gemini_available(ctx):
-        return fallback
+        kept = {k: prev.get(k) for k in ("what_happened", "key_numbers", "why_it_matters", "summary_method")}
+        if not wants_upgrade(ctx, prev):
+            return kept
+        # Retry an earlier quoted-text summary with Gemini. Stories restored from the previous feed
+        # no longer carry their article text, so the earlier quoted summary is given as source text.
+        upgrade = True
+        ctx.gemini_upgrades += 1
+        fallback = kept
+    else:
+        fallback = extractive_summary(cluster, lead, headline, ctx)
+        if not gemini_available(ctx):
+            return fallback
     health = ctx.health["gemini"]
     source_text = source_text_for(cluster, lead, ctx)
+    if upgrade:
+        excerpt = " ".join([str(prev.get("what_happened") or "")] + [str(n) for n in (prev.get("key_numbers") or [])])
+        source_text = truncate(f"{source_text}\nSOURCE EXCERPT: {excerpt}", int(ctx.src_cfg("gemini")["max_input_chars"]))
     ctx.gemini_calls += 1
     try:
         obj = gemini_summary(ctx, cluster, lead, source_text)
