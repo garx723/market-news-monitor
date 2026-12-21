@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T15:27:17Z",
+  "generated_at": "2026-12-21T16:23:31Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-21T15:27:17Z"
+    "end": "2026-12-21T16:23:31Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 100,
+      "items_fetched": 103,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 253,
+      "items_fetched": 245,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 888,
+      "items_fetched": 933,
       "errors": []
     },
     {
@@ -764,7 +764,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T15:27:17Z",
+      "first_seen_at": "2026-12-21T16:23:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -901,7 +901,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-21T15:27:17Z",
+      "first_seen_at": "2026-12-21T16:23:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1188,7 +1188,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
       "is_new": true,
-      "cluster_size": 23,
+      "cluster_size": 26,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers"
@@ -1423,6 +1423,36 @@
           "published_at": "2026-12-21T14:30:48Z",
           "form": null,
           "accession": null
+        },
+        {
+          "title": "Microsoft CEO Warns of a 'Permanent Tax' From AI Cyberattacks",
+          "url": "https://finnhub.io/api/news?id=189d66f6e1dcb5cb7ec34dab4fe7fb719eddbb2a3e90346343a7e8e5ca336d5e",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T14:30:48Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI is 'finding vulnerabilities everywhere' - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHM0TmE5V25YYVktbmJxU2lhLWFBdHdRaFh6S0taRTBJLVdlWmdSY2Y0R2JINkU5Wk11d3RSRmZEd0ZfbUtJTWstc29TUnFUYlVjV2lUT20yQm9ya2NjaVJ5cVVtdXVhYjlBMXNneWo1aUQzcDgzVTRzSklJQ1RJaThhLXdRODdXSXdlS1RLS1M5VGN5RFRuTUxB0gGfAUFVX3lxTE4wUTk1Ty1JQzlKd28zeFRHUW9tQ0Rvc2UydDNoa1MwdDB6SnZpRlRUVW5XNUhLOXpCckN1TmJEX21kNnZfQkMweERERnRjMXp3QWozeldpWUptUmJMVnVlZ3ZwS3BrdXp6RDI0aWV5UFVkTkFpUXVCZm5oR1N6VVA2RUloUm5XYml6TTVSWFZZczhFbUJvYWF2aVEwWElsaw?oc=5",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T15:31:13Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Says AI Labs Must Arm Defenders Against Cyberattacks - PYMNTS.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVU5ucGkwSHlsZUJXYlR1UWxPV0JYS25RVmR6eTFKa2VVd1YxR3Y3RFYtM1dnb1FENFVZWG9tRjZlWWxNS0hnWElVZ3ZSRlhOb2xHblNsS21OLVZUUWJjeW1IVTdCbVB4ODBBM2RHZWFlLVBsXzVNVWtLckczR1QxLXhsWU44YWx4MGJ5MzNZS1RqSnh0amZKZ3NZZUFVV0ZZN1ZDWHdfSmNibGxNMjFPMHBWcW5xZExiQTdVMDd6emY?oc=5",
+          "publisher": "PYMNTS.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T16:12:29Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1440,7 +1470,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-20T13:37:23Z",
-      "first_seen_at": "2026-12-21T15:27:17Z",
+      "first_seen_at": "2026-12-21T16:23:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1737,7 +1767,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T21:36:39Z",
-      "first_seen_at": "2026-12-21T15:27:17Z",
+      "first_seen_at": "2026-12-21T16:23:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1773,7 +1803,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T17:59:00Z",
-      "first_seen_at": "2026-12-21T15:27:17Z",
+      "first_seen_at": "2026-12-21T16:23:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1834,53 +1864,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-18T16:37:31Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "4ecd6dd34e73",
-      "ticker": "QBTS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
-      "what_happened": "D-Wave's bookings are exploding and analysts see more than double the upside, yet the cash pile keeps shrinking and shares keep multiplying. One fourth-quarter delivery could tip the stock toward a very different verdict",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T15:27:33Z",
-      "first_seen_at": "2026-12-18T16:04:05Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
-          "url": "https://247wallst.com/investing/2026/12/18/hold-d-wave-quantum-near-current-levels-503-4m-in-cash-buys-time-but-55-9m-in-quarterly-opex-bites/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T15:27:33Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
-          "url": "https://finnhub.io/api/news?id=c1468ce3d3147025fb365b5e898c9c5724b22162136e8168b0f1299a53c3dc67",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-18T15:27:33Z",
           "form": null,
           "accession": null
         }
@@ -2072,49 +2055,6 @@
       ]
     },
     {
-      "id": "d3ffc2156e29",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
-      "what_happened": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T15:30:40Z",
-      "first_seen_at": "2026-12-21T11:50:07Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakJ5S2ZnUjVkVExZREZhdTZnMEZfZV9pS2ZNZUpqMHZlR3BqQWdFRmF2ellPLW5hVG1yZ0huNHVoSDQ5aXVkQmJJcVJrZkFXcGNkeFZ6ZFdIOU5xTy1tVDZtSWdOT3NHRmItQWRGMkhVeWd6SFhVQTY0Y3didVRycl96YktfMWhOOVUtem52Q2k?oc=5",
-          "publisher": "Coinpaper",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T15:30:40Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUZpMDJWa1pYa1Q5eERoY3FFZ0d5UzUzV01acjdGRzR2azVKdVBaU3ZLVDBBNWxXUFlMNUR2Qm5CUU56X0RuSG14aXIxWDlKSWlIdTZ3X3lUMXlRUkVkZ1FEV1I5T09jTmxpdWRFR0lYZUpJcDltUHZpLXBKU2RoanRxT0dEeG1QSkhNamkxbE5ic1VLbVg2ek9FdTFtZw?oc=5",
-          "publisher": "CryptoRank",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T00:43:17Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "5222680aac46",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -2199,6 +2139,53 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T02:40:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "4ecd6dd34e73",
+      "ticker": "QBTS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
+      "what_happened": "D-Wave's bookings are exploding and analysts see more than double the upside, yet the cash pile keeps shrinking and shares keep multiplying. One fourth-quarter delivery could tip the stock toward a very different verdict",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T15:27:33Z",
+      "first_seen_at": "2026-12-18T16:04:05Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
+          "url": "https://247wallst.com/investing/2026/12/18/hold-d-wave-quantum-near-current-levels-503-4m-in-cash-buys-time-but-55-9m-in-quarterly-opex-bites/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T15:27:33Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
+          "url": "https://finnhub.io/api/news?id=c1468ce3d3147025fb365b5e898c9c5724b22162136e8168b0f1299a53c3dc67",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T15:27:33Z",
           "form": null,
           "accession": null
         }
@@ -2777,6 +2764,50 @@
       ]
     },
     {
+      "id": "d3ffc2156e29",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
+      "what_happened": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T15:30:40Z",
+      "first_seen_at": "2026-12-21T11:50:07Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakJ5S2ZnUjVkVExZREZhdTZnMEZfZV9pS2ZNZUpqMHZlR3BqQWdFRmF2ellPLW5hVG1yZ0huNHVoSDQ5aXVkQmJJcVJrZkFXcGNkeFZ6ZFdIOU5xTy1tVDZtSWdOT3NHRmItQWRGMkhVeWd6SFhVQTY0Y3didVRycl96YktfMWhOOVUtem52Q2k?oc=5",
+          "publisher": "Coinpaper",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T15:30:40Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUZpMDJWa1pYa1Q5eERoY3FFZ0d5UzUzV01acjdGRzR2azVKdVBaU3ZLVDBBNWxXUFlMNUR2Qm5CUU56X0RuSG14aXIxWDlKSWlIdTZ3X3lUMXlRUkVkZ1FEV1I5T09jTmxpdWRFR0lYZUpJcDltUHZpLXBKU2RoanRxT0dEeG1QSkhNamkxbE5ic1VLbVg2ek9FdTFtZw?oc=5",
+          "publisher": "CryptoRank",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T00:43:17Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "5a4bf912ff35",
       "ticker": "PLTR",
       "event_type": "Executive Statement",
@@ -2991,40 +3022,6 @@
       ]
     },
     {
-      "id": "30673faddf1e",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments",
-      "what_happened": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T15:34:47Z",
-      "first_seen_at": "2026-12-18T16:04:05Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekk0RE1uRlVnOTExRlZWanl5cWJuYjlUc1ZUNzlnNVduOWFNSmJBVUpuT2VfcWZ4YTFSVG4yUk5jVzBWb045OFJTRnJ4UEljbVlTZDlOa3dFODkwc1E4dHhKQmJXMEhGY1d0LW5FX29LRm5CbWlJWXdwbXpzUjZkenJuUmN5WEpIT1dYcG5URk5zelR4WGFkU0VpM0JRMkZLdWQ3T0hWTGJwbHlZbkNLckRlQi1UTUNoVXNrMWFFUDdsbWc?oc=5",
-          "publisher": "TipRanks",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T15:34:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -3110,6 +3107,40 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "30673faddf1e",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments",
+      "what_happened": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T15:34:47Z",
+      "first_seen_at": "2026-12-18T16:04:05Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekk0RE1uRlVnOTExRlZWanl5cWJuYjlUc1ZUNzlnNVduOWFNSmJBVUpuT2VfcWZ4YTFSVG4yUk5jVzBWb045OFJTRnJ4UEljbVlTZDlOa3dFODkwc1E4dHhKQmJXMEhGY1d0LW5FX29LRm5CbWlJWXdwbXpzUjZkenJuUmN5WEpIT1dYcG5URk5zelR4WGFkU0VpM0JRMkZLdWQ3T0hWTGJwbHlZbkNLckRlQi1UTUNoVXNrMWFFUDdsbWc?oc=5",
+          "publisher": "TipRanks",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T15:34:47Z",
           "form": null,
           "accession": null
         }
