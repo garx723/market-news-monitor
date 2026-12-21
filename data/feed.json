@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T21:44:12Z",
+  "generated_at": "2026-12-21T22:26:03Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-21T21:44:12Z"
+    "end": "2026-12-21T22:26:03Z"
   },
   "source_health": [
     {
@@ -16,25 +16,25 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 104,
+      "items_fetched": 101,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 243,
+      "items_fetched": 249,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1018,
+      "items_fetched": 1039,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 2,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
         "http 429 after 4 retries: NVDA"
       ]
@@ -798,7 +798,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T21:44:12Z",
+      "first_seen_at": "2026-12-21T22:26:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -935,7 +935,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-21T21:44:12Z",
+      "first_seen_at": "2026-12-21T22:26:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1178,7 +1178,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-20T13:37:23Z",
-      "first_seen_at": "2026-12-21T21:44:12Z",
+      "first_seen_at": "2026-12-21T22:26:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1675,7 +1675,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
       "is_new": false,
-      "cluster_size": 36,
+      "cluster_size": 37,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -2041,6 +2041,16 @@
           "published_at": "2026-12-21T20:11:00Z",
           "form": null,
           "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI could impose 'permanent tax' on cyber defense",
+          "url": "https://www.foxbusiness.com/technology/microsoft-ceo-warns-ai-could-impose-permanent-tax-cyber-defense?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T20:11:09Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -2223,7 +2233,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T21:36:39Z",
-      "first_seen_at": "2026-12-21T21:44:12Z",
+      "first_seen_at": "2026-12-21T22:26:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2259,7 +2269,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T17:59:00Z",
-      "first_seen_at": "2026-12-21T21:44:12Z",
+      "first_seen_at": "2026-12-21T22:26:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
