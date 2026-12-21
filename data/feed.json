@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T23:13:21Z",
+  "generated_at": "2026-12-21T23:53:52Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-21T23:13:21Z"
+    "end": "2026-12-21T23:53:52Z"
   },
   "source_health": [
     {
@@ -22,13 +22,13 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 248,
+      "items_fetched": 246,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1040,
+      "items_fetched": 1041,
       "errors": []
     },
     {
@@ -866,7 +866,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T23:13:21Z",
+      "first_seen_at": "2026-12-21T23:53:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1003,7 +1003,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-21T23:13:21Z",
+      "first_seen_at": "2026-12-21T23:53:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1246,7 +1246,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-20T13:37:23Z",
-      "first_seen_at": "2026-12-21T23:13:21Z",
+      "first_seen_at": "2026-12-21T23:53:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1743,7 +1743,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
       "is_new": false,
-      "cluster_size": 38,
+      "cluster_size": 39,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -2041,6 +2041,16 @@
           "accession": null
         },
         {
+          "title": "Microsoft CEO warns AI is 'finding vulnerabilities everywhere' - Source ONE News",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNmJmVVFkMnlDeEwxc25OQXMxcVQ4X2ZIRTFwLUx6VUl0M1lsWmYxTzFQb3dPRkxIY1hTSHRhUUItWVVyV0w4cFdqMllfbU12RjVHQjBxN0UyamEwTmlycngyQVdfUk1zYzcyWkZBSHdTVmtWVFlUTnMxSjR1cV80OXJMcTFOcnlhSmJIcWptMEExRlk3TThUSE1CcW5ERkVDMmphaFVEZTAwUTliaXloUnF4MWZqLV9pQUY5dHB0OU5wTHpEa1ZEaHJlNDNld0hhcXdreE81amY4VU5zNHJVeWRGWQ?oc=5",
+          "publisher": "Source ONE News",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T16:30:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Microsoft CEO warns AI could impose a ‘permanent tax’ on cybersecurity - Stuff",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXdJdXRTdzhwZks4elBaZVp3WE1qQUV6ZXYwcU1obHc1YlN5YWgtMXlXYWZHLXN1Q0ZlSUR6bVJOTElWZkVTQXVGMkMxS0t2bnhSZFRVaXdpVEs5Sk9KODlObzVQVUZRQW42eUY0RURVQ2NKQ256TThOajJWX2phQVVsaTVYWG4tNnhqMmVSS1BZc3BLTVNXU0dFZG0?oc=5",
           "publisher": "Stuff",
@@ -2311,7 +2321,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T21:36:39Z",
-      "first_seen_at": "2026-12-21T23:13:21Z",
+      "first_seen_at": "2026-12-21T23:53:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2347,7 +2357,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T17:59:00Z",
-      "first_seen_at": "2026-12-21T23:13:21Z",
+      "first_seen_at": "2026-12-21T23:53:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
