@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T20:17:17Z",
+  "generated_at": "2026-12-21T21:00:19Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
-    "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-21T20:17:17Z"
+    "start": "2026-12-21T21:00:00Z",
+    "end": "2026-12-21T21:00:19Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 105,
+      "items_fetched": 103,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 253,
+      "items_fetched": 249,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 992,
+      "items_fetched": 1017,
       "errors": []
     },
     {
@@ -686,7 +686,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T17:16:17Z",
       "first_seen_at": "2026-12-21T18:00:33Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -720,7 +720,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T13:30:00Z",
       "first_seen_at": "2026-12-21T13:47:43Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base major_contract 70",
@@ -765,7 +765,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T13:10:47Z",
       "first_seen_at": "2026-12-21T13:47:43Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -798,7 +798,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T20:17:17Z",
+      "first_seen_at": "2026-12-21T21:00:19Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -833,7 +833,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:09:23Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base exec_change_c_suite 80",
@@ -867,7 +867,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:00:00Z",
       "first_seen_at": "2026-12-21T14:35:54Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base guidance 90",
@@ -901,7 +901,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T10:33:45Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -935,7 +935,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-21T20:17:17Z",
+      "first_seen_at": "2026-12-21T21:00:19Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -970,7 +970,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:28:00Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -1004,7 +1004,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T06:28:10Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 3,
       "score_breakdown": [
         "base earnings 90",
@@ -1040,52 +1040,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T12:26:20Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f5d9b1e953f8",
-      "ticker": "NET",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
-      "what_happened": "Cloudflare's landmark AI agreement could generate a major new source of compute revenue as demand for CPU capacity expands alongside AI agents",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T20:30:03Z",
-      "first_seen_at": "2026-12-21T11:50:07Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
-          "url": "https://www.barchart.com/story/news/9372761/a-8-6-billion-reason-to-buy-cloudflare-stock-now?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T20:30:03Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
-          "url": "https://finnhub.io/api/news?id=e086039cb9529f5154acfd0d8329c2dfc032d6715243e57953ffb0a13684b9ee",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-20T20:30:03Z",
           "form": null,
           "accession": null
         }
@@ -1164,6 +1118,53 @@
       ]
     },
     {
+      "id": "f5d9b1e953f8",
+      "ticker": "NET",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
+      "what_happened": "Cloudflare's landmark AI agreement could generate a major new source of compute revenue as demand for CPU capacity expands alongside AI agents",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T20:30:03Z",
+      "first_seen_at": "2026-12-21T11:50:07Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
+          "url": "https://www.barchart.com/story/news/9372761/a-8-6-billion-reason-to-buy-cloudflare-stock-now?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T20:30:03Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
+          "url": "https://finnhub.io/api/news?id=e086039cb9529f5154acfd0d8329c2dfc032d6715243e57953ffb0a13684b9ee",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-20T20:30:03Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "128169a3f02d",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -1177,7 +1178,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-20T13:37:23Z",
-      "first_seen_at": "2026-12-21T20:17:17Z",
+      "first_seen_at": "2026-12-21T21:00:19Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1214,7 +1215,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-19T18:25:02Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1249,7 +1250,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-19T05:44:42Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -1284,7 +1285,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-19T05:20:02Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base earnings 90",
@@ -1319,7 +1320,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-19T05:12:23Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1364,7 +1365,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-19T01:12:01Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -1400,7 +1401,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-18T21:41:58Z",
       "first_seen_at": "2026-12-18T22:17:38Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 5,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1474,7 +1475,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T21:36:39Z",
-      "first_seen_at": "2026-12-21T20:17:17Z",
+      "first_seen_at": "2026-12-21T21:00:19Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1653,7 +1654,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T20:06:18Z",
       "first_seen_at": "2026-12-21T20:17:17Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1696,7 +1697,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T19:19:00Z",
       "first_seen_at": "2026-12-21T19:34:26Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1729,7 +1730,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-20T17:13:00Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 3,
       "score_breakdown": [
         "base executive_statement 45",
@@ -1784,8 +1785,8 @@
       "summary_method": "extractive",
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
-      "is_new": true,
-      "cluster_size": 33,
+      "is_new": false,
+      "cluster_size": 36,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -2121,6 +2122,36 @@
           "published_at": "2026-12-21T18:38:41Z",
           "form": null,
           "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella warns costs of defending against AI hackers could impose ‘permanent tax on the world’",
+          "url": "https://finnhub.io/api/news?id=61476b6557492a42b040acc6e5a604194804ad2d6c53631e7a986fddbe2bd89d",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T18:38:41Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns AI Cyberattacks Could Impose a ‘Permanent Tax’ on Businesses - Android Headlines",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVUhZdGRJVkJPaHF5MTBJRDZoN1lkNkxaeXkxSGpVREFiT29tZy1abnRJTExKdERGLWxaLTdlb0ZzN2ozRXhwanVNbVQ2OFdaaWVNRFlpRXNTekNDV19aZEZhb01xNnBnWTdkb1NSR0w3RjZPT3BLTzdPaFR6R1ltTElUa1otNUhZdElqSXRvMzJRTTFLa2RubWxyOA?oc=5",
+          "publisher": "Android Headlines",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T19:47:33Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI could impose 'permanent tax' on cyber defense - Fox Business",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWkRWeWFYb3JnNFdVdzBta2drT25kRE1WRGp3ZVdSb1JZdWRjeVFSQkdsa1RjQWJMcHZOZEZGc2xkWnc0Q1RXWUZWNVgweTlNMFM0ekdHU3JmZmhFbTZ0TFZRV3hyMG9ZdkRURk1VSEhRMkVScFVlQ1R3RHliSHZ0TUExd25lbnRoekljQzRJWEJXSU9zall5aktqeTNqaENDYWhuV9IBqgFBVV95cUxPN1JIam84LXNhVUNwOF8xY0NQSWI3MkJnMy00VnB1YTdRLUNobHo2YXVPTFZTMWtVZTh3SnBVT0NuZlpuZ3l3WmRoMDBTMTBoUzFxNDJCZm1ZWU51TlRvaHotQ09IRG42NDlQVEpMSk5VT3RTMnFpY1BCTU5hc3lZLUhsV3FkNkJmY01PMlk3enlrM1hQRXZicFBxVEhHMkFCVXp6MWZBc2lpUQ?oc=5",
+          "publisher": "Fox Business",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T20:11:00Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -2139,7 +2170,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-20T06:05:48Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
@@ -2174,7 +2205,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-19T19:01:50Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 3,
       "score_breakdown": [
         "base executive_statement 45",
@@ -2228,7 +2259,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T17:59:00Z",
-      "first_seen_at": "2026-12-21T20:17:17Z",
+      "first_seen_at": "2026-12-21T21:00:19Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2411,7 +2442,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-18T13:10:33Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -2446,7 +2477,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-18T12:02:14Z",
       "first_seen_at": "2026-12-19T00:08:49Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -2481,7 +2512,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-17T12:59:00Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -2565,7 +2596,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-16T21:13:18Z",
       "first_seen_at": "2026-12-18T22:17:38Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base major_contract 70",
@@ -2665,7 +2696,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-16T19:17:25Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base guidance 90",
@@ -2928,7 +2959,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-20T17:03:00Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45",
@@ -2972,7 +3003,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-20T15:30:40Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45",
@@ -3016,7 +3047,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-20T12:05:46Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
@@ -3050,7 +3081,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-20T02:03:00Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45",
@@ -3094,7 +3125,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-19T18:05:00Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
@@ -3128,7 +3159,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-19T12:50:02Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
@@ -3162,7 +3193,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-19T05:49:00Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
@@ -3196,7 +3227,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-19T01:22:38Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
