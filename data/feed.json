@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T17:18:57Z",
+  "generated_at": "2026-12-21T18:00:33Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-21T17:18:57Z"
+    "end": "2026-12-21T18:00:33Z"
   },
   "source_health": [
     {
@@ -15,9 +15,11 @@
     },
     {
       "source": "google_news",
-      "status": "ok",
+      "status": "partial",
       "items_fetched": 99,
-      "errors": []
+      "errors": [
+        "http 429: IONQ"
+      ]
     },
     {
       "source": "yahoo_finance",
@@ -28,7 +30,7 @@
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 946,
+      "items_fetched": 950,
       "errors": []
     },
     {
@@ -672,6 +674,40 @@
       ]
     },
     {
+      "id": "a11282357768",
+      "ticker": "SHOP",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens",
+      "what_happened": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T17:16:17Z",
+      "first_seen_at": "2026-12-21T18:00:33Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ2FQWnN3NjE2Tl9GLV9DLWptME1zSGFXY21IZ0pOYk0wcWFuWURHTVI0ajg1MG9wekRsZWdCQ2c2dGpBbk1mTUFLQjFwdU1FWHBrdnphSFJyOVhIRzFmcTdlaVJ0NGw5Tnh0YTFNQmVDWXJKTjMzckRLR0JXRmlKTUtJaWJQV3hYX0x3U0hjMW9Dc2hCb3c2WmZsZXJMQjNGLVBMN3ZMNzdtdG5BZmoyZ2dkRUxjUFlQSkl6OEk3cDhPREVtVDZTSy1CVUZjdjZsN01Xc0x3?oc=5",
+          "publisher": "The Motley Fool",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T17:16:17Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "16e6a870c191",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -764,7 +800,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T17:18:57Z",
+      "first_seen_at": "2026-12-21T18:00:33Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -901,7 +937,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-21T17:18:57Z",
+      "first_seen_at": "2026-12-21T18:00:33Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1132,7 +1168,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-20T13:37:23Z",
-      "first_seen_at": "2026-12-21T17:18:57Z",
+      "first_seen_at": "2026-12-21T18:00:33Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1429,7 +1465,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T21:36:39Z",
-      "first_seen_at": "2026-12-21T17:18:57Z",
+      "first_seen_at": "2026-12-21T18:00:33Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1446,41 +1482,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-18T21:36:39Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "52e01e5d5b54",
-      "ticker": "CRWD",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-      "what_happened": "Micron stock tumbles after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T17:59:00Z",
-      "first_seen_at": "2026-12-21T17:18:57Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-          "url": "https://finnhub.io/api/news?id=665144c464778e72f174d4194b3407bf7f08f877845aef22faaf151b51ad77b9",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T17:59:00Z",
           "form": null,
           "accession": null
         }
@@ -1699,7 +1700,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
       "is_new": true,
-      "cluster_size": 26,
+      "cluster_size": 28,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -1773,6 +1774,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T04:43:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+          "url": "https://finnhub.io/api/news?id=75dcc11a6c55f374dded1c4d720383cbaa17f7e2a9aa127e4fa4ca96d1f30e58",
+          "publisher": "CNBC",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T05:55:35Z",
           "form": null,
           "accession": null
         },
@@ -1965,6 +1976,16 @@
           "published_at": "2026-12-21T16:12:29Z",
           "form": null,
           "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI could impose a ‘permanent tax’ on cybersecurity - Stuff",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXdJdXRTdzhwZks4elBaZVp3WE1qQUV6ZXYwcU1obHc1YlN5YWgtMXlXYWZHLXN1Q0ZlSUR6bVJOTElWZkVTQXVGMkMxS0t2bnhSZFRVaXdpVEs5Sk9KODlObzVQVUZRQW42eUY0RURVQ2NKQ256TThOajJWX2phQVVsaTVYWG4tNnhqMmVSS1BZc3BLTVNXU0dFZG0?oc=5",
+          "publisher": "Stuff",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T16:48:15Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -2053,6 +2074,41 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T02:40:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "52e01e5d5b54",
+      "ticker": "CRWD",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+      "what_happened": "Micron stock tumbles after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T17:59:00Z",
+      "first_seen_at": "2026-12-21T18:00:33Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+          "url": "https://finnhub.io/api/news?id=665144c464778e72f174d4194b3407bf7f08f877845aef22faaf151b51ad77b9",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T17:59:00Z",
           "form": null,
           "accession": null
         }
