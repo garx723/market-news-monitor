@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T20:05:54Z",
+  "generated_at": "2026-12-22T20:50:34Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T20:05:54Z"
+    "end": "2026-12-22T20:50:34Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 117,
+      "items_fetched": 119,
       "errors": []
     },
     {
@@ -28,7 +28,7 @@
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 976,
+      "items_fetched": 997,
       "errors": []
     },
     {
@@ -710,6 +710,42 @@
       ]
     },
     {
+      "id": "fc854af885c3",
+      "ticker": "CRWD",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+      "what_happened": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T20:26:51Z",
+      "first_seen_at": "2026-12-22T20:50:34Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ0NiSWk2MExlZEJseUZ3dEs1YmJxMHdCVWRTNWwxOG5iUE56NXJlalNBX2NrX3hUbXNjb1cyaUxhRVNtak00Zlk4Z3Y4M1FhbUVBdlY3d0tvNFhlZEQ5TTREOEtmQndWNHhBMk1zcmRMNTZJOENUTXhIV2l2cDRfSlJwbjJDZVlWTEJmZ1lhaWUzWk9ZSEJtbnU1Mm1kZC11WGc0MWVvNnBNQ0tuRndfTFlfWDVDeTNPSUdZOGYwelNiR19tYnM4dDJDNkpzRzVFVjhXSXMyajM?oc=5",
+          "publisher": "Investing.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T20:26:51Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "e47e822ac4d3",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -789,6 +825,40 @@
       ]
     },
     {
+      "id": "94636ff614e3",
+      "ticker": "NVDA",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Corporate Succession, Board Authority, And Delaware Governance Law Following The NVIDIA CEO Resignation",
+      "what_happened": "Corporate Succession, Board Authority, And Delaware Governance Law Following The NVIDIA CEO Resignation.",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T15:50:54Z",
+      "first_seen_at": "2026-12-22T20:50:34Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base exec_change_c_suite 80",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Corporate Succession, Board Authority, And Delaware Governance Law Following The NVIDIA CEO Resignation - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZG52WjZFaXlqUHAxZ1JNei00cjBMTFlXY2k4UXVDeHl2MllxUG5CWFYxM3IwX1ZscWhpTjd2OFdzTzNld19WN0hOREkwS2tXRWFMNFVUT240dTN5U0Q2Z1hyMlRBNTNkd0k0S2JHZ0FQSjB3X0szMzJMZS1hemRTa3lXMnlqWjNZcFY4Zm5rS2I3Nm9Sejhhb0N4bVUzamx6clRYWl8yd0Zsb01DMXljM1F2c3YxMHN1Y3JnazR4aERjeWVKRHk0TTNKdUJ6NjBnN3RFbm1DTEpVOVpEYXRLa0xybWEyY2ZrQXRZLXV6TGpsTzRjLUU1a1l6b0FDcmc?oc=5",
+          "publisher": "Legal 500",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T15:50:54Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "e9876248954d",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -846,7 +916,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-22T20:05:54Z",
+      "first_seen_at": "2026-12-22T20:50:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -880,7 +950,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-22T20:05:54Z",
+      "first_seen_at": "2026-12-22T20:50:34Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -924,7 +994,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-22T20:05:54Z",
+      "first_seen_at": "2026-12-22T20:50:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1348,7 +1418,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T20:05:54Z",
+      "first_seen_at": "2026-12-22T20:50:34Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1501,7 +1571,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-22T20:05:54Z",
+      "first_seen_at": "2026-12-22T20:50:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2067,49 +2137,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T08:49:17Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "808d31223fa6",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-      "what_happened": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T20:06:18Z",
-      "first_seen_at": "2026-12-21T20:17:17Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T20:06:18Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T20:06:18Z",
           "form": null,
           "accession": null
         }
@@ -3666,6 +3693,50 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "808d31223fa6",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
+      "what_happened": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T20:06:18Z",
+      "first_seen_at": "2026-12-21T20:17:17Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T20:06:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T20:06:18Z",
           "form": null,
           "accession": null
         }
