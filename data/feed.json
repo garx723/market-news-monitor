@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T21:24:16Z",
+  "generated_at": "2026-12-22T22:15:54Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-22T21:24:16Z"
+    "end": "2026-12-22T22:15:54Z"
   },
   "source_health": [
     {
@@ -22,21 +22,21 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 300,
+      "items_fetched": 302,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 998,
+      "items_fetched": 1024,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 1,
       "errors": [
-        "http 429 after 4 retries: NVDA"
+        "http 429 after 4 retries: PLTR"
       ]
     }
   ],
@@ -725,9 +725,10 @@
       "published_at": "2026-12-22T20:26:51Z",
       "first_seen_at": "2026-12-22T20:50:34Z",
       "is_new": false,
-      "cluster_size": 2,
+      "cluster_size": 3,
       "score_breakdown": [
         "base ma_definitive 85",
+        "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
         "capped at 60 (no primary source or tier-1 outlet)"
@@ -747,6 +748,16 @@
           "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T20:51:03Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+          "url": "https://finnhub.io/api/news?id=b530a02f169bf31dc910049d0d8ae6b85143520d1b8a142ab9aa9941ebd30088",
+          "publisher": "Yahoo",
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T20:51:03Z",
@@ -926,7 +937,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-22T21:24:16Z",
+      "first_seen_at": "2026-12-22T22:15:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -960,7 +971,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-22T21:24:16Z",
+      "first_seen_at": "2026-12-22T22:15:54Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1004,7 +1015,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-22T21:24:16Z",
+      "first_seen_at": "2026-12-22T22:15:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1342,10 +1353,13 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
-      "what_happened": "The contract is part of approximately $67 million in aggregate contract value Exascale has signed since its Nasdaq listing in August 2026 The two companies also plan to validate SUNON’s cooling solutions for AI data centers HOUSTON, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Exascale Labs Holdings Inc. (Nasdaq: XLAB) (“Exascale”), a next-generation AI infrastructure provider operating a software-defined GPU compute platform…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "Exascale and SUNON established a partner-owned model featuring an $8.2 million NVIDIA B300 cluster contract. The two companies also plan to validate SUNON's cooling solutions for AI data centers.",
+      "key_numbers": [
+        "$8.2 Million",
+        "approximately $67 million"
+      ],
+      "why_it_matters": "The transaction reflects ongoing enterprise deployment and commercial demand for NVIDIA's B300 hardware within AI data center infrastructure.",
+      "summary_method": "gemini",
       "published_at": "2026-12-21T13:30:00Z",
       "first_seen_at": "2026-12-21T13:47:43Z",
       "is_new": false,
@@ -1428,7 +1442,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T21:24:16Z",
+      "first_seen_at": "2026-12-22T22:15:54Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1581,7 +1595,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-22T21:24:16Z",
+      "first_seen_at": "2026-12-22T22:15:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
