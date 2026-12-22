@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T12:17:58Z",
+  "generated_at": "2026-12-22T13:27:44Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T12:17:58Z"
+    "end": "2026-12-22T13:27:44Z"
   },
   "source_health": [
     {
@@ -22,13 +22,13 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 256,
+      "items_fetched": 257,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 756,
+      "items_fetched": 758,
       "errors": []
     },
     {
@@ -36,7 +36,8 @@
       "status": "failed",
       "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: PLTR"
+        "http 503 after 4 retries: PLTR",
+        "http 429 after 4 retries: NVDA"
       ]
     }
   ],
@@ -710,6 +711,40 @@
       ]
     },
     {
+      "id": "e9876248954d",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
+      "what_happened": "SCHAFFHAUSEN, Switzerland, December 22, 2026--Aptiv PLC (NYSE: APTV), a global industrial technology company, today announced expanded collaboration with NVIDIA for commercial Yocto Project-based Linux to accelerate physical AI deployment at scale. This strategic collaboration enables customers to benefit from new Wind River Linux board support packages (BSPs) for NVIDIA Jetson Thor and Jetson Orin platforms, and…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T13:00:00Z",
+      "first_seen_at": "2026-12-22T13:27:44Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
+          "url": "https://finance.yahoo.com/technology/ai/articles/aptiv-expands-nvidia-collaboration-global-130000082.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T13:00:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "863d64e88dc0",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -956,40 +991,6 @@
       ]
     },
     {
-      "id": "8d321f64c963",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand",
-      "what_happened": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T13:10:47Z",
-      "first_seen_at": "2026-12-21T13:47:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaGtaakpocnlxdWFjeFdNSUdCYWRudTFoaXFTWjFkU2FCem5EdU83cWpieXdqY0ZqWnFBUlp2WGJwTWk2SVR5TXRRaU1CU0ZPMEFxTk5fVnQ3dzFWT1RNUXFneTlLWmp3LVJ6b0tFbkZRSG9jR092NEg0OE11Q3FCRHpCVndxa243dWJkdlJXN2dWWnB6d193Qjlkcm9zbzdpZHhta3lDSTJSVHk0ajdxMjd1bllGSHNNUVNEbGRiUGFHUUdINWVpNS1xNU0yeHNXOUhDbW90VQ?oc=5",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T13:10:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -1062,6 +1063,41 @@
       ]
     },
     {
+      "id": "8d321f64c963",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand",
+      "what_happened": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T13:10:47Z",
+      "first_seen_at": "2026-12-21T13:47:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaGtaakpocnlxdWFjeFdNSUdCYWRudTFoaXFTWjFkU2FCem5EdU83cWpieXdqY0ZqWnFBUlp2WGJwTWk2SVR5TXRRaU1CU0ZPMEFxTk5fVnQ3dzFWT1RNUXFneTlLWmp3LVJ6b0tFbkZRSG9jR092NEg0OE11Q3FCRHpCVndxa243dWJkdlJXN2dWWnB6d193Qjlkcm9zbzdpZHhta3lDSTJSVHk0ajdxMjd1bllGSHNNUVNEbGRiUGFHUUdINWVpNS1xNU0yeHNXOUhDbW90VQ?oc=5",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T13:10:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "4251ac75ea98",
       "ticker": "IONQ",
       "event_type": "M&A / Contract",
@@ -1075,7 +1111,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T12:17:58Z",
+      "first_seen_at": "2026-12-22T13:27:44Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1228,7 +1264,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-22T12:17:58Z",
+      "first_seen_at": "2026-12-22T13:27:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1786,7 +1822,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
       "is_new": false,
-      "cluster_size": 45,
+      "cluster_size": 46,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -2220,6 +2256,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T22:39:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft's CEO warns that artificial intelligence could impose a “permanent tax” on companies to defend against cyberattacks - Informat.ro",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT2haZmtra1hHdlU5QzNZNWRqdnM5YzBDS05leF9ibW1wMXF2UndBcFBoMTNTdFl3QVd4ZXBKckRrRXItLTlIOWlqTmprdjh0SnNEcElPT1VHX1VwOUpmSDFLbzU2OUhsb25hX3M1R3lSTGZpV09MVHZvWENGNjc4c2RfWnYxczRobnp4YXR6M3p6RllUdUNaYmh3?oc=5",
+          "publisher": "Informat.ro",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T06:21:53Z",
           "form": null,
           "accession": null
         },
@@ -3428,40 +3474,6 @@
       ]
     },
     {
-      "id": "1d9d5898ba6f",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Why Berkshire Still Doesn't Own Nvidia, and What CEO Greg Abel Said Instead",
-      "what_happened": "The world's most famous stock portfolio holds zero chip stocks.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-19T12:50:02Z",
-      "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Why Berkshire Still Doesn't Own Nvidia, and What CEO Greg Abel Said Instead",
-          "url": "https://finnhub.io/api/news?id=1423a76a39a38b03a3b2807a2e4c41c6f34d11bac3f5c984143f09dfa38cd0a0",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-19T12:50:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -3547,6 +3559,40 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "1d9d5898ba6f",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Why Berkshire Still Doesn't Own Nvidia, and What CEO Greg Abel Said Instead",
+      "what_happened": "The world's most famous stock portfolio holds zero chip stocks.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-19T12:50:02Z",
+      "first_seen_at": "2026-12-20T03:34:04Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Why Berkshire Still Doesn't Own Nvidia, and What CEO Greg Abel Said Instead",
+          "url": "https://finnhub.io/api/news?id=1423a76a39a38b03a3b2807a2e4c41c6f34d11bac3f5c984143f09dfa38cd0a0",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-19T12:50:02Z",
           "form": null,
           "accession": null
         }
