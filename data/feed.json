@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T19:17:42Z",
+  "generated_at": "2026-12-22T20:05:54Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T19:17:42Z"
+    "end": "2026-12-22T20:05:54Z"
   },
   "source_health": [
     {
@@ -16,25 +16,25 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 114,
+      "items_fetched": 117,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 292,
+      "items_fetched": 299,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 975,
+      "items_fetched": 976,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 1,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
         "http 429 after 4 retries: NVDA"
       ]
@@ -846,7 +846,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-22T19:17:42Z",
+      "first_seen_at": "2026-12-22T20:05:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -880,7 +880,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-22T19:17:42Z",
+      "first_seen_at": "2026-12-22T20:05:54Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -924,7 +924,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-22T19:17:42Z",
+      "first_seen_at": "2026-12-22T20:05:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1348,7 +1348,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T19:17:42Z",
+      "first_seen_at": "2026-12-22T20:05:54Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1501,7 +1501,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-22T19:17:42Z",
+      "first_seen_at": "2026-12-22T20:05:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2110,39 +2110,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T20:06:18Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "da2b62a5d5db",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust",
-      "what_happened": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T19:19:00Z",
-      "first_seen_at": "2026-12-21T19:34:26Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVW5idXFxS3l1SDVpXzZnMFZOU1Q5Vm9BSTd2d3V4Ty1GLUhhc201dC1zNzkyc3pzYURYb2Q1SkpOR2IxUzBLLXBGN1JtOG04ajV6QWV3OGRuWHVVSzdjRjR1SDcxNV9vbWRrb3RsRXdjZjlWczFnaGp0SjVkb3ZwYklOWElmNDRhamFxekxhcGc?oc=5",
-          "publisher": "Business Insider",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T19:19:00Z",
           "form": null,
           "accession": null
         }
@@ -3699,6 +3666,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "da2b62a5d5db",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust",
+      "what_happened": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T19:19:00Z",
+      "first_seen_at": "2026-12-21T19:34:26Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVW5idXFxS3l1SDVpXzZnMFZOU1Q5Vm9BSTd2d3V4Ty1GLUhhc201dC1zNzkyc3pzYURYb2Q1SkpOR2IxUzBLLXBGN1JtOG04ajV6QWV3OGRuWHVVSzdjRjR1SDcxNV9vbWRrb3RsRXdjZjlWczFnaGp0SjVkb3ZwYklOWElmNDRhamFxekxhcGc?oc=5",
+          "publisher": "Business Insider",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T19:19:00Z",
           "form": null,
           "accession": null
         }
