@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T16:26:39Z",
+  "generated_at": "2026-12-22T17:23:00Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T16:26:39Z"
+    "end": "2026-12-22T17:23:00Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 24,
+      "items_fetched": 23,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 117,
+      "items_fetched": 115,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 276,
+      "items_fetched": 283,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 899,
+      "items_fetched": 913,
       "errors": []
     },
     {
@@ -36,7 +36,7 @@
       "status": "failed",
       "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: NVDA"
+        "http 429 after 4 retries: CRWD"
       ]
     }
   ],
@@ -767,7 +767,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-22T16:26:39Z",
+      "first_seen_at": "2026-12-22T17:23:00Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -792,6 +792,40 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T12:27:22Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "66c84a5678c6",
+      "ticker": "VRT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
+      "what_happened": "Vertiv stock remains a \"Buy\": Shares look too cheap despite AI spending anxiety, with a three-year Infineon power chip supply agreement support",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T11:41:16Z",
+      "first_seen_at": "2026-12-22T17:23:00Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
+          "url": "https://finnhub.io/api/news?id=0196ead7b892c60ff8bdf117aaa8536c3e0cc387c725e54dcf3b14b6666c4ed4",
+          "publisher": "SeekingAlpha",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T11:41:16Z",
           "form": null,
           "accession": null
         }
@@ -989,50 +1023,6 @@
       ]
     },
     {
-      "id": "a11282357768",
-      "ticker": "SHOP",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens",
-      "what_happened": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T17:16:17Z",
-      "first_seen_at": "2026-12-21T18:00:33Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ2FQWnN3NjE2Tl9GLV9DLWptME1zSGFXY21IZ0pOYk0wcWFuWURHTVI0ajg1MG9wekRsZWdCQ2c2dGpBbk1mTUFLQjFwdU1FWHBrdnphSFJyOVhIRzFmcTdlaVJ0NGw5Tnh0YTFNQmVDWXJKTjMzckRLR0JXRmlKTUtJaWJQV3hYX0x3U0hjMW9Dc2hCb3c2WmZsZXJMQjNGLVBMN3ZMNzdtdG5BZmoyZ2dkRUxjUFlQSkl6OEk3cDhPREVtVDZTSy1CVUZjdjZsN01Xc0x3?oc=5",
-          "publisher": "The Motley Fool",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T17:16:17Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1BScEF6TU1SWnZld0pkdTVmVjV0cm1neUhJSThHclhRQkQwc3NvbUE3ODN6ZjVaUVYxSEVhQnVjeTYwR2lBcnI5SWlKdXItcnhuWGMtVkIwMGdvc0ppTGNGaWwxNnZFcldEWDFzeVdqNERuMExsVGctTXVhTVlGbzJPWmNiVFFTMWZhNFR6QWh2OTN6NGdRTmRIY09paUg4TXVUWWxfX3dsTGY3LThUVXp0Y2dNS01UYkE?oc=5",
-          "publisher": "Nasdaq",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T17:36:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -1101,6 +1091,85 @@
           "published_at": "2026-12-10T02:05:42Z",
           "form": "8-K",
           "accession": "0001769628-26-000490"
+        }
+      ]
+    },
+    {
+      "id": "3316301e38bb",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Jensen Huang Texted Lutnick: “$40 Billion of Sales Gone” Over Licenses. China Is Now Upside for Nvidia, Not Risk",
+      "what_happened": "Key TakeawaysCommerce Secretary Howard Lutnick told senators on Dec. 17 that Nvidia CEO Jensen Huang texted him to say the H200 export licenses cost Nvidia $40 billion of sales",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T16:36:54Z",
+      "first_seen_at": "2026-12-22T17:23:00Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "Jensen Huang Texted Lutnick: “$40 Billion of Sales Gone” Over Licenses. China Is Now Upside for Nvidia, Not Risk",
+          "url": "https://www.tikr.com/blog/jensen-huang-texted-lutnick-40-billion-of-sales-gone-over-licenses-china-is-now-upside-for-nvidia-not-risk?ref=yahoofinance&tlnk=yf-261222-vpgrf536&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T16:36:54Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "a11282357768",
+      "ticker": "SHOP",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens",
+      "what_happened": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T17:16:17Z",
+      "first_seen_at": "2026-12-21T18:00:33Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ2FQWnN3NjE2Tl9GLV9DLWptME1zSGFXY21IZ0pOYk0wcWFuWURHTVI0ajg1MG9wekRsZWdCQ2c2dGpBbk1mTUFLQjFwdU1FWHBrdnphSFJyOVhIRzFmcTdlaVJ0NGw5Tnh0YTFNQmVDWXJKTjMzckRLR0JXRmlKTUtJaWJQV3hYX0x3U0hjMW9Dc2hCb3c2WmZsZXJMQjNGLVBMN3ZMNzdtdG5BZmoyZ2dkRUxjUFlQSkl6OEk3cDhPREVtVDZTSy1CVUZjdjZsN01Xc0x3?oc=5",
+          "publisher": "The Motley Fool",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T17:16:17Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1BScEF6TU1SWnZld0pkdTVmVjV0cm1neUhJSThHclhRQkQwc3NvbUE3ODN6ZjVaUVYxSEVhQnVjeTYwR2lBcnI5SWlKdXItcnhuWGMtVkIwMGdvc0ppTGNGaWwxNnZFcldEWDFzeVdqNERuMExsVGctTXVhTVlGbzJPWmNiVFFTMWZhNFR6QWh2OTN6NGdRTmRIY09paUg4TXVUWWxfX3dsTGY3LThUVXp0Y2dNS01UYkE?oc=5",
+          "publisher": "Nasdaq",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T17:36:00Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1199,7 +1268,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T16:26:39Z",
+      "first_seen_at": "2026-12-22T17:23:00Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1352,7 +1421,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-22T16:26:39Z",
+      "first_seen_at": "2026-12-22T17:23:00Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
