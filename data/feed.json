@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T13:27:44Z",
+  "generated_at": "2026-12-22T14:26:35Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T13:27:44Z"
+    "end": "2026-12-22T14:26:35Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 108,
+      "items_fetched": 110,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 257,
+      "items_fetched": 267,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 758,
+      "items_fetched": 805,
       "errors": []
     },
     {
@@ -36,7 +36,7 @@
       "status": "failed",
       "items_fetched": 0,
       "errors": [
-        "http 503 after 4 retries: PLTR",
+        "timeout after 4 retries: PLTR",
         "http 429 after 4 retries: NVDA"
       ]
     }
@@ -745,6 +745,74 @@
       ]
     },
     {
+      "id": "a34175ba1aab",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
+      "what_happened": "Cognizant Technology Solutions Corporation (NASDAQ:CTSH) is expanding its collaboration with Palo Alto Networks, Inc. (NASDAQ:PANW) to help businesses secure artificial intelligence systems against threats throughout their development and deployment. The expanded partnership brings Palo Alto Networks’ Prisma AIRS platform into Cognizant’s Secure AI Services, extending security coverage across AI development, live…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T12:27:22Z",
+      "first_seen_at": "2026-12-22T14:26:35Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-turns-palo-alto-networks-122722951.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T12:27:22Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "a2459d052dd4",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "CoreWeave Partners With Bastille To Implement Wireless Intrusion Detection Systems At Select Data Center Locations",
+      "what_happened": "The capability will extend CoreWeave’s physical and logical security offering with continuous monitoring of the wireless environment.Model development across frontier labs, enterprises, and AI-native companies depends",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T09:01:50Z",
+      "first_seen_at": "2026-12-22T14:26:35Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "CoreWeave Partners With Bastille To Implement Wireless Intrusion Detection Systems At Select Data Center Locations",
+          "url": "https://finnhub.io/api/news?id=772a88b65302e84f86bdb3d8f74044461eb7feff5c6a6ba8fd61476175b0ad4c",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T09:01:50Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "863d64e88dc0",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -946,51 +1014,6 @@
       ]
     },
     {
-      "id": "16e6a870c191",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
-      "what_happened": "The contract is part of approximately $67 million in aggregate contract value Exascale has signed since its Nasdaq listing in August 2026 The two companies also plan to validate SUNON’s cooling solutions for AI data centers HOUSTON, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Exascale Labs Holdings Inc. (Nasdaq: XLAB) (“Exascale”), a next-generation AI infrastructure provider operating a software-defined GPU compute platform…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T13:30:00Z",
-      "first_seen_at": "2026-12-21T13:47:43Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
-          "url": "https://finance.yahoo.com/technology/ai/articles/exascale-sunon-establish-partner-owned-133000225.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T13:30:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
-          "url": "https://finnhub.io/api/news?id=72d92c57c9fa7bec7ec6829bfd21800f41b1f2c30068f7fa1eb1080aa40c1c10",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T13:30:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -1063,6 +1086,52 @@
       ]
     },
     {
+      "id": "16e6a870c191",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
+      "what_happened": "The contract is part of approximately $67 million in aggregate contract value Exascale has signed since its Nasdaq listing in August 2026 The two companies also plan to validate SUNON’s cooling solutions for AI data centers HOUSTON, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Exascale Labs Holdings Inc. (Nasdaq: XLAB) (“Exascale”), a next-generation AI infrastructure provider operating a software-defined GPU compute platform…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T13:30:00Z",
+      "first_seen_at": "2026-12-21T13:47:43Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exascale-sunon-establish-partner-owned-133000225.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T13:30:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
+          "url": "https://finnhub.io/api/news?id=72d92c57c9fa7bec7ec6829bfd21800f41b1f2c30068f7fa1eb1080aa40c1c10",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T13:30:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "8d321f64c963",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -1111,7 +1180,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T13:27:44Z",
+      "first_seen_at": "2026-12-22T14:26:35Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1264,7 +1333,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-22T13:27:44Z",
+      "first_seen_at": "2026-12-22T14:26:35Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1643,6 +1712,39 @@
       ]
     },
     {
+      "id": "b38bf7caab94",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
+      "what_happened": "In a year-end message to employees, Huang argued that AI accessibility and safety can coexist as OpenAI and Anthropic impose new limits",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T14:22:27Z",
+      "first_seen_at": "2026-12-22T14:26:35Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
+          "url": "https://www.ibtimes.com/jensen-huang-defends-open-ai-access-3811162?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T14:22:27Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "53703a34b755",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -1822,7 +1924,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
       "is_new": false,
-      "cluster_size": 46,
+      "cluster_size": 47,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -2286,6 +2388,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T10:16:16Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI could drive up the price of staying safe - Help Net Security",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORzVUTkstVkhLckxVbFlYSF9Eako1N21HSUR4bnIzSE1GMEgzdDZfX1BLamxWOFBRSkM1V2stY1phZkNWeVJuMlpEaHBvRDJ4SzIweUtUWloycFJQRkkzTl9iN3JndlBkUjJBa3lRajVCTGpOYzBQNU5JNS05c0NSRzlRRE93OXhXbmlNRTdnUGc3U0d3X0tiUjJwckFDbGNOVXc?oc=5",
+          "publisher": "Help Net Security",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T12:27:55Z",
           "form": null,
           "accession": null
         }
