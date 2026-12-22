@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T18:17:05Z",
+  "generated_at": "2026-12-22T19:17:42Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T18:17:05Z"
+    "end": "2026-12-22T19:17:42Z"
   },
   "source_health": [
     {
@@ -16,27 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 112,
+      "items_fetched": 114,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 288,
+      "items_fetched": 292,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 957,
+      "items_fetched": 975,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 1,
       "errors": [
-        "http 429 after 4 retries: CRWD"
+        "http 429 after 4 retries: NVDA"
       ]
     }
   ],
@@ -725,7 +725,7 @@
       "published_at": "2026-12-22T17:45:53Z",
       "first_seen_at": "2026-12-22T18:17:05Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base guidance 90",
         "capped at 60 (no primary source or tier-1 outlet)"
@@ -736,6 +736,16 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T17:45:53Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
+          "url": "https://finnhub.io/api/news?id=3dd2c95ec22b4d4cfce2309bedcdbdc4597c73b5d3c377dd069a395667753d2d",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T17:45:53Z",
           "form": null,
@@ -823,6 +833,40 @@
       ]
     },
     {
+      "id": "f089f2a86d97",
+      "ticker": "ZS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Zscaler Stock: Powerful Catalysts That Could Drive Growth in 2027",
+      "what_happened": "Explosive cybersecurity demand, growing quantum computing threats, strong earnings growth and CrowdStrike’s proposed acquisition are putting Zscaler stock in the spotlight",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T12:46:57Z",
+      "first_seen_at": "2026-12-22T19:17:42Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Zscaler Stock: Powerful Catalysts That Could Drive Growth in 2027",
+          "url": "https://www.barchart.com/story/news/9393094/zscaler-stock-powerful-catalysts-that-could-drive-growth-in-2027?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T12:46:57Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a34175ba1aab",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -836,7 +880,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-22T18:17:05Z",
+      "first_seen_at": "2026-12-22T19:17:42Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -880,7 +924,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-22T18:17:05Z",
+      "first_seen_at": "2026-12-22T19:17:42Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1304,7 +1348,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T18:17:05Z",
+      "first_seen_at": "2026-12-22T19:17:42Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1457,7 +1501,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-22T18:17:05Z",
+      "first_seen_at": "2026-12-22T19:17:42Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1659,41 +1703,6 @@
       ]
     },
     {
-      "id": "7f724e9a157c",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
-      "what_happened": "Recent commentary suggests that now is the time to buy Nvidia stock on a dip while the opportunity is favorable.",
-      "key_numbers": [],
-      "why_it_matters": "The text highlights positive market sentiment encouraging investors to consider acquiring Nvidia shares during price dips.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-19T18:25:02Z",
-      "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
-          "url": "https://finnhub.io/api/news?id=35ab06808ebc3c4e900a38eaf1a14da66298136c2c7c0f240b75f5752416fbc0",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-19T18:25:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "5e95bd967257",
       "ticker": "PANW",
       "event_type": "Executive Change",
@@ -1851,7 +1860,7 @@
       "published_at": "2026-12-22T17:52:34Z",
       "first_seen_at": "2026-12-22T18:17:05Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
       ],
@@ -1861,6 +1870,16 @@
           "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T17:52:34Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+          "url": "https://finnhub.io/api/news?id=fd194b0036ae4f7adcb7447f992c8afc470b3942cb2dfa04fd9f70cb84bfb92c",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T17:52:34Z",
           "form": null,
@@ -1960,7 +1979,7 @@
       "published_at": "2026-12-22T11:01:40Z",
       "first_seen_at": "2026-12-22T11:28:30Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
       ],
@@ -1972,6 +1991,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T11:01:40Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOHRKckFwZ1haeVh5YjVQUU8xelBnUGFuSzRPeG9FMVhpVVUtZXZZTmExOVJSRmhQNnNPdWswWlBvMWtvQ3FDZFYyc1Zpd1pKT0JWak1FTmdpZXR0SUU3V2dOX0l4T2NreHo1eGF6bGtjeWZqX05lOGFUcVBCYUk4NUw3aGJHZkJuMUpPREhPblVxQkZfQ29hTExsMlhNcTFNSlhVUjI2bFZFYnRmaUpFMGZXTkdEUm9KRUw4YjhWdWZzQ2xGUnFRaEZZLTJmLV9jZGhRbmhwdGVPakRRMTIxR3hQSDR6bmQyLVHSAe8BQVVfeXFMTWtrdDhzeW9XZWQ3TXY5dHo5aXVFaUdRTnV3RXdaMGtjVkg4X05KbHFsQ3JQd05SSG1YcnN3MzdlbG5VTjNuQ0hkU2pDcmxXS3E0cTZtWE5CLUdsZ0t4SW8xbTJyWDJmSjAyOWk3SmE3UkhaUzJGb3dMcVBTdjB1OEhZX29HT2c2S2N2QlpDbGxYdG45a1VBY0ptOGZkaEIyMXY2SVBWYTNueDNlWExJTXlnS1ZLN1ZpTnRMX3liYWhObThBbWV4WGRsZGt6dlF0UDVFTTRCWU1ySzFaUHRtZ3dnRzQycjJsNlM0bTZkVDg?oc=5",
+          "publisher": "Hindustan Times",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T18:14:58Z",
           "form": null,
           "accession": null
         }
@@ -2128,10 +2157,10 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price",
-      "what_happened": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price.",
+      "what_happened": "Law firm Sadis & Goldberg is investigating the proposed merger of Zscaler with CrowdStrike Holdings regarding potential breaches of fiduciary duties and unfair pricing.",
       "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
+      "why_it_matters": "Legal investigations into transaction terms introduce regulatory and litigation uncertainty for shareholders of both companies.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T15:00:00Z",
       "first_seen_at": "2026-12-22T16:26:39Z",
       "is_new": true,
@@ -2751,55 +2780,35 @@
       ]
     },
     {
-      "id": "91ea19bdc50b",
-      "ticker": "NET",
-      "event_type": "Executive Statement",
+      "id": "7f724e9a157c",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 40,
       "tier": "Low",
-      "headline": "Cloudflare CEO sees two years of AI-driven cyber disruption ahead",
-      "what_happened": "Cloudflare CEO sees two years of AI-driven cyber disruption ahead.",
+      "headline": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
+      "what_happened": "Recent commentary suggests that now is the time to buy Nvidia stock on a dip while the opportunity is favorable.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-19T19:01:50Z",
+      "why_it_matters": "The text highlights positive market sentiment encouraging investors to consider acquiring Nvidia shares during price dips.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-19T18:25:02Z",
       "first_seen_at": "2026-12-20T03:34:04Z",
       "is_new": false,
-      "cluster_size": 3,
+      "cluster_size": 1,
       "score_breakdown": [
-        "base executive_statement 45",
-        "+5 corroborated by 3+ distinct publishers",
-        "-10 older than 24 hours"
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Cloudflare CEO sees two years of AI-driven cyber disruption ahead - dukagjini.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWNiWlJXblh6dWU0RW5Vc05YeFQzRGFobzNlZ0daSHVzUFZJQm13aVJMVm9YTmhqNkkxSUdsWkRocDBRVzI1dWtlLWF4VzVvZGt2WFY3YkZQUEhLTVcxS284b0dYTnAtcHNBT1JGbjJCQl9zb1Q3UUNGTWh1ZVM3bHhkdHdUYjlzcDFoWDJNXzVPTF9MeExVRDlqSjE0NmpvZUE?oc=5",
-          "publisher": "dukagjini.com",
+          "title": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
+          "url": "https://finnhub.io/api/news?id=35ab06808ebc3c4e900a38eaf1a14da66298136c2c7c0f240b75f5752416fbc0",
+          "publisher": "Yahoo",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-19T19:01:50Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cloudflare CEO Sees 2 Years of AI Cyber Disruption - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZEdsUVA2QzRHb19BOTBVZnFzMUw0QTdQZTRnSUlUWWNnd0lPdWEwMUN0TWM4eUxWUXh1MWw2aENLRnUtcHVhR3NiaktraG80VXdCNGVkUXN5Y25LR1F1a2w0Q0ZLTTE4TGo1SmpjTU9jcklGMXk5c0M4MVQyR0ozZXA4ZlYxNWhKRnYwWFFySnM3U1U?oc=5",
-          "publisher": "shattered.io",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-20T00:18:14Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cloudflare CEO warns of AI-driven cyber threats - SC Media",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUmZNeTY4UU9XQjBfZzFRcl9rM0FaN3l0U0xUc3llTFNOSGZKYnc0ZXZwaC1wZG5YejAwRklnTlZEX0pabGpwUUhSRWYtMEdoZEFBbG9VQ1FlUXVXQS0wUXM0X1ZXSUVORklqX1VpdWdkREc4dE1HTGs1VkNFdllDV3JXcw?oc=5",
-          "publisher": "SC Media",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T02:40:00Z",
+          "published_at": "2026-12-19T18:25:02Z",
           "form": null,
           "accession": null
         }
@@ -3925,6 +3934,61 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T15:05:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "91ea19bdc50b",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 30,
+      "tier": "Low",
+      "headline": "Cloudflare CEO sees two years of AI-driven cyber disruption ahead",
+      "what_happened": "Cloudflare CEO sees two years of AI-driven cyber disruption ahead.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-19T19:01:50Z",
+      "first_seen_at": "2026-12-20T03:34:04Z",
+      "is_new": false,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cloudflare CEO sees two years of AI-driven cyber disruption ahead - dukagjini.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWNiWlJXblh6dWU0RW5Vc05YeFQzRGFobzNlZ0daSHVzUFZJQm13aVJMVm9YTmhqNkkxSUdsWkRocDBRVzI1dWtlLWF4VzVvZGt2WFY3YkZQUEhLTVcxS284b0dYTnAtcHNBT1JGbjJCQl9zb1Q3UUNGTWh1ZVM3bHhkdHdUYjlzcDFoWDJNXzVPTF9MeExVRDlqSjE0NmpvZUE?oc=5",
+          "publisher": "dukagjini.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-19T19:01:50Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cloudflare CEO Sees 2 Years of AI Cyber Disruption - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZEdsUVA2QzRHb19BOTBVZnFzMUw0QTdQZTRnSUlUWWNnd0lPdWEwMUN0TWM4eUxWUXh1MWw2aENLRnUtcHVhR3NiaktraG80VXdCNGVkUXN5Y25LR1F1a2w0Q0ZLTTE4TGo1SmpjTU9jcklGMXk5c0M4MVQyR0ozZXA4ZlYxNWhKRnYwWFFySnM3U1U?oc=5",
+          "publisher": "shattered.io",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-20T00:18:14Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cloudflare CEO warns of AI-driven cyber threats - SC Media",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUmZNeTY4UU9XQjBfZzFRcl9rM0FaN3l0U0xUc3llTFNOSGZKYnc0ZXZwaC1wZG5YejAwRklnTlZEX0pabGpwUUhSRWYtMEdoZEFBbG9VQ1FlUXVXQS0wUXM0X1ZXSUVORklqX1VpdWdkREc4dE1HTGs1VkNFdllDV3JXcw?oc=5",
+          "publisher": "SC Media",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T02:40:00Z",
           "form": null,
           "accession": null
         }
