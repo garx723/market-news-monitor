@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T14:28:02Z",
+  "generated_at": "2026-12-23T15:25:26Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-23T14:28:02Z"
+    "end": "2026-12-23T15:25:26Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 109,
+      "items_fetched": 117,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 329,
+      "items_fetched": 332,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1126,
+      "items_fetched": 1134,
       "errors": []
     },
     {
@@ -36,7 +36,7 @@
       "status": "failed",
       "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: NVDA"
+        "http 429 after 4 retries: PANW"
       ]
     }
   ],
@@ -47,7 +47,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 95,
+      "materiality": 100,
       "tier": "Critical",
       "headline": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
       "what_happened": "Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra Security, a pioneer in agentic offensive security, to unite AI-powered offense and defense in one platform. Terra's agent swarms attack like real adversaries, chaining exploits across surfaces and exploiting business context at machine speed, safely in production.",
@@ -57,10 +57,11 @@
       "published_at": "2026-12-23T14:00:00Z",
       "first_seen_at": "2026-12-23T14:28:02Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 6,
       "score_breakdown": [
         "base ma_definitive 85",
-        "+10 primary source (SEC filing or company release)"
+        "+10 primary source (SEC filing or company release)",
+        "+5 corroborated by 3+ distinct publishers"
       ],
       "sources": [
         {
@@ -74,12 +75,52 @@
           "accession": null
         },
         {
+          "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders - Palo Alto Networks",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOXYwV3RRdlVQb2x0RTNGX2RNUFlhNmJzeWdsVVVxa3Y5MmFqYkhBMmh2aG9TX2QzTkFsR0pXUE16V2ZBOG1rOVdST3EyaE1fLUo2MmNkR056bElPOEdGVHFMRWQydjlicThLR1BYVGR1ejJWQnhlRm1HeTcyR25uSkdSZ3FtOUZ0aGM2c0FKMnhiUE1na3c0c21xaTBjYjU2N0p1eXJHVTdJSHIzd2hzV0w3Yy1VeXczdEZtNE5XRXRNUXY2OGlFX1M0SkpPSXB0RW92ZlI2RTJIOVUxZTM0?oc=5",
+          "publisher": "Palo Alto Networks",
+          "role": "secondary",
+          "kind": "press_release",
+          "published_at": "2026-12-23T15:06:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
           "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-140000671.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T14:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to acquire Terra Security (PANW) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTG5QOU5aanBFUWRlSF9sVGJNOS0wc2JhbWx2NmNPZ0poQ0JER1NxZVRVU0l3ZXZPbV91azZpbFFxaS1nTldvcjNoQ1hHbjFvNm1oZEsxNnpkLUpiU3A5X1ZTdndNZW41MU9pWjZYWUtmeUNQSHZkVDhuMUlMQmtyX3YzZWlzbWNzeEE?oc=5",
+          "publisher": "Seeking Alpha",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:05:25Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security as AI-Powered Cyberattacks Accelerate - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmF4MEk5U0xBQXlJMUItUGczWWRfaVVWTlB4UW5oOENtVnBHLUtLSWJmcDFKNWhmOWJSOXYyWko3QW5ERW43ZjFKeW4zbVRHelhLb0dLOEVOeFNsdEpQaTRLRU4zTkxQdURGNkdfYnJfM0FjTFZVVDg2Q3lyODMxV21qRzBJWVNDM2J4a0FJamJNRXFpM196Nk9wY0dLQVVMYTZtNTJFVHNLdGZkRUM3cWd3?oc=5",
+          "publisher": "TipRanks",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:48:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks To Acquire Terra Security To Unite AI-powered Offense, Defense In One Platform - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0RMdEozX1dLclNBcnhOcWt5NDkwY2h2dWNaVUxJRXRvZDhybTF4QmVWQjVVd0NKR2E3X0xlSm1yMUl2bEtlamZfbGw0bENaVXNLQjJMSTV5RTRQME5wTmtIaGZNRXNQb01pZHc4VFlsSTJkRWRnODU5OFFyYXNzS0FIT1gtM2VsVTJQVzItSnRSVnhRMTFNZS1ybW9Sc2VqeEZULVBYMXVLSnlCdU4ySmJUeUdDQWk3Z1Y0?oc=5",
+          "publisher": "Nasdaq",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T15:03:00Z",
           "form": null,
           "accession": null
         }
@@ -803,7 +844,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-23T14:28:02Z",
+      "first_seen_at": "2026-12-23T15:25:26Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1136,7 +1177,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T14:28:02Z",
+      "first_seen_at": "2026-12-23T15:25:26Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1181,7 +1222,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-23T14:28:02Z",
+      "first_seen_at": "2026-12-23T15:25:26Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1226,7 +1267,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-23T14:28:02Z",
+      "first_seen_at": "2026-12-23T15:25:26Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1586,7 +1627,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-23T14:28:02Z",
+      "first_seen_at": "2026-12-23T15:25:26Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1739,7 +1780,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-23T14:28:02Z",
+      "first_seen_at": "2026-12-23T15:25:26Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2432,40 +2473,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T06:02:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "777a063c899d",
-      "ticker": "CRWD",
-      "event_type": "Other",
-      "sentiment": "Negative",
-      "watch": true,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price",
-      "what_happened": "Law firm Sadis & Goldberg is investigating the proposed merger of Zscaler with CrowdStrike Holdings regarding potential breaches of fiduciary duties and unfair pricing.",
-      "key_numbers": [],
-      "why_it_matters": "Legal investigations into transaction terms introduce regulatory and litigation uncertainty for shareholders of both companies.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T15:00:00Z",
-      "first_seen_at": "2026-12-22T16:26:39Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+10 primary source (SEC filing or company release)"
-      ],
-      "sources": [
-        {
-          "title": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price - PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTFiUkgySzNtVEQ1SllBQng4emtVN2dzSlJsMHFyZGpnZS1xSVFlZ0Vobnl3NTNUdXRnaVhSTUduQWswcWZwNWtrOVAzdUdmaElReUZRMXkwV2pnNm5WOUQtR2VJcVcyNHVFQzl3X0taYU1GUWlxYVdOSUQxbGJyamFsSndWUXpMbklod01aUmY1Y0RLZldZdzRXcW0yVkMzVXVjRjM1RWFZOTZ2cUNXTldyaXRDNTk5YmUxbFE4SWp2Yi1KbWVpRjQ2VFEtYlFpNkFYTExoWnVGam9Tc3dzeWtBVFJycVhfVEh6WTduRVFjYXV1eko2S2xqQ0QtTUowMlR3YmVEc1NOUVJxbDIwYW9tWElMZEY0QmdKelBPSFo3UnJKTFFSMUg3dVc1YWszX3lB?oc=5",
-          "publisher": "PR Newswire",
-          "role": "primary",
-          "kind": "press_release",
-          "published_at": "2026-12-22T15:00:00Z",
           "form": null,
           "accession": null
         }
@@ -4336,33 +4343,35 @@
       ]
     },
     {
-      "id": "3b06d02349cc",
-      "ticker": "NVDA",
+      "id": "777a063c899d",
+      "ticker": "CRWD",
       "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
+      "sentiment": "Negative",
+      "watch": true,
       "materiality": 30,
       "tier": "Low",
-      "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
-      "what_happened": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks.",
+      "headline": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price",
+      "what_happened": "Law firm Sadis & Goldberg is investigating the proposed merger of Zscaler with CrowdStrike Holdings regarding potential breaches of fiduciary duties and unfair pricing.",
       "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T15:05:53Z",
-      "first_seen_at": "2026-12-22T15:24:05Z",
+      "why_it_matters": "Legal investigations into transaction terms introduce regulatory and litigation uncertainty for shareholders of both companies.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T15:00:00Z",
+      "first_seen_at": "2026-12-22T16:26:39Z",
       "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
-        "base other 30"
+        "base other 30",
+        "+10 primary source (SEC filing or company release)",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
-          "publisher": "Reuters",
+          "title": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price - PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTFiUkgySzNtVEQ1SllBQng4emtVN2dzSlJsMHFyZGpnZS1xSVFlZ0Vobnl3NTNUdXRnaVhSTUduQWswcWZwNWtrOVAzdUdmaElReUZRMXkwV2pnNm5WOUQtR2VJcVcyNHVFQzl3X0taYU1GUWlxYVdOSUQxbGJyamFsSndWUXpMbklod01aUmY1Y0RLZldZdzRXcW0yVkMzVXVjRjM1RWFZOTZ2cUNXTldyaXRDNTk5YmUxbFE4SWp2Yi1KbWVpRjQ2VFEtYlFpNkFYTExoWnVGam9Tc3dzeWtBVFJycVhfVEh6WTduRVFjYXV1eko2S2xqQ0QtTUowMlR3YmVEc1NOUVJxbDIwYW9tWElMZEY0QmdKelBPSFo3UnJKTFFSMUg3dVc1YWszX3lB?oc=5",
+          "publisher": "PR Newswire",
           "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T15:05:53Z",
+          "kind": "press_release",
+          "published_at": "2026-12-22T15:00:00Z",
           "form": null,
           "accession": null
         }
@@ -4987,6 +4996,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T04:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "3b06d02349cc",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+      "what_happened": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T15:05:53Z",
+      "first_seen_at": "2026-12-22T15:24:05Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
+          "publisher": "Reuters",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T15:05:53Z",
           "form": null,
           "accession": null
         }
