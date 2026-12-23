@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T22:15:59Z",
+  "generated_at": "2026-12-23T22:58:12Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-23T21:00:00Z",
-    "end": "2026-12-23T22:15:59Z"
+    "end": "2026-12-23T22:58:12Z"
   },
   "source_health": [
     {
@@ -16,27 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 115,
+      "items_fetched": 116,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 344,
+      "items_fetched": 343,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1241,
+      "items_fetched": 1249,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 3,
       "errors": [
-        "http 429 after 4 retries: CRWD"
+        "http 429 after 4 retries: NVDA"
       ]
     }
   ],
@@ -57,7 +57,7 @@
       "published_at": "2026-12-21T17:31:52Z",
       "first_seen_at": "2026-12-22T11:28:30Z",
       "is_new": false,
-      "cluster_size": 15,
+      "cluster_size": 16,
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
@@ -212,6 +212,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T15:58:34Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to buy offensive AI security startup Terra Security - CyberScoop",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMkRtNEtCT3FnQmxQUEU2WWlHY2JmaVhteXlYMkpZUW0wY0F0cVN4cVZhQmxmVHZwRzlBZjZ5NVdKMUNYWjZpc2NsamZoNktJTENHZ0pDNVlRNnBLMVM1NlBzWmIzTHdhVmUzZ0JxdlVWdEpFMENfbDN3R3RyV2F4Rk9PRlhxOER1elBBa2JTYzBzM2s?oc=5",
+          "publisher": "CyberScoop",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T16:57:08Z",
           "form": null,
           "accession": null
         }
@@ -784,13 +794,10 @@
       "materiality": 70,
       "tier": "High",
       "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
-      "what_happened": "On December 21, 2026, the Compensation Committee of the Board of Directors (the “ Committee ”) of CrowdStrike Holdings, Inc. (the “ Company ”) approved an amendment (the “ Amendment ”) to the CrowdStrike, Inc. Deferred Compensation Plan, as previously amended and restated as of January 1, 2024 (the “ DCP ” and together with the Amendment, the “ Amended DCP ”). The Amended DCP is a non-qualified deferred…",
-      "key_numbers": [
-        "Participants in the Amended DCP, who are members of a select group of management or highly compensated employees and are employed in the United States (unless otherwise determined by the administrator of the Amended…",
-        "Participants who defer Equity Awards will have the opportunity to elect during specified open window periods that up to 50% of the value of the deferred Equity Award will be deemed to be invested in a notional account…"
-      ],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
+      "what_happened": "On December 21, 2026, the Compensation Committee of CrowdStrike Holdings, Inc. approved an amendment to its Deferred Compensation Plan. Under the amended plan, eligible U.S. participants can elect during specified open window periods to deem up to 50% of the value of deferred equity awards as invested in a notional account.",
+      "key_numbers": [],
+      "why_it_matters": "The amendment alters executive equity deferral options, which impacts key management compensation and retention structures.",
+      "summary_method": "gemini",
       "published_at": "2026-12-23T21:24:08Z",
       "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
@@ -925,6 +932,41 @@
       ]
     },
     {
+      "id": "c84d9fa5d02e",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal",
+      "what_happened": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T22:25:00Z",
+      "first_seen_at": "2026-12-23T22:58:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMkozQXJJc1JYNHBoNGEtWWcyNW9fM2QxdDFZbEx6UUZqMUNITGRaMlNWTFVZbUs4Ymc5eS1Jc09iekJkam5aTGlyZUp2RHhxVDY4ZkZ4NFJQZkV4N2ZLZ3FzbXIzQUphc1BFcjVPb3JsMF85TUMtMGJndHNJZzByb0hOcXRIM09BcTdVd3RCYm52QmtsUzZJMzc1NXhEZzhUdXpjeTZZcFVDYU1aNkU4V19IUnY3Vmo3aGRsczZXVmphMHR3aGpneXNqSy1UeWp3R3BiWUFoWGp6RmhsWVhHazVUOVI5TWZyUUk2VDI4V29NZHNGbldFMjZkc2Z2OVFhTGE1eFUyUFdCMm1XcWNvaThIOA?oc=5",
+          "publisher": "Haaretz",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T22:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "9697ede2e7a4",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -983,7 +1025,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-23T22:15:59Z",
+      "first_seen_at": "2026-12-23T22:58:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1017,7 +1059,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-23T22:15:59Z",
+      "first_seen_at": "2026-12-23T22:58:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1051,7 +1093,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T18:34:10Z",
-      "first_seen_at": "2026-12-23T22:15:59Z",
+      "first_seen_at": "2026-12-23T22:58:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1162,7 +1204,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T17:40:21Z",
-      "first_seen_at": "2026-12-23T22:15:59Z",
+      "first_seen_at": "2026-12-23T22:58:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1232,7 +1274,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-23T22:15:59Z",
+      "first_seen_at": "2026-12-23T22:58:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1392,10 +1434,10 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
-      "what_happened": "Investing.com -- S&P Global Ratings lowered its long-term issuer credit rating on NVIDIA Corp. to ’AA-’ from ’AA’ on Tuesday, citing concerns about the company’s management and governance framework. The short-term issuer credit rating and commercial paper rating remain at ’A-1+’",
+      "what_happened": "S&P Global Ratings lowered NVIDIA Corp.'s long-term issuer credit rating to 'AA-' from 'AA', citing concerns regarding the company's management and governance framework. The short-term issuer credit rating and commercial paper rating were maintained at 'A-1+'.",
       "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
+      "why_it_matters": "A credit rating downgrade reflecting management and governance concerns could affect NVIDIA's cost of capital and institutional investor confidence.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T17:45:53Z",
       "first_seen_at": "2026-12-22T18:17:05Z",
       "is_new": false,
@@ -1477,7 +1519,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-23T22:15:59Z",
+      "first_seen_at": "2026-12-23T22:58:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1508,10 +1550,13 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Nebius Wins $778M Israeli Government AI Computing Contract: Report",
-      "what_happened": "Nebius secured a six-year Israeli government agreement worth approximately $778 million to provide advanced computing capacity for AI training and operations",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "Nebius secured a six-year agreement with the Israeli government worth approximately $778 million. Under the deal, the company will provide advanced computing capacity for AI training and operations.",
+      "key_numbers": [
+        "$778M",
+        "approximately $778 million"
+      ],
+      "why_it_matters": "Securing a major multi-year government contract demonstrates substantial demand and revenue potential for Nebius's AI computing capacity.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T13:36:08Z",
       "first_seen_at": "2026-12-22T18:17:05Z",
       "is_new": false,
@@ -1604,7 +1649,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T22:15:59Z",
+      "first_seen_at": "2026-12-23T22:58:12Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1684,7 +1729,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-23T22:15:59Z",
+      "first_seen_at": "2026-12-23T22:58:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1719,7 +1764,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-23T22:15:59Z",
+      "first_seen_at": "2026-12-23T22:58:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2044,7 +2089,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-23T22:15:59Z",
+      "first_seen_at": "2026-12-23T22:58:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2187,7 +2232,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-23T22:15:59Z",
+      "first_seen_at": "2026-12-23T22:58:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
