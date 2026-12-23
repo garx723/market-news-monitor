@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T23:39:33Z",
+  "generated_at": "2026-12-23T00:20:47Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-22T23:39:33Z"
+    "end": "2026-12-23T00:20:47Z"
   },
   "source_health": [
     {
@@ -22,21 +22,21 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 304,
+      "items_fetched": 302,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1027,
+      "items_fetched": 1034,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 3,
       "errors": [
-        "http 429 after 4 retries: PLTR"
+        "http 429 after 4 retries: NVDA"
       ]
     }
   ],
@@ -937,7 +937,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-22T23:39:33Z",
+      "first_seen_at": "2026-12-23T00:20:47Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -971,7 +971,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-22T23:39:33Z",
+      "first_seen_at": "2026-12-23T00:20:47Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1015,7 +1015,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-22T23:39:33Z",
+      "first_seen_at": "2026-12-23T00:20:47Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1310,10 +1310,10 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens",
-      "what_happened": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens.",
+      "what_happened": "Global-e Online issued its 2027 outlook, highlighting rising profits, a widening competitive moat, and a deepening partnership with Shopify.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The deepening partnership with Global-e Online underscores potential strategic benefits for Shopify's platform ecosystem.",
+      "summary_method": "gemini",
       "published_at": "2026-12-21T17:16:17Z",
       "first_seen_at": "2026-12-21T18:00:33Z",
       "is_new": false,
@@ -1404,10 +1404,10 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand",
-      "what_happened": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand.",
+      "what_happened": "Palantir stock is approaching its 52-week high following reports of a potential FAA contract and surging demand for enterprise AI.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "Market buzz surrounding potential government contracts and enterprise AI adoption continues to drive strong investor sentiment for Palantir.",
+      "summary_method": "gemini",
       "published_at": "2026-12-21T13:10:47Z",
       "first_seen_at": "2026-12-21T13:47:43Z",
       "is_new": false,
@@ -1444,7 +1444,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T23:39:33Z",
+      "first_seen_at": "2026-12-23T00:20:47Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1519,10 +1519,10 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal",
-      "what_happened": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal.",
+      "what_happened": "Palo Alto Networks raised its guidance and proposed a deal with Applied Compute.",
       "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
+      "why_it_matters": "The raised guidance and proposed deal provide key insights into Palo Alto Networks' financial outlook and strategic expansion plans.",
+      "summary_method": "gemini",
       "published_at": "2026-12-21T11:00:00Z",
       "first_seen_at": "2026-12-21T14:35:54Z",
       "is_new": false,
@@ -1597,7 +1597,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-22T23:39:33Z",
+      "first_seen_at": "2026-12-23T00:20:47Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1953,19 +1953,29 @@
       "key_numbers": [],
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-22T20:41:56Z",
+      "published_at": "2026-12-22T19:34:03Z",
       "first_seen_at": "2026-12-22T21:24:16Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
       ],
       "sources": [
         {
+          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - New Hampshire Union Leader",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObmFqUHBOWXhhVEJ2WmhiS3kwLVh0M2FlRTM2b1FMUUYtSzVLVktJejJoSzl1SXpIYlN0Y3FLM19VXzkxMF90V2dkcmt2TGhDc1p3cWVTU0xsSlBRZzJuY3ljRnRvVmY5SHM2NGpueU5kbFNjT3MxU0hpZlRPMmI1cnR2TjdEUUp4UTNJaW1udXlaYUtPekJpM0xlaWpoVmlNVFdydnBnaWJtdHJCRWZ0XzNyYkIzejR0ZFNHY0VlVGdtXzAtV0dHb2RXRFUwaTNfSVZN?oc=5",
+          "publisher": "New Hampshire Union Leader",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T19:34:03Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - The Standard (HK)",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjFqalQ4SWt6RDVEeWZobVlfWkxFSnZBVWEycjFCcENMaTByM2lDUlpPT3pnbzNITmJxVnhaOUJUbVNpcWVIajcteGc3Uk9Jbi1BSzFLN2RhVi1JS0hHQUp0Rk01eHVfN21xSlJiR21yR3EzVUdtVnlxQ1JEQnJHcG1QdlZicVlKT19lUDFwRk1SbktIOWYydWhnLTZEdzJ1RXRBQzFnSVJHakxRNmdSODZ5SnJFVXlLaFFjeVNFSUdVamM?oc=5",
           "publisher": "The Standard (HK)",
-          "role": "primary",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T20:41:56Z",
           "form": null,
