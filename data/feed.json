@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T20:44:03Z",
+  "generated_at": "2026-12-23T21:24:08Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
-    "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-23T20:44:03Z"
+    "start": "2026-12-23T21:00:00Z",
+    "end": "2026-12-23T21:24:08Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 20,
+      "items_fetched": 21,
       "errors": []
     },
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 343,
+      "items_fetched": 344,
       "errors": []
     },
     {
@@ -776,6 +776,44 @@
       ]
     },
     {
+      "id": "8b149223af8f",
+      "ticker": "CRWD",
+      "event_type": "Executive Change",
+      "sentiment": "Negative",
+      "watch": true,
+      "materiality": 70,
+      "tier": "High",
+      "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
+      "what_happened": "On December 21, 2026, the Compensation Committee of the Board of Directors (the “ Committee ”) of CrowdStrike Holdings, Inc. (the “ Company ”) approved an amendment (the “ Amendment ”) to the CrowdStrike, Inc. Deferred Compensation Plan, as previously amended and restated as of January 1, 2024 (the “ DCP ” and together with the Amendment, the “ Amended DCP ”). The Amended DCP is a non-qualified deferred…",
+      "key_numbers": [
+        "Participants in the Amended DCP, who are members of a select group of management or highly compensated employees and are employed in the United States (unless otherwise determined by the administrator of the Amended…",
+        "Participants who defer Equity Awards will have the opportunity to elect during specified open window periods that up to 50% of the value of the deferred Equity Award will be deemed to be invested in a notional account…"
+      ],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T21:24:08Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base officer_director_change 55",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-23T21:24:08Z",
+          "form": "8-K",
+          "accession": "0001104659-26-140602"
+        }
+      ]
+    },
+    {
       "id": "c9f08a6ad978",
       "ticker": "IONQ",
       "event_type": "SEC Filing",
@@ -887,6 +925,41 @@
       ]
     },
     {
+      "id": "9697ede2e7a4",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+      "what_happened": "Cathie Wood’s ARK Invest bought 944,962 shares of Archer Aviation (ACHR) on Tuesday, according to its daily trade disclosures. The purchase was worth about $2.7 million, based on the stock’s December 22 closing price of $2.89.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T20:42:42Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-buys-archer-204242437.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T20:42:42Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "66efa6e4f277",
       "ticker": "AVGO",
       "event_type": "M&A / Contract",
@@ -900,7 +973,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-23T20:44:03Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -934,7 +1007,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-23T20:44:03Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -968,7 +1041,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T18:34:10Z",
-      "first_seen_at": "2026-12-23T20:44:03Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1003,7 +1076,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T18:12:10Z",
       "first_seen_at": "2026-12-23T19:20:07Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 5,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1079,7 +1152,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T17:40:21Z",
-      "first_seen_at": "2026-12-23T20:44:03Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1115,7 +1188,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T12:18:48Z",
       "first_seen_at": "2026-12-23T13:27:25Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base guidance 90",
@@ -1149,7 +1222,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-23T20:44:03Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1394,7 +1467,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-23T20:44:03Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1521,7 +1594,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T20:44:03Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1567,7 +1640,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:41:40Z",
       "first_seen_at": "2026-12-23T18:19:23Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1601,7 +1674,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-23T20:44:03Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1636,7 +1709,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-23T20:44:03Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1961,7 +2034,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-23T20:44:03Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2104,7 +2177,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-23T20:44:03Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2378,7 +2451,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T13:39:57Z",
       "first_seen_at": "2026-12-23T14:28:02Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
@@ -2421,7 +2494,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T12:30:00Z",
       "first_seen_at": "2026-12-23T13:27:25Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 3,
       "score_breakdown": [
         "base executive_statement 45"
@@ -2474,7 +2547,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T11:17:00Z",
       "first_seen_at": "2026-12-23T11:29:42Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -2507,7 +2580,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:06:41Z",
       "first_seen_at": "2026-12-23T14:28:02Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -2540,7 +2613,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T07:21:00Z",
       "first_seen_at": "2026-12-23T11:29:42Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -3658,7 +3731,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T19:34:03Z",
       "first_seen_at": "2026-12-22T21:24:16Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45",
@@ -3956,7 +4029,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T15:51:00Z",
       "first_seen_at": "2026-12-23T11:29:42Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
