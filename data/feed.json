@@ -1,41 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T00:57:28Z",
+  "generated_at": "2026-12-23T11:29:42Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-23T00:57:28Z"
+    "end": "2026-12-23T11:29:42Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 23,
+      "items_fetched": 20,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 120,
+      "items_fetched": 106,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 307,
+      "items_fetched": 314,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1045,
+      "items_fetched": 1031,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 6,
       "errors": [
+        "timeout after 4 retries: NVDA",
+        "http 503 after 4 retries: NVDA",
         "http 429 after 4 retries: NVDA"
       ]
     }
@@ -374,44 +376,6 @@
       ]
     },
     {
-      "id": "c9f08a6ad978",
-      "ticker": "IONQ",
-      "event_type": "SEC Filing",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 75,
-      "tier": "High",
-      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
-      "what_happened": "On December 22, 2026, IonQ, Inc. filed a prospectus supplement covering the resale by a selling stockholder of an aggregate of 3,450,179 shares of common stock. The shares were issued in a private transaction in reliance on Section 4(a)(2) of the Securities Act of 1933 and/or Rule 506 of Regulation D.",
-      "key_numbers": [
-        "3,450,179 shares of Company common stock",
-        "par value $0.0001 per share"
-      ],
-      "why_it_matters": "The filing enables the secondary resale of unregistered shares by a selling stockholder, which may affect tradable share supply.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T11:28:30Z",
-      "first_seen_at": "2026-12-22T11:28:30Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base offering 60",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-22T11:28:30Z",
-          "form": "8-K",
-          "accession": "0001193125-26-506080"
-        }
-      ]
-    },
-    {
       "id": "784d061627e9",
       "ticker": "NVDA",
       "event_type": "Executive Change",
@@ -634,6 +598,45 @@
           "published_at": "2026-12-18T00:58:29Z",
           "form": "425",
           "accession": "0001713683-26-000286"
+        }
+      ]
+    },
+    {
+      "id": "c9f08a6ad978",
+      "ticker": "IONQ",
+      "event_type": "SEC Filing",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 65,
+      "tier": "High",
+      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
+      "what_happened": "On December 22, 2026, IonQ, Inc. filed a prospectus supplement covering the resale by a selling stockholder of an aggregate of 3,450,179 shares of common stock. The shares were issued in a private transaction in reliance on Section 4(a)(2) of the Securities Act of 1933 and/or Rule 506 of Regulation D.",
+      "key_numbers": [
+        "3,450,179 shares of Company common stock",
+        "par value $0.0001 per share"
+      ],
+      "why_it_matters": "The filing enables the secondary resale of unregistered shares by a selling stockholder, which may affect tradable share supply.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T11:28:30Z",
+      "first_seen_at": "2026-12-22T11:28:30Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base offering 60",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-22T11:28:30Z",
+          "form": "8-K",
+          "accession": "0001193125-26-506080"
         }
       ]
     },
@@ -888,10 +891,10 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
-      "what_happened": "SCHAFFHAUSEN, Switzerland, December 22, 2026--Aptiv PLC (NYSE: APTV), a global industrial technology company, today announced expanded collaboration with NVIDIA for commercial Yocto Project-based Linux to accelerate physical AI deployment at scale. This strategic collaboration enables customers to benefit from new Wind River Linux board support packages (BSPs) for NVIDIA Jetson Thor and Jetson Orin platforms, and…",
+      "what_happened": "Aptiv PLC announced an expanded collaboration with NVIDIA for commercial Yocto Project-based Linux to accelerate physical AI deployment at scale. The partnership provides customers with new Wind River Linux board support packages for NVIDIA Jetson Thor and Jetson Orin platforms.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The expanded collaboration broadens commercial Linux software support for NVIDIA's Jetson platforms to help accelerate enterprise physical AI deployments.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T13:00:00Z",
       "first_seen_at": "2026-12-22T13:27:44Z",
       "is_new": false,
@@ -937,9 +940,9 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T00:57:28Z",
+      "first_seen_at": "2026-12-23T11:29:42Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
         "capped at 60 (no primary source or tier-1 outlet)"
@@ -950,6 +953,16 @@
           "url": "https://www.barchart.com/story/news/9393094/zscaler-stock-powerful-catalysts-that-could-drive-growth-in-2027?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T12:46:57Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Zscaler Stock: Powerful Catalysts That Could Drive Growth in 2027",
+          "url": "https://finnhub.io/api/news?id=b7149c8e7a3324d39a359de90d6bd401c0486d587dd6fbcf2f1e9884bd485d63",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T12:46:57Z",
           "form": null,
@@ -971,7 +984,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-23T00:57:28Z",
+      "first_seen_at": "2026-12-23T11:29:42Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1015,7 +1028,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-23T00:57:28Z",
+      "first_seen_at": "2026-12-23T11:29:42Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1030,95 +1043,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T11:41:16Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a2459d052dd4",
-      "ticker": "CRWV",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "CoreWeave Partners With Bastille To Implement Wireless Intrusion Detection Systems At Select Data Center Locations",
-      "what_happened": "The capability will extend CoreWeave’s physical and logical security offering with continuous monitoring of the wireless environment.Model development across frontier labs, enterprises, and AI-native companies depends",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T09:01:50Z",
-      "first_seen_at": "2026-12-22T14:26:35Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "CoreWeave Partners With Bastille To Implement Wireless Intrusion Detection Systems At Select Data Center Locations",
-          "url": "https://finnhub.io/api/news?id=772a88b65302e84f86bdb3d8f74044461eb7feff5c6a6ba8fd61476175b0ad4c",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T09:01:50Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "863d64e88dc0",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
-      "what_happened": "Cognizant has expanded its collaboration with Palo Alto Networks by incorporating Palo Alto Networks Prisma AIRS into Cognizant Secure AI Services. The offering extends security for enterprise AI systems across build-time, runtime, governance, and compliance.",
-      "key_numbers": [],
-      "why_it_matters": "The expanded partnership embeds Palo Alto Networks' AI security platform into Cognizant's service offerings, potentially driving broader enterprise adoption of Prisma AIRS.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T05:00:00Z",
-      "first_seen_at": "2026-12-22T11:28:30Z",
-      "is_new": false,
-      "cluster_size": 3,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 corroborated by 3+ distinct publishers",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-expands-palo-alto-networks-050000472.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T05:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
-          "url": "https://finnhub.io/api/news?id=c5195fabd8e550b25252a438a5594660d28ac74b74e8b65032ac0167f8a56c58",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T05:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cognizant expands Palo Alto Networks partnership to address AI security risks - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa09Pc1FQdm54ZjZENVVRMmUzcXQ5QUo2aWNRRUc1WlE5VzJSc1IwVEFxQlh5UURyQkxOa1NzMVhTME54YXhBeGMyUU90Wlp6QXg0RGRULTc5ZTViMExBV3o2Y0s4RnpILXE3TS01cC11Y2ktd3Z4Q3pia1RzM2FncjFrbnVrQmppSDZvXzAtYjlqVlN2QURYcndydXphQmJpY1RnWTV3aDRPa0xDbnNHOVEyLXFZSDVFaFY0ZmNRMkVKcktta3p5U2FWVmZtdDlYUjBtUjI2UQ?oc=5",
-          "publisher": "TradingView",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T07:18:00Z",
           "form": null,
           "accession": null
         }
@@ -1197,6 +1121,97 @@
       ]
     },
     {
+      "id": "a2459d052dd4",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "CoreWeave Partners With Bastille To Implement Wireless Intrusion Detection Systems At Select Data Center Locations",
+      "what_happened": "CoreWeave has partnered with Bastille to implement wireless intrusion detection systems at select data center locations. The capability extends CoreWeave's physical and logical security offering through continuous monitoring of the wireless environment.",
+      "key_numbers": [],
+      "why_it_matters": "The partnership strengthens CoreWeave's data center security infrastructure by adding continuous wireless environment monitoring to protect its physical and logical operations.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T09:01:50Z",
+      "first_seen_at": "2026-12-22T14:26:35Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "CoreWeave Partners With Bastille To Implement Wireless Intrusion Detection Systems At Select Data Center Locations",
+          "url": "https://finnhub.io/api/news?id=772a88b65302e84f86bdb3d8f74044461eb7feff5c6a6ba8fd61476175b0ad4c",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T09:01:50Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "863d64e88dc0",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
+      "what_happened": "Cognizant has expanded its collaboration with Palo Alto Networks by incorporating Palo Alto Networks Prisma AIRS into Cognizant Secure AI Services. The offering extends security for enterprise AI systems across build-time, runtime, governance, and compliance.",
+      "key_numbers": [],
+      "why_it_matters": "The expanded partnership embeds Palo Alto Networks' AI security platform into Cognizant's service offerings, potentially driving broader enterprise adoption of Prisma AIRS.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T05:00:00Z",
+      "first_seen_at": "2026-12-22T11:28:30Z",
+      "is_new": false,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 corroborated by 3+ distinct publishers",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-expands-palo-alto-networks-050000472.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T05:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
+          "url": "https://finnhub.io/api/news?id=c5195fabd8e550b25252a438a5594660d28ac74b74e8b65032ac0167f8a56c58",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T05:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cognizant expands Palo Alto Networks partnership to address AI security risks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa09Pc1FQdm54ZjZENVVRMmUzcXQ5QUo2aWNRRUc1WlE5VzJSc1IwVEFxQlh5UURyQkxOa1NzMVhTME54YXhBeGMyUU90Wlp6QXg0RGRULTc5ZTViMExBV3o2Y0s4RnpILXE3TS01cC11Y2ktd3Z4Q3pia1RzM2FncjFrbnVrQmppSDZvXzAtYjlqVlN2QURYcndydXphQmJpY1RnWTV3aDRPa0xDbnNHOVEyLXFZSDVFaFY0ZmNRMkVKcktta3p5U2FWVmZtdDlYUjBtUjI2UQ?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T07:18:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "24d39ff1a0a6",
       "ticker": "PANW",
       "event_type": "Guidance",
@@ -1205,10 +1220,10 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal",
-      "what_happened": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal.",
+      "what_happened": "Palo Alto Networks beat its guidance, lifted its outlook, and announced plans for an AI deal.",
       "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
+      "why_it_matters": "Beating guidance and raising forward outlook while pursuing an AI deal demonstrates positive financial performance and strategic expansion for the company.",
+      "summary_method": "gemini",
       "published_at": "2026-12-21T23:08:00Z",
       "first_seen_at": "2026-12-21T23:13:21Z",
       "is_new": false,
@@ -1240,10 +1255,10 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face",
-      "what_happened": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face.",
+      "what_happened": "Leading Democratic lawmakers are urging the Department of Justice to consider blocking Nvidia's acquisition of Hugging Face.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "Potential regulatory scrutiny by the DOJ could delay or block Nvidia's planned acquisition of Hugging Face.",
+      "summary_method": "gemini",
       "published_at": "2026-12-21T22:59:54Z",
       "first_seen_at": "2026-12-21T23:13:21Z",
       "is_new": false,
@@ -1444,7 +1459,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-23T00:57:28Z",
+      "first_seen_at": "2026-12-23T11:29:42Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1597,7 +1612,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-23T00:57:28Z",
+      "first_seen_at": "2026-12-23T11:29:42Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1764,41 +1779,6 @@
       ]
     },
     {
-      "id": "6a6affd545ab",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies",
-      "what_happened": "Civil society organizations issued an open letter calling on the World Food Programme to end its partnership with Palantir Technologies.",
-      "key_numbers": [],
-      "why_it_matters": "Public opposition and civil society scrutiny regarding Palantir's contract with the World Food Programme present potential reputational risks for the company.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-20T03:22:16Z",
-      "first_seen_at": "2026-12-22T11:28:30Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies - Pressenza - International Press Agency",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQalU0YlMtVWRSeWdyQkFKSWxDTUM1T2FvT2ExaHFqNDBUVDltYjdBTnhhcVNKaGx3ZG5fSC1EMHhMUlVQU0MtaUk0ZExuczJZVS1rZmZKSnFrMVVqZGZobnlKaWlHM1NuSHNZM21ucks2b0tXd195d2M1ZFhISTFkYVdrYmN0eGZXSHJVU1Q1WDVxNWdFTnhNZGtST2ZSQ2djOTFsRlRzOVpIV044aVRuTEgxWE9oUEpfTUh6RUZPV3MtMlFkNmo2TWpvNzNpQ2RNWExHWm4zaHd2dmFpT0lHOENNejZxMGtJQ1VFMg?oc=5",
-          "publisher": "Pressenza - International Press Agency",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T03:22:16Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "5e95bd967257",
       "ticker": "PANW",
       "event_type": "Executive Change",
@@ -1937,6 +1917,72 @@
           "published_at": "2026-12-09T02:08:35Z",
           "form": "10-Q",
           "accession": "0001734722-26-000058"
+        }
+      ]
+    },
+    {
+      "id": "380515b8a7ef",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Nvidia CEO Huang Says Naming Heir Would Hurt Morale. Why That’s Flawed.",
+      "what_happened": "Nvidia CEO Huang Says Naming Heir Would Hurt Morale. Why That’s Flawed.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T11:17:00Z",
+      "first_seen_at": "2026-12-23T11:29:42Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Huang Says Naming Heir Would Hurt Morale. Why That’s Flawed. - Barron's",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lb1hpdnJLbUtGbDhBM0xFdkhHelB2SjFpV25hOUdxcGtmNDFFVWpRaEV1TmRoaFZaVWxWYldZaHNGQTFPelNlbDBEX1VLc2c5b2xnQW9LbE5haExFekw0MUM3YTRLTklIekVlM1ZSQjMyaUs3aGVEbw?oc=5",
+          "publisher": "Barron's",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T11:17:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "aad8413acbc1",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Nvidia CEO Jensen Huang admits he hurt Americans, says: I hurt the American public, and it hurt them more",
+      "what_happened": "Nvidia CEO Jensen Huang admits he hurt Americans, says: I hurt the American public, and it hurt them more.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T07:21:00Z",
+      "first_seen_at": "2026-12-23T11:29:42Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang admits he hurt Americans, says: I hurt the American public, and it hurt them more - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQSmF6TkM3dTN2S3ZhOWpaYTZFa3VsZjZZWUlWY0dBXzVlampzREdwSl9MM2g2b1RGYnlSTnFIaVBNcTUtaXF6MWJ6X2h1anpiY0t4YWpERE0xcnhULXNnSFpoLTZpdlozYmp6aFU1WkJEcTBKT2o2S0RTT01kc3kwcU1IOUctSUV1ZWdmSnpDZDBjX3BCTFFPb0d2LXNuSGFtRjBqQjJ5ZUY1MnBIMXBVVFFyVnoycWVYbGZFVnZJVWNvb09PVTY0R2h6d051aXM1ZlFqR2Q4UVBNV09vTktMSlRYTWlzU1RuOVlFTWVhckZiNEIwMEphZnRRRWlLNGI1VnNMS09pZ0V4U084dGxiMGJRMjlmNUx5NFJ4d0hkT0hyYUhUODNrZtIBrgJBVV95cUxQQ2JWaU91S3lXTGw3V3daYU9ZWW5hXy1aMF8xQmUxN2w3YW1XMy01LWZPcGtfRGhtU2FDUHQxVUFKRC1oY2tLdGE3Um96QTkxZ0t1S1BCMUtzcDY5MlVmejVuZS1zYkJ6eW12eEVEUDRxeVc1OG81MkN6blRGdnBUNzZvVnd5Z29vWUFBSG1VbkY2M01pb0lXaDBFVkMxenlYbzlXakN4Y2lEbGQ3M0dIWk5hQ1kySWlLWkN3MXZjOTZtWEhtNElhNVI3RF84YmJINnkweE9VZnplSHBQdlZkQVBWbTh2d1dKMzVIQWU1cktaTEdqUFkzRzFNV1duVE9PQUhHckljVEFBb0RoZFYxcy11OUtHODA2RDhuX08yLWFUQlJicEtZTmVDSXloUQ?oc=5",
+          "publisher": "The Times of India",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T07:21:00Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -2113,109 +2159,56 @@
       ]
     },
     {
-      "id": "53703a34b755",
+      "id": "da2b62a5d5db",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 45,
       "tier": "Medium",
-      "headline": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times",
-      "what_happened": "Nvidia CEO Jensen Huang stated that 'practically free' AI models are crucial to fighting cyber threats.",
+      "headline": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust",
+      "what_happened": "Nvidia CEO Jensen Huang addressed staff in a memo stating he regrets personal failings, expresses shame over past affairs, and vows to win back employee trust.",
       "key_numbers": [],
-      "why_it_matters": "The statement underscores executive focus on using accessible AI models to address cybersecurity challenges.",
+      "why_it_matters": "Uncertainty surrounding executive leadership conduct and employee trust can present governance and management stability risks for investors.",
       "summary_method": "gemini",
-      "published_at": "2026-12-22T11:01:40Z",
-      "first_seen_at": "2026-12-22T11:28:30Z",
+      "published_at": "2026-12-21T19:19:00Z",
+      "first_seen_at": "2026-12-21T19:34:26Z",
       "is_new": false,
-      "cluster_size": 2,
+      "cluster_size": 3,
       "score_breakdown": [
-        "base executive_statement 45"
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNakR4b2trbzg1eTBwM0hqT2lIQ3A5cGJucS1ncF8xcnA3OVRzbXgtOG1SUVpXVmMyVjA2QXRIMlh1VDRnVkx0OEhQa2pOQ3hkckxTNU9vczc0cER2cE9zSU5MQ0tVWnAtbUd4MEJWcDE2aDlRXzQ1T3Y2MmJ6OE04TmRyZEktaFFNeGE5REVLMHd2N1l6QjZyNmxCZXVfRE9kQjEySU1mLXU0azJteFJHRlV6V1Y3SnBzOHVRaTZkMFhzeXFYMEtzU3dUYy1nOXNoRjY5TFRzdG1yekdZUl9icUVnWDBBUXJWX3dKT3Z3ZzljUdIB9wFBVV95cUxPbGZDNDgxT2pyd1VXdzI3MmE2Z1djbHBCWDE5dXlzWEhrYUNBT3lFY0pmRW5aS2ZZenc3WFJEcWl1N3lWN0pwZUQyTzJZV1Jfdkk1bHVTV21DeDJUZU10SVRTRlNFbzhLNkkyUEJBeFh4OHRDUzhZSEF6aU9CbVktMXdrV1QxX1o4dUZkbGxNQ1FWd3B1SHJSQktZZEhBeWhWNzkxZmZJdEo1NEd2TXhrN04xVDhIRGNHTzNWaXhwR09ieVpfSzEzZmhQTkxpS1RnZkpUempYNVVYSUt5QTExbUlkbGY0U21fZFFsdTg0S3JKdi1tR29B?oc=5",
-          "publisher": "Hindustan Times",
+          "title": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVW5idXFxS3l1SDVpXzZnMFZOU1Q5Vm9BSTd2d3V4Ty1GLUhhc201dC1zNzkyc3pzYURYb2Q1SkpOR2IxUzBLLXBGN1JtOG04ajV6QWV3OGRuWHVVSzdjRjR1SDcxNV9vbWRrb3RsRXdjZjlWczFnaGp0SjVkb3ZwYklOWElmNDRhamFxekxhcGc?oc=5",
+          "publisher": "Business Insider",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-22T11:01:40Z",
+          "published_at": "2026-12-21T19:19:00Z",
           "form": null,
           "accession": null
         },
         {
-          "title": "Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOHRKckFwZ1haeVh5YjVQUU8xelBnUGFuSzRPeG9FMVhpVVUtZXZZTmExOVJSRmhQNnNPdWswWlBvMWtvQ3FDZFYyc1Zpd1pKT0JWak1FTmdpZXR0SUU3V2dOX0l4T2NreHo1eGF6bGtjeWZqX05lOGFUcVBCYUk4NUw3aGJHZkJuMUpPREhPblVxQkZfQ29hTExsMlhNcTFNSlhVUjI2bFZFYnRmaUpFMGZXTkdEUm9KRUw4YjhWdWZzQ2xGUnFRaEZZLTJmLV9jZGhRbmhwdGVPakRRMTIxR3hQSDR6bmQyLVHSAe8BQVVfeXFMTWtrdDhzeW9XZWQ3TXY5dHo5aXVFaUdRTnV3RXdaMGtjVkg4X05KbHFsQ3JQd05SSG1YcnN3MzdlbG5VTjNuQ0hkU2pDcmxXS3E0cTZtWE5CLUdsZ0t4SW8xbTJyWDJmSjAyOWk3SmE3UkhaUzJGb3dMcVBTdjB1OEhZX29HT2c2S2N2QlpDbGxYdG45a1VBY0ptOGZkaEIyMXY2SVBWYTNueDNlWExJTXlnS1ZLN1ZpTnRMX3liYWhObThBbWV4WGRsZGt6dlF0UDVFTTRCWU1ySzFaUHRtZ3dnRzQycjJsNlM0bTZkVDg?oc=5",
-          "publisher": "Hindustan Times",
+          "title": "Nvidia CEO Jensen Huang says he 'let employees down', vows to win back their trust - People Matters Global",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYVl1NFA1RlRpUWh4SWVQb1ozVThKSlJhZVA0ckZlcGVkU1kteDdNRk0yMkFWRDhxdGUzZmkwWHB2ZXRZek9lX3lpbkFsZy1GQzM3TzBBcDZTQTQ4SkZ4MHRGQnhlYlpkT05URFUwOUQtRjJtMUtIM3ZVVm1FQW5aMXJIMVZDRGI4UFJBcEg4Y3NkdFhMR1d2cjNObnItTjNUTG1QcVZQeUk1QWNTWlJFZEJTTmFfY0RnNlh6M3FWUjhlVGtBSDFrdG82UUVtTTlO?oc=5",
+          "publisher": "People Matters Global",
           "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-22T18:14:58Z",
+          "published_at": "2026-12-23T03:11:15Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "5ae9d71160ab",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Nvidia CEO Huang Says We Have To Be Much More Careful About How We Control Every Aspect Of Our Supply Chain",
-      "what_happened": "Nvidia CEO Huang Says We Have To Be Much More Careful About How We Control Every Aspect Of Our Supply Chain.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T08:54:48Z",
-      "first_seen_at": "2026-12-22T15:24:05Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
+        },
         {
-          "title": "Nvidia CEO Huang Says We Have To Be Much More Careful About How We Control Every Aspect Of Our Supply Chain",
-          "url": "https://finnhub.io/api/news?id=a9884cd4b3c508f9489efc5223ceb37e579f4bd07aaf3d700342d65a19d4c6a6",
-          "publisher": "Benzinga",
-          "role": "primary",
+          "title": "Nvidia CEO Jensen Huang Says He Is ‘100% Back’, Expresses Shame Over Past Affairs - Open Magazine",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbktibWRaOE9pQzlMRHRRS1VpNS04dVNhYVoxeE11UEtCRHdHc1VYNVZzNFVvSFZPVDh6NVlSSWd5MGkySVdaMzlUNFZ0UjlMQzFvU1UwcV9Rd3BiSU5hdkthVThTeUk5WWZRRlVZVDV2ZDlnWGpWVkwwX3hlRXRDYlhqSjBpeGFLMkVfU3VWOWtCS2d6cWcyU0R4LUl1aHBVeWVtMGRvR0tRVGFlS1I1RQ?oc=5",
+          "publisher": "Open Magazine",
+          "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-22T08:54:48Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "630cc709ea63",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "NVIDIA CEO Jensen Huang Says We Lead In Chips Today; We're Determined To Continue To Drive Our Leadership; We’re Going To Pull Ahead, And We’re Going To Be The World’s Leader In This Area; We Have To Lead In Chips; We Have To Lead In Every Single Layer",
-      "what_happened": "NVIDIA CEO Jensen Huang Says We Lead In Chips Today; We're Determined To Continue To Drive Our Leadership; We’re Going To Pull Ahead, And We’re Going To Be The World’s Leader In This Area; We Have To Lead In Chips; We Have To Lead In Every Single Layer.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T08:49:17Z",
-      "first_seen_at": "2026-12-22T15:24:05Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "NVIDIA CEO Jensen Huang Says We Lead In Chips Today; We're Determined To Continue To Drive Our Leadership; We’re Going To Pull Ahead, And We’re Going To Be The World’s Leader In This Area; We Have To Lead In Chips; We Have To Lead In Every Single Layer",
-          "url": "https://finnhub.io/api/news?id=d2fa3b4c4213383fb9678683f5ef56054a75035e649b008f9206fc3f03e92192",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T08:49:17Z",
+          "published_at": "2026-12-23T06:02:23Z",
           "form": null,
           "accession": null
         }
@@ -2836,37 +2829,35 @@
       ]
     },
     {
-      "id": "5222680aac46",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
+      "id": "6a6affd545ab",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 40,
       "tier": "Low",
-      "headline": "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
-      "what_happened": "Following congressional testimony, analyst Dan Ives stated that Nvidia CEO Jensen Huang is '90%' safe in his role, though he warned of ongoing political challenges. Ives cautioned that Nvidia faces tougher scrutiny and potential subpoenas as political battles continue.",
-      "key_numbers": [
-        "90% safe as CEO"
-      ],
-      "why_it_matters": "Continued political scrutiny and potential subpoenas could heighten regulatory risks and operational distractions for Nvidia's leadership.",
+      "headline": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies",
+      "what_happened": "Civil society organizations issued an open letter calling on the World Food Programme to end its partnership with Palantir Technologies.",
+      "key_numbers": [],
+      "why_it_matters": "Public opposition and civil society scrutiny regarding Palantir's contract with the World Food Programme present potential reputational risks for the company.",
       "summary_method": "gemini",
-      "published_at": "2026-12-20T06:05:48Z",
-      "first_seen_at": "2026-12-21T11:50:07Z",
+      "published_at": "2026-12-20T03:22:16Z",
+      "first_seen_at": "2026-12-22T11:28:30Z",
       "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
-        "base executive_statement 45",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
-          "url": "https://finnhub.io/api/news?id=63fab5a3a0c45dc52712b4b7ee7a8d399465922c1586818274fb6dfb3bf9849c",
-          "publisher": "Yahoo",
+          "title": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies - Pressenza - International Press Agency",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQalU0YlMtVWRSeWdyQkFKSWxDTUM1T2FvT2ExaHFqNDBUVDltYjdBTnhhcVNKaGx3ZG5fSC1EMHhMUlVQU0MtaUk0ZExuczJZVS1rZmZKSnFrMVVqZGZobnlKaWlHM1NuSHNZM21ucks2b0tXd195d2M1ZFhISTFkYVdrYmN0eGZXSHJVU1Q1WDVxNWdFTnhNZGtST2ZSQ2djOTFsRlRzOVpIV044aVRuTEgxWE9oUEpfTUh6RUZPV3MtMlFkNmo2TWpvNzNpQ2RNWExHWm4zaHd2dmFpT0lHOENNejZxMGtJQ1VFMg?oc=5",
+          "publisher": "Pressenza - International Press Agency",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-20T06:05:48Z",
+          "published_at": "2026-12-20T03:22:16Z",
           "form": null,
           "accession": null
         }
@@ -3798,6 +3789,128 @@
       ]
     },
     {
+      "id": "53703a34b755",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times",
+      "what_happened": "Nvidia CEO Jensen Huang stated that 'practically free' AI models are crucial to fighting cyber threats.",
+      "key_numbers": [],
+      "why_it_matters": "The statement underscores executive focus on using accessible AI models to address cybersecurity challenges.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T11:01:40Z",
+      "first_seen_at": "2026-12-22T11:28:30Z",
+      "is_new": false,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNakR4b2trbzg1eTBwM0hqT2lIQ3A5cGJucS1ncF8xcnA3OVRzbXgtOG1SUVpXVmMyVjA2QXRIMlh1VDRnVkx0OEhQa2pOQ3hkckxTNU9vczc0cER2cE9zSU5MQ0tVWnAtbUd4MEJWcDE2aDlRXzQ1T3Y2MmJ6OE04TmRyZEktaFFNeGE5REVLMHd2N1l6QjZyNmxCZXVfRE9kQjEySU1mLXU0azJteFJHRlV6V1Y3SnBzOHVRaTZkMFhzeXFYMEtzU3dUYy1nOXNoRjY5TFRzdG1yekdZUl9icUVnWDBBUXJWX3dKT3Z3ZzljUdIB9wFBVV95cUxPbGZDNDgxT2pyd1VXdzI3MmE2Z1djbHBCWDE5dXlzWEhrYUNBT3lFY0pmRW5aS2ZZenc3WFJEcWl1N3lWN0pwZUQyTzJZV1Jfdkk1bHVTV21DeDJUZU10SVRTRlNFbzhLNkkyUEJBeFh4OHRDUzhZSEF6aU9CbVktMXdrV1QxX1o4dUZkbGxNQ1FWd3B1SHJSQktZZEhBeWhWNzkxZmZJdEo1NEd2TXhrN04xVDhIRGNHTzNWaXhwR09ieVpfSzEzZmhQTkxpS1RnZkpUempYNVVYSUt5QTExbUlkbGY0U21fZFFsdTg0S3JKdi1tR29B?oc=5",
+          "publisher": "Hindustan Times",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T11:01:40Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOHRKckFwZ1haeVh5YjVQUU8xelBnUGFuSzRPeG9FMVhpVVUtZXZZTmExOVJSRmhQNnNPdWswWlBvMWtvQ3FDZFYyc1Zpd1pKT0JWak1FTmdpZXR0SUU3V2dOX0l4T2NreHo1eGF6bGtjeWZqX05lOGFUcVBCYUk4NUw3aGJHZkJuMUpPREhPblVxQkZfQ29hTExsMlhNcTFNSlhVUjI2bFZFYnRmaUpFMGZXTkdEUm9KRUw4YjhWdWZzQ2xGUnFRaEZZLTJmLV9jZGhRbmhwdGVPakRRMTIxR3hQSDR6bmQyLVHSAe8BQVVfeXFMTWtrdDhzeW9XZWQ3TXY5dHo5aXVFaUdRTnV3RXdaMGtjVkg4X05KbHFsQ3JQd05SSG1YcnN3MzdlbG5VTjNuQ0hkU2pDcmxXS3E0cTZtWE5CLUdsZ0t4SW8xbTJyWDJmSjAyOWk3SmE3UkhaUzJGb3dMcVBTdjB1OEhZX29HT2c2S2N2QlpDbGxYdG45a1VBY0ptOGZkaEIyMXY2SVBWYTNueDNlWExJTXlnS1ZLN1ZpTnRMX3liYWhObThBbWV4WGRsZGt6dlF0UDVFTTRCWU1ySzFaUHRtZ3dnRzQycjJsNlM0bTZkVDg?oc=5",
+          "publisher": "Hindustan Times",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T18:14:58Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Has Nvidia finally drawn up a succession plan? Here's what CEO Huang said - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUzJQS2hjeUtjVEhNNzhRaFdOVXZPRVhfaE02Z2d4a1kzVzBOeXdRQ2I1UW5Sek4wYThtX0kwTURLZWpiSWhPZVNsZzBnb3lxNDdLa0hwemtmODdrcDZZS1dYSkxLRVdzekVUVWttNi1UVUpoUkJyRmZrUzZ6SHpHMHNKTElJSURkaGdNN2g3QkliaGVkRVgtZl9FMXAtQW9VdGswMVRfZ29QWkNLc05zWmR2T2d3dURHdld6bkdzaHFsYTjSAcgBQVVfeXFMUHBUWXB2Y1hCZ3NDcTFzSHVWZ3BxeFBENHBaMXFZZEI3VkFxTzNMcnNHYngtMWItUkY0MzJrRFBPQlc4STAtVXNsOG5ndlcyb09DYnRobXBXeXVIeUctd0ZNNFdTVVZjanFTYmtNQkhydl9kUzN2YkdsUlJVX2ZEZl9JdVRhZkl4ei1HMzRPUWFmSTFrUk1mUVlSUjdGUklqamJkamFESmZyVzU5OUJpMTNMV1NsY0x5SVZGMzRlaUxJSFlHMl8tQU8?oc=5",
+          "publisher": "Business Standard",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T04:44:36Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5ae9d71160ab",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Nvidia CEO Huang Says We Have To Be Much More Careful About How We Control Every Aspect Of Our Supply Chain",
+      "what_happened": "Nvidia CEO Huang Says We Have To Be Much More Careful About How We Control Every Aspect Of Our Supply Chain.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T08:54:48Z",
+      "first_seen_at": "2026-12-22T15:24:05Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Huang Says We Have To Be Much More Careful About How We Control Every Aspect Of Our Supply Chain",
+          "url": "https://finnhub.io/api/news?id=a9884cd4b3c508f9489efc5223ceb37e579f4bd07aaf3d700342d65a19d4c6a6",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T08:54:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "630cc709ea63",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "NVIDIA CEO Jensen Huang Says We Lead In Chips Today; We're Determined To Continue To Drive Our Leadership; We’re Going To Pull Ahead, And We’re Going To Be The World’s Leader In This Area; We Have To Lead In Chips; We Have To Lead In Every Single Layer",
+      "what_happened": "NVIDIA CEO Jensen Huang Says We Lead In Chips Today; We're Determined To Continue To Drive Our Leadership; We’re Going To Pull Ahead, And We’re Going To Be The World’s Leader In This Area; We Have To Lead In Chips; We Have To Lead In Every Single Layer.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T08:49:17Z",
+      "first_seen_at": "2026-12-22T15:24:05Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "NVIDIA CEO Jensen Huang Says We Lead In Chips Today; We're Determined To Continue To Drive Our Leadership; We’re Going To Pull Ahead, And We’re Going To Be The World’s Leader In This Area; We Have To Lead In Chips; We Have To Lead In Every Single Layer",
+          "url": "https://finnhub.io/api/news?id=d2fa3b4c4213383fb9678683f5ef56054a75035e649b008f9206fc3f03e92192",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T08:49:17Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "808d31223fa6",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -3806,10 +3919,10 @@
       "materiality": 35,
       "tier": "Low",
       "headline": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-      "what_happened": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company",
+      "what_happened": "Nvidia CEO Jensen Huang sent a year-end message to employees acknowledging his mistakes. He reaffirmed his commitment to the company, stating he is all in.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "Executive commitment and leadership accountability are relevant for investors evaluating management stability and strategic focus.",
+      "summary_method": "gemini",
       "published_at": "2026-12-21T20:06:18Z",
       "first_seen_at": "2026-12-21T20:17:17Z",
       "is_new": false,
@@ -3842,21 +3955,21 @@
       ]
     },
     {
-      "id": "da2b62a5d5db",
-      "ticker": "NVDA",
+      "id": "e78b3a8cb715",
+      "ticker": "PLTR",
       "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 35,
       "tier": "Low",
-      "headline": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust",
-      "what_happened": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust.",
+      "headline": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'",
+      "what_happened": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'.",
       "key_numbers": [],
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-21T19:19:00Z",
-      "first_seen_at": "2026-12-21T19:34:26Z",
-      "is_new": false,
+      "published_at": "2026-12-21T15:51:00Z",
+      "first_seen_at": "2026-12-23T11:29:42Z",
+      "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
@@ -3864,12 +3977,12 @@
       ],
       "sources": [
         {
-          "title": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVW5idXFxS3l1SDVpXzZnMFZOU1Q5Vm9BSTd2d3V4Ty1GLUhhc201dC1zNzkyc3pzYURYb2Q1SkpOR2IxUzBLLXBGN1JtOG04ajV6QWV3OGRuWHVVSzdjRjR1SDcxNV9vbWRrb3RsRXdjZjlWczFnaGp0SjVkb3ZwYklOWElmNDRhamFxekxhcGc?oc=5",
+          "title": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life' - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVlEYUl1OU1kNFhfTE5HTFctNzAyUjB3YUV4Wnh1UXlYOWhoSlZ2YW1uTkN4OGtFR3d0SW9BdkZhaTBtQmxpOFBBbl9SRkItQk0zTUZBR25VRkN3X3ZJM2xENUJKMld3RXBrc2oxc1pkUnZjNjhSOHM4ZEQ3Y2dxenlYdzY4dFBNRE1TWg?oc=5",
           "publisher": "Business Insider",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-21T19:19:00Z",
+          "published_at": "2026-12-21T15:51:00Z",
           "form": null,
           "accession": null
         }
@@ -3998,50 +4111,6 @@
       ]
     },
     {
-      "id": "5c60f65cb974",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom CEO sends a strong warning to Nvidia investors",
-      "what_happened": "Broadcom’s latest results tell one story. Its CEO’s comments add another",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T02:03:00Z",
-      "first_seen_at": "2026-12-20T03:34:04Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom CEO sends a strong warning to Nvidia investors",
-          "url": "https://www.thestreet.com/investing/stocks/broadcom-ceo-sends-a-strong-warning-to-nvidia-investors?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T02:03:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Broadcom CEO sends a strong warning to Nvidia investors",
-          "url": "https://finnhub.io/api/news?id=3e0639a00d3d2ccada5ac35dd5d4179f965b5e863ee1e014b67206304666de97",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-20T02:03:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -4105,6 +4174,43 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T15:05:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5222680aac46",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 30,
+      "tier": "Low",
+      "headline": "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
+      "what_happened": "Following congressional testimony, analyst Dan Ives stated that Nvidia CEO Jensen Huang is '90%' safe in his role, though he warned of ongoing political challenges. Ives cautioned that Nvidia faces tougher scrutiny and potential subpoenas as political battles continue.",
+      "key_numbers": [
+        "90% safe as CEO"
+      ],
+      "why_it_matters": "Continued political scrutiny and potential subpoenas could heighten regulatory risks and operational distractions for Nvidia's leadership.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-20T06:05:48Z",
+      "first_seen_at": "2026-12-21T11:50:07Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
+          "url": "https://finnhub.io/api/news?id=63fab5a3a0c45dc52712b4b7ee7a8d399465922c1586818274fb6dfb3bf9849c",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T06:05:48Z",
           "form": null,
           "accession": null
         }
@@ -4215,6 +4321,50 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5c60f65cb974",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Broadcom CEO sends a strong warning to Nvidia investors",
+      "what_happened": "Broadcom’s latest results tell one story. Its CEO’s comments add another",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T02:03:00Z",
+      "first_seen_at": "2026-12-20T03:34:04Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom CEO sends a strong warning to Nvidia investors",
+          "url": "https://www.thestreet.com/investing/stocks/broadcom-ceo-sends-a-strong-warning-to-nvidia-investors?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T02:03:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom CEO sends a strong warning to Nvidia investors",
+          "url": "https://finnhub.io/api/news?id=3e0639a00d3d2ccada5ac35dd5d4179f965b5e863ee1e014b67206304666de97",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-20T02:03:00Z",
           "form": null,
           "accession": null
         }
