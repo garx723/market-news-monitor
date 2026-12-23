@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T17:25:11Z",
+  "generated_at": "2026-12-23T18:19:23Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-23T17:25:11Z"
+    "end": "2026-12-23T18:19:23Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 113,
+      "items_fetched": 111,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 337,
+      "items_fetched": 341,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1174,
+      "items_fetched": 1201,
       "errors": []
     },
     {
@@ -36,7 +36,8 @@
       "status": "partial",
       "items_fetched": 1,
       "errors": [
-        "http 429 after 4 retries: NVDA"
+        "timeout after 4 retries: NVDA",
+        "http 429 after 4 retries: NBIS"
       ]
     }
   ],
@@ -57,7 +58,7 @@
       "published_at": "2026-12-21T17:31:52Z",
       "first_seen_at": "2026-12-22T11:28:30Z",
       "is_new": false,
-      "cluster_size": 12,
+      "cluster_size": 13,
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
@@ -179,6 +180,16 @@
           "title": "Palo Alto Networks to buy Terra Security as AI cyber threats accelerate",
           "url": "https://www.proactiveinvestors.com/companies/news/1104048/palo-alto-networks-to-buy-terra-security-as-ai-cyber-threats-accelerate-1104048.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T15:58:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to buy Terra Security as AI cyber threats accelerate",
+          "url": "https://finnhub.io/api/news?id=c4b3b40257fc788a8f6f0b79f1e16d4ca6b5ee0cab3d2d08c7e2bde5948f630d",
+          "publisher": "Yahoo",
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T15:58:00Z",
@@ -857,6 +868,53 @@
       ]
     },
     {
+      "id": "9ec1d410e1b2",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
+      "what_happened": "Sustainable Growth Advisers (SGA), an investment management company, released its third-quarter 2026 investor letter for its “U.S. Large Cap Growth Strategy”. A copy of the letter can be downloaded here.",
+      "key_numbers": [
+        "The strategy returned 5.9% gross and 5.7% net in the third quarter of 2026, outperforming the Russell 1000 Growth Index’s 0.9% gain and the S&P 500 […]"
+      ],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T17:40:21Z",
+      "first_seen_at": "2026-12-23T18:19:23Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-corporation-nvda-expects-revenue-174021245.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T17:40:21Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
+          "url": "https://finnhub.io/api/news?id=a25345c6c04edc4f6992e7a88aa1c9a1a412e7c1f3f8fa4e729d10b332552dce",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T17:40:21Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "4df7ab09f6b8",
       "ticker": "CRWD",
       "event_type": "Guidance",
@@ -905,7 +963,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-23T17:25:11Z",
+      "first_seen_at": "2026-12-23T18:19:23Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -984,50 +1042,6 @@
       ]
     },
     {
-      "id": "e47e822ac4d3",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
-      "what_happened": "Investing.com -- S&P Global Ratings lowered its long-term issuer credit rating on NVIDIA Corp. to ’AA-’ from ’AA’ on Tuesday, citing concerns about the company’s management and governance framework. The short-term issuer credit rating and commercial paper rating remain at ’A-1+’",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T17:45:53Z",
-      "first_seen_at": "2026-12-22T18:17:05Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base guidance 90",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T17:45:53Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
-          "url": "https://finnhub.io/api/news?id=3dd2c95ec22b4d4cfce2309bedcdbdc4597c73b5d3c377dd069a395667753d2d",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T17:45:53Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -1096,6 +1110,51 @@
           "published_at": "2026-12-10T02:05:42Z",
           "form": "8-K",
           "accession": "0001769628-26-000490"
+        }
+      ]
+    },
+    {
+      "id": "e47e822ac4d3",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
+      "what_happened": "Investing.com -- S&P Global Ratings lowered its long-term issuer credit rating on NVIDIA Corp. to ’AA-’ from ’AA’ on Tuesday, citing concerns about the company’s management and governance framework. The short-term issuer credit rating and commercial paper rating remain at ’A-1+’",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T17:45:53Z",
+      "first_seen_at": "2026-12-22T18:17:05Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base guidance 90",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T17:45:53Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
+          "url": "https://finnhub.io/api/news?id=3dd2c95ec22b4d4cfce2309bedcdbdc4597c73b5d3c377dd069a395667753d2d",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T17:45:53Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1239,7 +1298,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T17:25:11Z",
+      "first_seen_at": "2026-12-23T18:19:23Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1271,6 +1330,41 @@
       ]
     },
     {
+      "id": "1c0220c39c98",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Trade Tracker: Josh Brown buys IBM and Palantir",
+      "what_happened": "Josh Brown, CEO of Ritholtz Wealth Management, joins CNBC's 'Halftime Report' to detail his latest portfolio moves",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T12:41:40Z",
+      "first_seen_at": "2026-12-23T18:19:23Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Trade Tracker: Josh Brown buys IBM and Palantir",
+          "url": "https://finnhub.io/api/news?id=d673f0bd1b37b0231e6524d3d255c2681cbb177c593bafa5f09a3283d1dc10f0",
+          "publisher": "CNBC",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T12:41:40Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a34175ba1aab",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -1284,7 +1378,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-23T17:25:11Z",
+      "first_seen_at": "2026-12-23T18:19:23Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1319,7 +1413,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-23T17:25:11Z",
+      "first_seen_at": "2026-12-23T18:19:23Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1644,7 +1738,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-23T17:25:11Z",
+      "first_seen_at": "2026-12-23T18:19:23Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1797,7 +1891,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-23T17:25:11Z",
+      "first_seen_at": "2026-12-23T18:19:23Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2338,92 +2432,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T20:41:56Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2d66cac92d8d",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
-      "what_happened": "Nvidia CEO Jensen Huang says the company's new business for regional neoclouds could become one of the biggest recurring models in the world",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T17:52:34Z",
-      "first_seen_at": "2026-12-22T18:17:05Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T17:52:34Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
-          "url": "https://finnhub.io/api/news?id=fd194b0036ae4f7adcb7447f992c8afc470b3942cb2dfa04fd9f70cb84bfb92c",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T17:52:34Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f1c267b91ff8",
-      "ticker": "QBTS",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years",
-      "what_happened": "A big breakthrough could be coming soon on the quantum computing front",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T17:37:39Z",
-      "first_seen_at": "2026-12-22T18:17:05Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years",
-          "url": "https://finance.yahoo.com/technology/article/d-wave-ceo-warns-quantum-computers-could-break-todays-encryption-in-just-5-to-7-years-173739673.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T17:37:39Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years",
-          "url": "https://finnhub.io/api/news?id=c8356264da9eacf83f661e24bf35a705ed3be0a9b32a81b9f7ee7f767a5d54b0",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T17:37:39Z",
           "form": null,
           "accession": null
         }
@@ -3460,6 +3468,94 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2d66cac92d8d",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+      "what_happened": "Nvidia CEO Jensen Huang says the company's new business for regional neoclouds could become one of the biggest recurring models in the world",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T17:52:34Z",
+      "first_seen_at": "2026-12-22T18:17:05Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T17:52:34Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+          "url": "https://finnhub.io/api/news?id=fd194b0036ae4f7adcb7447f992c8afc470b3942cb2dfa04fd9f70cb84bfb92c",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T17:52:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f1c267b91ff8",
+      "ticker": "QBTS",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years",
+      "what_happened": "A big breakthrough could be coming soon on the quantum computing front",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T17:37:39Z",
+      "first_seen_at": "2026-12-22T18:17:05Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years",
+          "url": "https://finance.yahoo.com/technology/article/d-wave-ceo-warns-quantum-computers-could-break-todays-encryption-in-just-5-to-7-years-173739673.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T17:37:39Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years",
+          "url": "https://finnhub.io/api/news?id=c8356264da9eacf83f661e24bf35a705ed3be0a9b32a81b9f7ee7f767a5d54b0",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T17:37:39Z",
           "form": null,
           "accession": null
         }
@@ -5047,10 +5143,10 @@
       "materiality": 20,
       "tier": "Low",
       "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
-      "what_happened": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks.",
+      "what_happened": "Nvidia CEO Huang detailed a compliance overhaul aimed at rebuilding trust and curbing export leaks.",
       "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
+      "why_it_matters": "The compliance overhaul is designed to curb export leaks and rebuild trust with stakeholders.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T15:05:53Z",
       "first_seen_at": "2026-12-22T15:24:05Z",
       "is_new": false,
