@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T21:24:08Z",
+  "generated_at": "2026-12-23T22:15:59Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-23T21:00:00Z",
-    "end": "2026-12-23T21:24:08Z"
+    "end": "2026-12-23T22:15:59Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 114,
+      "items_fetched": 115,
       "errors": []
     },
     {
@@ -28,7 +28,7 @@
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1229,
+      "items_fetched": 1241,
       "errors": []
     },
     {
@@ -36,7 +36,7 @@
       "status": "failed",
       "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: NVDA"
+        "http 429 after 4 retries: CRWD"
       ]
     }
   ],
@@ -940,7 +940,7 @@
       "published_at": "2026-12-23T20:42:42Z",
       "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -952,6 +952,16 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-buys-archer-204242437.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T20:42:42Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+          "url": "https://finnhub.io/api/news?id=5fa8af64e3daaab19d16ff5f0b744349c3eb2deb96a6ead0c0fa0d2d328761b3",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T20:42:42Z",
           "form": null,
@@ -973,7 +983,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-23T21:24:08Z",
+      "first_seen_at": "2026-12-23T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1007,7 +1017,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-23T21:24:08Z",
+      "first_seen_at": "2026-12-23T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1041,7 +1051,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T18:34:10Z",
-      "first_seen_at": "2026-12-23T21:24:08Z",
+      "first_seen_at": "2026-12-23T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1152,7 +1162,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T17:40:21Z",
-      "first_seen_at": "2026-12-23T21:24:08Z",
+      "first_seen_at": "2026-12-23T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1222,7 +1232,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-23T21:24:08Z",
+      "first_seen_at": "2026-12-23T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1467,7 +1477,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-23T21:24:08Z",
+      "first_seen_at": "2026-12-23T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1594,7 +1604,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T21:24:08Z",
+      "first_seen_at": "2026-12-23T22:15:59Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1674,7 +1684,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-23T21:24:08Z",
+      "first_seen_at": "2026-12-23T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1709,7 +1719,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-23T21:24:08Z",
+      "first_seen_at": "2026-12-23T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2034,7 +2044,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-23T21:24:08Z",
+      "first_seen_at": "2026-12-23T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2177,7 +2187,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-23T21:24:08Z",
+      "first_seen_at": "2026-12-23T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
