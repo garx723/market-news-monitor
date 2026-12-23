@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T00:20:47Z",
+  "generated_at": "2026-12-23T00:57:28Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-23T00:20:47Z"
+    "end": "2026-12-23T00:57:28Z"
   },
   "source_health": [
     {
@@ -22,19 +22,19 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 302,
+      "items_fetched": 307,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1034,
+      "items_fetched": 1045,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 3,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
         "http 429 after 4 retries: NVDA"
       ]
@@ -937,7 +937,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T00:20:47Z",
+      "first_seen_at": "2026-12-23T00:57:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -971,7 +971,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-23T00:20:47Z",
+      "first_seen_at": "2026-12-23T00:57:28Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1015,7 +1015,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-23T00:20:47Z",
+      "first_seen_at": "2026-12-23T00:57:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1444,7 +1444,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-23T00:20:47Z",
+      "first_seen_at": "2026-12-23T00:57:28Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1597,7 +1597,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-23T00:20:47Z",
+      "first_seen_at": "2026-12-23T00:57:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2042,7 +2042,7 @@
       "published_at": "2026-12-22T17:37:39Z",
       "first_seen_at": "2026-12-22T18:17:05Z",
       "is_new": false,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
       ],
@@ -2052,6 +2052,16 @@
           "url": "https://finance.yahoo.com/technology/article/d-wave-ceo-warns-quantum-computers-could-break-todays-encryption-in-just-5-to-7-years-173739673.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T17:37:39Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years",
+          "url": "https://finnhub.io/api/news?id=c8356264da9eacf83f661e24bf35a705ed3be0a9b32a81b9f7ee7f767a5d54b0",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T17:37:39Z",
           "form": null,
