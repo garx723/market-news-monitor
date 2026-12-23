@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T18:19:23Z",
+  "generated_at": "2026-12-23T19:20:07Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-23T18:19:23Z"
+    "end": "2026-12-23T19:20:07Z"
   },
   "source_health": [
     {
@@ -16,28 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 111,
+      "items_fetched": 109,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 341,
+      "items_fetched": 344,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1201,
+      "items_fetched": 1204,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 1,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
-        "timeout after 4 retries: NVDA",
-        "http 429 after 4 retries: NBIS"
+        "http 429 after 4 retries: NVDA"
       ]
     }
   ],
@@ -868,6 +867,118 @@
       ]
     },
     {
+      "id": "7fece06fc131",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027",
+      "what_happened": "All three of these chipmakers are great buys, but one stock stands out",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T19:03:02Z",
+      "first_seen_at": "2026-12-23T19:20:07Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027",
+          "url": "https://www.fool.com/investing/2026/12/23/nvidia-broadcom-and-micron-are-each-down-big-from-their-highs-here-s-the-one-i-d-buy-for-2027/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T19:03:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "0113786aa5ae",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Why Malek Cut His Nvidia Conviction From Five To Three",
+      "what_happened": "Mark Malek of Siebert Financial still favors artificial intelligence stocks, but lower prices alone haven't convinced him to buy every pullback",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T18:34:10Z",
+      "first_seen_at": "2026-12-23T19:20:07Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Why Malek Cut His Nvidia Conviction From Five To Three",
+          "url": "https://finance.yahoo.com/video/why-malek-cut-nvidia-conviction-183410147.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T18:34:10Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "1e2771783ab1",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "what_happened": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T18:12:10Z",
+      "first_seen_at": "2026-12-23T19:20:07Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats - TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTmxDYnQ3YV93SzRvNlRZSksyeGJacVRMSWlfTlFNYXNHSEczNW5NNmI2ZUFNMWJGSWU5UXpfUmhMcnBic0tHOXFGR1NHX3U0Wm9lU29RdVVNTWZmeWNxSzZaVlFYOUdtbXR6X0lJdDdhdEtzR3dnNWRKSnY0eEY3ZFhDTjNKOEloLUctenZxbjMwWXh1SkR1T0p5SGNGdXBCajNsbE0zM1JYanZqa2c?oc=5",
+          "publisher": "TechCrunch",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T18:12:10Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-181210897.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T18:12:10Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "9ec1d410e1b2",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -883,9 +994,9 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T17:40:21Z",
-      "first_seen_at": "2026-12-23T18:19:23Z",
+      "first_seen_at": "2026-12-23T19:20:07Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base guidance 90",
         "+5 contains a quantified figure",
@@ -894,19 +1005,9 @@
       "sources": [
         {
           "title": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-corporation-nvda-expects-revenue-174021245.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T17:40:21Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
           "url": "https://finnhub.io/api/news?id=a25345c6c04edc4f6992e7a88aa1c9a1a412e7c1f3f8fa4e729d10b332552dce",
           "publisher": "Yahoo",
-          "role": "secondary",
+          "role": "primary",
           "kind": "news",
           "published_at": "2026-12-23T17:40:21Z",
           "form": null,
@@ -963,7 +1064,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-23T18:19:23Z",
+      "first_seen_at": "2026-12-23T19:20:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1298,7 +1399,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T18:19:23Z",
+      "first_seen_at": "2026-12-23T19:20:07Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1378,7 +1479,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-23T18:19:23Z",
+      "first_seen_at": "2026-12-23T19:20:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1413,7 +1514,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-23T18:19:23Z",
+      "first_seen_at": "2026-12-23T19:20:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1738,7 +1839,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-23T18:19:23Z",
+      "first_seen_at": "2026-12-23T19:20:07Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1891,7 +1992,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-23T18:19:23Z",
+      "first_seen_at": "2026-12-23T19:20:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
