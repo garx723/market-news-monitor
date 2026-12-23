@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T15:25:26Z",
+  "generated_at": "2026-12-23T16:26:02Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-23T15:25:26Z"
+    "end": "2026-12-23T16:26:02Z"
   },
   "source_health": [
     {
@@ -16,27 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 117,
+      "items_fetched": 119,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 332,
+      "items_fetched": 336,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1134,
+      "items_fetched": 1168,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 1,
       "errors": [
-        "http 429 after 4 retries: PANW"
+        "http 429 after 4 retries: NVDA"
       ]
     }
   ],
@@ -47,21 +47,22 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 100,
+      "materiality": 90,
       "tier": "Critical",
       "headline": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
-      "what_happened": "Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra Security, a pioneer in agentic offensive security, to unite AI-powered offense and defense in one platform. Terra's agent swarms attack like real adversaries, chaining exploits across surfaces and exploiting business context at machine speed, safely in production.",
+      "what_happened": "Palo Alto Networks announced its intent to acquire Terra Security, a pioneer in agentic offensive security. The deal aims to unite AI-powered offense and defense capabilities within a single platform.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T14:00:00Z",
-      "first_seen_at": "2026-12-23T14:28:02Z",
-      "is_new": true,
-      "cluster_size": 6,
+      "why_it_matters": "The transaction strengthens Palo Alto Networks' AI cybersecurity portfolio by integrating autonomous offensive security testing into its existing defense platform.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-21T17:31:52Z",
+      "first_seen_at": "2026-12-22T11:28:30Z",
+      "is_new": false,
+      "cluster_size": 12,
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
-        "+5 corroborated by 3+ distinct publishers"
+        "+5 corroborated by 3+ distinct publishers",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
@@ -85,9 +86,29 @@
           "accession": null
         },
         {
+          "title": "Palo Alto Networks to Acquire Clutch Security - Security Today",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGZmUnc1THlScFFrVkYyVk5FRGZhR0ZNRnRGSWh2TWJRa1JpekZ2UWR1WVkxQm1yQ3pMMG1Hb09Ma1VKRXlrX2o4b3dfY2psZmtSNjN4U2dRN3lWeEZVbVFYQXlCRWxuUHdid3Y4WGFJVHNjVlhPQ0NuYldtd19reHN2d0w2SkFEU0JESmZYNGloYlVoZHhjQkFPX0Q?oc=5",
+          "publisher": "Security Today",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T17:31:52Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
           "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-140000671.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+          "url": "https://finnhub.io/api/news?id=def6b734ce30279755479ccf2daed25025d86002371fcbc58965d692c02565a7",
+          "publisher": "Yahoo",
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T14:00:00Z",
@@ -101,6 +122,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T14:05:25Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Agentic Offensive Security Provider Terra Security - citybiz",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVm45ekJyMXRtS2NJRE9MandfWW8zdlJhY1E4Z2IzaDB1Y0FSNFNqb1kxbzBkUUhwTHE2dDQydTYxQVZweVlKWHdOakFRTXlBUFhVTkVfMHZWclhpbW50TUhPa0RXamg1cTZIbWhXU21hcTV5X1JRQ2ptTXZ2TjNxWFlrejBlLWo1ZE1IbXdCazNVcHF5NGtpUnhoam95R1A4NDB1VkhkSmJyNEIxVlYxUE9wcnpqVmx1WXZZ?oc=5",
+          "publisher": "citybiz",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:32:25Z",
           "form": null,
           "accession": null
         },
@@ -121,6 +152,36 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T15:03:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks To Acquire Terra Security To Strengthen AI Cybersecurity Push As AI Attacks Accelerate",
+          "url": "https://stocktwits.com/news-articles/markets/equity/palo-alto-networks-to-acquire-terra-security-to-strengthen-ai-cybersecurity-push-as-ai-attacks-accelerate/cNdKqiURaeA?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T15:40:31Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks To Acquire Terra Security To Strengthen AI Cybersecurity Push As AI Attacks Accelerate",
+          "url": "https://finnhub.io/api/news?id=d399979c87014de93617ecfa36a9fcfc93ccc3efc871794421d1deeb5dfbf802",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T15:40:31Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to buy Terra Security as AI cyber threats accelerate",
+          "url": "https://www.proactiveinvestors.com/companies/news/1104048/palo-alto-networks-to-buy-terra-security-as-ai-cyber-threats-accelerate-1104048.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T15:58:00Z",
           "form": null,
           "accession": null
         }
@@ -844,7 +905,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-23T15:25:26Z",
+      "first_seen_at": "2026-12-23T16:26:02Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -967,40 +1028,6 @@
       ]
     },
     {
-      "id": "94636ff614e3",
-      "ticker": "NVDA",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Corporate Succession, Board Authority, And Delaware Governance Law Following The NVIDIA CEO Resignation",
-      "what_happened": "Corporate Succession, Board Authority, And Delaware Governance Law Following The NVIDIA CEO Resignation.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T15:50:54Z",
-      "first_seen_at": "2026-12-22T20:50:34Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base exec_change_c_suite 80",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Corporate Succession, Board Authority, And Delaware Governance Law Following The NVIDIA CEO Resignation - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZG52WjZFaXlqUHAxZ1JNei00cjBMTFlXY2k4UXVDeHl2MllxUG5CWFYxM3IwX1ZscWhpTjd2OFdzTzNld19WN0hOREkwS2tXRWFMNFVUT240dTN5U0Q2Z1hyMlRBNTNkd0k0S2JHZ0FQSjB3X0szMzJMZS1hemRTa3lXMnlqWjNZcFY4Zm5rS2I3Nm9Sejhhb0N4bVUzamx6clRYWl8yd0Zsb01DMXljM1F2c3YxMHN1Y3JnazR4aERjeWVKRHk0TTNKdUJ6NjBnN3RFbm1DTEpVOVpEYXRLa0xybWEyY2ZrQXRZLXV6TGpsTzRjLUU1a1l6b0FDcmc?oc=5",
-          "publisher": "Legal 500",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T15:50:54Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -1069,6 +1096,41 @@
           "published_at": "2026-12-10T02:05:42Z",
           "form": "8-K",
           "accession": "0001769628-26-000490"
+        }
+      ]
+    },
+    {
+      "id": "94636ff614e3",
+      "ticker": "NVDA",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Corporate Succession, Board Authority, And Delaware Governance Law Following The NVIDIA CEO Resignation",
+      "what_happened": "Corporate Succession, Board Authority, And Delaware Governance Law Following The NVIDIA CEO Resignation.",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T15:50:54Z",
+      "first_seen_at": "2026-12-22T20:50:34Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base exec_change_c_suite 80",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Corporate Succession, Board Authority, And Delaware Governance Law Following The NVIDIA CEO Resignation - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZG52WjZFaXlqUHAxZ1JNei00cjBMTFlXY2k4UXVDeHl2MllxUG5CWFYxM3IwX1ZscWhpTjd2OFdzTzNld19WN0hOREkwS2tXRWFMNFVUT240dTN5U0Q2Z1hyMlRBNTNkd0k0S2JHZ0FQSjB3X0szMzJMZS1hemRTa3lXMnlqWjNZcFY4Zm5rS2I3Nm9Sejhhb0N4bVUzamx6clRYWl8yd0Zsb01DMXljM1F2c3YxMHN1Y3JnazR4aERjeWVKRHk0TTNKdUJ6NjBnN3RFbm1DTEpVOVpEYXRLa0xybWEyY2ZrQXRZLXV6TGpsTzRjLUU1a1l6b0FDcmc?oc=5",
+          "publisher": "Legal 500",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T15:50:54Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1177,7 +1239,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T15:25:26Z",
+      "first_seen_at": "2026-12-23T16:26:02Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1222,9 +1284,9 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-23T15:25:26Z",
+      "first_seen_at": "2026-12-23T16:26:02Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
@@ -1233,19 +1295,9 @@
       "sources": [
         {
           "title": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-turns-palo-alto-networks-122722951.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T12:27:22Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
           "url": "https://finnhub.io/api/news?id=35c37179c3ea6f8855f3b6f37f1ef1e884601dca50a8617b5d0cd92c9e0e4f33",
           "publisher": "Yahoo",
-          "role": "secondary",
+          "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T12:27:22Z",
           "form": null,
@@ -1267,7 +1319,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-23T15:25:26Z",
+      "first_seen_at": "2026-12-23T16:26:02Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1450,41 +1502,6 @@
       ]
     },
     {
-      "id": "bda4b25e61c5",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks to Acquire Clutch Security",
-      "what_happened": "Palo Alto Networks announced that it will acquire Clutch Security.",
-      "key_numbers": [],
-      "why_it_matters": "The transaction expands Palo Alto Networks' business through the addition of Clutch Security.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-21T17:31:52Z",
-      "first_seen_at": "2026-12-22T11:28:30Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to Acquire Clutch Security - Security Today",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGZmUnc1THlScFFrVkYyVk5FRGZhR0ZNRnRGSWh2TWJRa1JpekZ2UWR1WVkxQm1yQ3pMMG1Hb09Ma1VKRXlrX2o4b3dfY2psZmtSNjN4U2dRN3lWeEZVbVFYQXlCRWxuUHdid3Y4WGFJVHNjVlhPQ0NuYldtd19reHN2d0w2SkFEU0JESmZYNGloYlVoZHhjQkFPX0Q?oc=5",
-          "publisher": "Security Today",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T17:31:52Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "a11282357768",
       "ticker": "SHOP",
       "event_type": "M&A / Contract",
@@ -1627,7 +1644,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-23T15:25:26Z",
+      "first_seen_at": "2026-12-23T16:26:02Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1780,7 +1797,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T08:40:27Z",
-      "first_seen_at": "2026-12-23T15:25:26Z",
+      "first_seen_at": "2026-12-23T16:26:02Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2104,7 +2121,7 @@
       "published_at": "2026-12-23T13:39:57Z",
       "first_seen_at": "2026-12-23T14:28:02Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
       ],
@@ -2114,6 +2131,16 @@
           "url": "https://www.tikr.com/blog/token-prices-are-going-to-go-way-up-says-ibms-ceo-that-would-rescue-microsoft-and-amazons-ai-payback?ref=yahoofinance&tlnk=yf-261223-4j9498m7&.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T13:39:57Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Token Prices Are “Going to Go Way Up,” Says IBM’s CEO. That Would Rescue Microsoft and Amazon’s AI Payback",
+          "url": "https://finnhub.io/api/news?id=16b9c184b165f28c90d01bdea0cebab88b2963bddc55aceee18db6e1446bd294",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T13:39:57Z",
           "form": null,
@@ -2549,7 +2576,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:50:07Z",
       "is_new": false,
-      "cluster_size": 50,
+      "cluster_size": 51,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -2823,6 +2850,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T14:30:48Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI could impose a ‘permanent tax’ on businesses defending against cyberattacks - CNBC Africa",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnNMVy1xSU5HVkoyRmVzeWFDd1VCSWw0ZHhKblFsSzVLQ3RoQzg0Sks0cGFxbDJxQ18yUTdxbHlVTFdpV2REQ2wyd2dTazdVbWt6YS13enFnRGZtSHZoMHVxcmtmVzVWbHBKcmduZFpGUGU4UmZwSmIwN0FPdGY3ZVJqa1dXM3RLbzJqaTg0UUVBemMwYnQzdFZNNVA1WEt5dEc5UElDVHNybFl1Y05pbGVJVGl2b2Z5Z0dTTnZKYzluWG05V2s4?oc=5",
+          "publisher": "CNBC Africa",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T14:51:53Z",
           "form": null,
           "accession": null
         },
@@ -4263,50 +4300,6 @@
       ]
     },
     {
-      "id": "d3ffc2156e29",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
-      "what_happened": "Palantir CEO Alex Karp warned that Europe is falling behind in artificial intelligence.",
-      "key_numbers": [],
-      "why_it_matters": "The CEO's assessment highlights potential regional adoption and regulatory headwinds for AI technologies in European markets.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-20T15:30:40Z",
-      "first_seen_at": "2026-12-21T11:50:07Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakJ5S2ZnUjVkVExZREZhdTZnMEZfZV9pS2ZNZUpqMHZlR3BqQWdFRmF2ellPLW5hVG1yZ0huNHVoSDQ5aXVkQmJJcVJrZkFXcGNkeFZ6ZFdIOU5xTy1tVDZtSWdOT3NHRmItQWRGMkhVeWd6SFhVQTY0Y3didVRycl96YktfMWhOOVUtem52Q2k?oc=5",
-          "publisher": "Coinpaper",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T15:30:40Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUZpMDJWa1pYa1Q5eERoY3FFZ0d5UzUzV01acjdGRzR2azVKdVBaU3ZLVDBBNWxXUFlMNUR2Qm5CUU56X0RuSG14aXIxWDlKSWlIdTZ3X3lUMXlRUkVkZ1FEV1I5T09jTmxpdWRFR0lYZUpJcDltUHZpLXBKU2RoanRxT0dEeG1QSkhNamkxbE5ic1VLbVg2ek9FdTFtZw?oc=5",
-          "publisher": "CryptoRank",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T00:43:17Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -4519,6 +4512,50 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "d3ffc2156e29",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
+      "what_happened": "Palantir CEO Alex Karp warned that Europe is falling behind in artificial intelligence.",
+      "key_numbers": [],
+      "why_it_matters": "The CEO's assessment highlights potential regional adoption and regulatory headwinds for AI technologies in European markets.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-20T15:30:40Z",
+      "first_seen_at": "2026-12-21T11:50:07Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakJ5S2ZnUjVkVExZREZhdTZnMEZfZV9pS2ZNZUpqMHZlR3BqQWdFRmF2ellPLW5hVG1yZ0huNHVoSDQ5aXVkQmJJcVJrZkFXcGNkeFZ6ZFdIOU5xTy1tVDZtSWdOT3NHRmItQWRGMkhVeWd6SFhVQTY0Y3didVRycl96YktfMWhOOVUtem52Q2k?oc=5",
+          "publisher": "Coinpaper",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T15:30:40Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUZpMDJWa1pYa1Q5eERoY3FFZ0d5UzUzV01acjdGRzR2azVKdVBaU3ZLVDBBNWxXUFlMNUR2Qm5CUU56X0RuSG14aXIxWDlKSWlIdTZ3X3lUMXlRUkVkZ1FEV1I5T09jTmxpdWRFR0lYZUpJcDltUHZpLXBKU2RoanRxT0dEeG1QSkhNamkxbE5ic1VLbVg2ek9FdTFtZw?oc=5",
+          "publisher": "CryptoRank",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T00:43:17Z",
           "form": null,
           "accession": null
         }
