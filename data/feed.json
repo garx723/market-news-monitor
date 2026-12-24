@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T13:38:24Z",
+  "generated_at": "2026-12-24T14:34:21Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-23T21:00:00Z",
-    "end": "2026-12-24T13:38:24Z"
+    "end": "2026-12-24T14:34:21Z"
   },
   "source_health": [
     {
@@ -16,27 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 120,
+      "items_fetched": 119,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 344,
+      "items_fetched": 345,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1263,
+      "items_fetched": 1301,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 6,
       "errors": [
-        "http 429 after 4 retries: PANW"
+        "http 429 after 4 retries: VRT"
       ]
     }
   ],
@@ -955,9 +955,9 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T13:38:24Z",
+      "first_seen_at": "2026-12-24T14:34:21Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -970,6 +970,16 @@
           "url": "https://www.tikr.com/blog/coreweave-has-a-spacex-problem-same-1-7-gw-today-250-billion-of-nvidia-chips-reportedly-coming?ref=yahoofinance&tlnk=yf-261224-xjgxv3jf&.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T13:00:47Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
+          "url": "https://finnhub.io/api/news?id=84ff90b6ace3225b3f653e906a253d43fc80b96b918d9721e70dc7aa4d3f5520",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-24T13:00:47Z",
           "form": null,
@@ -991,7 +1001,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T13:38:24Z",
+      "first_seen_at": "2026-12-24T14:34:21Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1028,7 +1038,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-24T13:38:24Z",
+      "first_seen_at": "2026-12-24T14:34:21Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1058,10 +1068,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal",
-      "what_happened": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "Palo Alto Networks is acquiring an Israeli cyber startup in a deal valued at $450 million-plus.",
+      "key_numbers": [
+        "$450 million-plus deal"
+      ],
+      "why_it_matters": "The acquisition represents a significant capital deployment by Palo Alto Networks to expand its business.",
+      "summary_method": "gemini",
       "published_at": "2026-12-23T22:25:00Z",
       "first_seen_at": "2026-12-23T22:58:12Z",
       "is_new": true,
@@ -1093,10 +1105,14 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
-      "what_happened": "Cathie Wood’s ARK Invest bought 944,962 shares of Archer Aviation (ACHR) on Tuesday, according to its daily trade disclosures. The purchase was worth about $2.7 million, based on the stock’s December 22 closing price of $2.89.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "Cathie Wood's ARK Invest purchased 944,962 shares of Archer Aviation while cutting its stake in Palantir. The purchase was valued at about $2.7 million based on Archer Aviation's December 22 closing price of $2.89.",
+      "key_numbers": [
+        "944,962 shares",
+        "about $2.7 million",
+        "December 22 closing price of $2.89"
+      ],
+      "why_it_matters": "ARK Invest's portfolio adjustments indicate a reduction in its institutional ownership position in Palantir.",
+      "summary_method": "gemini",
       "published_at": "2026-12-23T20:42:42Z",
       "first_seen_at": "2026-12-23T21:24:08Z",
       "is_new": true,
@@ -1143,7 +1159,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-24T13:38:24Z",
+      "first_seen_at": "2026-12-24T14:34:21Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1177,7 +1193,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T18:34:10Z",
-      "first_seen_at": "2026-12-24T13:38:24Z",
+      "first_seen_at": "2026-12-24T14:34:21Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1206,10 +1222,13 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "what_happened": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "Palo Alto Networks is acquiring Terra Security to tackle AI security threats and boost AI-powered penetration testing. The purchase is intended to help organizations patch security flaws before AI attackers can exploit them.",
+      "key_numbers": [
+        "$500 Million",
+        "$550 Million"
+      ],
+      "why_it_matters": "The transaction enhances Palo Alto Networks' capabilities in agentic offensive security and AI-powered penetration testing against emerging cyber threats.",
+      "summary_method": "gemini",
       "published_at": "2026-12-23T18:12:10Z",
       "first_seen_at": "2026-12-23T19:20:07Z",
       "is_new": false,
@@ -1329,7 +1348,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T17:40:21Z",
-      "first_seen_at": "2026-12-24T13:38:24Z",
+      "first_seen_at": "2026-12-24T14:34:21Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1474,7 +1493,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-24T13:38:24Z",
+      "first_seen_at": "2026-12-24T14:34:21Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1650,7 +1669,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-24T13:38:24Z",
+      "first_seen_at": "2026-12-24T14:34:21Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1780,7 +1799,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T13:38:24Z",
+      "first_seen_at": "2026-12-24T14:34:21Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1860,7 +1879,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-24T13:38:24Z",
+      "first_seen_at": "2026-12-24T14:34:21Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1895,7 +1914,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-24T13:38:24Z",
+      "first_seen_at": "2026-12-24T14:34:21Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2273,14 +2292,14 @@
       "materiality": 45,
       "tier": "Medium",
       "headline": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
-      "what_happened": "Jensen Huang continues to take heavy fire despite beginning his public apology tour this week",
+      "what_happened": "Nvidia CEO Jensen Huang is facing calls from Bradley Tusk to step down, while Mohamed El-Erian stated he should stop talking as Huang begins a public apology tour.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "Public calls for the CEO's resignation and ongoing criticism could introduce executive leadership and governance uncertainties for investors.",
+      "summary_method": "gemini",
       "published_at": "2026-12-24T13:32:53Z",
       "first_seen_at": "2026-12-24T13:38:24Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 3,
       "score_breakdown": [
         "base executive_statement 45"
       ],
@@ -2304,6 +2323,16 @@
           "published_at": "2026-12-24T13:32:53Z",
           "form": null,
           "accession": null
+        },
+        {
+          "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
+          "url": "https://finnhub.io/api/news?id=7503e08eea6c549440123fc7acfe770ba59fc45814c87122e80e1fe066991ee7",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-24T13:32:53Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -2316,10 +2345,10 @@
       "materiality": 45,
       "tier": "Medium",
       "headline": "‘Excited To Join Them And Support 10 Times More Open Source AI’ — Hugging Face CEO Says Nvidia Buyout On Track",
-      "what_happened": "Clement Delangue said that Nvidia's leadership maintained close contact with Hugging Face throughout Huang's absence",
+      "what_happened": "Hugging Face CEO Clement Delangue stated that Nvidia's buyout of the company remains on track. He noted that Nvidia's leadership maintained close contact with Hugging Face throughout Huang's absence.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "The potential acquisition underscores Nvidia's efforts to expand its involvement in and support for open-source AI initiatives.",
+      "summary_method": "gemini",
       "published_at": "2026-12-24T08:48:04Z",
       "first_seen_at": "2026-12-24T11:48:32Z",
       "is_new": true,
@@ -2335,49 +2364,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-24T08:48:04Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "059d9de78227",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Token Prices Are “Going to Go Way Up,” Says IBM’s CEO. That Would Rescue Microsoft and Amazon’s AI Payback",
-      "what_happened": "IBM CEO Arvind Krishna stated that token prices are going to go way up to justify industry capital spending. Higher token prices would help hyperscalers like Microsoft earn back their data-center spending as AI labs renting their capacity could afford to pay more.",
-      "key_numbers": [],
-      "why_it_matters": "Increased token pricing could improve the return on investment for Microsoft's substantial data-center capital expenditures by allowing AI lab tenants to afford capacity rentals.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-23T13:39:57Z",
-      "first_seen_at": "2026-12-23T14:28:02Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Token Prices Are “Going to Go Way Up,” Says IBM’s CEO. That Would Rescue Microsoft and Amazon’s AI Payback",
-          "url": "https://www.tikr.com/blog/token-prices-are-going-to-go-way-up-says-ibms-ceo-that-would-rescue-microsoft-and-amazons-ai-payback?ref=yahoofinance&tlnk=yf-261223-4j9498m7&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T13:39:57Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Token Prices Are “Going to Go Way Up,” Says IBM’s CEO. That Would Rescue Microsoft and Amazon’s AI Payback",
-          "url": "https://finnhub.io/api/news?id=16b9c184b165f28c90d01bdea0cebab88b2963bddc55aceee18db6e1446bd294",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T13:39:57Z",
           "form": null,
           "accession": null
         }
@@ -2552,12 +2538,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "IonQ Expands Quantum Computing Push in India With New Partnerships",
-      "what_happened": "IONQ is strengthening its presence in India's quantum computing market through partnerships with IISc and C-DAC, expanding research collaboration and technology access",
+      "what_happened": "IonQ is strengthening its presence in India's quantum computing market through new partnerships with IISc and C-DAC. The agreements will focus on expanding research collaboration and technology access.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The partnerships enhance IonQ's international growth and research access within India's quantum computing sector.",
+      "summary_method": "gemini",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-24T13:38:24Z",
+      "first_seen_at": "2026-12-24T14:34:21Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -3786,6 +3772,50 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "059d9de78227",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Token Prices Are “Going to Go Way Up,” Says IBM’s CEO. That Would Rescue Microsoft and Amazon’s AI Payback",
+      "what_happened": "IBM CEO Arvind Krishna stated that token prices are going to go way up to justify industry capital spending. Higher token prices would help hyperscalers like Microsoft earn back their data-center spending as AI labs renting their capacity could afford to pay more.",
+      "key_numbers": [],
+      "why_it_matters": "Increased token pricing could improve the return on investment for Microsoft's substantial data-center capital expenditures by allowing AI lab tenants to afford capacity rentals.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-23T13:39:57Z",
+      "first_seen_at": "2026-12-23T14:28:02Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Token Prices Are “Going to Go Way Up,” Says IBM’s CEO. That Would Rescue Microsoft and Amazon’s AI Payback",
+          "url": "https://www.tikr.com/blog/token-prices-are-going-to-go-way-up-says-ibms-ceo-that-would-rescue-microsoft-and-amazons-ai-payback?ref=yahoofinance&tlnk=yf-261223-4j9498m7&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T13:39:57Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Token Prices Are “Going to Go Way Up,” Says IBM’s CEO. That Would Rescue Microsoft and Amazon’s AI Payback",
+          "url": "https://finnhub.io/api/news?id=16b9c184b165f28c90d01bdea0cebab88b2963bddc55aceee18db6e1446bd294",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T13:39:57Z",
           "form": null,
           "accession": null
         }
