@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T20:17:09Z",
+  "generated_at": "2026-12-24T20:59:24Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-24T20:17:09Z"
+    "end": "2026-12-24T20:59:24Z"
   },
   "source_health": [
     {
@@ -16,27 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 111,
+      "items_fetched": 107,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 336,
+      "items_fetched": 337,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1360,
+      "items_fetched": 1361,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 1,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: VRT"
+        "http 429 after 4 retries: IONQ"
       ]
     }
   ],
@@ -1095,7 +1095,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T20:17:09Z",
+      "first_seen_at": "2026-12-24T20:59:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1131,7 +1131,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T20:17:09Z",
+      "first_seen_at": "2026-12-24T20:59:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1167,7 +1167,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T20:17:09Z",
+      "first_seen_at": "2026-12-24T20:59:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1204,7 +1204,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-24T20:17:09Z",
+      "first_seen_at": "2026-12-24T20:59:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1257,55 +1257,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-23T22:25:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "9697ede2e7a4",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
-      "what_happened": "Cathie Wood's ARK Invest purchased 944,962 shares of Archer Aviation while cutting its stake in Palantir. The purchase was valued at about $2.7 million based on Archer Aviation's December 22 closing price of $2.89.",
-      "key_numbers": [
-        "944,962 shares",
-        "about $2.7 million",
-        "December 22 closing price of $2.89"
-      ],
-      "why_it_matters": "ARK Invest's portfolio adjustments indicate a reduction in its institutional ownership position in Palantir.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-23T20:42:42Z",
-      "first_seen_at": "2026-12-23T21:24:08Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-buys-archer-204242437.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T20:42:42Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
-          "url": "https://finnhub.io/api/news?id=5fa8af64e3daaab19d16ff5f0b744349c3eb2deb96a6ead0c0fa0d2d328761b3",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T20:42:42Z",
           "form": null,
           "accession": null
         }
@@ -1384,6 +1335,56 @@
       ]
     },
     {
+      "id": "9697ede2e7a4",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+      "what_happened": "Cathie Wood's ARK Invest purchased 944,962 shares of Archer Aviation while cutting its stake in Palantir. The purchase was valued at about $2.7 million based on Archer Aviation's December 22 closing price of $2.89.",
+      "key_numbers": [
+        "944,962 shares",
+        "about $2.7 million",
+        "December 22 closing price of $2.89"
+      ],
+      "why_it_matters": "ARK Invest's portfolio adjustments indicate a reduction in its institutional ownership position in Palantir.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-23T20:42:42Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-buys-archer-204242437.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T20:42:42Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+          "url": "https://finnhub.io/api/news?id=5fa8af64e3daaab19d16ff5f0b744349c3eb2deb96a6ead0c0fa0d2d328761b3",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T20:42:42Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "7fece06fc131",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -1397,7 +1398,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-24T20:17:09Z",
+      "first_seen_at": "2026-12-24T20:59:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1432,7 +1433,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T18:34:10Z",
-      "first_seen_at": "2026-12-24T20:17:09Z",
+      "first_seen_at": "2026-12-24T20:59:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1599,7 +1600,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T17:40:21Z",
-      "first_seen_at": "2026-12-24T20:17:09Z",
+      "first_seen_at": "2026-12-24T20:59:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1673,7 +1674,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-24T20:17:09Z",
+      "first_seen_at": "2026-12-24T20:59:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1849,7 +1850,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-24T20:17:09Z",
+      "first_seen_at": "2026-12-24T20:59:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1979,7 +1980,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T20:17:09Z",
+      "first_seen_at": "2026-12-24T20:59:24Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2059,7 +2060,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-24T20:17:09Z",
+      "first_seen_at": "2026-12-24T20:59:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2094,7 +2095,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-24T20:17:09Z",
+      "first_seen_at": "2026-12-24T20:59:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2642,12 +2643,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "IonQ Expands Quantum Computing Push in India With New Partnerships",
-      "what_happened": "IonQ is strengthening its presence in India's quantum computing market through new partnerships with IISc and C-DAC. The agreements will expand research collaboration and technology access in the region.",
+      "what_happened": "IONQ is strengthening its presence in India's quantum computing market through partnerships with IISc and C-DAC, expanding research collaboration and technology access",
       "key_numbers": [],
-      "why_it_matters": "The partnerships allow IonQ to broaden its international market presence and expand its quantum computing research footprint in India.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-24T20:17:09Z",
+      "first_seen_at": "2026-12-24T20:59:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
