@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:26:26Z",
+  "generated_at": "2026-12-24T16:23:12Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-23T21:00:00Z",
-    "end": "2026-12-24T15:26:26Z"
+    "end": "2026-12-24T16:23:12Z"
   },
   "source_health": [
     {
@@ -15,28 +15,48 @@
     },
     {
       "source": "google_news",
-      "status": "ok",
-      "items_fetched": 117,
-      "errors": []
+      "status": "failed",
+      "items_fetched": 0,
+      "errors": [
+        "http 503: ANET",
+        "http 503: CRWD",
+        "http 503: ZS",
+        "http 503: PANW",
+        "http 503: NET",
+        "http 503: NVDA",
+        "http 503: AVGO",
+        "http 503: VRT",
+        "http 503: CRWV",
+        "http 503: IREN",
+        "http 503: NBIS",
+        "http 503: MSFT",
+        "http 503: PLTR",
+        "http 503: SHOP",
+        "http 503: PATH",
+        "http 503: IONQ",
+        "http 503: QBTS",
+        "http 503: RGTI",
+        "http 503: IBM"
+      ]
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 344,
+      "items_fetched": 342,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1312,
+      "items_fetched": 1328,
       "errors": []
     },
     {
       "source": "gemini",
       "status": "partial",
-      "items_fetched": 1,
+      "items_fetched": 3,
       "errors": [
-        "http 429 after 4 retries: VRT"
+        "http 429 after 4 retries: PANW"
       ]
     }
   ],
@@ -960,14 +980,17 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
-      "what_happened": "Broadcom's CEO cashed out just after raising his own AI forecast, and three other executives sold the same evening. Before you read anything into the timing, check what he kept and what the market already knew",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
+      "what_happened": "Broadcom CEO Hock Tan sold $17 Million of AVGO stock near $400 shortly after raising his AI forecast. Three other executives also sold stock on the same evening.",
+      "key_numbers": [
+        "$17 Million",
+        "$400"
+      ],
+      "why_it_matters": "Insider stock transactions by key executives following an updated forecast are relevant for institutional investors assessing executive sentiment and governance.",
+      "summary_method": "gemini",
       "published_at": "2026-12-24T14:37:50Z",
       "first_seen_at": "2026-12-24T15:26:26Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base guidance 90",
         "+5 contains a quantified figure",
@@ -979,6 +1002,16 @@
           "url": "https://247wallst.com/investing/2026/12/24/broadcom-ceo-hock-tan-sells-17-million-of-avgo-stock-near-400/?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T14:37:50Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
+          "url": "https://finnhub.io/api/news?id=76532a11e37b2b52e38b2f30aff53220e386d035ce71fa12da1eee3bd8b44d49",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-24T14:37:50Z",
           "form": null,
@@ -1000,7 +1033,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
+      "first_seen_at": "2026-12-24T16:23:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1036,7 +1069,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
+      "first_seen_at": "2026-12-24T16:23:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1072,7 +1105,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
+      "first_seen_at": "2026-12-24T16:23:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1109,7 +1142,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
+      "first_seen_at": "2026-12-24T16:23:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1230,7 +1263,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
+      "first_seen_at": "2026-12-24T16:23:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1264,7 +1297,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T18:34:10Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
+      "first_seen_at": "2026-12-24T16:23:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1419,7 +1452,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T17:40:21Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
+      "first_seen_at": "2026-12-24T16:23:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1564,7 +1597,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
+      "first_seen_at": "2026-12-24T16:23:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1740,7 +1773,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
+      "first_seen_at": "2026-12-24T16:23:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1870,7 +1903,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
+      "first_seen_at": "2026-12-24T16:23:12Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1950,7 +1983,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
+      "first_seen_at": "2026-12-24T16:23:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1980,12 +2013,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-      "what_happened": "Vertiv stock remains a \"Buy\": Shares look too cheap despite AI spending anxiety, with a three-year Infineon power chip supply agreement support",
+      "what_happened": "Vertiv secured a three-year power chip supply agreement with Infineon. The company's stock maintains a Buy rating despite market anxiety surrounding AI spending.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The supply agreement with Infineon provides key operational support for Vertiv's backlog amid broader AI spending concerns.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
+      "first_seen_at": "2026-12-24T16:23:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2609,12 +2642,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "IonQ Expands Quantum Computing Push in India With New Partnerships",
-      "what_happened": "IonQ is strengthening its presence in India's quantum computing market through partnerships with IISc and C-DAC. The collaboration expands research efforts and technology access in the region.",
+      "what_happened": "IonQ is strengthening its presence in India's quantum computing market through new partnerships with IISc and C-DAC. The collaboration aims to expand research efforts and broaden technology access in the region.",
       "key_numbers": [],
-      "why_it_matters": "The strategic partnerships expand IonQ's international reach and research capabilities in the Indian quantum computing market.",
+      "why_it_matters": "The agreements allow IonQ to establish a strategic footprint and expand its research collaborations within India's growing quantum computing market.",
       "summary_method": "gemini",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
+      "first_seen_at": "2026-12-24T16:23:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -4347,40 +4380,6 @@
       ]
     },
     {
-      "id": "e78b3a8cb715",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'",
-      "what_happened": "Palantir CEO Alex Karp stated that whoever invented social dinners should be imprisoned for life.",
-      "key_numbers": [],
-      "why_it_matters": "The statement highlights public commentary from Palantir's chief executive officer regarding social engagements.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-21T15:51:00Z",
-      "first_seen_at": "2026-12-23T11:29:42Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life' - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVlEYUl1OU1kNFhfTE5HTFctNzAyUjB3YUV4Wnh1UXlYOWhoSlZ2YW1uTkN4OGtFR3d0SW9BdkZhaTBtQmxpOFBBbl9SRkItQk0zTUZBR25VRkN3X3ZJM2xENUJKMld3RXBrc2oxc1pkUnZjNjhSOHM4ZEQ3Y2dxenlYdzY4dFBNRE1TWg?oc=5",
-          "publisher": "Business Insider",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T15:51:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -5183,6 +5182,40 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "e78b3a8cb715",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'",
+      "what_happened": "Palantir CEO Alex Karp stated that whoever invented social dinners should be imprisoned for life.",
+      "key_numbers": [],
+      "why_it_matters": "The statement highlights public commentary from Palantir's chief executive officer regarding social engagements.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-21T15:51:00Z",
+      "first_seen_at": "2026-12-23T11:29:42Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life' - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVlEYUl1OU1kNFhfTE5HTFctNzAyUjB3YUV4Wnh1UXlYOWhoSlZ2YW1uTkN4OGtFR3d0SW9BdkZhaTBtQmxpOFBBbl9SRkItQk0zTUZBR25VRkN3X3ZJM2xENUJKMld3RXBrc2oxc1pkUnZjNjhSOHM4ZEQ3Y2dxenlYdzY4dFBNRE1TWg?oc=5",
+          "publisher": "Business Insider",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T15:51:00Z",
           "form": null,
           "accession": null
         }
