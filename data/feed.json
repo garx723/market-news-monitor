@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T20:59:24Z",
+  "generated_at": "2026-12-24T21:40:16Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-24T20:59:24Z"
+    "end": "2026-12-24T21:40:16Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 107,
+      "items_fetched": 106,
       "errors": []
     },
     {
@@ -28,7 +28,7 @@
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1361,
+      "items_fetched": 1362,
       "errors": []
     },
     {
@@ -806,41 +806,6 @@
       ]
     },
     {
-      "id": "8b149223af8f",
-      "ticker": "CRWD",
-      "event_type": "Executive Change",
-      "sentiment": "Negative",
-      "watch": true,
-      "materiality": 70,
-      "tier": "High",
-      "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
-      "what_happened": "On December 21, 2026, the Compensation Committee of CrowdStrike Holdings, Inc. approved an amendment to its Deferred Compensation Plan. Under the amended plan, eligible U.S. participants can elect during specified open window periods to deem up to 50% of the value of deferred equity awards as invested in a notional account.",
-      "key_numbers": [],
-      "why_it_matters": "The amendment alters executive equity deferral options, which impacts key management compensation and retention structures.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-23T21:24:08Z",
-      "first_seen_at": "2026-12-23T21:24:08Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base officer_director_change 55",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
-          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-23T21:24:08Z",
-          "form": "8-K",
-          "accession": "0001104659-26-140602"
-        }
-      ]
-    },
-    {
       "id": "c9f08a6ad978",
       "ticker": "IONQ",
       "event_type": "SEC Filing",
@@ -1095,7 +1060,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T20:59:24Z",
+      "first_seen_at": "2026-12-24T21:40:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1131,7 +1096,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T20:59:24Z",
+      "first_seen_at": "2026-12-24T21:40:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1167,7 +1132,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T20:59:24Z",
+      "first_seen_at": "2026-12-24T21:40:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1204,7 +1169,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-24T20:59:24Z",
+      "first_seen_at": "2026-12-24T21:40:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1259,6 +1224,42 @@
           "published_at": "2026-12-23T22:25:00Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "8b149223af8f",
+      "ticker": "CRWD",
+      "event_type": "Executive Change",
+      "sentiment": "Negative",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
+      "what_happened": "On December 21, 2026, the Compensation Committee of CrowdStrike Holdings, Inc. approved an amendment to its Deferred Compensation Plan. Under the amended plan, eligible U.S. participants can elect during specified open window periods to deem up to 50% of the value of deferred equity awards as invested in a notional account.",
+      "key_numbers": [],
+      "why_it_matters": "The amendment alters executive equity deferral options, which impacts key management compensation and retention structures.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-23T21:24:08Z",
+      "first_seen_at": "2026-12-23T21:24:08Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base officer_director_change 55",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-23T21:24:08Z",
+          "form": "8-K",
+          "accession": "0001104659-26-140602"
         }
       ]
     },
@@ -1398,7 +1399,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-24T20:59:24Z",
+      "first_seen_at": "2026-12-24T21:40:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1433,7 +1434,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T18:34:10Z",
-      "first_seen_at": "2026-12-24T20:59:24Z",
+      "first_seen_at": "2026-12-24T21:40:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1600,7 +1601,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T17:40:21Z",
-      "first_seen_at": "2026-12-24T20:59:24Z",
+      "first_seen_at": "2026-12-24T21:40:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1674,7 +1675,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-24T20:59:24Z",
+      "first_seen_at": "2026-12-24T21:40:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1850,7 +1851,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-24T20:59:24Z",
+      "first_seen_at": "2026-12-24T21:40:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1980,7 +1981,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T20:59:24Z",
+      "first_seen_at": "2026-12-24T21:40:16Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2060,7 +2061,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-24T20:59:24Z",
+      "first_seen_at": "2026-12-24T21:40:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2095,7 +2096,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-24T20:59:24Z",
+      "first_seen_at": "2026-12-24T21:40:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2648,7 +2649,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-24T20:59:24Z",
+      "first_seen_at": "2026-12-24T21:40:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
