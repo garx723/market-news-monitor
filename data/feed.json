@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T21:40:16Z",
+  "generated_at": "2026-12-24T22:25:16Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-24T21:40:16Z"
+    "end": "2026-12-24T22:25:16Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 106,
+      "items_fetched": 103,
       "errors": []
     },
     {
@@ -28,7 +28,7 @@
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1362,
+      "items_fetched": 1366,
       "errors": []
     },
     {
@@ -1060,7 +1060,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T21:40:16Z",
+      "first_seen_at": "2026-12-24T22:25:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1096,7 +1096,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T21:40:16Z",
+      "first_seen_at": "2026-12-24T22:25:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1132,7 +1132,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T21:40:16Z",
+      "first_seen_at": "2026-12-24T22:25:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1169,7 +1169,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-24T21:40:16Z",
+      "first_seen_at": "2026-12-24T22:25:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1185,43 +1185,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-24T06:17:15Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "c84d9fa5d02e",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal",
-      "what_happened": "Palo Alto Networks is acquiring an Israeli cyber startup in a deal valued at $450 million-plus.",
-      "key_numbers": [
-        "$450 million-plus deal"
-      ],
-      "why_it_matters": "The acquisition represents a significant capital deployment by Palo Alto Networks to expand its business.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-23T22:25:00Z",
-      "first_seen_at": "2026-12-23T22:58:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMkozQXJJc1JYNHBoNGEtWWcyNW9fM2QxdDFZbEx6UUZqMUNITGRaMlNWTFVZbUs4Ymc5eS1Jc09iekJkam5aTGlyZUp2RHhxVDY4ZkZ4NFJQZkV4N2ZLZ3FzbXIzQUphc1BFcjVPb3JsMF85TUMtMGJndHNJZzByb0hOcXRIM09BcTdVd3RCYm52QmtsUzZJMzc1NXhEZzhUdXpjeTZZcFVDYU1aNkU4V19IUnY3Vmo3aGRsczZXVmphMHR3aGpneXNqSy1UeWp3R3BiWUFoWGp6RmhsWVhHazVUOVI5TWZyUUk2VDI4V29NZHNGbldFMjZkc2Z2OVFhTGE1eFUyUFdCMm1XcWNvaThIOA?oc=5",
-          "publisher": "Haaretz",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T22:25:00Z",
           "form": null,
           "accession": null
         }
@@ -1336,6 +1299,44 @@
       ]
     },
     {
+      "id": "c84d9fa5d02e",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal",
+      "what_happened": "Palo Alto Networks is acquiring an Israeli cyber startup in a deal valued at $450 million-plus.",
+      "key_numbers": [
+        "$450 million-plus deal"
+      ],
+      "why_it_matters": "The acquisition represents a significant capital deployment by Palo Alto Networks to expand its business.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-23T22:25:00Z",
+      "first_seen_at": "2026-12-23T22:58:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMkozQXJJc1JYNHBoNGEtWWcyNW9fM2QxdDFZbEx6UUZqMUNITGRaMlNWTFVZbUs4Ymc5eS1Jc09iekJkam5aTGlyZUp2RHhxVDY4ZkZ4NFJQZkV4N2ZLZ3FzbXIzQUphc1BFcjVPb3JsMF85TUMtMGJndHNJZzByb0hOcXRIM09BcTdVd3RCYm52QmtsUzZJMzc1NXhEZzhUdXpjeTZZcFVDYU1aNkU4V19IUnY3Vmo3aGRsczZXVmphMHR3aGpneXNqSy1UeWp3R3BiWUFoWGp6RmhsWVhHazVUOVI5TWZyUUk2VDI4V29NZHNGbldFMjZkc2Z2OVFhTGE1eFUyUFdCMm1XcWNvaThIOA?oc=5",
+          "publisher": "Haaretz",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T22:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "9697ede2e7a4",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -1399,7 +1400,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-24T21:40:16Z",
+      "first_seen_at": "2026-12-24T22:25:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1434,7 +1435,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T18:34:10Z",
-      "first_seen_at": "2026-12-24T21:40:16Z",
+      "first_seen_at": "2026-12-24T22:25:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1601,7 +1602,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T17:40:21Z",
-      "first_seen_at": "2026-12-24T21:40:16Z",
+      "first_seen_at": "2026-12-24T22:25:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1675,7 +1676,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-24T21:40:16Z",
+      "first_seen_at": "2026-12-24T22:25:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1851,7 +1852,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-24T21:40:16Z",
+      "first_seen_at": "2026-12-24T22:25:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1981,7 +1982,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T21:40:16Z",
+      "first_seen_at": "2026-12-24T22:25:16Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2061,7 +2062,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-24T21:40:16Z",
+      "first_seen_at": "2026-12-24T22:25:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2096,7 +2097,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-24T21:40:16Z",
+      "first_seen_at": "2026-12-24T22:25:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2649,7 +2650,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-24T21:40:16Z",
+      "first_seen_at": "2026-12-24T22:25:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
