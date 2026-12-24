@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:34:21Z",
+  "generated_at": "2026-12-24T15:26:26Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-23T21:00:00Z",
-    "end": "2026-12-24T14:34:21Z"
+    "end": "2026-12-24T15:26:26Z"
   },
   "source_health": [
     {
@@ -16,25 +16,25 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 119,
+      "items_fetched": 117,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 345,
+      "items_fetched": 344,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1301,
+      "items_fetched": 1312,
       "errors": []
     },
     {
       "source": "gemini",
       "status": "partial",
-      "items_fetched": 6,
+      "items_fetched": 1,
       "errors": [
         "http 429 after 4 retries: VRT"
       ]
@@ -57,7 +57,7 @@
       "published_at": "2026-12-21T17:31:52Z",
       "first_seen_at": "2026-12-22T11:28:30Z",
       "is_new": false,
-      "cluster_size": 17,
+      "cluster_size": 18,
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
@@ -92,6 +92,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T17:31:52Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks To Acquire Terra Security, Adding AI-Powered Agentic Offensive Security Capabilities To Cortex Platform",
+          "url": "https://finnhub.io/api/news?id=3851b5d4fd71405483eb3cdee7569eb1d32bc1884b7859d68c2a496d9d899b49",
+          "publisher": "Benzinga",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T10:00:32Z",
           "form": null,
           "accession": null
         },
@@ -942,8 +952,43 @@
       ]
     },
     {
-      "id": "ff9684801eb2",
-      "ticker": "NVDA",
+      "id": "a95df591eef1",
+      "ticker": "AVGO",
+      "event_type": "Guidance",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
+      "what_happened": "Broadcom's CEO cashed out just after raising his own AI forecast, and three other executives sold the same evening. Before you read anything into the timing, check what he kept and what the market already knew",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T14:37:50Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
+          "url": "https://247wallst.com/investing/2026/12/24/broadcom-ceo-hock-tan-sells-17-million-of-avgo-stock-near-400/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T14:37:50Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2a0dbbccb5fb",
+      "ticker": "CRWV",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": true,
@@ -955,9 +1000,9 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T14:34:21Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -974,12 +1019,38 @@
           "published_at": "2026-12-24T13:00:47Z",
           "form": null,
           "accession": null
-        },
+        }
+      ]
+    },
+    {
+      "id": "ff9684801eb2",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
+      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips next year. That’s a problem for CoreWeave: SpaceX rents out GPUs from the same 1",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T13:00:47Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
         {
           "title": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
           "url": "https://finnhub.io/api/news?id=84ff90b6ace3225b3f653e906a253d43fc80b96b918d9721e70dc7aa4d3f5520",
           "publisher": "Yahoo",
-          "role": "secondary",
+          "role": "primary",
           "kind": "news",
           "published_at": "2026-12-24T13:00:47Z",
           "form": null,
@@ -1001,7 +1072,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T14:34:21Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1038,7 +1109,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-24T14:34:21Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1159,7 +1230,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-24T14:34:21Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1193,7 +1264,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T18:34:10Z",
-      "first_seen_at": "2026-12-24T14:34:21Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1348,7 +1419,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T17:40:21Z",
-      "first_seen_at": "2026-12-24T14:34:21Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1493,7 +1564,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-24T14:34:21Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1669,7 +1740,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-24T14:34:21Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1799,7 +1870,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T14:34:21Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1879,7 +1950,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-24T14:34:21Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1914,7 +1985,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-24T14:34:21Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2538,12 +2609,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "IonQ Expands Quantum Computing Push in India With New Partnerships",
-      "what_happened": "IonQ is strengthening its presence in India's quantum computing market through new partnerships with IISc and C-DAC. The agreements will focus on expanding research collaboration and technology access.",
+      "what_happened": "IonQ is strengthening its presence in India's quantum computing market through partnerships with IISc and C-DAC. The collaboration expands research efforts and technology access in the region.",
       "key_numbers": [],
-      "why_it_matters": "The partnerships enhance IonQ's international growth and research access within India's quantum computing sector.",
+      "why_it_matters": "The strategic partnerships expand IonQ's international reach and research capabilities in the Indian quantum computing market.",
       "summary_method": "gemini",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-24T14:34:21Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
