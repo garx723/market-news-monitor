@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T16:23:12Z",
+  "generated_at": "2026-12-24T17:20:31Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-23T21:00:00Z",
-    "end": "2026-12-24T16:23:12Z"
+    "end": "2026-12-24T17:20:31Z"
   },
   "source_health": [
     {
@@ -15,34 +15,14 @@
     },
     {
       "source": "google_news",
-      "status": "failed",
-      "items_fetched": 0,
-      "errors": [
-        "http 503: ANET",
-        "http 503: CRWD",
-        "http 503: ZS",
-        "http 503: PANW",
-        "http 503: NET",
-        "http 503: NVDA",
-        "http 503: AVGO",
-        "http 503: VRT",
-        "http 503: CRWV",
-        "http 503: IREN",
-        "http 503: NBIS",
-        "http 503: MSFT",
-        "http 503: PLTR",
-        "http 503: SHOP",
-        "http 503: PATH",
-        "http 503: IONQ",
-        "http 503: QBTS",
-        "http 503: RGTI",
-        "http 503: IBM"
-      ]
+      "status": "ok",
+      "items_fetched": 116,
+      "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 342,
+      "items_fetched": 340,
       "errors": []
     },
     {
@@ -53,10 +33,10 @@
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 3,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: PANW"
+        "http 429 after 4 retries: IONQ"
       ]
     }
   ],
@@ -972,6 +952,41 @@
       ]
     },
     {
+      "id": "a54523cdc280",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
+      "what_happened": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T16:20:00Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
+          "publisher": "Fortune",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T16:20:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a95df591eef1",
       "ticker": "AVGO",
       "event_type": "Guidance",
@@ -1033,7 +1048,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T16:23:12Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1069,7 +1084,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T16:23:12Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1105,7 +1120,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T16:23:12Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1142,7 +1157,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-24T16:23:12Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1263,7 +1278,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-24T16:23:12Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1297,7 +1312,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T18:34:10Z",
-      "first_seen_at": "2026-12-24T16:23:12Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1452,7 +1467,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T17:40:21Z",
-      "first_seen_at": "2026-12-24T16:23:12Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1597,7 +1612,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-24T16:23:12Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1773,7 +1788,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-24T16:23:12Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1903,7 +1918,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T16:23:12Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1983,7 +1998,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-24T16:23:12Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2013,12 +2028,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-      "what_happened": "Vertiv secured a three-year power chip supply agreement with Infineon. The company's stock maintains a Buy rating despite market anxiety surrounding AI spending.",
+      "what_happened": "Vertiv stock remains a \"Buy\": Shares look too cheap despite AI spending anxiety, with a three-year Infineon power chip supply agreement support",
       "key_numbers": [],
-      "why_it_matters": "The supply agreement with Infineon provides key operational support for Vertiv's backlog amid broader AI spending concerns.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-24T16:23:12Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2195,51 +2210,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-21T22:59:54Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a11282357768",
-      "ticker": "SHOP",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens",
-      "what_happened": "Global-e Online issued its 2027 outlook, highlighting rising profits, a widening competitive moat, and a deepening partnership with Shopify.",
-      "key_numbers": [],
-      "why_it_matters": "The deepening partnership with Global-e Online underscores potential strategic benefits for Shopify's platform ecosystem.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-21T17:16:17Z",
-      "first_seen_at": "2026-12-21T18:00:33Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ2FQWnN3NjE2Tl9GLV9DLWptME1zSGFXY21IZ0pOYk0wcWFuWURHTVI0ajg1MG9wekRsZWdCQ2c2dGpBbk1mTUFLQjFwdU1FWHBrdnphSFJyOVhIRzFmcTdlaVJ0NGw5Tnh0YTFNQmVDWXJKTjMzckRLR0JXRmlKTUtJaWJQV3hYX0x3U0hjMW9Dc2hCb3c2WmZsZXJMQjNGLVBMN3ZMNzdtdG5BZmoyZ2dkRUxjUFlQSkl6OEk3cDhPREVtVDZTSy1CVUZjdjZsN01Xc0x3?oc=5",
-          "publisher": "The Motley Fool",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T17:16:17Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1BScEF6TU1SWnZld0pkdTVmVjV0cm1neUhJSThHclhRQkQwc3NvbUE3ODN6ZjVaUVYxSEVhQnVjeTYwR2lBcnI5SWlKdXItcnhuWGMtVkIwMGdvc0ppTGNGaWwxNnZFcldEWDFzeVdqNERuMExsVGctTXVhTVlGbzJPWmNiVFFTMWZhNFR6QWh2OTN6NGdRTmRIY09paUg4TXVUWWxfX3dsTGY3LThUVXp0Y2dNS01UYkE?oc=5",
-          "publisher": "Nasdaq",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T17:36:00Z",
           "form": null,
           "accession": null
         }
@@ -2550,6 +2520,51 @@
       ]
     },
     {
+      "id": "a11282357768",
+      "ticker": "SHOP",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens",
+      "what_happened": "Global-e Online issued its 2027 outlook, highlighting rising profits, a widening competitive moat, and a deepening partnership with Shopify.",
+      "key_numbers": [],
+      "why_it_matters": "The deepening partnership with Global-e Online underscores potential strategic benefits for Shopify's platform ecosystem.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-21T17:16:17Z",
+      "first_seen_at": "2026-12-21T18:00:33Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ2FQWnN3NjE2Tl9GLV9DLWptME1zSGFXY21IZ0pOYk0wcWFuWURHTVI0ajg1MG9wekRsZWdCQ2c2dGpBbk1mTUFLQjFwdU1FWHBrdnphSFJyOVhIRzFmcTdlaVJ0NGw5Tnh0YTFNQmVDWXJKTjMzckRLR0JXRmlKTUtJaWJQV3hYX0x3U0hjMW9Dc2hCb3c2WmZsZXJMQjNGLVBMN3ZMNzdtdG5BZmoyZ2dkRUxjUFlQSkl6OEk3cDhPREVtVDZTSy1CVUZjdjZsN01Xc0x3?oc=5",
+          "publisher": "The Motley Fool",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T17:16:17Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1BScEF6TU1SWnZld0pkdTVmVjV0cm1neUhJSThHclhRQkQwc3NvbUE3ODN6ZjVaUVYxSEVhQnVjeTYwR2lBcnI5SWlKdXItcnhuWGMtVkIwMGdvc0ppTGNGaWwxNnZFcldEWDFzeVdqNERuMExsVGctTXVhTVlGbzJPWmNiVFFTMWZhNFR6QWh2OTN6NGdRTmRIY09paUg4TXVUWWxfX3dsTGY3LThUVXp0Y2dNS01UYkE?oc=5",
+          "publisher": "Nasdaq",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T17:36:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "16e6a870c191",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -2642,12 +2657,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "IonQ Expands Quantum Computing Push in India With New Partnerships",
-      "what_happened": "IonQ is strengthening its presence in India's quantum computing market through new partnerships with IISc and C-DAC. The collaboration aims to expand research efforts and broaden technology access in the region.",
+      "what_happened": "IONQ is strengthening its presence in India's quantum computing market through partnerships with IISc and C-DAC, expanding research collaboration and technology access",
       "key_numbers": [],
-      "why_it_matters": "The agreements allow IonQ to establish a strategic footprint and expand its research collaborations within India's growing quantum computing market.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-24T16:23:12Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
