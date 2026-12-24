@@ -1,42 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T18:50:20Z",
+  "generated_at": "2026-12-24T19:33:11Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-24T18:50:20Z"
+    "end": "2026-12-24T19:33:11Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 14,
+      "items_fetched": 13,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 110,
+      "items_fetched": 113,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 341,
+      "items_fetched": 339,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1349,
+      "items_fetched": 1350,
       "errors": []
     },
     {
       "source": "gemini",
       "status": "partial",
-      "items_fetched": 1,
+      "items_fetched": 2,
       "errors": [
-        "http 429 after 4 retries: IONQ"
+        "http 429 after 4 retries: PANW"
       ]
     }
   ],
@@ -1095,7 +1095,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T18:50:20Z",
+      "first_seen_at": "2026-12-24T19:33:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1131,7 +1131,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T18:50:20Z",
+      "first_seen_at": "2026-12-24T19:33:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1167,7 +1167,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T18:50:20Z",
+      "first_seen_at": "2026-12-24T19:33:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1204,7 +1204,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-24T18:50:20Z",
+      "first_seen_at": "2026-12-24T19:33:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1312,40 +1312,6 @@
       ]
     },
     {
-      "id": "7fece06fc131",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027",
-      "what_happened": "All three of these chipmakers are great buys, but one stock stands out",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-24T18:50:20Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027",
-          "url": "https://finnhub.io/api/news?id=45d861e6e07940deb9015d52f6b981565741ef691917e956a366e6abef181d21",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T19:03:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -1418,6 +1384,41 @@
       ]
     },
     {
+      "id": "7fece06fc131",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027",
+      "what_happened": "All three of these chipmakers are great buys, but one stock stands out",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T19:03:02Z",
+      "first_seen_at": "2026-12-24T19:33:11Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027",
+          "url": "https://finnhub.io/api/news?id=45d861e6e07940deb9015d52f6b981565741ef691917e956a366e6abef181d21",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T19:03:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "0113786aa5ae",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -1431,7 +1432,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T18:34:10Z",
-      "first_seen_at": "2026-12-24T18:50:20Z",
+      "first_seen_at": "2026-12-24T19:33:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1598,7 +1599,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T17:40:21Z",
-      "first_seen_at": "2026-12-24T18:50:20Z",
+      "first_seen_at": "2026-12-24T19:33:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1672,7 +1673,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-24T18:50:20Z",
+      "first_seen_at": "2026-12-24T19:33:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1848,7 +1849,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-24T18:50:20Z",
+      "first_seen_at": "2026-12-24T19:33:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1978,7 +1979,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T18:50:20Z",
+      "first_seen_at": "2026-12-24T19:33:11Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2058,7 +2059,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-24T18:50:20Z",
+      "first_seen_at": "2026-12-24T19:33:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2088,12 +2089,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-      "what_happened": "Vertiv stock remains a \"Buy\": Shares look too cheap despite AI spending anxiety, with a three-year Infineon power chip supply agreement support",
+      "what_happened": "Vertiv stock maintains a Buy rating supported by a three-year Infineon power chip supply agreement despite market anxiety regarding AI spending.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The three-year Infineon power chip supply agreement provides operational support for Vertiv amidst investor concerns over AI spending and potential congressional scrutiny.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-24T18:50:20Z",
+      "first_seen_at": "2026-12-24T19:33:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2504,82 +2505,6 @@
       ]
     },
     {
-      "id": "da2b62a5d5db",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust",
-      "what_happened": "Nvidia CEO Jensen Huang addressed staff in a memo stating he regrets personal failings, expresses shame over past affairs, and vows to win back employee trust.",
-      "key_numbers": [],
-      "why_it_matters": "Uncertainty surrounding executive leadership conduct and employee trust can present governance and management stability risks for investors.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-21T19:19:00Z",
-      "first_seen_at": "2026-12-21T19:34:26Z",
-      "is_new": false,
-      "cluster_size": 5,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "+5 corroborated by 3+ distinct publishers",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVW5idXFxS3l1SDVpXzZnMFZOU1Q5Vm9BSTd2d3V4Ty1GLUhhc201dC1zNzkyc3pzYURYb2Q1SkpOR2IxUzBLLXBGN1JtOG04ajV6QWV3OGRuWHVVSzdjRjR1SDcxNV9vbWRrb3RsRXdjZjlWczFnaGp0SjVkb3ZwYklOWElmNDRhamFxekxhcGc?oc=5",
-          "publisher": "Business Insider",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T19:19:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T20:06:18Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T20:06:18Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang says he 'let employees down', vows to win back their trust - People Matters Global",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYVl1NFA1RlRpUWh4SWVQb1ozVThKSlJhZVA0ckZlcGVkU1kteDdNRk0yMkFWRDhxdGUzZmkwWHB2ZXRZek9lX3lpbkFsZy1GQzM3TzBBcDZTQTQ4SkZ4MHRGQnhlYlpkT05URFUwOUQtRjJtMUtIM3ZVVm1FQW5aMXJIMVZDRGI4UFJBcEg4Y3NkdFhMR1d2cjNObnItTjNUTG1QcVZQeUk1QWNTWlJFZEJTTmFfY0RnNlh6M3FWUjhlVGtBSDFrdG82UUVtTTlO?oc=5",
-          "publisher": "People Matters Global",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T03:11:15Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang Says He Is ‘100% Back’, Expresses Shame Over Past Affairs - Open Magazine",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbktibWRaOE9pQzlMRHRRS1VpNS04dVNhYVoxeE11UEtCRHdHc1VYNVZzNFVvSFZPVDh6NVlSSWd5MGkySVdaMzlUNFZ0UjlMQzFvU1UwcV9Rd3BiSU5hdkthVThTeUk5WWZRRlVZVDV2ZDlnWGpWVkwwX3hlRXRDYlhqSjBpeGFLMkVfU3VWOWtCS2d6cWcyU0R4LUl1aHBVeWVtMGRvR0tRVGFlS1I1RQ?oc=5",
-          "publisher": "Open Magazine",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T06:02:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "a11282357768",
       "ticker": "SHOP",
       "event_type": "M&A / Contract",
@@ -2717,12 +2642,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "IonQ Expands Quantum Computing Push in India With New Partnerships",
-      "what_happened": "IONQ is strengthening its presence in India's quantum computing market through partnerships with IISc and C-DAC, expanding research collaboration and technology access",
+      "what_happened": "IonQ is strengthening its presence in India's quantum computing market through partnerships with IISc and C-DAC. The effort expands the company's research collaboration and technology access in the region.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "These partnerships broaden IonQ's technological access and research footprint in the Indian quantum computing market.",
+      "summary_method": "gemini",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-24T18:50:20Z",
+      "first_seen_at": "2026-12-24T19:33:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -4449,6 +4374,82 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T08:49:17Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "da2b62a5d5db",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust",
+      "what_happened": "Nvidia CEO Jensen Huang addressed staff in a memo stating he regrets personal failings, expresses shame over past affairs, and vows to win back employee trust.",
+      "key_numbers": [],
+      "why_it_matters": "Uncertainty surrounding executive leadership conduct and employee trust can present governance and management stability risks for investors.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-21T19:19:00Z",
+      "first_seen_at": "2026-12-21T19:34:26Z",
+      "is_new": false,
+      "cluster_size": 5,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVW5idXFxS3l1SDVpXzZnMFZOU1Q5Vm9BSTd2d3V4Ty1GLUhhc201dC1zNzkyc3pzYURYb2Q1SkpOR2IxUzBLLXBGN1JtOG04ajV6QWV3OGRuWHVVSzdjRjR1SDcxNV9vbWRrb3RsRXdjZjlWczFnaGp0SjVkb3ZwYklOWElmNDRhamFxekxhcGc?oc=5",
+          "publisher": "Business Insider",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T19:19:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T20:06:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T20:06:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang says he 'let employees down', vows to win back their trust - People Matters Global",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYVl1NFA1RlRpUWh4SWVQb1ozVThKSlJhZVA0ckZlcGVkU1kteDdNRk0yMkFWRDhxdGUzZmkwWHB2ZXRZek9lX3lpbkFsZy1GQzM3TzBBcDZTQTQ4SkZ4MHRGQnhlYlpkT05URFUwOUQtRjJtMUtIM3ZVVm1FQW5aMXJIMVZDRGI4UFJBcEg4Y3NkdFhMR1d2cjNObnItTjNUTG1QcVZQeUk1QWNTWlJFZEJTTmFfY0RnNlh6M3FWUjhlVGtBSDFrdG82UUVtTTlO?oc=5",
+          "publisher": "People Matters Global",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T03:11:15Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang Says He Is ‘100% Back’, Expresses Shame Over Past Affairs - Open Magazine",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbktibWRaOE9pQzlMRHRRS1VpNS04dVNhYVoxeE11UEtCRHdHc1VYNVZzNFVvSFZPVDh6NVlSSWd5MGkySVdaMzlUNFZ0UjlMQzFvU1UwcV9Rd3BiSU5hdkthVThTeUk5WWZRRlVZVDV2ZDlnWGpWVkwwX3hlRXRDYlhqSjBpeGFLMkVfU3VWOWtCS2d6cWcyU0R4LUl1aHBVeWVtMGRvR0tRVGFlS1I1RQ?oc=5",
+          "publisher": "Open Magazine",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T06:02:23Z",
           "form": null,
           "accession": null
         }
