@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T19:31:56Z",
+  "generated_at": "2026-12-25T20:13:48Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T19:31:56Z"
+    "end": "2026-12-25T20:13:48Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 72,
+      "items_fetched": 68,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 299,
+      "items_fetched": 302,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1210,
+      "items_fetched": 1217,
       "errors": []
     },
     {
@@ -912,9 +912,9 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T18:20:32Z",
-      "first_seen_at": "2026-12-25T19:31:56Z",
+      "first_seen_at": "2026-12-25T20:13:48Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -927,6 +927,16 @@
           "url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T18:20:32Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
+          "url": "https://finnhub.io/api/news?id=58cfd63bc402bc805e2c04a3b1c316b6deec7824f3959afa76098500fe18cfd7",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-25T18:20:32Z",
           "form": null,
@@ -948,7 +958,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-25T19:31:56Z",
+      "first_seen_at": "2026-12-25T20:13:48Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1027,7 +1037,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T19:31:56Z",
+      "first_seen_at": "2026-12-25T20:13:48Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1385,7 +1395,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T19:31:56Z",
+      "first_seen_at": "2026-12-25T20:13:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1422,7 +1432,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T19:31:56Z",
+      "first_seen_at": "2026-12-25T20:13:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1459,7 +1469,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T19:31:56Z",
+      "first_seen_at": "2026-12-25T20:13:48Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1507,7 +1517,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-25T19:31:56Z",
+      "first_seen_at": "2026-12-25T20:13:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1631,7 +1641,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-25T19:31:56Z",
+      "first_seen_at": "2026-12-25T20:13:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1844,7 +1854,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-25T19:31:56Z",
+      "first_seen_at": "2026-12-25T20:13:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2162,7 +2172,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-25T19:31:56Z",
+      "first_seen_at": "2026-12-25T20:13:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2292,7 +2302,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T19:31:56Z",
+      "first_seen_at": "2026-12-25T20:13:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2362,7 +2372,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-25T19:31:56Z",
+      "first_seen_at": "2026-12-25T20:13:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2392,12 +2402,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-      "what_happened": "Vertiv has secured a three-year power chip supply agreement with Infineon despite market anxiety regarding AI spending.",
+      "what_happened": "Vertiv secured a three-year power chip supply agreement with Infineon amidst market focus on its 2027 backlog.",
       "key_numbers": [],
-      "why_it_matters": "The supply agreement with Infineon supports Vertiv's long-term backlog visibility and production capabilities amid broader AI spending concerns.",
+      "why_it_matters": "The supply agreement with Infineon provides operational support for Vertiv amidst broader AI spending anxiety.",
       "summary_method": "gemini",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-25T19:31:56Z",
+      "first_seen_at": "2026-12-25T20:13:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -4210,50 +4220,6 @@
       ]
     },
     {
-      "id": "05d0f0a16844",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
-      "what_happened": "Nvidia has formed an interim team to ensure the company continues running in the event of a crisis, according to CEO Jensen Huang.",
-      "key_numbers": [],
-      "why_it_matters": "Establishing a crisis management team addresses operational continuity and governance resilience for investors.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T19:34:03Z",
-      "first_seen_at": "2026-12-22T21:24:16Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - New Hampshire Union Leader",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObmFqUHBOWXhhVEJ2WmhiS3kwLVh0M2FlRTM2b1FMUUYtSzVLVktJejJoSzl1SXpIYlN0Y3FLM19VXzkxMF90V2dkcmt2TGhDc1p3cWVTU0xsSlBRZzJuY3ljRnRvVmY5SHM2NGpueU5kbFNjT3MxU0hpZlRPMmI1cnR2TjdEUUp4UTNJaW1udXlaYUtPekJpM0xlaWpoVmlNVFdydnBnaWJtdHJCRWZ0XzNyYkIzejR0ZFNHY0VlVGdtXzAtV0dHb2RXRFUwaTNfSVZN?oc=5",
-          "publisher": "New Hampshire Union Leader",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T19:34:03Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - The Standard (HK)",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjFqalQ4SWt6RDVEeWZobVlfWkxFSnZBVWEycjFCcENMaTByM2lDUlpPT3pnbzNITmJxVnhaOUJUbVNpcWVIajcteGc3Uk9Jbi1BSzFLN2RhVi1JS0hHQUp0Rk01eHVfN21xSlJiR21yR3EzVUdtVnlxQ1JEQnJHcG1QdlZicVlKT19lUDFwRk1SbktIOWYydWhnLTZEdzJ1RXRBQzFnSVJHakxRNmdSODZ5SnJFVXlLaFFjeVNFSUdVamM?oc=5",
-          "publisher": "The Standard (HK)",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T20:41:56Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "da2b62a5d5db",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -5097,6 +5063,50 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "05d0f0a16844",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
+      "what_happened": "Nvidia has formed an interim team to ensure the company continues running in the event of a crisis, according to CEO Jensen Huang.",
+      "key_numbers": [],
+      "why_it_matters": "Establishing a crisis management team addresses operational continuity and governance resilience for investors.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T19:34:03Z",
+      "first_seen_at": "2026-12-22T21:24:16Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - New Hampshire Union Leader",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObmFqUHBOWXhhVEJ2WmhiS3kwLVh0M2FlRTM2b1FMUUYtSzVLVktJejJoSzl1SXpIYlN0Y3FLM19VXzkxMF90V2dkcmt2TGhDc1p3cWVTU0xsSlBRZzJuY3ljRnRvVmY5SHM2NGpueU5kbFNjT3MxU0hpZlRPMmI1cnR2TjdEUUp4UTNJaW1udXlaYUtPekJpM0xlaWpoVmlNVFdydnBnaWJtdHJCRWZ0XzNyYkIzejR0ZFNHY0VlVGdtXzAtV0dHb2RXRFUwaTNfSVZN?oc=5",
+          "publisher": "New Hampshire Union Leader",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T19:34:03Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - The Standard (HK)",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjFqalQ4SWt6RDVEeWZobVlfWkxFSnZBVWEycjFCcENMaTByM2lDUlpPT3pnbzNITmJxVnhaOUJUbVNpcWVIajcteGc3Uk9Jbi1BSzFLN2RhVi1JS0hHQUp0Rk01eHVfN21xSlJiR21yR3EzVUdtVnlxQ1JEQnJHcG1QdlZicVlKT19lUDFwRk1SbktIOWYydWhnLTZEdzJ1RXRBQzFnSVJHakxRNmdSODZ5SnJFVXlLaFFjeVNFSUdVamM?oc=5",
+          "publisher": "The Standard (HK)",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T20:41:56Z",
           "form": null,
           "accession": null
         }
