@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T15:44:57Z",
+  "generated_at": "2026-12-25T16:28:20Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T15:44:57Z"
+    "end": "2026-12-25T16:28:20Z"
   },
   "source_health": [
     {
@@ -22,13 +22,13 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 312,
+      "items_fetched": 314,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1185,
+      "items_fetched": 1191,
       "errors": []
     },
     {
@@ -912,9 +912,9 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-25T15:44:57Z",
+      "first_seen_at": "2026-12-25T16:28:20Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base major_contract 70",
         "+5 contains a quantified figure",
@@ -926,6 +926,16 @@
           "url": "https://247wallst.com/investing/2026/12/25/peter-thiel-bought-122-million-of-palantir-stock-5-weeks-ago-hes-up-55-million/?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T14:52:08Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
+          "url": "https://finnhub.io/api/news?id=2c39bac31e7093d07c0423f920ae66d85d571c377aab5a9139c8fe1b21175bac",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-25T14:52:08Z",
           "form": null,
@@ -981,7 +991,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T15:44:57Z",
+      "first_seen_at": "2026-12-25T16:28:20Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1085,43 +1095,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-24T17:37:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a54523cdc280",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
-      "what_happened": "S&P cut Nvidia's debt rating with a negative outlook. This action follows Nvidia putting its name behind $118 billion in guarantees for the AI boom.",
-      "key_numbers": [
-        "$118 billion"
-      ],
-      "why_it_matters": "The credit rating downgrade and negative outlook point to potential financial and balance sheet risks tied to Nvidia's major commitments in the AI sector.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-24T16:20:00Z",
-      "first_seen_at": "2026-12-24T17:20:31Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
-          "publisher": "Fortune",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T16:20:00Z",
           "form": null,
           "accession": null
         }
@@ -1275,6 +1248,44 @@
       ]
     },
     {
+      "id": "a54523cdc280",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
+      "what_happened": "S&P cut Nvidia's debt rating with a negative outlook. This action follows Nvidia putting its name behind $118 billion in guarantees for the AI boom.",
+      "key_numbers": [
+        "$118 billion"
+      ],
+      "why_it_matters": "The credit rating downgrade and negative outlook point to potential financial and balance sheet risks tied to Nvidia's major commitments in the AI sector.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-24T16:20:00Z",
+      "first_seen_at": "2026-12-24T17:20:31Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
+          "publisher": "Fortune",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T16:20:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a95df591eef1",
       "ticker": "AVGO",
       "event_type": "Guidance",
@@ -1337,7 +1348,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T15:44:57Z",
+      "first_seen_at": "2026-12-25T16:28:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1374,7 +1385,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T15:44:57Z",
+      "first_seen_at": "2026-12-25T16:28:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1411,7 +1422,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T15:44:57Z",
+      "first_seen_at": "2026-12-25T16:28:20Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1459,7 +1470,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-25T15:44:57Z",
+      "first_seen_at": "2026-12-25T16:28:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1583,7 +1594,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-25T15:44:57Z",
+      "first_seen_at": "2026-12-25T16:28:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1796,7 +1807,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-25T15:44:57Z",
+      "first_seen_at": "2026-12-25T16:28:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1918,41 +1929,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T17:45:53Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "94636ff614e3",
-      "ticker": "NVDA",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Corporate Succession, Board Authority, And Delaware Governance Law Following The NVIDIA CEO Resignation",
-      "what_happened": "Legal 500 published a report discussing corporate succession, board authority, and Delaware governance law following the resignation of NVIDIA's CEO.",
-      "key_numbers": [],
-      "why_it_matters": "Executive succession and corporate governance issues following a CEO resignation are critical considerations for assessing leadership continuity and board oversight.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T15:50:54Z",
-      "first_seen_at": "2026-12-22T20:50:34Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base exec_change_c_suite 80",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Corporate Succession, Board Authority, And Delaware Governance Law Following The NVIDIA CEO Resignation - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZG52WjZFaXlqUHAxZ1JNei00cjBMTFlXY2k4UXVDeHl2MllxUG5CWFYxM3IwX1ZscWhpTjd2OFdzTzNld19WN0hOREkwS2tXRWFMNFVUT240dTN5U0Q2Z1hyMlRBNTNkd0k0S2JHZ0FQSjB3X0szMzJMZS1hemRTa3lXMnlqWjNZcFY4Zm5rS2I3Nm9Sejhhb0N4bVUzamx6clRYWl8yd0Zsb01DMXljM1F2c3YxMHN1Y3JnazR4aERjeWVKRHk0TTNKdUJ6NjBnN3RFbm1DTEpVOVpEYXRLa0xybWEyY2ZrQXRZLXV6TGpsTzRjLUU1a1l6b0FDcmc?oc=5",
-          "publisher": "Legal 500",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T15:50:54Z",
           "form": null,
           "accession": null
         }
@@ -2101,6 +2077,41 @@
       ]
     },
     {
+      "id": "94636ff614e3",
+      "ticker": "NVDA",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Corporate Succession, Board Authority, And Delaware Governance Law Following The NVIDIA CEO Resignation",
+      "what_happened": "Legal 500 published a report discussing corporate succession, board authority, and Delaware governance law following the resignation of NVIDIA's CEO.",
+      "key_numbers": [],
+      "why_it_matters": "Executive succession and corporate governance issues following a CEO resignation are critical considerations for assessing leadership continuity and board oversight.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T15:50:54Z",
+      "first_seen_at": "2026-12-22T20:50:34Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base exec_change_c_suite 80",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Corporate Succession, Board Authority, And Delaware Governance Law Following The NVIDIA CEO Resignation - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZG52WjZFaXlqUHAxZ1JNei00cjBMTFlXY2k4UXVDeHl2MllxUG5CWFYxM3IwX1ZscWhpTjd2OFdzTzNld19WN0hOREkwS2tXRWFMNFVUT240dTN5U0Q2Z1hyMlRBNTNkd0k0S2JHZ0FQSjB3X0szMzJMZS1hemRTa3lXMnlqWjNZcFY4Zm5rS2I3Nm9Sejhhb0N4bVUzamx6clRYWl8yd0Zsb01DMXljM1F2c3YxMHN1Y3JnazR4aERjeWVKRHk0TTNKdUJ6NjBnN3RFbm1DTEpVOVpEYXRLa0xybWEyY2ZrQXRZLXV6TGpsTzRjLUU1a1l6b0FDcmc?oc=5",
+          "publisher": "Legal 500",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T15:50:54Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "2d6c960943be",
       "ticker": "NBIS",
       "event_type": "M&A / Contract",
@@ -2114,7 +2125,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-25T15:44:57Z",
+      "first_seen_at": "2026-12-25T16:28:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2244,7 +2255,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T15:44:57Z",
+      "first_seen_at": "2026-12-25T16:28:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2314,7 +2325,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-25T15:44:57Z",
+      "first_seen_at": "2026-12-25T16:28:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2349,7 +2360,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-25T15:44:57Z",
+      "first_seen_at": "2026-12-25T16:28:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
