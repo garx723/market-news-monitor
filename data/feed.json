@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T16:28:20Z",
+  "generated_at": "2026-12-25T17:16:55Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T16:28:20Z"
+    "end": "2026-12-25T17:16:55Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 85,
+      "items_fetched": 80,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 314,
+      "items_fetched": 310,
       "errors": []
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 2,
       "errors": [
-        "http 429 after 4 retries: CRWV"
+        "http 429 after 4 retries: PANW"
       ]
     }
   ],
@@ -912,7 +912,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-25T16:28:20Z",
+      "first_seen_at": "2026-12-25T17:16:55Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -952,10 +952,10 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
-      "what_happened": "CoreWeave, a significant player in the AI cloud sector, has partnered with Bastille to enhance its security measures by implementing wireless countersurveillance at its AI data centers. This development is aimed at protecting customer data and AI intellectual property from wireless threats that escape traditional network defenses.",
+      "what_happened": "CoreWeave has partnered with Bastille to implement wireless countersurveillance at its AI data centers. This initiative is designed to protect customer data and AI intellectual property from wireless threats that bypass traditional network defenses.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "Enhancing data center security helps safeguard sensitive customer data and proprietary AI intellectual property, reinforcing CoreWeave's positioning in the AI cloud sector.",
+      "summary_method": "gemini",
       "published_at": "2026-12-25T12:37:48Z",
       "first_seen_at": "2026-12-25T13:17:58Z",
       "is_new": true,
@@ -991,7 +991,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T16:28:20Z",
+      "first_seen_at": "2026-12-25T17:16:55Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1348,7 +1348,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T16:28:20Z",
+      "first_seen_at": "2026-12-25T17:16:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1385,7 +1385,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T16:28:20Z",
+      "first_seen_at": "2026-12-25T17:16:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1422,7 +1422,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T16:28:20Z",
+      "first_seen_at": "2026-12-25T17:16:55Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1470,7 +1470,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-25T16:28:20Z",
+      "first_seen_at": "2026-12-25T17:16:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1594,7 +1594,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-25T16:28:20Z",
+      "first_seen_at": "2026-12-25T17:16:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1807,7 +1807,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-25T16:28:20Z",
+      "first_seen_at": "2026-12-25T17:16:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2125,7 +2125,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-25T16:28:20Z",
+      "first_seen_at": "2026-12-25T17:16:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2255,7 +2255,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T16:28:20Z",
+      "first_seen_at": "2026-12-25T17:16:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2325,7 +2325,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-25T16:28:20Z",
+      "first_seen_at": "2026-12-25T17:16:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2355,12 +2355,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-      "what_happened": "Vertiv stock remains a \"Buy\": Shares look too cheap despite AI spending anxiety, with a three-year Infineon power chip supply agreement support",
+      "what_happened": "Vertiv stock maintains a Buy rating despite AI spending anxiety, supported by a three-year power chip supply agreement with Infineon.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The three-year supply agreement with Infineon provides foundational support for Vertiv despite market concerns regarding AI spending.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-25T16:28:20Z",
+      "first_seen_at": "2026-12-25T17:16:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
