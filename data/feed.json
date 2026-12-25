@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T14:09:46Z",
+  "generated_at": "2026-12-25T15:01:32Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T14:09:46Z"
+    "end": "2026-12-25T15:01:32Z"
   },
   "source_health": [
     {
@@ -15,20 +15,22 @@
     },
     {
       "source": "google_news",
-      "status": "ok",
-      "items_fetched": 91,
-      "errors": []
+      "status": "partial",
+      "items_fetched": 89,
+      "errors": [
+        "http 429: PATH"
+      ]
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 321,
+      "items_fetched": 315,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1158,
+      "items_fetched": 1187,
       "errors": []
     },
     {
@@ -946,7 +948,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T14:09:46Z",
+      "first_seen_at": "2026-12-25T15:01:32Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1087,54 +1089,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-24T16:20:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a95df591eef1",
-      "ticker": "AVGO",
-      "event_type": "Guidance",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
-      "what_happened": "Broadcom CEO Hock Tan sold $17 Million of AVGO stock near $400 shortly after raising his AI forecast. Three other executives also sold stock on the same evening.",
-      "key_numbers": [
-        "$17 Million",
-        "$400"
-      ],
-      "why_it_matters": "Insider stock transactions by key executives following an updated forecast are relevant for institutional investors assessing executive sentiment and governance.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-24T14:37:50Z",
-      "first_seen_at": "2026-12-24T15:26:26Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
-          "url": "https://247wallst.com/investing/2026/12/24/broadcom-ceo-hock-tan-sells-17-million-of-avgo-stock-near-400/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T14:37:50Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
-          "url": "https://finnhub.io/api/news?id=76532a11e37b2b52e38b2f30aff53220e386d035ce71fa12da1eee3bd8b44d49",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-24T14:37:50Z",
           "form": null,
           "accession": null
         }
@@ -1288,6 +1242,55 @@
       ]
     },
     {
+      "id": "a95df591eef1",
+      "ticker": "AVGO",
+      "event_type": "Guidance",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
+      "what_happened": "Broadcom CEO Hock Tan sold $17 Million of AVGO stock near $400 shortly after raising his AI forecast. Three other executives also sold stock on the same evening.",
+      "key_numbers": [
+        "$17 Million",
+        "$400"
+      ],
+      "why_it_matters": "Insider stock transactions by key executives following an updated forecast are relevant for institutional investors assessing executive sentiment and governance.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-24T14:37:50Z",
+      "first_seen_at": "2026-12-24T15:26:26Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
+          "url": "https://247wallst.com/investing/2026/12/24/broadcom-ceo-hock-tan-sells-17-million-of-avgo-stock-near-400/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T14:37:50Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
+          "url": "https://finnhub.io/api/news?id=76532a11e37b2b52e38b2f30aff53220e386d035ce71fa12da1eee3bd8b44d49",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-24T14:37:50Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "2a0dbbccb5fb",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -1301,7 +1304,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T14:09:46Z",
+      "first_seen_at": "2026-12-25T15:01:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1338,7 +1341,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T14:09:46Z",
+      "first_seen_at": "2026-12-25T15:01:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1375,7 +1378,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T14:09:46Z",
+      "first_seen_at": "2026-12-25T15:01:32Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1423,7 +1426,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-25T14:09:46Z",
+      "first_seen_at": "2026-12-25T15:01:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1547,7 +1550,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-25T14:09:46Z",
+      "first_seen_at": "2026-12-25T15:01:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1760,7 +1763,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-25T14:09:46Z",
+      "first_seen_at": "2026-12-25T15:01:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1923,42 +1926,6 @@
       ]
     },
     {
-      "id": "2d6c960943be",
-      "ticker": "NBIS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Israel's New $780 Million Nebius Deal Has a Backup Plan if the Data Center Is Late",
-      "what_happened": "Israel awarded Nebius a $780 million Nvidia-chip contract one day after Cantor warned data center delays could hurt returns",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-25T14:09:46Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Israel's New $780 Million Nebius Deal Has a Backup Plan if the Data Center Is Late",
-          "url": "https://finnhub.io/api/news?id=65786c83f4d9d07864159514326ca76d0813b94dbfa123d7f0ca93e87f2992cb",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T14:09:58Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "5e95bd967257",
       "ticker": "PANW",
       "event_type": "Executive Change",
@@ -2101,6 +2068,42 @@
       ]
     },
     {
+      "id": "2d6c960943be",
+      "ticker": "NBIS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Israel's New $780 Million Nebius Deal Has a Backup Plan if the Data Center Is Late",
+      "what_happened": "Israel awarded Nebius a $780 million Nvidia-chip contract one day after Cantor warned data center delays could hurt returns",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T14:09:58Z",
+      "first_seen_at": "2026-12-25T15:01:32Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Israel's New $780 Million Nebius Deal Has a Backup Plan if the Data Center Is Late",
+          "url": "https://finnhub.io/api/news?id=65786c83f4d9d07864159514326ca76d0813b94dbfa123d7f0ca93e87f2992cb",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T14:09:58Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "89bc9f8b5c32",
       "ticker": "NBIS",
       "event_type": "M&A / Contract",
@@ -2208,7 +2211,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T14:09:46Z",
+      "first_seen_at": "2026-12-25T15:01:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2278,7 +2281,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-25T14:09:46Z",
+      "first_seen_at": "2026-12-25T15:01:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2313,7 +2316,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-25T14:09:46Z",
+      "first_seen_at": "2026-12-25T15:01:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -4258,50 +4261,6 @@
       ]
     },
     {
-      "id": "b38bf7caab94",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
-      "what_happened": "In a year-end message to employees, Nvidia CEO Jensen Huang argued that AI accessibility and safety can coexist. His statement comes as competitors OpenAI and Anthropic impose new access limits.",
-      "key_numbers": [],
-      "why_it_matters": "Huang's emphasis on open AI accessibility highlights Nvidia's strategic posture within the broader technology ecosystem as key software developers restrict access.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T14:22:27Z",
-      "first_seen_at": "2026-12-22T14:26:35Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
-          "url": "https://www.ibtimes.com/jensen-huang-defends-open-ai-access-3811162?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T14:22:27Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access. - International Business Times",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JMXZkOG9FMEFGRjA2RTRXd0RQTWhFQWVTd0JPNWE5Y2RFWUJ2U1FwRWRvdUpLMnYtbGZrOUtSeERDcmtPSVhlYWh3Y1FyRm5QLTUzUWJEZldydWF6TjZaVVJpeTV5b1g0Si1GSzN0VHV4M2lMSlE?oc=5",
-          "publisher": "International Business Times",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T14:22:27Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "da2b62a5d5db",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -4410,41 +4369,6 @@
           "published_at": "2026-12-07T18:00:34Z",
           "form": "8-K",
           "accession": "0001104659-26-135030"
-        }
-      ]
-    },
-    {
-      "id": "777a063c899d",
-      "ticker": "CRWD",
-      "event_type": "Other",
-      "sentiment": "Negative",
-      "watch": true,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price",
-      "what_happened": "Law firm Sadis & Goldberg is investigating the proposed merger of Zscaler with CrowdStrike Holdings regarding potential breaches of fiduciary duties and unfair pricing.",
-      "key_numbers": [],
-      "why_it_matters": "Legal investigations into transaction terms introduce regulatory and litigation uncertainty for shareholders of both companies.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T15:00:00Z",
-      "first_seen_at": "2026-12-22T16:26:39Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+10 primary source (SEC filing or company release)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price - PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTFiUkgySzNtVEQ1SllBQng4emtVN2dzSlJsMHFyZGpnZS1xSVFlZ0Vobnl3NTNUdXRnaVhSTUduQWswcWZwNWtrOVAzdUdmaElReUZRMXkwV2pnNm5WOUQtR2VJcVcyNHVFQzl3X0taYU1GUWlxYVdOSUQxbGJyamFsSndWUXpMbklod01aUmY1Y0RLZldZdzRXcW0yVkMzVXVjRjM1RWFZOTZ2cUNXTldyaXRDNTk5YmUxbFE4SWp2Yi1KbWVpRjQ2VFEtYlFpNkFYTExoWnVGam9Tc3dzeWtBVFJycVhfVEh6WTduRVFjYXV1eko2S2xqQ0QtTUowMlR3YmVEc1NOUVJxbDIwYW9tWElMZEY0QmdKelBPSFo3UnJKTFFSMUg3dVc1YWszX3lB?oc=5",
-          "publisher": "PR Newswire",
-          "role": "primary",
-          "kind": "press_release",
-          "published_at": "2026-12-22T15:00:00Z",
-          "form": null,
-          "accession": null
         }
       ]
     },
@@ -5180,6 +5104,50 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "b38bf7caab94",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
+      "what_happened": "In a year-end message to employees, Nvidia CEO Jensen Huang argued that AI accessibility and safety can coexist. His statement comes as competitors OpenAI and Anthropic impose new access limits.",
+      "key_numbers": [],
+      "why_it_matters": "Huang's emphasis on open AI accessibility highlights Nvidia's strategic posture within the broader technology ecosystem as key software developers restrict access.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T14:22:27Z",
+      "first_seen_at": "2026-12-22T14:26:35Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
+          "url": "https://www.ibtimes.com/jensen-huang-defends-open-ai-access-3811162?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T14:22:27Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access. - International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JMXZkOG9FMEFGRjA2RTRXd0RQTWhFQWVTd0JPNWE5Y2RFWUJ2U1FwRWRvdUpLMnYtbGZrOUtSeERDcmtPSVhlYWh3Y1FyRm5QLTUzUWJEZldydWF6TjZaVVJpeTV5b1g0Si1GSzN0VHV4M2lMSlE?oc=5",
+          "publisher": "International Business Times",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T14:22:27Z",
           "form": null,
           "accession": null
         }
@@ -5935,6 +5903,41 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T15:05:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "777a063c899d",
+      "ticker": "CRWD",
+      "event_type": "Other",
+      "sentiment": "Negative",
+      "watch": true,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price",
+      "what_happened": "Law firm Sadis & Goldberg is investigating the proposed merger of Zscaler with CrowdStrike Holdings regarding potential breaches of fiduciary duties and unfair pricing.",
+      "key_numbers": [],
+      "why_it_matters": "Legal investigations into transaction terms introduce regulatory and litigation uncertainty for shareholders of both companies.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T15:00:00Z",
+      "first_seen_at": "2026-12-22T16:26:39Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "+10 primary source (SEC filing or company release)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price - PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTFiUkgySzNtVEQ1SllBQng4emtVN2dzSlJsMHFyZGpnZS1xSVFlZ0Vobnl3NTNUdXRnaVhSTUduQWswcWZwNWtrOVAzdUdmaElReUZRMXkwV2pnNm5WOUQtR2VJcVcyNHVFQzl3X0taYU1GUWlxYVdOSUQxbGJyamFsSndWUXpMbklod01aUmY1Y0RLZldZdzRXcW0yVkMzVXVjRjM1RWFZOTZ2cUNXTldyaXRDNTk5YmUxbFE4SWp2Yi1KbWVpRjQ2VFEtYlFpNkFYTExoWnVGam9Tc3dzeWtBVFJycVhfVEh6WTduRVFjYXV1eko2S2xqQ0QtTUowMlR3YmVEc1NOUVJxbDIwYW9tWElMZEY0QmdKelBPSFo3UnJKTFFSMUg3dVc1YWszX3lB?oc=5",
+          "publisher": "PR Newswire",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-22T15:00:00Z",
           "form": null,
           "accession": null
         }
