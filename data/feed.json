@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T13:17:58Z",
+  "generated_at": "2026-12-25T14:09:46Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T13:17:58Z"
+    "end": "2026-12-25T14:09:46Z"
   },
   "source_health": [
     {
@@ -28,15 +28,15 @@
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1155,
+      "items_fetched": 1158,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 3,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: NBIS"
+        "http 429 after 4 retries: CRWV"
       ]
     }
   ],
@@ -946,7 +946,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T13:17:58Z",
+      "first_seen_at": "2026-12-25T14:09:46Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1301,7 +1301,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T13:17:58Z",
+      "first_seen_at": "2026-12-25T14:09:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1338,7 +1338,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T13:17:58Z",
+      "first_seen_at": "2026-12-25T14:09:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1375,7 +1375,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T13:17:58Z",
+      "first_seen_at": "2026-12-25T14:09:46Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1423,7 +1423,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-25T13:17:58Z",
+      "first_seen_at": "2026-12-25T14:09:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1547,7 +1547,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-25T13:17:58Z",
+      "first_seen_at": "2026-12-25T14:09:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1760,7 +1760,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-25T13:17:58Z",
+      "first_seen_at": "2026-12-25T14:09:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1936,7 +1936,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-25T13:17:58Z",
+      "first_seen_at": "2026-12-25T14:09:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1953,55 +1953,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T14:09:58Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "89bc9f8b5c32",
-      "ticker": "NBIS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Nebius Wins $778M Israeli Government AI Computing Contract: Report",
-      "what_happened": "Nebius secured a six-year agreement with the Israeli government worth approximately $778 million. Under the deal, the company will provide advanced computing capacity for AI training and operations.",
-      "key_numbers": [
-        "$778M",
-        "approximately $778 million"
-      ],
-      "why_it_matters": "Securing a major multi-year government contract demonstrates substantial demand and revenue potential for Nebius's AI computing capacity.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T13:36:08Z",
-      "first_seen_at": "2026-12-22T18:17:05Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nebius Wins $778M Israeli Government AI Computing Contract: Report",
-          "url": "https://finnhub.io/api/news?id=b84aa386f3cdbd6f2311c1311eb3e76d82270e6a1a837d91faf9d798b029ad50",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T13:36:08Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nebius Wins $778M Israeli Government AI Computing Contract: Report - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWjdwdFk0YmE0b1ZxMlBlYmNqOHdIV1VRMDRCd2tKbGZJTHMzSHNwMkF6aG1MNkg5TnZNVXVCRXA2NWxSWlpmaHpxSzVydFotS0g3UXRoX25UNDdQR2gyWHNEN3Z4TkoyZWFJcFlTU1pXVUxYUTBPbzZnVk9mODI0OVJYWlozMXF3aVhVWXMyM0lkWnBfOGhpZFZNT0JIcWRORXRFaDV0UEtTYUdhWVkwTWR0WEh0V1R6NzZXWmQtVTBRdGM?oc=5",
-          "publisher": "Benzinga",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T17:36:08Z",
           "form": null,
           "accession": null
         }
@@ -2150,53 +2101,49 @@
       ]
     },
     {
-      "id": "f3aca1602caa",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
+      "id": "89bc9f8b5c32",
+      "ticker": "NBIS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
       "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
-      "what_happened": "Nvidia CEO Jensen Huang is facing calls from Bradley Tusk to step down, while Mohamed El-Erian stated he should stop talking as Huang begins a public apology tour.",
-      "key_numbers": [],
-      "why_it_matters": "Public calls for the CEO's resignation and ongoing criticism could introduce executive leadership and governance uncertainties for investors.",
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Nebius Wins $778M Israeli Government AI Computing Contract: Report",
+      "what_happened": "Nebius secured a six-year agreement with the Israeli government worth approximately $778 million. Under the deal, the company will provide advanced computing capacity for AI training and operations.",
+      "key_numbers": [
+        "$778M",
+        "approximately $778 million"
+      ],
+      "why_it_matters": "Securing a major multi-year government contract demonstrates substantial demand and revenue potential for Nebius's AI computing capacity.",
       "summary_method": "gemini",
-      "published_at": "2026-12-24T13:32:53Z",
-      "first_seen_at": "2026-12-24T13:38:24Z",
+      "published_at": "2026-12-22T13:36:08Z",
+      "first_seen_at": "2026-12-22T18:17:05Z",
       "is_new": false,
-      "cluster_size": 3,
+      "cluster_size": 2,
       "score_breakdown": [
-        "base executive_statement 45"
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcWc4cVdVMDNhXzFneGl3ZFZQeW1XcWdGaGVYbGhRZzA5VDBuVE5MUjlCUmVsS1RldDhBcEdyeENZVzZLNWlJcWRFaEp5LVVVZnRDZjBsMHIwSkEyLUlwQUpNTlJlZm1UT1FqaDVqZndJc2ZneWF4emZ0bjdMZWZZVmVDM1hwUnM2NGNBT29jTFZHbzJ4c0FIeUc4MUkzejZDTWtVLXhFRE1xdV8zQ053WHlfRVRnM0VzR3ZiZ0pBaVRTNXJXMDRCcC1hSl96SV9pLUNQWmRPRDBJV0YwX2ZHdF9KT0tpOTl1TUpoSzEzM0Q?oc=5",
-          "publisher": "Yahoo Finance",
+          "title": "Nebius Wins $778M Israeli Government AI Computing Contract: Report",
+          "url": "https://finnhub.io/api/news?id=b84aa386f3cdbd6f2311c1311eb3e76d82270e6a1a837d91faf9d798b029ad50",
+          "publisher": "Benzinga",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-24T13:32:53Z",
+          "published_at": "2026-12-22T13:36:08Z",
           "form": null,
           "accession": null
         },
         {
-          "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
-          "url": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-nvidia-ceo-jensen-huang-out-and-mohamed-el-erian-says-he-should-stop-talking-133253716.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "Nebius Wins $778M Israeli Government AI Computing Contract: Report - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWjdwdFk0YmE0b1ZxMlBlYmNqOHdIV1VRMDRCd2tKbGZJTHMzSHNwMkF6aG1MNkg5TnZNVXVCRXA2NWxSWlpmaHpxSzVydFotS0g3UXRoX25UNDdQR2gyWHNEN3Z4TkoyZWFJcFlTU1pXVUxYUTBPbzZnVk9mODI0OVJYWlozMXF3aVhVWXMyM0lkWnBfOGhpZFZNT0JIcWRORXRFaDV0UEtTYUdhWVkwTWR0WEh0V1R6NzZXWmQtVTBRdGM?oc=5",
+          "publisher": "Benzinga",
           "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-24T13:32:53Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
-          "url": "https://finnhub.io/api/news?id=7503e08eea6c549440123fc7acfe770ba59fc45814c87122e80e1fe066991ee7",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-24T13:32:53Z",
+          "published_at": "2026-12-22T17:36:08Z",
           "form": null,
           "accession": null
         }
@@ -2256,12 +2203,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Zscaler Stock: Powerful Catalysts That Could Drive Growth in 2027",
-      "what_happened": "Zscaler stock is drawing attention due to explosive cybersecurity demand, growing quantum computing threats, strong earnings growth, and CrowdStrike's proposed acquisition. These catalysts could potentially drive the company's growth in 2027.",
+      "what_happened": "Explosive cybersecurity demand, growing quantum computing threats, strong earnings growth and CrowdStrike’s proposed acquisition are putting Zscaler stock in the spotlight",
       "key_numbers": [],
-      "why_it_matters": "These reported growth drivers and industry developments may impact Zscaler's long-term market position and operational expansion.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T13:17:58Z",
+      "first_seen_at": "2026-12-25T14:09:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2326,12 +2273,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
-      "what_happened": "Cognizant Technology Solutions Corporation is expanding its collaboration with Palo Alto Networks, Inc. to help businesses secure artificial intelligence systems against threats. The expanded partnership integrates Palo Alto Networks' Prisma AIRS platform into Cognizant's Secure AI Services to extend security coverage across AI development and deployment.",
+      "what_happened": "Cognizant Technology Solutions Corporation (NASDAQ:CTSH) is expanding its collaboration with Palo Alto Networks, Inc. (NASDAQ:PANW) to help businesses secure artificial intelligence systems against threats throughout their development and deployment. The expanded partnership brings Palo Alto Networks’ Prisma AIRS platform into Cognizant’s Secure AI Services, extending security coverage across AI development, live…",
       "key_numbers": [],
-      "why_it_matters": "The expanded partnership broadens the market reach of Palo Alto Networks' Prisma AIRS platform by integrating it directly into Cognizant's enterprise AI security services.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-25T13:17:58Z",
+      "first_seen_at": "2026-12-25T14:09:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2361,12 +2308,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-      "what_happened": "Vertiv announced a three-year Infineon power chip supply agreement while facing market focus on its 2027 backlog.",
+      "what_happened": "Vertiv stock remains a \"Buy\": Shares look too cheap despite AI spending anxiety, with a three-year Infineon power chip supply agreement support",
       "key_numbers": [],
-      "why_it_matters": "The supply agreement provides operational support for Vertiv amid ongoing AI spending anxiety.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-25T13:17:58Z",
+      "first_seen_at": "2026-12-25T14:09:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -3885,6 +3832,60 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f3aca1602caa",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
+      "what_happened": "Nvidia CEO Jensen Huang is facing calls from Bradley Tusk to step down, while Mohamed El-Erian stated he should stop talking as Huang begins a public apology tour.",
+      "key_numbers": [],
+      "why_it_matters": "Public calls for the CEO's resignation and ongoing criticism could introduce executive leadership and governance uncertainties for investors.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-24T13:32:53Z",
+      "first_seen_at": "2026-12-24T13:38:24Z",
+      "is_new": false,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcWc4cVdVMDNhXzFneGl3ZFZQeW1XcWdGaGVYbGhRZzA5VDBuVE5MUjlCUmVsS1RldDhBcEdyeENZVzZLNWlJcWRFaEp5LVVVZnRDZjBsMHIwSkEyLUlwQUpNTlJlZm1UT1FqaDVqZndJc2ZneWF4emZ0bjdMZWZZVmVDM1hwUnM2NGNBT29jTFZHbzJ4c0FIeUc4MUkzejZDTWtVLXhFRE1xdV8zQ053WHlfRVRnM0VzR3ZiZ0pBaVRTNXJXMDRCcC1hSl96SV9pLUNQWmRPRDBJV0YwX2ZHdF9KT0tpOTl1TUpoSzEzM0Q?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T13:32:53Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
+          "url": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-nvidia-ceo-jensen-huang-out-and-mohamed-el-erian-says-he-should-stop-talking-133253716.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-24T13:32:53Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
+          "url": "https://finnhub.io/api/news?id=7503e08eea6c549440123fc7acfe770ba59fc45814c87122e80e1fe066991ee7",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-24T13:32:53Z",
           "form": null,
           "accession": null
         }
