@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T20:13:48Z",
+  "generated_at": "2026-12-25T20:57:27Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T20:13:48Z"
+    "end": "2026-12-25T20:57:27Z"
   },
   "source_health": [
     {
@@ -16,27 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 68,
+      "items_fetched": 69,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 302,
+      "items_fetched": 300,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1217,
+      "items_fetched": 1218,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 1,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: PANW"
+        "http 429 after 4 retries: VRT"
       ]
     }
   ],
@@ -912,7 +912,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T18:20:32Z",
-      "first_seen_at": "2026-12-25T20:13:48Z",
+      "first_seen_at": "2026-12-25T20:57:27Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -958,7 +958,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-25T20:13:48Z",
+      "first_seen_at": "2026-12-25T20:57:27Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1037,7 +1037,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T20:13:48Z",
+      "first_seen_at": "2026-12-25T20:57:27Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1395,7 +1395,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T20:13:48Z",
+      "first_seen_at": "2026-12-25T20:57:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1432,7 +1432,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T20:13:48Z",
+      "first_seen_at": "2026-12-25T20:57:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1469,7 +1469,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T20:13:48Z",
+      "first_seen_at": "2026-12-25T20:57:27Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1517,7 +1517,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-25T20:13:48Z",
+      "first_seen_at": "2026-12-25T20:57:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1641,7 +1641,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-25T20:13:48Z",
+      "first_seen_at": "2026-12-25T20:57:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1854,7 +1854,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-25T20:13:48Z",
+      "first_seen_at": "2026-12-25T20:57:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1871,66 +1871,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-23T09:48:32Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "fc854af885c3",
-      "ticker": "CRWD",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
-      "what_happened": "CrowdStrike announced a $43.9B all-stock acquisition of Zscaler.",
-      "key_numbers": [
-        "$43.9B"
-      ],
-      "why_it_matters": "This major transaction represents a significant consolidation in cybersecurity that substantially alters CrowdStrike's scale and valuation.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T20:26:51Z",
-      "first_seen_at": "2026-12-22T20:50:34Z",
-      "is_new": false,
-      "cluster_size": 3,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 corroborated by 3+ distinct publishers",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ0NiSWk2MExlZEJseUZ3dEs1YmJxMHdCVWRTNWwxOG5iUE56NXJlalNBX2NrX3hUbXNjb1cyaUxhRVNtak00Zlk4Z3Y4M1FhbUVBdlY3d0tvNFhlZEQ5TTREOEtmQndWNHhBMk1zcmRMNTZJOENUTXhIV2l2cDRfSlJwbjJDZVlWTEJmZ1lhaWUzWk9ZSEJtbnU1Mm1kZC11WGc0MWVvNnBNQ0tuRndfTFlfWDVDeTNPSUdZOGYwelNiR19tYnM4dDJDNkpzRzVFVjhXSXMyajM?oc=5",
-          "publisher": "Investing.com",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T20:26:51Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T20:51:03Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
-          "url": "https://finnhub.io/api/news?id=b530a02f169bf31dc910049d0d8ae6b85143520d1b8a142ab9aa9941ebd30088",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T20:51:03Z",
           "form": null,
           "accession": null
         }
@@ -2079,6 +2019,66 @@
       ]
     },
     {
+      "id": "fc854af885c3",
+      "ticker": "CRWD",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+      "what_happened": "CrowdStrike announced a $43.9B all-stock acquisition of Zscaler.",
+      "key_numbers": [
+        "$43.9B"
+      ],
+      "why_it_matters": "This major transaction represents a significant consolidation in cybersecurity that substantially alters CrowdStrike's scale and valuation.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T20:26:51Z",
+      "first_seen_at": "2026-12-22T20:50:34Z",
+      "is_new": false,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 corroborated by 3+ distinct publishers",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ0NiSWk2MExlZEJseUZ3dEs1YmJxMHdCVWRTNWwxOG5iUE56NXJlalNBX2NrX3hUbXNjb1cyaUxhRVNtak00Zlk4Z3Y4M1FhbUVBdlY3d0tvNFhlZEQ5TTREOEtmQndWNHhBMk1zcmRMNTZJOENUTXhIV2l2cDRfSlJwbjJDZVlWTEJmZ1lhaWUzWk9ZSEJtbnU1Mm1kZC11WGc0MWVvNnBNQ0tuRndfTFlfWDVDeTNPSUdZOGYwelNiR19tYnM4dDJDNkpzRzVFVjhXSXMyajM?oc=5",
+          "publisher": "Investing.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T20:26:51Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T20:51:03Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+          "url": "https://finnhub.io/api/news?id=b530a02f169bf31dc910049d0d8ae6b85143520d1b8a142ab9aa9941ebd30088",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T20:51:03Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "e47e822ac4d3",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -2172,7 +2172,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-25T20:13:48Z",
+      "first_seen_at": "2026-12-25T20:57:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2302,7 +2302,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T20:13:48Z",
+      "first_seen_at": "2026-12-25T20:57:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2372,7 +2372,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-25T20:13:48Z",
+      "first_seen_at": "2026-12-25T20:57:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2402,12 +2402,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-      "what_happened": "Vertiv secured a three-year power chip supply agreement with Infineon amidst market focus on its 2027 backlog.",
+      "what_happened": "Vertiv stock remains a \"Buy\": Shares look too cheap despite AI spending anxiety, with a three-year Infineon power chip supply agreement support",
       "key_numbers": [],
-      "why_it_matters": "The supply agreement with Infineon provides operational support for Vertiv amidst broader AI spending anxiety.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-25T20:13:48Z",
+      "first_seen_at": "2026-12-25T20:57:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
