@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T12:14:20Z",
+  "generated_at": "2026-12-25T13:17:58Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T12:14:20Z"
+    "end": "2026-12-25T13:17:58Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 93,
+      "items_fetched": 91,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 322,
+      "items_fetched": 321,
       "errors": []
     },
     {
@@ -34,9 +34,9 @@
     {
       "source": "gemini",
       "status": "partial",
-      "items_fetched": 4,
+      "items_fetched": 3,
       "errors": [
-        "http 429 after 4 retries: IBM"
+        "http 429 after 4 retries: NBIS"
       ]
     }
   ],
@@ -899,6 +899,40 @@
       ]
     },
     {
+      "id": "b01f8bb93473",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
+      "what_happened": "CoreWeave, a significant player in the AI cloud sector, has partnered with Bastille to enhance its security measures by implementing wireless countersurveillance at its AI data centers. This development is aimed at protecting customer data and AI intellectual property from wireless threats that escape traditional network defenses.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-25T12:37:48Z",
+      "first_seen_at": "2026-12-25T13:17:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
+          "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T12:37:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "fb0de2d1d4d4",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -912,7 +946,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T12:14:20Z",
+      "first_seen_at": "2026-12-25T13:17:58Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1107,78 +1141,6 @@
       ]
     },
     {
-      "id": "2a0dbbccb5fb",
-      "ticker": "CRWV",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
-      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips next year. That’s a problem for CoreWeave: SpaceX rents out GPUs from the same 1",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T12:14:20Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
-          "url": "https://www.tikr.com/blog/coreweave-has-a-spacex-problem-same-1-7-gw-today-250-billion-of-nvidia-chips-reportedly-coming?ref=yahoofinance&tlnk=yf-261224-xjgxv3jf&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T13:00:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "ff9684801eb2",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
-      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips next year. That’s a problem for CoreWeave: SpaceX rents out GPUs from the same 1",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T12:14:20Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
-          "url": "https://finnhub.io/api/news?id=84ff90b6ace3225b3f653e906a253d43fc80b96b918d9721e70dc7aa4d3f5520",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T13:00:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "8b149223af8f",
       "ticker": "CRWD",
       "event_type": "Executive Change",
@@ -1326,6 +1288,80 @@
       ]
     },
     {
+      "id": "2a0dbbccb5fb",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
+      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips next year. That’s a problem for CoreWeave: SpaceX rents out GPUs from the same 1",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T13:00:47Z",
+      "first_seen_at": "2026-12-25T13:17:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
+          "url": "https://www.tikr.com/blog/coreweave-has-a-spacex-problem-same-1-7-gw-today-250-billion-of-nvidia-chips-reportedly-coming?ref=yahoofinance&tlnk=yf-261224-xjgxv3jf&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T13:00:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "ff9684801eb2",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
+      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips next year. That’s a problem for CoreWeave: SpaceX rents out GPUs from the same 1",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T13:00:47Z",
+      "first_seen_at": "2026-12-25T13:17:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
+          "url": "https://finnhub.io/api/news?id=84ff90b6ace3225b3f653e906a253d43fc80b96b918d9721e70dc7aa4d3f5520",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T13:00:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "6abae4cd2188",
       "ticker": "ZS",
       "event_type": "M&A / Contract",
@@ -1339,7 +1375,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T12:14:20Z",
+      "first_seen_at": "2026-12-25T13:17:58Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1387,7 +1423,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-25T12:14:20Z",
+      "first_seen_at": "2026-12-25T13:17:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1511,7 +1547,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-25T12:14:20Z",
+      "first_seen_at": "2026-12-25T13:17:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1724,7 +1760,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-25T12:14:20Z",
+      "first_seen_at": "2026-12-25T13:17:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1895,14 +1931,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Israel's New $780 Million Nebius Deal Has a Backup Plan if the Data Center Is Late",
-      "what_happened": "Israel awarded Nebius a $780 million Nvidia-chip contract that includes a backup plan if the data center is late.",
-      "key_numbers": [
-        "$780 million"
-      ],
-      "why_it_matters": "The significant contract award secures major deal value for Nebius while addressing data center timing risks previously highlighted by Cantor.",
-      "summary_method": "gemini",
+      "what_happened": "Israel awarded Nebius a $780 million Nvidia-chip contract one day after Cantor warned data center delays could hurt returns",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-25T12:14:20Z",
+      "first_seen_at": "2026-12-25T13:17:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1968,166 +2002,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T17:36:08Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "e9876248954d",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
-      "what_happened": "Aptiv PLC announced an expanded collaboration with NVIDIA for commercial Yocto Project-based Linux to accelerate physical AI deployment at scale. The partnership provides customers with new Wind River Linux board support packages for NVIDIA Jetson Thor and Jetson Orin platforms.",
-      "key_numbers": [],
-      "why_it_matters": "The expanded collaboration broadens commercial Linux software support for NVIDIA's Jetson platforms to help accelerate enterprise physical AI deployments.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T13:00:00Z",
-      "first_seen_at": "2026-12-22T13:27:44Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
-          "url": "https://finance.yahoo.com/technology/ai/articles/aptiv-expands-nvidia-collaboration-global-130000082.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T13:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
-          "url": "https://finnhub.io/api/news?id=0739306d9a7783b488548c0eb8f2183aff2257c473f82648862a67c06bf65d29",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T13:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f089f2a86d97",
-      "ticker": "ZS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Zscaler Stock: Powerful Catalysts That Could Drive Growth in 2027",
-      "what_happened": "Zscaler stock is in the spotlight due to high cybersecurity demand, growing quantum computing threats, strong earnings growth, and CrowdStrike's proposed acquisition. These factors are highlighted as key catalysts that could drive growth in 2027.",
-      "key_numbers": [],
-      "why_it_matters": "Industry demand, earnings growth, and M&A activity serve as central catalysts evaluating Zscaler's long-term expansion prospects.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T12:14:20Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Zscaler Stock: Powerful Catalysts That Could Drive Growth in 2027",
-          "url": "https://www.barchart.com/story/news/9393094/zscaler-stock-powerful-catalysts-that-could-drive-growth-in-2027?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T12:46:57Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Zscaler Stock: Powerful Catalysts That Could Drive Growth in 2027",
-          "url": "https://finnhub.io/api/news?id=b7149c8e7a3324d39a359de90d6bd401c0486d587dd6fbcf2f1e9884bd485d63",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T12:46:57Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "1c0220c39c98",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Trade Tracker: Josh Brown buys IBM and Palantir",
-      "what_happened": "Josh Brown, CEO of Ritholtz Wealth Management, announced his recent portfolio moves including purchases of IBM and Palantir on CNBC's 'Halftime Report'.",
-      "key_numbers": [],
-      "why_it_matters": "The transaction demonstrates institutional buying interest in Palantir by a prominent wealth management executive.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T12:41:40Z",
-      "first_seen_at": "2026-12-23T18:19:23Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Trade Tracker: Josh Brown buys IBM and Palantir",
-          "url": "https://finnhub.io/api/news?id=d673f0bd1b37b0231e6524d3d255c2681cbb177c593bafa5f09a3283d1dc10f0",
-          "publisher": "CNBC",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T12:41:40Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a34175ba1aab",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
-      "what_happened": "Cognizant Technology Solutions Corporation is expanding its collaboration with Palo Alto Networks, Inc. to help businesses secure artificial intelligence systems. The partnership integrates Palo Alto Networks' Prisma AIRS platform into Cognizant's Secure AI Services to extend security coverage across AI development, operations, governance, and compliance.",
-      "key_numbers": [],
-      "why_it_matters": "The expanded collaboration broadens the enterprise reach of Palo Alto Networks' Prisma AIRS platform by integrating it into Cognizant's AI security service offerings.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-25T12:14:20Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
-          "url": "https://finnhub.io/api/news?id=35c37179c3ea6f8855f3b6f37f1ef1e884601dca50a8617b5d0cd92c9e0e4f33",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T12:27:22Z",
           "form": null,
           "accession": null
         }
@@ -2329,6 +2203,156 @@
       ]
     },
     {
+      "id": "e9876248954d",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
+      "what_happened": "Aptiv PLC announced an expanded collaboration with NVIDIA for commercial Yocto Project-based Linux to accelerate physical AI deployment at scale. The partnership provides customers with new Wind River Linux board support packages for NVIDIA Jetson Thor and Jetson Orin platforms.",
+      "key_numbers": [],
+      "why_it_matters": "The expanded collaboration broadens commercial Linux software support for NVIDIA's Jetson platforms to help accelerate enterprise physical AI deployments.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T13:00:00Z",
+      "first_seen_at": "2026-12-22T13:27:44Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
+          "url": "https://finance.yahoo.com/technology/ai/articles/aptiv-expands-nvidia-collaboration-global-130000082.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T13:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
+          "url": "https://finnhub.io/api/news?id=0739306d9a7783b488548c0eb8f2183aff2257c473f82648862a67c06bf65d29",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T13:00:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f089f2a86d97",
+      "ticker": "ZS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Zscaler Stock: Powerful Catalysts That Could Drive Growth in 2027",
+      "what_happened": "Zscaler stock is drawing attention due to explosive cybersecurity demand, growing quantum computing threats, strong earnings growth, and CrowdStrike's proposed acquisition. These catalysts could potentially drive the company's growth in 2027.",
+      "key_numbers": [],
+      "why_it_matters": "These reported growth drivers and industry developments may impact Zscaler's long-term market position and operational expansion.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T12:46:57Z",
+      "first_seen_at": "2026-12-25T13:17:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Zscaler Stock: Powerful Catalysts That Could Drive Growth in 2027",
+          "url": "https://finnhub.io/api/news?id=b7149c8e7a3324d39a359de90d6bd401c0486d587dd6fbcf2f1e9884bd485d63",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T12:46:57Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "1c0220c39c98",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Trade Tracker: Josh Brown buys IBM and Palantir",
+      "what_happened": "Josh Brown, CEO of Ritholtz Wealth Management, announced his recent portfolio moves including purchases of IBM and Palantir on CNBC's 'Halftime Report'.",
+      "key_numbers": [],
+      "why_it_matters": "The transaction demonstrates institutional buying interest in Palantir by a prominent wealth management executive.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T12:41:40Z",
+      "first_seen_at": "2026-12-23T18:19:23Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Trade Tracker: Josh Brown buys IBM and Palantir",
+          "url": "https://finnhub.io/api/news?id=d673f0bd1b37b0231e6524d3d255c2681cbb177c593bafa5f09a3283d1dc10f0",
+          "publisher": "CNBC",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T12:41:40Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "a34175ba1aab",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
+      "what_happened": "Cognizant Technology Solutions Corporation is expanding its collaboration with Palo Alto Networks, Inc. to help businesses secure artificial intelligence systems against threats. The expanded partnership integrates Palo Alto Networks' Prisma AIRS platform into Cognizant's Secure AI Services to extend security coverage across AI development and deployment.",
+      "key_numbers": [],
+      "why_it_matters": "The expanded partnership broadens the market reach of Palo Alto Networks' Prisma AIRS platform by integrating it directly into Cognizant's enterprise AI security services.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T12:27:22Z",
+      "first_seen_at": "2026-12-25T13:17:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
+          "url": "https://finnhub.io/api/news?id=35c37179c3ea6f8855f3b6f37f1ef1e884601dca50a8617b5d0cd92c9e0e4f33",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T12:27:22Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "66c84a5678c6",
       "ticker": "VRT",
       "event_type": "M&A / Contract",
@@ -2337,12 +2361,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-      "what_happened": "Vertiv entered into a three-year power chip supply agreement with Infineon amid AI spending anxiety.",
+      "what_happened": "Vertiv announced a three-year Infineon power chip supply agreement while facing market focus on its 2027 backlog.",
       "key_numbers": [],
-      "why_it_matters": "The three-year supply agreement with Infineon provides operational support for Vertiv despite market anxiety around AI spending and potential regulatory headwinds.",
+      "why_it_matters": "The supply agreement provides operational support for Vertiv amid ongoing AI spending anxiety.",
       "summary_method": "gemini",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-25T12:14:20Z",
+      "first_seen_at": "2026-12-25T13:17:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
