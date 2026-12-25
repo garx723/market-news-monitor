@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T00:56:33Z",
+  "generated_at": "2026-12-25T11:26:16Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T00:56:33Z"
+    "end": "2026-12-25T11:26:16Z"
   },
   "source_health": [
     {
@@ -16,25 +16,25 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 104,
+      "items_fetched": 95,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 336,
+      "items_fetched": 328,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1381,
+      "items_fetched": 1147,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 12,
       "errors": [
         "http 429 after 4 retries: PLTR"
       ]
@@ -938,6 +938,50 @@
       ]
     },
     {
+      "id": "fb0de2d1d4d4",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
+      "what_happened": "Palantir Technologies (NasdaqGS:PLTR) expanded its collaboration with Zeta Global and Tealium to focus on customer-specific AI models. The trio will combine Palantir Foundry with Tealium's real-time customer data tools and Zeta's proprietary intelligence for tailored model training.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-25T07:08:37Z",
+      "first_seen_at": "2026-12-25T11:26:16Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-pltr-backs-customer-specific-070837429.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T07:08:37Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
+          "url": "https://finnhub.io/api/news?id=cdf549026726b4c3aa28433a8aa28096c84ad2384ad926cc263876ce213b1f56",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-25T07:08:37Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "c00f3ea6cbaa",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -946,10 +990,10 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA)",
-      "what_happened": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA).",
+      "what_happened": "Simply Wall St reported on a partnership involving Palantir and Zeta Stock (ZETA).",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The partnership is highlighted as a potential game changer for Zeta Stock.",
+      "summary_method": "gemini",
       "published_at": "2026-12-24T21:11:17Z",
       "first_seen_at": "2026-12-24T23:18:08Z",
       "is_new": true,
@@ -1110,12 +1154,15 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
-      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips next year. That’s a problem for CoreWeave: SpaceX rents out GPUs from the same 1",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "SpaceX is reportedly on track to buy about $250 billion of Nvidia chips next year. This presents a challenge for CoreWeave, which rents out GPUs.",
+      "key_numbers": [
+        "1.7 GW",
+        "$250 billion"
+      ],
+      "why_it_matters": "SpaceX's reported large-scale Nvidia chip purchases could directly impact CoreWeave's GPU rental business and capacity access.",
+      "summary_method": "gemini",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T00:56:33Z",
+      "first_seen_at": "2026-12-25T11:26:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1146,12 +1193,15 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
-      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips next year. That’s a problem for CoreWeave: SpaceX rents out GPUs from the same 1",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "SpaceX is reportedly on track to buy about $250 billion worth of Nvidia chips next year. This reportedly poses a challenge for GPU rental provider CoreWeave.",
+      "key_numbers": [
+        "$250 billion",
+        "1.7 GW"
+      ],
+      "why_it_matters": "Significant reported chip demand from SpaceX underlines ongoing hardware sales momentum for Nvidia while impacting GPU cloud rental competitors.",
+      "summary_method": "gemini",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T00:56:33Z",
+      "first_seen_at": "2026-12-25T11:26:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1168,78 +1218,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-24T13:00:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6abae4cd2188",
-      "ticker": "ZS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "What Zscaler (ZS) Holders Bought Into",
-      "what_happened": "Zscaler spent 2026 talking about AI security with concrete launches like its Agentic SOC platform that ties together telemetry and specialist AI agents to hunt threats at machine speed. For Zscaler shareholders, the return from the start of the year was 30.2%, including dividends.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T00:56:33Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "What Zscaler (ZS) Holders Bought Into",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-holders-bought-091206368.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T09:12:06Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "67f9f7d875ca",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
-      "what_happened": "Chinese companies have reportedly signed deals worth $512.1 million since 2023 to buy Nvidia Corp. (NASDAQ:NVDA) chips banned for unlicensed sale to China, and disclosed many of them in public filings. Filings Show 23 Deals A CBS News analysis used artificial intelligence to review 9 million pages of Chinese and Taiwanese stock exchange filings and found 23 contracts signed between 2023 and August 2026.",
-      "key_numbers": [
-        "At least $177.5 million of the hardware reached Chinese customers, with chips ranging from Nv"
-      ],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-25T00:56:33Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
-          "url": "https://finnhub.io/api/news?id=de74cc4c8edf5baaad6f94d1ac706e2c7b6f107c87ebd50a3d43a68d2efa483c",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T06:17:15Z",
           "form": null,
           "accession": null
         }
@@ -1354,6 +1332,92 @@
       ]
     },
     {
+      "id": "6abae4cd2188",
+      "ticker": "ZS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "What Zscaler (ZS) Holders Bought Into",
+      "what_happened": "Zscaler spent 2026 talking about AI security with concrete launches like its Agentic SOC platform that ties together telemetry and specialist AI agents to hunt threats at machine speed. For Zscaler shareholders, the return from the start of the year was 30.2%, including dividends.",
+      "key_numbers": [],
+      "why_it_matters": "The adoption and execution of Zscaler's zero trust and AI security platforms remain key factors evaluating its performance and shareholder value.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-24T09:12:06Z",
+      "first_seen_at": "2026-12-25T11:26:16Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "What Zscaler (ZS) Holders Bought Into",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-holders-bought-091206368.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T09:12:06Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "What Zscaler (ZS) Holders Bought Into",
+          "url": "https://finnhub.io/api/news?id=0387c5ba043e7981f9e5450944683564a2853987f6f2c4a3474bbb0734dc5a5e",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-24T09:12:06Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "67f9f7d875ca",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
+      "what_happened": "Chinese companies have reportedly signed deals worth $512.1 million since 2023 to buy Nvidia Corp. (NASDAQ:NVDA) chips banned for unlicensed sale to China, and disclosed many of them in public filings. Filings Show 23 Deals A CBS News analysis used artificial intelligence to review 9 million pages of Chinese and Taiwanese stock exchange filings and found 23 contracts signed between 2023 and August 2026.",
+      "key_numbers": [
+        "$512.1 million",
+        "23 contracts",
+        "$177.5 million"
+      ],
+      "why_it_matters": "The reported sale of restricted chips to Chinese customers introduces legal and regulatory compliance risks for Nvidia.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-24T06:17:15Z",
+      "first_seen_at": "2026-12-25T11:26:16Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
+          "url": "https://finnhub.io/api/news?id=de74cc4c8edf5baaad6f94d1ac706e2c7b6f107c87ebd50a3d43a68d2efa483c",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T06:17:15Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "c84d9fa5d02e",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -1450,12 +1514,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027",
-      "what_happened": "All three of these chipmakers are great buys, but one stock stands out",
+      "what_happened": "Nvidia, Broadcom, and Micron have experienced stock declines from their previous highs. An analysis highlights all three chipmakers as potential buys, noting one in particular for 2027.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The commentary reflects market sentiment around Nvidia's investment appeal following its pull-back from peak share price levels.",
+      "summary_method": "gemini",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-25T00:56:33Z",
+      "first_seen_at": "2026-12-25T11:26:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1485,12 +1549,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Why Malek Cut His Nvidia Conviction From Five To Three",
-      "what_happened": "Mark Malek of Siebert Financial still favors artificial intelligence stocks, but lower prices alone haven't convinced him to buy every pullback",
+      "what_happened": "Mark Malek of Siebert Financial reduced his conviction on Nvidia from five to three. Although he still favors artificial intelligence stocks, lower prices alone have not convinced him to buy every pullback.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The change reflects growing investor selectivity when evaluating pullbacks in artificial intelligence stocks.",
+      "summary_method": "gemini",
       "published_at": "2026-12-23T18:34:10Z",
-      "first_seen_at": "2026-12-25T00:56:33Z",
+      "first_seen_at": "2026-12-25T11:26:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1530,7 +1594,7 @@
       "published_at": "2026-12-23T18:12:10Z",
       "first_seen_at": "2026-12-23T19:20:07Z",
       "is_new": false,
-      "cluster_size": 10,
+      "cluster_size": 11,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 corroborated by 3+ distinct publishers",
@@ -1638,42 +1702,14 @@
           "published_at": "2026-12-24T12:41:07Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "9ec1d410e1b2",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
-      "what_happened": "Sustainable Growth Advisers (SGA), an investment management company, released its third-quarter 2026 investor letter for its “U.S. Large Cap Growth Strategy”. A copy of the letter can be downloaded here.",
-      "key_numbers": [
-        "The strategy returned 5.9% gross and 5.7% net in the third quarter of 2026, outperforming the Russell 1000 Growth Index’s 0.9% gain and the S&P 500 […]"
-      ],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T17:40:21Z",
-      "first_seen_at": "2026-12-25T00:56:33Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
+        },
         {
-          "title": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
-          "url": "https://finnhub.io/api/news?id=a25345c6c04edc4f6992e7a88aa1c9a1a412e7c1f3f8fa4e729d10b332552dce",
-          "publisher": "Yahoo",
-          "role": "primary",
+          "title": "Palo Alto Networks to Acquire AI Pentesting Startup Terra Security - Wowtale",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XNkhId2N4R240TDFOcU42bFN0cmlEYjQ3R0VLVHpkQy1GNW9LMVJ2MjBNMjdZRHBWWFdhb0lOQ0J5NnFWSTFoN2daSVloR1h4cnVF?oc=5",
+          "publisher": "Wowtale",
+          "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-23T17:40:21Z",
+          "published_at": "2026-12-24T20:08:52Z",
           "form": null,
           "accession": null
         }
@@ -1726,12 +1762,14 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Jim Cramer Backs IBM and Brady, but Says 'You Can't Buy' SoFi",
-      "what_happened": "Cramer backs IBM and Brady as buys, while warning against SoFi. IBM’s target rises to $320; Brady beats Q1 estimates and SoFi expands crypto ties",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
+      "what_happened": "Jim Cramer recommended IBM as a buy. Following the endorsement, IBM's price target rose to $320.",
+      "key_numbers": [
+        "IBM’s target rises to $320"
+      ],
+      "why_it_matters": "Jim Cramer's endorsement and an increased price target signal positive sentiment for IBM.",
+      "summary_method": "gemini",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-25T00:56:33Z",
+      "first_seen_at": "2026-12-25T11:26:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1902,12 +1940,14 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Israel's New $780 Million Nebius Deal Has a Backup Plan if the Data Center Is Late",
-      "what_happened": "Israel awarded Nebius a $780 million Nvidia-chip contract one day after Cantor warned data center delays could hurt returns",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "Israel awarded Nebius a $780 million Nvidia-chip contract. The agreement includes a backup plan in the event that the data center is delayed.",
+      "key_numbers": [
+        "$780 million"
+      ],
+      "why_it_matters": "The major contract win comes just one day after Cantor warned that potential data center delays could hurt returns.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-25T00:56:33Z",
+      "first_seen_at": "2026-12-25T11:26:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2032,12 +2072,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Zscaler Stock: Powerful Catalysts That Could Drive Growth in 2027",
-      "what_happened": "Explosive cybersecurity demand, growing quantum computing threats, strong earnings growth and CrowdStrike’s proposed acquisition are putting Zscaler stock in the spotlight",
+      "what_happened": "Zscaler stock is drawing attention due to catalysts such as explosive cybersecurity demand, growing quantum computing threats, strong earnings growth, and CrowdStrike's proposed acquisition.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "These industry trends and strategic developments could act as significant drivers for Zscaler's long-term growth through 2027.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T00:56:33Z",
+      "first_seen_at": "2026-12-25T11:26:16Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2112,12 +2152,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
-      "what_happened": "Cognizant Technology Solutions Corporation (NASDAQ:CTSH) is expanding its collaboration with Palo Alto Networks, Inc. (NASDAQ:PANW) to help businesses secure artificial intelligence systems against threats throughout their development and deployment. The expanded partnership brings Palo Alto Networks’ Prisma AIRS platform into Cognizant’s Secure AI Services, extending security coverage across AI development, live…",
+      "what_happened": "Cognizant Technology Solutions Corporation is expanding its collaboration with Palo Alto Networks, Inc. to help businesses secure artificial intelligence systems against threats. The expanded partnership brings Palo Alto Networks' Prisma AIRS platform into Cognizant's Secure AI Services.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The expanded partnership broadens the reach of Palo Alto Networks' Prisma AIRS platform by embedding its security coverage across Cognizant's AI development, operations, governance, and compliance services.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-25T00:56:33Z",
+      "first_seen_at": "2026-12-25T11:26:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2147,12 +2187,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-      "what_happened": "Vertiv stock remains a \"Buy\": Shares look too cheap despite AI spending anxiety, with a three-year Infineon power chip supply agreement support",
+      "what_happened": "Vertiv has secured a three-year power chip supply agreement with Infineon amidst market focus on its 2027 backlog and broader AI spending anxiety.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The multi-year supply deal provides critical component backing for Vertiv's product pipeline despite current market concerns over AI infrastructure spending.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-25T00:56:33Z",
+      "first_seen_at": "2026-12-25T11:26:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2168,97 +2208,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T11:41:16Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a2459d052dd4",
-      "ticker": "CRWV",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "CoreWeave Partners With Bastille To Implement Wireless Intrusion Detection Systems At Select Data Center Locations",
-      "what_happened": "CoreWeave has partnered with Bastille to implement wireless intrusion detection systems at select data center locations. The capability extends CoreWeave's physical and logical security offering through continuous monitoring of the wireless environment.",
-      "key_numbers": [],
-      "why_it_matters": "The partnership strengthens CoreWeave's data center security infrastructure by adding continuous wireless environment monitoring to protect its physical and logical operations.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T09:01:50Z",
-      "first_seen_at": "2026-12-22T14:26:35Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "CoreWeave Partners With Bastille To Implement Wireless Intrusion Detection Systems At Select Data Center Locations",
-          "url": "https://finnhub.io/api/news?id=772a88b65302e84f86bdb3d8f74044461eb7feff5c6a6ba8fd61476175b0ad4c",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T09:01:50Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "863d64e88dc0",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
-      "what_happened": "Cognizant has expanded its collaboration with Palo Alto Networks by incorporating Palo Alto Networks Prisma AIRS into Cognizant Secure AI Services. The offering extends security for enterprise AI systems across build-time, runtime, governance, and compliance.",
-      "key_numbers": [],
-      "why_it_matters": "The expanded partnership embeds Palo Alto Networks' AI security platform into Cognizant's service offerings, potentially driving broader enterprise adoption of Prisma AIRS.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T05:00:00Z",
-      "first_seen_at": "2026-12-22T11:28:30Z",
-      "is_new": false,
-      "cluster_size": 3,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 corroborated by 3+ distinct publishers",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-expands-palo-alto-networks-050000472.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T05:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
-          "url": "https://finnhub.io/api/news?id=c5195fabd8e550b25252a438a5594660d28ac74b74e8b65032ac0167f8a56c58",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T05:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cognizant expands Palo Alto Networks partnership to address AI security risks - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa09Pc1FQdm54ZjZENVVRMmUzcXQ5QUo2aWNRRUc1WlE5VzJSc1IwVEFxQlh5UURyQkxOa1NzMVhTME54YXhBeGMyUU90Wlp6QXg0RGRULTc5ZTViMExBV3o2Y0s4RnpILXE3TS01cC11Y2ktd3Z4Q3pia1RzM2FncjFrbnVrQmppSDZvXzAtYjlqVlN2QURYcndydXphQmJpY1RnWTV3aDRPa0xDbnNHOVEyLXFZSDVFaFY0ZmNRMkVKcktta3p5U2FWVmZtdDlYUjBtUjI2UQ?oc=5",
-          "publisher": "TradingView",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T07:18:00Z",
           "form": null,
           "accession": null
         }
@@ -2460,33 +2409,91 @@
       ]
     },
     {
-      "id": "90bf048959bf",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
+      "id": "a2459d052dd4",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "‘Excited To Join Them And Support 10 Times More Open Source AI’ — Hugging Face CEO Says Nvidia Buyout On Track",
-      "what_happened": "Hugging Face CEO Clement Delangue stated that Nvidia's buyout of the company remains on track. He noted that Nvidia's leadership maintained close contact with Hugging Face throughout Huang's absence.",
+      "watch": true,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "CoreWeave Partners With Bastille To Implement Wireless Intrusion Detection Systems At Select Data Center Locations",
+      "what_happened": "CoreWeave has partnered with Bastille to implement wireless intrusion detection systems at select data center locations. The capability extends CoreWeave's physical and logical security offering through continuous monitoring of the wireless environment.",
       "key_numbers": [],
-      "why_it_matters": "The potential acquisition underscores Nvidia's efforts to expand its involvement in and support for open-source AI initiatives.",
+      "why_it_matters": "The partnership strengthens CoreWeave's data center security infrastructure by adding continuous wireless environment monitoring to protect its physical and logical operations.",
       "summary_method": "gemini",
-      "published_at": "2026-12-24T08:48:04Z",
-      "first_seen_at": "2026-12-24T11:48:32Z",
+      "published_at": "2026-12-22T09:01:50Z",
+      "first_seen_at": "2026-12-22T14:26:35Z",
       "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
-        "base executive_statement 45"
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "‘Excited To Join Them And Support 10 Times More Open Source AI’ — Hugging Face CEO Says Nvidia Buyout On Track",
-          "url": "https://finnhub.io/api/news?id=b2d38b96d5694cf93a4f15c128160a035455b83a0bfd0e1746fc3bb751593e42",
-          "publisher": "Yahoo",
+          "title": "CoreWeave Partners With Bastille To Implement Wireless Intrusion Detection Systems At Select Data Center Locations",
+          "url": "https://finnhub.io/api/news?id=772a88b65302e84f86bdb3d8f74044461eb7feff5c6a6ba8fd61476175b0ad4c",
+          "publisher": "Benzinga",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-24T08:48:04Z",
+          "published_at": "2026-12-22T09:01:50Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "863d64e88dc0",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
+      "what_happened": "Cognizant has expanded its collaboration with Palo Alto Networks by incorporating Palo Alto Networks Prisma AIRS into Cognizant Secure AI Services. The offering extends security for enterprise AI systems across build-time, runtime, governance, and compliance.",
+      "key_numbers": [],
+      "why_it_matters": "The expanded partnership embeds Palo Alto Networks' AI security platform into Cognizant's service offerings, potentially driving broader enterprise adoption of Prisma AIRS.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T05:00:00Z",
+      "first_seen_at": "2026-12-22T11:28:30Z",
+      "is_new": false,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 corroborated by 3+ distinct publishers",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-expands-palo-alto-networks-050000472.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T05:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
+          "url": "https://finnhub.io/api/news?id=c5195fabd8e550b25252a438a5594660d28ac74b74e8b65032ac0167f8a56c58",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T05:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cognizant expands Palo Alto Networks partnership to address AI security risks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa09Pc1FQdm54ZjZENVVRMmUzcXQ5QUo2aWNRRUc1WlE5VzJSc1IwVEFxQlh5UURyQkxOa1NzMVhTME54YXhBeGMyUU90Wlp6QXg0RGRULTc5ZTViMExBV3o2Y0s4RnpILXE3TS01cC11Y2ktd3Z4Q3pia1RzM2FncjFrbnVrQmppSDZvXzAtYjlqVlN2QURYcndydXphQmJpY1RnWTV3aDRPa0xDbnNHOVEyLXFZSDVFaFY0ZmNRMkVKcktta3p5U2FWVmZtdDlYUjBtUjI2UQ?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T07:18:00Z",
           "form": null,
           "accession": null
         }
@@ -2686,41 +2693,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-21T13:10:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "4251ac75ea98",
-      "ticker": "IONQ",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "IonQ Expands Quantum Computing Push in India With New Partnerships",
-      "what_happened": "IONQ is strengthening its presence in India's quantum computing market through partnerships with IISc and C-DAC, expanding research collaboration and technology access",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-25T00:56:33Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "IonQ Expands Quantum Computing Push in India With New Partnerships",
-          "url": "https://finnhub.io/api/news?id=7b5c4407f68df077de36cce27c64b044413a48150a7851c80bfee0d23de6776f",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T11:41:00Z",
           "form": null,
           "accession": null
         }
@@ -3940,6 +3912,40 @@
       ]
     },
     {
+      "id": "90bf048959bf",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "‘Excited To Join Them And Support 10 Times More Open Source AI’ — Hugging Face CEO Says Nvidia Buyout On Track",
+      "what_happened": "Hugging Face CEO Clement Delangue stated that Nvidia's buyout of the company remains on track. He noted that Nvidia's leadership maintained close contact with Hugging Face throughout Huang's absence.",
+      "key_numbers": [],
+      "why_it_matters": "The potential acquisition underscores Nvidia's efforts to expand its involvement in and support for open-source AI initiatives.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-24T08:48:04Z",
+      "first_seen_at": "2026-12-24T11:48:32Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "‘Excited To Join Them And Support 10 Times More Open Source AI’ — Hugging Face CEO Says Nvidia Buyout On Track",
+          "url": "https://finnhub.io/api/news?id=b2d38b96d5694cf93a4f15c128160a035455b83a0bfd0e1746fc3bb751593e42",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T08:48:04Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "059d9de78227",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -4310,128 +4316,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T14:22:27Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "53703a34b755",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times",
-      "what_happened": "Nvidia CEO Jensen Huang stated that 'practically free' AI models are crucial to fighting cyber threats.",
-      "key_numbers": [],
-      "why_it_matters": "The statement underscores executive focus on using accessible AI models to address cybersecurity challenges.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T11:01:40Z",
-      "first_seen_at": "2026-12-22T11:28:30Z",
-      "is_new": false,
-      "cluster_size": 3,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNakR4b2trbzg1eTBwM0hqT2lIQ3A5cGJucS1ncF8xcnA3OVRzbXgtOG1SUVpXVmMyVjA2QXRIMlh1VDRnVkx0OEhQa2pOQ3hkckxTNU9vczc0cER2cE9zSU5MQ0tVWnAtbUd4MEJWcDE2aDlRXzQ1T3Y2MmJ6OE04TmRyZEktaFFNeGE5REVLMHd2N1l6QjZyNmxCZXVfRE9kQjEySU1mLXU0azJteFJHRlV6V1Y3SnBzOHVRaTZkMFhzeXFYMEtzU3dUYy1nOXNoRjY5TFRzdG1yekdZUl9icUVnWDBBUXJWX3dKT3Z3ZzljUdIB9wFBVV95cUxPbGZDNDgxT2pyd1VXdzI3MmE2Z1djbHBCWDE5dXlzWEhrYUNBT3lFY0pmRW5aS2ZZenc3WFJEcWl1N3lWN0pwZUQyTzJZV1Jfdkk1bHVTV21DeDJUZU10SVRTRlNFbzhLNkkyUEJBeFh4OHRDUzhZSEF6aU9CbVktMXdrV1QxX1o4dUZkbGxNQ1FWd3B1SHJSQktZZEhBeWhWNzkxZmZJdEo1NEd2TXhrN04xVDhIRGNHTzNWaXhwR09ieVpfSzEzZmhQTkxpS1RnZkpUempYNVVYSUt5QTExbUlkbGY0U21fZFFsdTg0S3JKdi1tR29B?oc=5",
-          "publisher": "Hindustan Times",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T11:01:40Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOHRKckFwZ1haeVh5YjVQUU8xelBnUGFuSzRPeG9FMVhpVVUtZXZZTmExOVJSRmhQNnNPdWswWlBvMWtvQ3FDZFYyc1Zpd1pKT0JWak1FTmdpZXR0SUU3V2dOX0l4T2NreHo1eGF6bGtjeWZqX05lOGFUcVBCYUk4NUw3aGJHZkJuMUpPREhPblVxQkZfQ29hTExsMlhNcTFNSlhVUjI2bFZFYnRmaUpFMGZXTkdEUm9KRUw4YjhWdWZzQ2xGUnFRaEZZLTJmLV9jZGhRbmhwdGVPakRRMTIxR3hQSDR6bmQyLVHSAe8BQVVfeXFMTWtrdDhzeW9XZWQ3TXY5dHo5aXVFaUdRTnV3RXdaMGtjVkg4X05KbHFsQ3JQd05SSG1YcnN3MzdlbG5VTjNuQ0hkU2pDcmxXS3E0cTZtWE5CLUdsZ0t4SW8xbTJyWDJmSjAyOWk3SmE3UkhaUzJGb3dMcVBTdjB1OEhZX29HT2c2S2N2QlpDbGxYdG45a1VBY0ptOGZkaEIyMXY2SVBWYTNueDNlWExJTXlnS1ZLN1ZpTnRMX3liYWhObThBbWV4WGRsZGt6dlF0UDVFTTRCWU1ySzFaUHRtZ3dnRzQycjJsNlM0bTZkVDg?oc=5",
-          "publisher": "Hindustan Times",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T18:14:58Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Has Nvidia finally drawn up a succession plan? Here's what CEO Huang said - Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUzJQS2hjeUtjVEhNNzhRaFdOVXZPRVhfaE02Z2d4a1kzVzBOeXdRQ2I1UW5Sek4wYThtX0kwTURLZWpiSWhPZVNsZzBnb3lxNDdLa0hwemtmODdrcDZZS1dYSkxLRVdzekVUVWttNi1UVUpoUkJyRmZrUzZ6SHpHMHNKTElJSURkaGdNN2g3QkliaGVkRVgtZl9FMXAtQW9VdGswMVRfZ29QWkNLc05zWmR2T2d3dURHdld6bkdzaHFsYTjSAcgBQVVfeXFMUHBUWXB2Y1hCZ3NDcTFzSHVWZ3BxeFBENHBaMXFZZEI3VkFxTzNMcnNHYngtMWItUkY0MzJrRFBPQlc4STAtVXNsOG5ndlcyb09DYnRobXBXeXVIeUctd0ZNNFdTVVZjanFTYmtNQkhydl9kUzN2YkdsUlJVX2ZEZl9JdVRhZkl4ei1HMzRPUWFmSTFrUk1mUVlSUjdGUklqamJkamFESmZyVzU5OUJpMTNMV1NsY0x5SVZGMzRlaUxJSFlHMl8tQU8?oc=5",
-          "publisher": "Business Standard",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T04:44:36Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "5ae9d71160ab",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Nvidia CEO Huang Says We Have To Be Much More Careful About How We Control Every Aspect Of Our Supply Chain",
-      "what_happened": "Nvidia CEO Jensen Huang stated that the company must be much more careful about how it controls every aspect of its supply chain.",
-      "key_numbers": [],
-      "why_it_matters": "Heightened executive focus on supply chain control underscores operational risk management and potential strategic adjustments to ensure component availability.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T08:54:48Z",
-      "first_seen_at": "2026-12-22T15:24:05Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Huang Says We Have To Be Much More Careful About How We Control Every Aspect Of Our Supply Chain",
-          "url": "https://finnhub.io/api/news?id=a9884cd4b3c508f9489efc5223ceb37e579f4bd07aaf3d700342d65a19d4c6a6",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T08:54:48Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "630cc709ea63",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "NVIDIA CEO Jensen Huang Says We Lead In Chips Today; We're Determined To Continue To Drive Our Leadership; We’re Going To Pull Ahead, And We’re Going To Be The World’s Leader In This Area; We Have To Lead In Chips; We Have To Lead In Every Single Layer",
-      "what_happened": "NVIDIA CEO Jensen Huang stated that the company currently leads in chips and is determined to maintain and extend its leadership. He emphasized that NVIDIA aims to pull ahead and lead across every single layer of technology.",
-      "key_numbers": [],
-      "why_it_matters": "The executive statements highlight NVIDIA's strategic intent to preserve and expand its market-leading position across the semiconductor technology stack.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T08:49:17Z",
-      "first_seen_at": "2026-12-22T15:24:05Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "NVIDIA CEO Jensen Huang Says We Lead In Chips Today; We're Determined To Continue To Drive Our Leadership; We’re Going To Pull Ahead, And We’re Going To Be The World’s Leader In This Area; We Have To Lead In Chips; We Have To Lead In Every Single Layer",
-          "url": "https://finnhub.io/api/news?id=d2fa3b4c4213383fb9678683f5ef56054a75035e649b008f9206fc3f03e92192",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T08:49:17Z",
           "form": null,
           "accession": null
         }
@@ -5316,6 +5200,128 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "53703a34b755",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times",
+      "what_happened": "Nvidia CEO Jensen Huang stated that 'practically free' AI models are crucial to fighting cyber threats.",
+      "key_numbers": [],
+      "why_it_matters": "The statement underscores executive focus on using accessible AI models to address cybersecurity challenges.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T11:01:40Z",
+      "first_seen_at": "2026-12-22T11:28:30Z",
+      "is_new": false,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNakR4b2trbzg1eTBwM0hqT2lIQ3A5cGJucS1ncF8xcnA3OVRzbXgtOG1SUVpXVmMyVjA2QXRIMlh1VDRnVkx0OEhQa2pOQ3hkckxTNU9vczc0cER2cE9zSU5MQ0tVWnAtbUd4MEJWcDE2aDlRXzQ1T3Y2MmJ6OE04TmRyZEktaFFNeGE5REVLMHd2N1l6QjZyNmxCZXVfRE9kQjEySU1mLXU0azJteFJHRlV6V1Y3SnBzOHVRaTZkMFhzeXFYMEtzU3dUYy1nOXNoRjY5TFRzdG1yekdZUl9icUVnWDBBUXJWX3dKT3Z3ZzljUdIB9wFBVV95cUxPbGZDNDgxT2pyd1VXdzI3MmE2Z1djbHBCWDE5dXlzWEhrYUNBT3lFY0pmRW5aS2ZZenc3WFJEcWl1N3lWN0pwZUQyTzJZV1Jfdkk1bHVTV21DeDJUZU10SVRTRlNFbzhLNkkyUEJBeFh4OHRDUzhZSEF6aU9CbVktMXdrV1QxX1o4dUZkbGxNQ1FWd3B1SHJSQktZZEhBeWhWNzkxZmZJdEo1NEd2TXhrN04xVDhIRGNHTzNWaXhwR09ieVpfSzEzZmhQTkxpS1RnZkpUempYNVVYSUt5QTExbUlkbGY0U21fZFFsdTg0S3JKdi1tR29B?oc=5",
+          "publisher": "Hindustan Times",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T11:01:40Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOHRKckFwZ1haeVh5YjVQUU8xelBnUGFuSzRPeG9FMVhpVVUtZXZZTmExOVJSRmhQNnNPdWswWlBvMWtvQ3FDZFYyc1Zpd1pKT0JWak1FTmdpZXR0SUU3V2dOX0l4T2NreHo1eGF6bGtjeWZqX05lOGFUcVBCYUk4NUw3aGJHZkJuMUpPREhPblVxQkZfQ29hTExsMlhNcTFNSlhVUjI2bFZFYnRmaUpFMGZXTkdEUm9KRUw4YjhWdWZzQ2xGUnFRaEZZLTJmLV9jZGhRbmhwdGVPakRRMTIxR3hQSDR6bmQyLVHSAe8BQVVfeXFMTWtrdDhzeW9XZWQ3TXY5dHo5aXVFaUdRTnV3RXdaMGtjVkg4X05KbHFsQ3JQd05SSG1YcnN3MzdlbG5VTjNuQ0hkU2pDcmxXS3E0cTZtWE5CLUdsZ0t4SW8xbTJyWDJmSjAyOWk3SmE3UkhaUzJGb3dMcVBTdjB1OEhZX29HT2c2S2N2QlpDbGxYdG45a1VBY0ptOGZkaEIyMXY2SVBWYTNueDNlWExJTXlnS1ZLN1ZpTnRMX3liYWhObThBbWV4WGRsZGt6dlF0UDVFTTRCWU1ySzFaUHRtZ3dnRzQycjJsNlM0bTZkVDg?oc=5",
+          "publisher": "Hindustan Times",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T18:14:58Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Has Nvidia finally drawn up a succession plan? Here's what CEO Huang said - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUzJQS2hjeUtjVEhNNzhRaFdOVXZPRVhfaE02Z2d4a1kzVzBOeXdRQ2I1UW5Sek4wYThtX0kwTURLZWpiSWhPZVNsZzBnb3lxNDdLa0hwemtmODdrcDZZS1dYSkxLRVdzekVUVWttNi1UVUpoUkJyRmZrUzZ6SHpHMHNKTElJSURkaGdNN2g3QkliaGVkRVgtZl9FMXAtQW9VdGswMVRfZ29QWkNLc05zWmR2T2d3dURHdld6bkdzaHFsYTjSAcgBQVVfeXFMUHBUWXB2Y1hCZ3NDcTFzSHVWZ3BxeFBENHBaMXFZZEI3VkFxTzNMcnNHYngtMWItUkY0MzJrRFBPQlc4STAtVXNsOG5ndlcyb09DYnRobXBXeXVIeUctd0ZNNFdTVVZjanFTYmtNQkhydl9kUzN2YkdsUlJVX2ZEZl9JdVRhZkl4ei1HMzRPUWFmSTFrUk1mUVlSUjdGUklqamJkamFESmZyVzU5OUJpMTNMV1NsY0x5SVZGMzRlaUxJSFlHMl8tQU8?oc=5",
+          "publisher": "Business Standard",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T04:44:36Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5ae9d71160ab",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Nvidia CEO Huang Says We Have To Be Much More Careful About How We Control Every Aspect Of Our Supply Chain",
+      "what_happened": "Nvidia CEO Jensen Huang stated that the company must be much more careful about how it controls every aspect of its supply chain.",
+      "key_numbers": [],
+      "why_it_matters": "Heightened executive focus on supply chain control underscores operational risk management and potential strategic adjustments to ensure component availability.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T08:54:48Z",
+      "first_seen_at": "2026-12-22T15:24:05Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Huang Says We Have To Be Much More Careful About How We Control Every Aspect Of Our Supply Chain",
+          "url": "https://finnhub.io/api/news?id=a9884cd4b3c508f9489efc5223ceb37e579f4bd07aaf3d700342d65a19d4c6a6",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T08:54:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "630cc709ea63",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "NVIDIA CEO Jensen Huang Says We Lead In Chips Today; We're Determined To Continue To Drive Our Leadership; We’re Going To Pull Ahead, And We’re Going To Be The World’s Leader In This Area; We Have To Lead In Chips; We Have To Lead In Every Single Layer",
+      "what_happened": "NVIDIA CEO Jensen Huang stated that the company currently leads in chips and is determined to maintain and extend its leadership. He emphasized that NVIDIA aims to pull ahead and lead across every single layer of technology.",
+      "key_numbers": [],
+      "why_it_matters": "The executive statements highlight NVIDIA's strategic intent to preserve and expand its market-leading position across the semiconductor technology stack.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T08:49:17Z",
+      "first_seen_at": "2026-12-22T15:24:05Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "NVIDIA CEO Jensen Huang Says We Lead In Chips Today; We're Determined To Continue To Drive Our Leadership; We’re Going To Pull Ahead, And We’re Going To Be The World’s Leader In This Area; We Have To Lead In Chips; We Have To Lead In Every Single Layer",
+          "url": "https://finnhub.io/api/news?id=d2fa3b4c4213383fb9678683f5ef56054a75035e649b008f9206fc3f03e92192",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T08:49:17Z",
           "form": null,
           "accession": null
         }
