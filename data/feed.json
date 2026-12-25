@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T23:10:42Z",
+  "generated_at": "2026-12-25T23:51:50Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T23:10:42Z"
+    "end": "2026-12-25T23:51:50Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 73,
+      "items_fetched": 74,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 295,
+      "items_fetched": 284,
       "errors": []
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 1,
       "errors": [
-        "http 429 after 4 retries: VRT"
+        "http 429 after 4 retries: PANW"
       ]
     }
   ],
@@ -912,7 +912,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T18:20:32Z",
-      "first_seen_at": "2026-12-25T23:10:42Z",
+      "first_seen_at": "2026-12-25T23:51:50Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -958,7 +958,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-25T23:10:42Z",
+      "first_seen_at": "2026-12-25T23:51:50Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1037,7 +1037,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T23:10:42Z",
+      "first_seen_at": "2026-12-25T23:51:50Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1396,7 +1396,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T23:10:42Z",
+      "first_seen_at": "2026-12-25T23:51:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1433,7 +1433,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T23:10:42Z",
+      "first_seen_at": "2026-12-25T23:51:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1470,7 +1470,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T23:10:42Z",
+      "first_seen_at": "2026-12-25T23:51:50Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1518,7 +1518,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-25T23:10:42Z",
+      "first_seen_at": "2026-12-25T23:51:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1642,7 +1642,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-25T23:10:42Z",
+      "first_seen_at": "2026-12-25T23:51:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1855,7 +1855,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-25T23:10:42Z",
+      "first_seen_at": "2026-12-25T23:51:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2173,7 +2173,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-25T23:10:42Z",
+      "first_seen_at": "2026-12-25T23:51:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2303,7 +2303,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T23:10:42Z",
+      "first_seen_at": "2026-12-25T23:51:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2373,7 +2373,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-25T23:10:42Z",
+      "first_seen_at": "2026-12-25T23:51:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2403,12 +2403,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-      "what_happened": "Vertiv stock remains a \"Buy\": Shares look too cheap despite AI spending anxiety, with a three-year Infineon power chip supply agreement support",
+      "what_happened": "Vertiv has secured a three-year power chip supply agreement with Infineon. The company's stock maintains a Buy rating despite market anxiety surrounding AI spending and attention on its 2027 backlog.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The three-year Infineon power chip supply agreement offers fundamental support to Vertiv's operational pipeline amidst market concerns regarding AI spending.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-25T23:10:42Z",
+      "first_seen_at": "2026-12-25T23:51:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
