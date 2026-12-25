@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T17:54:47Z",
+  "generated_at": "2026-12-25T18:49:18Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T17:54:47Z"
+    "end": "2026-12-25T18:49:18Z"
   },
   "source_health": [
     {
@@ -16,27 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 79,
+      "items_fetched": 75,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 310,
+      "items_fetched": 291,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1191,
+      "items_fetched": 1210,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 2,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: ZS"
+        "http 429 after 4 retries: VRT"
       ]
     }
   ],
@@ -912,7 +912,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-25T17:54:47Z",
+      "first_seen_at": "2026-12-25T18:49:18Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -991,7 +991,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T17:54:47Z",
+      "first_seen_at": "2026-12-25T18:49:18Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1349,7 +1349,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T17:54:47Z",
+      "first_seen_at": "2026-12-25T18:49:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1386,7 +1386,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T17:54:47Z",
+      "first_seen_at": "2026-12-25T18:49:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1423,7 +1423,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T17:54:47Z",
+      "first_seen_at": "2026-12-25T18:49:18Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1471,7 +1471,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-25T17:54:47Z",
+      "first_seen_at": "2026-12-25T18:49:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1595,7 +1595,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-25T17:54:47Z",
+      "first_seen_at": "2026-12-25T18:49:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1808,7 +1808,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-25T17:54:47Z",
+      "first_seen_at": "2026-12-25T18:49:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2126,7 +2126,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-25T17:54:47Z",
+      "first_seen_at": "2026-12-25T18:49:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2256,7 +2256,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T17:54:47Z",
+      "first_seen_at": "2026-12-25T18:49:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2321,12 +2321,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
-      "what_happened": "Cognizant is expanding its collaboration with Palo Alto Networks to help businesses secure artificial intelligence systems against threats. The partnership integrates Palo Alto Networks' Prisma AIRS platform into Cognizant's Secure AI Services to extend security across AI development, live operations, governance, and regulatory compliance.",
+      "what_happened": "Cognizant Technology Solutions Corporation (NASDAQ:CTSH) is expanding its collaboration with Palo Alto Networks, Inc. (NASDAQ:PANW) to help businesses secure artificial intelligence systems against threats throughout their development and deployment. The expanded partnership brings Palo Alto Networks’ Prisma AIRS platform into Cognizant’s Secure AI Services, extending security coverage across AI development, live…",
       "key_numbers": [],
-      "why_it_matters": "The expanded partnership enhances the market integration and operational deployment of Palo Alto Networks' Prisma AIRS security platform across enterprise AI systems.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-25T17:54:47Z",
+      "first_seen_at": "2026-12-25T18:49:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2356,12 +2356,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-      "what_happened": "Vertiv stock retains a Buy rating despite market anxiety over AI spending. The company is supported by a three-year power chip supply agreement with Infineon.",
+      "what_happened": "Vertiv stock remains a \"Buy\": Shares look too cheap despite AI spending anxiety, with a three-year Infineon power chip supply agreement support",
       "key_numbers": [],
-      "why_it_matters": "The three-year Infineon supply deal provides key component support for Vertiv's backlog amid broader market concerns regarding AI spending.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-25T17:54:47Z",
+      "first_seen_at": "2026-12-25T18:49:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
