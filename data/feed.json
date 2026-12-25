@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T15:01:32Z",
+  "generated_at": "2026-12-25T15:44:57Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T15:01:32Z"
+    "end": "2026-12-25T15:44:57Z"
   },
   "source_health": [
     {
@@ -15,22 +15,20 @@
     },
     {
       "source": "google_news",
-      "status": "partial",
-      "items_fetched": 89,
-      "errors": [
-        "http 429: PATH"
-      ]
+      "status": "ok",
+      "items_fetched": 85,
+      "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 315,
+      "items_fetched": 312,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1187,
+      "items_fetched": 1185,
       "errors": []
     },
     {
@@ -901,6 +899,41 @@
       ]
     },
     {
+      "id": "28385b30364d",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
+      "what_happened": "The paper gain looks like a masterstroke, but the date was not chosen the way it appears. A preset plan, a much bigger sale earlier in the year, and a quiet warning in the contract numbers complicate the story",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-25T14:52:08Z",
+      "first_seen_at": "2026-12-25T15:44:57Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
+          "url": "https://247wallst.com/investing/2026/12/25/peter-thiel-bought-122-million-of-palantir-stock-5-weeks-ago-hes-up-55-million/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T14:52:08Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "b01f8bb93473",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -948,7 +981,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T15:01:32Z",
+      "first_seen_at": "2026-12-25T15:44:57Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1304,7 +1337,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T15:01:32Z",
+      "first_seen_at": "2026-12-25T15:44:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1341,7 +1374,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T15:01:32Z",
+      "first_seen_at": "2026-12-25T15:44:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1378,7 +1411,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T15:01:32Z",
+      "first_seen_at": "2026-12-25T15:44:57Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1426,7 +1459,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-25T15:01:32Z",
+      "first_seen_at": "2026-12-25T15:44:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1550,7 +1583,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-25T15:01:32Z",
+      "first_seen_at": "2026-12-25T15:44:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1763,7 +1796,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-25T15:01:32Z",
+      "first_seen_at": "2026-12-25T15:44:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2081,7 +2114,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-25T15:01:32Z",
+      "first_seen_at": "2026-12-25T15:44:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2211,7 +2244,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T15:01:32Z",
+      "first_seen_at": "2026-12-25T15:44:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2281,7 +2314,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-25T15:01:32Z",
+      "first_seen_at": "2026-12-25T15:44:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2316,7 +2349,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-25T15:01:32Z",
+      "first_seen_at": "2026-12-25T15:44:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5875,40 +5908,6 @@
       ]
     },
     {
-      "id": "3b06d02349cc",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
-      "what_happened": "Nvidia CEO Huang detailed a compliance overhaul aimed at rebuilding trust and curbing export leaks.",
-      "key_numbers": [],
-      "why_it_matters": "The compliance overhaul is designed to curb export leaks and rebuild trust with stakeholders.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T15:05:53Z",
-      "first_seen_at": "2026-12-22T15:24:05Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
-          "publisher": "Reuters",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T15:05:53Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "777a063c899d",
       "ticker": "CRWD",
       "event_type": "Other",
@@ -6298,6 +6297,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T15:00:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "3b06d02349cc",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+      "what_happened": "Nvidia CEO Huang detailed a compliance overhaul aimed at rebuilding trust and curbing export leaks.",
+      "key_numbers": [],
+      "why_it_matters": "The compliance overhaul is designed to curb export leaks and rebuild trust with stakeholders.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T15:05:53Z",
+      "first_seen_at": "2026-12-22T15:24:05Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
+          "publisher": "Reuters",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T15:05:53Z",
           "form": null,
           "accession": null
         }
