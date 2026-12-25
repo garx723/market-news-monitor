@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T18:49:18Z",
+  "generated_at": "2026-12-25T19:31:56Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T18:49:18Z"
+    "end": "2026-12-25T19:31:56Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 75,
+      "items_fetched": 72,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 291,
+      "items_fetched": 299,
       "errors": []
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 1,
       "errors": [
-        "http 429 after 4 retries: VRT"
+        "http 429 after 4 retries: PANW"
       ]
     }
   ],
@@ -899,6 +899,42 @@
       ]
     },
     {
+      "id": "95eac57277e7",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
+      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027. Dell, which built servers for SpaceX’s Colossus 1 alongside Super Micro, needs a big US buyer more than Nvidia does",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-25T18:20:32Z",
+      "first_seen_at": "2026-12-25T19:31:56Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
+          "url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T18:20:32Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "28385b30364d",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -912,7 +948,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-25T18:49:18Z",
+      "first_seen_at": "2026-12-25T19:31:56Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -991,7 +1027,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T18:49:18Z",
+      "first_seen_at": "2026-12-25T19:31:56Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1349,7 +1385,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T18:49:18Z",
+      "first_seen_at": "2026-12-25T19:31:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1386,7 +1422,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T18:49:18Z",
+      "first_seen_at": "2026-12-25T19:31:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1423,7 +1459,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T18:49:18Z",
+      "first_seen_at": "2026-12-25T19:31:56Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1471,7 +1507,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-25T18:49:18Z",
+      "first_seen_at": "2026-12-25T19:31:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1595,7 +1631,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-25T18:49:18Z",
+      "first_seen_at": "2026-12-25T19:31:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1808,7 +1844,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-25T18:49:18Z",
+      "first_seen_at": "2026-12-25T19:31:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2126,7 +2162,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-25T18:49:18Z",
+      "first_seen_at": "2026-12-25T19:31:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2256,7 +2292,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T18:49:18Z",
+      "first_seen_at": "2026-12-25T19:31:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2326,7 +2362,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-25T18:49:18Z",
+      "first_seen_at": "2026-12-25T19:31:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2356,12 +2392,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-      "what_happened": "Vertiv stock remains a \"Buy\": Shares look too cheap despite AI spending anxiety, with a three-year Infineon power chip supply agreement support",
+      "what_happened": "Vertiv has secured a three-year power chip supply agreement with Infineon despite market anxiety regarding AI spending.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The supply agreement with Infineon supports Vertiv's long-term backlog visibility and production capabilities amid broader AI spending concerns.",
+      "summary_method": "gemini",
       "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-25T18:49:18Z",
+      "first_seen_at": "2026-12-25T19:31:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
