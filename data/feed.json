@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T11:26:16Z",
+  "generated_at": "2026-12-25T12:14:20Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T11:26:16Z"
+    "end": "2026-12-25T12:14:20Z"
   },
   "source_health": [
     {
@@ -16,27 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 95,
+      "items_fetched": 93,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 328,
+      "items_fetched": 322,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1147,
+      "items_fetched": 1155,
       "errors": []
     },
     {
       "source": "gemini",
       "status": "partial",
-      "items_fetched": 12,
+      "items_fetched": 4,
       "errors": [
-        "http 429 after 4 retries: PLTR"
+        "http 429 after 4 retries: IBM"
       ]
     }
   ],
@@ -827,45 +827,6 @@
       ]
     },
     {
-      "id": "c9f08a6ad978",
-      "ticker": "IONQ",
-      "event_type": "SEC Filing",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 65,
-      "tier": "High",
-      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
-      "what_happened": "On December 22, 2026, IonQ, Inc. filed a prospectus supplement covering the resale by a selling stockholder of an aggregate of 3,450,179 shares of common stock. The shares were issued in a private transaction in reliance on Section 4(a)(2) of the Securities Act of 1933 and/or Rule 506 of Regulation D.",
-      "key_numbers": [
-        "3,450,179 shares of Company common stock",
-        "par value $0.0001 per share"
-      ],
-      "why_it_matters": "The filing enables the secondary resale of unregistered shares by a selling stockholder, which may affect tradable share supply.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T11:28:30Z",
-      "first_seen_at": "2026-12-22T11:28:30Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base offering 60",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-22T11:28:30Z",
-          "form": "8-K",
-          "accession": "0001193125-26-506080"
-        }
-      ]
-    },
-    {
       "id": "0d8aa28c2f07",
       "ticker": "NET",
       "event_type": "M&A / Contract",
@@ -951,7 +912,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T11:26:16Z",
+      "first_seen_at": "2026-12-25T12:14:20Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1154,15 +1115,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
-      "what_happened": "SpaceX is reportedly on track to buy about $250 billion of Nvidia chips next year. This presents a challenge for CoreWeave, which rents out GPUs.",
-      "key_numbers": [
-        "1.7 GW",
-        "$250 billion"
-      ],
-      "why_it_matters": "SpaceX's reported large-scale Nvidia chip purchases could directly impact CoreWeave's GPU rental business and capacity access.",
-      "summary_method": "gemini",
+      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips next year. That’s a problem for CoreWeave: SpaceX rents out GPUs from the same 1",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T11:26:16Z",
+      "first_seen_at": "2026-12-25T12:14:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1193,15 +1151,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
-      "what_happened": "SpaceX is reportedly on track to buy about $250 billion worth of Nvidia chips next year. This reportedly poses a challenge for GPU rental provider CoreWeave.",
-      "key_numbers": [
-        "$250 billion",
-        "1.7 GW"
-      ],
-      "why_it_matters": "Significant reported chip demand from SpaceX underlines ongoing hardware sales momentum for Nvidia while impacting GPU cloud rental competitors.",
-      "summary_method": "gemini",
+      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips next year. That’s a problem for CoreWeave: SpaceX rents out GPUs from the same 1",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T11:26:16Z",
+      "first_seen_at": "2026-12-25T12:14:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1296,6 +1251,45 @@
       ]
     },
     {
+      "id": "c9f08a6ad978",
+      "ticker": "IONQ",
+      "event_type": "SEC Filing",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 55,
+      "tier": "Medium",
+      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
+      "what_happened": "On December 22, 2026, IonQ, Inc. filed a prospectus supplement covering the resale by a selling stockholder of an aggregate of 3,450,179 shares of common stock. The shares were issued in a private transaction in reliance on Section 4(a)(2) of the Securities Act of 1933 and/or Rule 506 of Regulation D.",
+      "key_numbers": [
+        "3,450,179 shares of Company common stock",
+        "par value $0.0001 per share"
+      ],
+      "why_it_matters": "The filing enables the secondary resale of unregistered shares by a selling stockholder, which may affect tradable share supply.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T11:28:30Z",
+      "first_seen_at": "2026-12-22T11:28:30Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base offering 60",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-22T11:28:30Z",
+          "form": "8-K",
+          "accession": "0001193125-26-506080"
+        }
+      ]
+    },
+    {
       "id": "51ad50f996fb",
       "ticker": "CRWV",
       "event_type": "SEC Filing",
@@ -1342,10 +1336,10 @@
       "headline": "What Zscaler (ZS) Holders Bought Into",
       "what_happened": "Zscaler spent 2026 talking about AI security with concrete launches like its Agentic SOC platform that ties together telemetry and specialist AI agents to hunt threats at machine speed. For Zscaler shareholders, the return from the start of the year was 30.2%, including dividends.",
       "key_numbers": [],
-      "why_it_matters": "The adoption and execution of Zscaler's zero trust and AI security platforms remain key factors evaluating its performance and shareholder value.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T11:26:16Z",
+      "first_seen_at": "2026-12-25T12:14:20Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1388,14 +1382,12 @@
       "headline": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
       "what_happened": "Chinese companies have reportedly signed deals worth $512.1 million since 2023 to buy Nvidia Corp. (NASDAQ:NVDA) chips banned for unlicensed sale to China, and disclosed many of them in public filings. Filings Show 23 Deals A CBS News analysis used artificial intelligence to review 9 million pages of Chinese and Taiwanese stock exchange filings and found 23 contracts signed between 2023 and August 2026.",
       "key_numbers": [
-        "$512.1 million",
-        "23 contracts",
-        "$177.5 million"
+        "At least $177.5 million of the hardware reached Chinese customers, with chips ranging from Nv"
       ],
-      "why_it_matters": "The reported sale of restricted chips to Chinese customers introduces legal and regulatory compliance risks for Nvidia.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-24T06:17:15Z",
-      "first_seen_at": "2026-12-25T11:26:16Z",
+      "first_seen_at": "2026-12-25T12:14:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1506,20 +1498,20 @@
       ]
     },
     {
-      "id": "7fece06fc131",
-      "ticker": "NVDA",
+      "id": "66efa6e4f277",
+      "ticker": "AVGO",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
       "headline": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027",
-      "what_happened": "Nvidia, Broadcom, and Micron have experienced stock declines from their previous highs. An analysis highlights all three chipmakers as potential buys, noting one in particular for 2027.",
+      "what_happened": "All three of these chipmakers are great buys, but one stock stands out",
       "key_numbers": [],
-      "why_it_matters": "The commentary reflects market sentiment around Nvidia's investment appeal following its pull-back from peak share price levels.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-25T11:26:16Z",
+      "first_seen_at": "2026-12-25T12:14:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1535,41 +1527,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-23T19:03:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "0113786aa5ae",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Why Malek Cut His Nvidia Conviction From Five To Three",
-      "what_happened": "Mark Malek of Siebert Financial reduced his conviction on Nvidia from five to three. Although he still favors artificial intelligence stocks, lower prices alone have not convinced him to buy every pullback.",
-      "key_numbers": [],
-      "why_it_matters": "The change reflects growing investor selectivity when evaluating pullbacks in artificial intelligence stocks.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-23T18:34:10Z",
-      "first_seen_at": "2026-12-25T11:26:16Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Why Malek Cut His Nvidia Conviction From Five To Three",
-          "url": "https://finnhub.io/api/news?id=7b9ec4875bd26502080de0e378e40b4f67941510a5633f020cf791c6ae805c6a",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T18:34:10Z",
           "form": null,
           "accession": null
         }
@@ -1762,14 +1719,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Jim Cramer Backs IBM and Brady, but Says 'You Can't Buy' SoFi",
-      "what_happened": "Jim Cramer recommended IBM as a buy. Following the endorsement, IBM's price target rose to $320.",
-      "key_numbers": [
-        "IBM’s target rises to $320"
-      ],
-      "why_it_matters": "Jim Cramer's endorsement and an increased price target signal positive sentiment for IBM.",
-      "summary_method": "gemini",
+      "what_happened": "Cramer backs IBM and Brady as buys, while warning against SoFi. IBM’s target rises to $320; Brady beats Q1 estimates and SoFi expands crypto ties",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
       "published_at": "2026-12-23T09:48:32Z",
-      "first_seen_at": "2026-12-25T11:26:16Z",
+      "first_seen_at": "2026-12-25T12:14:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1940,14 +1895,14 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Israel's New $780 Million Nebius Deal Has a Backup Plan if the Data Center Is Late",
-      "what_happened": "Israel awarded Nebius a $780 million Nvidia-chip contract. The agreement includes a backup plan in the event that the data center is delayed.",
+      "what_happened": "Israel awarded Nebius a $780 million Nvidia-chip contract that includes a backup plan if the data center is late.",
       "key_numbers": [
         "$780 million"
       ],
-      "why_it_matters": "The major contract win comes just one day after Cantor warned that potential data center delays could hurt returns.",
+      "why_it_matters": "The significant contract award secures major deal value for Nebius while addressing data center timing risks previously highlighted by Cantor.",
       "summary_method": "gemini",
       "published_at": "2026-12-22T14:09:58Z",
-      "first_seen_at": "2026-12-25T11:26:16Z",
+      "first_seen_at": "2026-12-25T12:14:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2072,12 +2027,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Zscaler Stock: Powerful Catalysts That Could Drive Growth in 2027",
-      "what_happened": "Zscaler stock is drawing attention due to catalysts such as explosive cybersecurity demand, growing quantum computing threats, strong earnings growth, and CrowdStrike's proposed acquisition.",
+      "what_happened": "Zscaler stock is in the spotlight due to high cybersecurity demand, growing quantum computing threats, strong earnings growth, and CrowdStrike's proposed acquisition. These factors are highlighted as key catalysts that could drive growth in 2027.",
       "key_numbers": [],
-      "why_it_matters": "These industry trends and strategic developments could act as significant drivers for Zscaler's long-term growth through 2027.",
+      "why_it_matters": "Industry demand, earnings growth, and M&A activity serve as central catalysts evaluating Zscaler's long-term expansion prospects.",
       "summary_method": "gemini",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T11:26:16Z",
+      "first_seen_at": "2026-12-25T12:14:20Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2152,12 +2107,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
-      "what_happened": "Cognizant Technology Solutions Corporation is expanding its collaboration with Palo Alto Networks, Inc. to help businesses secure artificial intelligence systems against threats. The expanded partnership brings Palo Alto Networks' Prisma AIRS platform into Cognizant's Secure AI Services.",
+      "what_happened": "Cognizant Technology Solutions Corporation is expanding its collaboration with Palo Alto Networks, Inc. to help businesses secure artificial intelligence systems. The partnership integrates Palo Alto Networks' Prisma AIRS platform into Cognizant's Secure AI Services to extend security coverage across AI development, operations, governance, and compliance.",
       "key_numbers": [],
-      "why_it_matters": "The expanded partnership broadens the reach of Palo Alto Networks' Prisma AIRS platform by embedding its security coverage across Cognizant's AI development, operations, governance, and compliance services.",
+      "why_it_matters": "The expanded collaboration broadens the enterprise reach of Palo Alto Networks' Prisma AIRS platform by integrating it into Cognizant's AI security service offerings.",
       "summary_method": "gemini",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-25T11:26:16Z",
+      "first_seen_at": "2026-12-25T12:14:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2173,41 +2128,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T12:27:22Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "66c84a5678c6",
-      "ticker": "VRT",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-      "what_happened": "Vertiv has secured a three-year power chip supply agreement with Infineon amidst market focus on its 2027 backlog and broader AI spending anxiety.",
-      "key_numbers": [],
-      "why_it_matters": "The multi-year supply deal provides critical component backing for Vertiv's product pipeline despite current market concerns over AI infrastructure spending.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-22T11:41:16Z",
-      "first_seen_at": "2026-12-25T11:26:16Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
-          "url": "https://finnhub.io/api/news?id=0196ead7b892c60ff8bdf117aaa8536c3e0cc387c725e54dcf3b14b6666c4ed4",
-          "publisher": "SeekingAlpha",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T11:41:16Z",
           "form": null,
           "accession": null
         }
@@ -2403,6 +2323,41 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-24T13:32:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "66c84a5678c6",
+      "ticker": "VRT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
+      "what_happened": "Vertiv entered into a three-year power chip supply agreement with Infineon amid AI spending anxiety.",
+      "key_numbers": [],
+      "why_it_matters": "The three-year supply agreement with Infineon provides operational support for Vertiv despite market anxiety around AI spending and potential regulatory headwinds.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-22T11:41:16Z",
+      "first_seen_at": "2026-12-25T12:14:20Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Vertiv: Eyes On The 2027 Backlog And An Anti-AI Congress",
+          "url": "https://finnhub.io/api/news?id=0196ead7b892c60ff8bdf117aaa8536c3e0cc387c725e54dcf3b14b6666c4ed4",
+          "publisher": "SeekingAlpha",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T11:41:16Z",
           "form": null,
           "accession": null
         }
