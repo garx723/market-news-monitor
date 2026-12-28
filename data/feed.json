@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T18:17:49Z",
+  "generated_at": "2026-12-28T19:16:11Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-28T18:17:49Z"
+    "end": "2026-12-28T19:16:11Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 45,
+      "items_fetched": 46,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 197,
+      "items_fetched": 202,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 627,
+      "items_fetched": 637,
       "errors": []
     },
     {
@@ -899,6 +899,41 @@
       ]
     },
     {
+      "id": "1df89ca3e81a",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+      "what_happened": "ARK Invest reshuffles its technology holdings heading into 2027",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T18:29:42Z",
+      "first_seen_at": "2026-12-28T19:16:11Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T18:29:42Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "79763a8846fd",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -1208,6 +1243,40 @@
       ]
     },
     {
+      "id": "fd531baf36dd",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
+      "what_happened": "Singapore charged Megaspeed International on Monday with conspiring to illegally transfer nearly $162 million worth of servers containing Nvidia (NASDAQ:NVDA) chips between two local companies. Two months ago, Nvidia CEO Jensen Huang said his company had counted every GPU Megaspeed",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T19:00:12Z",
+      "first_seen_at": "2026-12-28T19:16:11Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64462382/nvidia-megaspeed-singapore-server-charges?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:00:12Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "36d15add7635",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -1256,7 +1325,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-27T15:51:26Z",
-      "first_seen_at": "2026-12-28T18:17:49Z",
+      "first_seen_at": "2026-12-28T19:16:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1548,6 +1617,39 @@
       ]
     },
     {
+      "id": "922a973cf6fd",
+      "ticker": "CRWD",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
+      "what_happened": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T19:02:00Z",
+      "first_seen_at": "2026-12-28T19:16:11Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY3JNeC12M2owYXVuZHRfbkdBWnhvS0hzQWZxNFdPYjFFQ1AxTXVXb3ltRW5lbnNVUWdoUGRFVWIyRnVLSWQ2WE1FYTJrMVkwY3dvaXo3aS02Qm05SDRzTEdZM01hU2JETmUwV2NnTHBnaHc5YmhEYWZRbmlaQ0VrZjlneEJqSFdpaGJUU2JkR0o1ckc3T3I4LWtQNDJ0czdJcDM4SXVjWE9ndmJ3SjRhampsd1JhaUNZS1RObFZRSVpUOWxtTms1ejR1TFlBOElNNHIyQ0l2V0ZRaHNueEIzN09VVFhpaDh4ZmlkY29DcUZrclE?oc=5",
+          "publisher": "Stocktwits",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "cc6141e1e714",
       "ticker": "PLTR",
       "event_type": "Executive Statement",
@@ -1769,7 +1871,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-28T18:17:49Z",
+      "first_seen_at": "2026-12-28T19:16:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1850,7 +1952,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-28T18:17:49Z",
+      "first_seen_at": "2026-12-28T19:16:11Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
