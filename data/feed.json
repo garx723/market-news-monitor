@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T20:01:37Z",
+  "generated_at": "2026-12-28T20:44:18Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-28T20:01:37Z"
+    "end": "2026-12-28T20:44:18Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 49,
+      "items_fetched": 52,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 201,
+      "items_fetched": 210,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 637,
+      "items_fetched": 662,
       "errors": []
     },
     {
@@ -899,6 +899,41 @@
       ]
     },
     {
+      "id": "cbb61ec7cd1b",
+      "ticker": "PANW",
+      "event_type": "Earnings",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
+      "what_happened": "Palo Alto Networks’ (PANW) accelerating sales growth could push the stock higher in 2027 as businesses give artificial intelligence (AI) agents more responsibility. AI agent traffic across its network platform jumped ninefold, and Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion, per the enterprise cybersecurity leader’s Q1 FY2027 earnings report.",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T20:23:00Z",
+      "first_seen_at": "2026-12-28T20:44:18Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-accelerating-202300864.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T20:23:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "5f4bd08f1a67",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -912,9 +947,9 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-28T20:01:37Z",
+      "first_seen_at": "2026-12-28T20:44:18Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -927,6 +962,16 @@
           "url": "https://www.tikr.com/blog/musk-ais-intelligence-density-potential-is-vastly-greater-that-makes-spacexs-reported-250-billion-nvidia-order-go-further?ref=yahoofinance&tlnk=yf-261228-79p8xjrp&.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T18:50:24Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
+          "url": "https://finnhub.io/api/news?id=3157cc5a41e08119a84ca242de1353241fc0da1dbeb68e007fa9bb37492d1e41",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T18:50:24Z",
           "form": null,
@@ -950,7 +995,7 @@
       "published_at": "2026-12-28T18:29:42Z",
       "first_seen_at": "2026-12-28T19:16:11Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -964,6 +1009,50 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T18:29:42Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+          "url": "https://finnhub.io/api/news?id=37f8a13330b6e34b608d15d76201fb472ff4b4fa97e5ef1f32019bf6aef5b745",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T18:29:42Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "7e1ecb0494c7",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+      "what_happened": "The extended partnership will see Palo Alto's Prisma AIRS incorporated into Cognizant Secure AI Services",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T14:30:03Z",
+      "first_seen_at": "2026-12-28T20:44:18Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+          "url": "https://www.barchart.com/story/news/9453448/cognizant-enhances-security-partnership-with-palo-alto-what-this-means-for-ctshs-security-apparatus?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T14:30:03Z",
           "form": null,
           "accession": null
         }
@@ -1294,7 +1383,7 @@
       "published_at": "2026-12-28T19:02:00Z",
       "first_seen_at": "2026-12-28T19:16:11Z",
       "is_new": true,
-      "cluster_size": 3,
+      "cluster_size": 4,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers"
@@ -1329,6 +1418,16 @@
           "published_at": "2026-12-28T19:02:47Z",
           "form": null,
           "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
+          "url": "https://finnhub.io/api/news?id=8951a87b0b160a107213994bbca75e3fb47cda20f1bfcd98d8c3f3d3883ba916",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1346,9 +1445,9 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-28T20:01:37Z",
+      "first_seen_at": "2026-12-28T20:44:18Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 contains a quantified figure"
@@ -1359,6 +1458,16 @@
           "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64462382/nvidia-megaspeed-singapore-server-charges?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:00:12Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
+          "url": "https://finnhub.io/api/news?id=c40c4f2e1a3ff54ec55a1f348ab68798dcc019e41671d0a2ee3d6c7651c913f1",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T19:00:12Z",
           "form": null,
@@ -1415,7 +1524,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-27T15:51:26Z",
-      "first_seen_at": "2026-12-28T20:01:37Z",
+      "first_seen_at": "2026-12-28T20:44:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1928,7 +2037,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-28T20:01:37Z",
+      "first_seen_at": "2026-12-28T20:44:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2009,7 +2118,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-28T20:01:37Z",
+      "first_seen_at": "2026-12-28T20:44:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
