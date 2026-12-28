@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T21:25:29Z",
+  "generated_at": "2026-12-28T22:15:53Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-28T21:25:29Z"
+    "end": "2026-12-28T22:15:53Z"
   },
   "source_health": [
     {
@@ -28,7 +28,7 @@
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 663,
+      "items_fetched": 677,
       "errors": []
     },
     {
@@ -912,9 +912,9 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-28T21:25:29Z",
+      "first_seen_at": "2026-12-28T22:15:53Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base earnings 90",
         "+5 contains a quantified figure",
@@ -926,6 +926,16 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-accelerating-202300864.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T20:23:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
+          "url": "https://finnhub.io/api/news?id=24cb5d67da1bc5b2104b5999b2d39fd9520895b52bb8ea399161115798f45030",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T20:23:00Z",
           "form": null,
@@ -947,7 +957,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-28T21:25:29Z",
+      "first_seen_at": "2026-12-28T22:15:53Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1040,7 +1050,7 @@
       "published_at": "2026-12-28T14:30:03Z",
       "first_seen_at": "2026-12-28T20:44:18Z",
       "is_new": false,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)"
@@ -1051,6 +1061,16 @@
           "url": "https://www.barchart.com/story/news/9453448/cognizant-enhances-security-partnership-with-palo-alto-what-this-means-for-ctshs-security-apparatus?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T14:30:03Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+          "url": "https://finnhub.io/api/news?id=54edd466a6e5d3dd51ae7d8ce6bdb013b6bbd88ca7379abcc90b4e09bb667097",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T14:30:03Z",
           "form": null,
@@ -1445,7 +1465,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-28T21:25:29Z",
+      "first_seen_at": "2026-12-28T22:15:53Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1524,7 +1544,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-27T15:51:26Z",
-      "first_seen_at": "2026-12-28T21:25:29Z",
+      "first_seen_at": "2026-12-28T22:15:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2037,7 +2057,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-28T21:25:29Z",
+      "first_seen_at": "2026-12-28T22:15:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2118,7 +2138,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-28T21:25:29Z",
+      "first_seen_at": "2026-12-28T22:15:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
