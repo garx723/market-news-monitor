@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T16:28:34Z",
+  "generated_at": "2026-12-28T17:24:18Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-28T16:28:34Z"
+    "end": "2026-12-28T17:24:18Z"
   },
   "source_health": [
     {
@@ -16,28 +16,28 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 38,
+      "items_fetched": 41,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 186,
+      "items_fetched": 191,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 599,
+      "items_fetched": 603,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 1,
       "errors": [
         "timeout after 4 retries: PLTR",
-        "http 429 after 4 retries: PLTR"
+        "http 429 after 4 retries: NVDA"
       ]
     }
   ],
@@ -1098,40 +1098,6 @@
       ]
     },
     {
-      "id": "36d15add7635",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027",
-      "what_happened": "Yahoo published an article discussing three AI stocks beyond Nvidia and Amazon that could be big winners from the AI boom. The author noted they are waiting for more attractive entry prices before purchasing.",
-      "key_numbers": [],
-      "why_it_matters": "The article highlights investor sentiment looking past current market leaders like Nvidia for long-term AI opportunities while seeking better entry valuations.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-27T16:38:01Z",
-      "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027",
-          "url": "https://finnhub.io/api/news?id=199c3ea314a8adbd90695f629af9899d439c19219bd847f05aab8297ed6352cd",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T16:38:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -1243,6 +1209,41 @@
       ]
     },
     {
+      "id": "36d15add7635",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027",
+      "what_happened": "Yahoo published an article discussing three AI stocks beyond Nvidia and Amazon that could be big winners from the AI boom. The author noted they are waiting for more attractive entry prices before purchasing.",
+      "key_numbers": [],
+      "why_it_matters": "The article highlights investor sentiment looking past current market leaders like Nvidia for long-term AI opportunities while seeking better entry valuations.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-27T16:38:01Z",
+      "first_seen_at": "2026-12-28T11:51:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027",
+          "url": "https://finnhub.io/api/news?id=199c3ea314a8adbd90695f629af9899d439c19219bd847f05aab8297ed6352cd",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T16:38:01Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "c8904430b589",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -1256,7 +1257,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-27T15:51:26Z",
-      "first_seen_at": "2026-12-28T16:28:34Z",
+      "first_seen_at": "2026-12-28T17:24:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1548,6 +1549,39 @@
       ]
     },
     {
+      "id": "04da58c1bfd5",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin",
+      "what_happened": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T16:02:36Z",
+      "first_seen_at": "2026-12-28T17:24:18Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdktTSC0tZldQOFpEMkpGSkdoRG05S1BZRE5EOTMyZkpRUWtweHZDVVBCNUR3RnV2dHFLYmFGeVUtN01PZDlkTUNlNVhIN1dleWV6aklWNWQtNWVnWGQyb3FCSWllVmRNMHBvQUhKZXE0WHZjWXNQaXhHMDZiem9rZEh4empOUQ?oc=5",
+          "publisher": "Yahoo! Finance Canada",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T16:02:36Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "6fb30f879e78",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -1736,7 +1770,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-28T16:28:34Z",
+      "first_seen_at": "2026-12-28T17:24:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1812,12 +1846,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
-      "what_happened": "Palantir Technologies (NasdaqGS:PLTR) expanded its collaboration with Zeta Global and Tealium to focus on customer-specific AI models. The trio will combine Palantir Foundry with Tealium's real-time customer data tools and Zeta's proprietary intelligence for tailored model training.",
+      "what_happened": "Palantir Technologies has expanded its collaboration with Zeta Global and Tealium to focus on customer-specific AI models. The companies will combine Palantir Foundry with Tealium's customer data tools and Zeta's intelligence to allow enterprise clients to fine-tune AI models on their own datasets.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "This expanded partnership enhances Palantir's enterprise market positioning by supporting customer-tailored AI model training while preserving data sovereignty.",
+      "summary_method": "gemini",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-28T16:28:34Z",
+      "first_seen_at": "2026-12-28T17:24:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
