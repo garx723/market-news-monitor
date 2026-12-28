@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T14:41:06Z",
+  "generated_at": "2026-12-28T15:33:25Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-28T14:41:06Z"
+    "end": "2026-12-28T15:33:25Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 37,
+      "items_fetched": 40,
       "errors": []
     },
     {
@@ -28,14 +28,15 @@
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 554,
+      "items_fetched": 555,
       "errors": []
     },
     {
       "source": "gemini",
       "status": "partial",
-      "items_fetched": 1,
+      "items_fetched": 3,
       "errors": [
+        "timeout after 4 retries: PLTR",
         "http 429 after 4 retries: NVDA"
       ]
     }
@@ -899,40 +900,6 @@
       ]
     },
     {
-      "id": "3cf5a8ff8872",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Own Nvidia? Watch Export Probes, Not The Chip Law",
-      "what_happened": "If you own NVIDIA or have been waiting to buy it, the China chip law probably sounds like one more blow to a stock that has already struggled. President Trump said on Sunday, Dec 27, that he would not sign the bill but would let it go forward.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T13:45:07Z",
-      "first_seen_at": "2026-12-28T14:41:06Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Own Nvidia? Watch Export Probes, Not The Chip Law",
-          "url": "https://www.trefis.com/stock/nvda/articles/638954/own-nvidia-watch-export-probes-not-the-chip-law/2026-12-28?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T13:45:07Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "79763a8846fd",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -941,10 +908,10 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
-      "what_happened": "A commonly used approach to investing could be the best way to buy Nvidia stock right now",
+      "what_happened": "Reports suggest that a commonly used approach to investing could be the best way to buy Nvidia stock right now.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The source highlights that institutional investors considering Nvidia stock may look to standard investment approaches when entering a position.",
+      "summary_method": "gemini",
       "published_at": "2026-12-28T13:05:01Z",
       "first_seen_at": "2026-12-28T13:50:25Z",
       "is_new": true,
@@ -985,10 +952,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "FAA changes course, picks IBM for $488M modernization challenge contract",
-      "what_happened": "FAA changes course, picks IBM for $488M modernization challenge contract.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "The FAA changed course and selected IBM for a modernization challenge contract.",
+      "key_numbers": [
+        "$488M"
+      ],
+      "why_it_matters": "This award provides IBM with a substantial government IT modernization contract win.",
+      "summary_method": "gemini",
       "published_at": "2026-12-28T13:00:00Z",
       "first_seen_at": "2026-12-28T13:50:25Z",
       "is_new": true,
@@ -1176,7 +1145,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-27T15:51:26Z",
-      "first_seen_at": "2026-12-28T14:41:06Z",
+      "first_seen_at": "2026-12-28T15:33:25Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1193,40 +1162,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-27T15:51:26Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "423a0197d204",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security",
-      "what_happened": "Palo Alto Networks announced plans to acquire Terra Security, an Israeli cybersecurity startup.",
-      "key_numbers": [],
-      "why_it_matters": "The transaction reflects Palo Alto Networks' continued strategic expansion of its cybersecurity portfolio through targeted acquisitions.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-27T15:23:24Z",
-      "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security - The Jerusalem Post",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVDhnZzFWd0wxSUFIRGxLeGdzWTBnLTRZOUdESXVqQ0FOY3V6cEczUWxPeGFfMjNGQWRSdzFWZDZ4T0tiSTB4bUtLcTQ4cV9aVHVfUGlUWlFkUEFUVVBkLXVIVWkwQzZEaTR0aA?oc=5",
-          "publisher": "The Jerusalem Post",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T15:23:24Z",
           "form": null,
           "accession": null
         }
@@ -1344,6 +1279,41 @@
       ]
     },
     {
+      "id": "423a0197d204",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security",
+      "what_happened": "Palo Alto Networks announced plans to acquire Terra Security, an Israeli cybersecurity startup.",
+      "key_numbers": [],
+      "why_it_matters": "The transaction reflects Palo Alto Networks' continued strategic expansion of its cybersecurity portfolio through targeted acquisitions.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-27T15:23:24Z",
+      "first_seen_at": "2026-12-28T11:51:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVDhnZzFWd0wxSUFIRGxLeGdzWTBnLTRZOUdESXVqQ0FOY3V6cEczUWxPeGFfMjNGQWRSdzFWZDZ4T0tiSTB4bUtLcTQ4cV9aVHVfUGlUWlFkUEFUVVBkLXVIVWkwQzZEaTR0aA?oc=5",
+          "publisher": "The Jerusalem Post",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T15:23:24Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "b680a2606fd5",
       "ticker": "AVGO",
       "event_type": "M&A / Contract",
@@ -1393,52 +1363,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-26T04:20:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "28385b30364d",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
-      "what_happened": "The paper gain looks like a masterstroke, but the date was not chosen the way it appears. A preset plan, a much bigger sale earlier in the year, and a quiet warning in the contract numbers complicate the story",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-28T14:41:06Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
-          "url": "https://247wallst.com/investing/2026/12/25/peter-thiel-bought-122-million-of-palantir-stock-5-weeks-ago-hes-up-55-million/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-25T14:52:08Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
-          "url": "https://finnhub.io/api/news?id=2c39bac31e7093d07c0423f920ae66d85d571c377aab5a9139c8fe1b21175bac",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-25T14:52:08Z",
           "form": null,
           "accession": null
         }
@@ -1798,6 +1722,46 @@
       ]
     },
     {
+      "id": "28385b30364d",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
+      "what_happened": "Peter Thiel purchased $122 Million of Palantir stock five weeks ago under a preset plan, generating a $55 Million paper gain.",
+      "key_numbers": [
+        "$122 Million",
+        "5 Weeks Ago",
+        "Up $55 Million"
+      ],
+      "why_it_matters": "Insider transactions via preset trading plans, alongside earlier stock sales and contract numbers, provide important context for evaluating management sentiment and operational momentum.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-25T14:52:08Z",
+      "first_seen_at": "2026-12-28T15:33:25Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
+          "url": "https://finnhub.io/api/news?id=2c39bac31e7093d07c0423f920ae66d85d571c377aab5a9139c8fe1b21175bac",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T14:52:08Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "b01f8bb93473",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -1856,7 +1820,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-28T14:41:06Z",
+      "first_seen_at": "2026-12-28T15:33:25Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
