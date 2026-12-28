@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T17:24:18Z",
+  "generated_at": "2026-12-28T18:17:49Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-28T17:24:18Z"
+    "end": "2026-12-28T18:17:49Z"
   },
   "source_health": [
     {
@@ -16,28 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 41,
+      "items_fetched": 45,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 191,
+      "items_fetched": 197,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 603,
+      "items_fetched": 627,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 1,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
-        "timeout after 4 retries: PLTR",
-        "http 429 after 4 retries: NVDA"
+        "http 429 after 4 retries: MSFT"
       ]
     }
   ],
@@ -1257,7 +1256,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-27T15:51:26Z",
-      "first_seen_at": "2026-12-28T17:24:18Z",
+      "first_seen_at": "2026-12-28T18:17:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1549,6 +1548,39 @@
       ]
     },
     {
+      "id": "cc6141e1e714",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth",
+      "what_happened": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T17:22:48Z",
+      "first_seen_at": "2026-12-28T18:17:49Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXVXTmh3cE9BMEhoZENkdTdHSWRCOTRxQ1ZUdzE2dkQtanpWM3lNUXE3cmE1aTlfRnhNZmZVenFrYnJuVzRLX0RyUjJ2Z0l3djQzYmRLTktJOE9pT0hiVnFtd2JWNEhVTkpsRGtNSDBWSWtNSUY0NjVrTzlnb0tjb3QtNExJd0ZqY2pSSzlnb2phWnhmRmNITkRFRHNJSmt3?oc=5",
+          "publisher": "TipRanks",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T17:22:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "04da58c1bfd5",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -1724,39 +1756,6 @@
       ]
     },
     {
-      "id": "2894fde6b0f8",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l",
-      "what_happened": "Microsoft CEO Satya Nadella commented on the artificial intelligence boom and scaling laws.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership commentary on AI scaling laws offers insight into Microsoft's long-term strategy and technology outlook in artificial intelligence.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-27T17:27:00Z",
-      "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPeXVXa2IzNXl1aG1JLW1xRHAzUlB3bXRQRGI1VWFLV1VRanFHYVRqOVBETlVnVVJQNTNfQ09vM2JZWVJNYTNQdXlFbXNqTXZmalhRZ0lXWVRMOExqaE1jVlhjd0JCQVdxQl81YmFzeGJXbm5meUpFZXRFd056MGlnU3ZHNE90R3dueFVGVHdOcjlhZmo2ZmN4UWZYMy0xU2Y3QXhlX19kcDl0SU9zUUxiQjI2dmZFT2p6cC01bWx4dWlybHNpNFdycnkzcWRKWFhySHplOWJreTdnOERRZEQ2WkpIbzJ3VG1CbWNhNWJnenllNnFtUm96YWc3NE0zSmtSbllmdURKTnltdklPeExkdjV0TUFHLVhhV28tRVdpRXA4eng0dXkybUZfVEtMWmhuZEtNS3Z4ck53X0tObzhYRmVNU2ExOS0zUkYyYmUzOW1hUW1razZYelIwSnVXeUo2X3dEeGxIVXlhb0h5c0I1WjYtc2NERnhyVWpB0gGAA0FVX3lxTE5MaFlLcXpWdHB5eWk2cHdoNjB0Y1FfN2VNUTNzWGJwYkgxVDBXWkZMSDBreDVCTGhIUU5zMVRSVEhlWnU4NDBpam1FVnpSVVVQekxjSGVkTWtyZldMOUlOLVpQUDRlX1NqdGlxVXR0dmRNYWZRR01XMWdmSEMyTldEbVdXTHJvVFBrVnAyWTlubW8zVjJrcG9UMDgxVEY1RmlZMUR6dFB1SXhxZVNsdjE3WW5pOUU1X3RZTGFWQWhrb21RdFoxRUdscDN2MXZWMk92WklDUUV4TmlWUFk1bXVmb0hIbVNxSWgtbXJLTU5wQnh4dDFIOFlMa1VpWDF6SHpOZnk4dVdoaXkxdFpZa3kyT1psUFVtWU5nd0JoVVAtS3BWRExHXzJTcVBpNUJyTjJsX3ZnUTVHa0lDWUdmNHI5N2VmN29USjZpcE13Q19RU1VDY01odDV6RFVqWlE0OVpzamZCdm91dnVkMnFfOEczWjBkWDJiZ0ZoaGpqRmx3Sw?oc=5",
-          "publisher": "The Times of India",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T17:27:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28385b30364d",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -1770,7 +1769,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-28T17:24:18Z",
+      "first_seen_at": "2026-12-28T18:17:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1846,12 +1845,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
-      "what_happened": "Palantir Technologies has expanded its collaboration with Zeta Global and Tealium to focus on customer-specific AI models. The companies will combine Palantir Foundry with Tealium's customer data tools and Zeta's intelligence to allow enterprise clients to fine-tune AI models on their own datasets.",
+      "what_happened": "Palantir Technologies (NasdaqGS:PLTR) expanded its collaboration with Zeta Global and Tealium to focus on customer-specific AI models. The trio will combine Palantir Foundry with Tealium's real-time customer data tools and Zeta's proprietary intelligence for tailored model training.",
       "key_numbers": [],
-      "why_it_matters": "This expanded partnership enhances Palantir's enterprise market positioning by supporting customer-tailored AI model training while preserving data sovereignty.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-28T17:24:18Z",
+      "first_seen_at": "2026-12-28T18:17:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -4073,6 +4072,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2894fde6b0f8",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l",
+      "what_happened": "Microsoft CEO Satya Nadella commented on the artificial intelligence boom and scaling laws.",
+      "key_numbers": [],
+      "why_it_matters": "Leadership commentary on AI scaling laws offers insight into Microsoft's long-term strategy and technology outlook in artificial intelligence.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-27T17:27:00Z",
+      "first_seen_at": "2026-12-28T11:51:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPeXVXa2IzNXl1aG1JLW1xRHAzUlB3bXRQRGI1VWFLV1VRanFHYVRqOVBETlVnVVJQNTNfQ09vM2JZWVJNYTNQdXlFbXNqTXZmalhRZ0lXWVRMOExqaE1jVlhjd0JCQVdxQl81YmFzeGJXbm5meUpFZXRFd056MGlnU3ZHNE90R3dueFVGVHdOcjlhZmo2ZmN4UWZYMy0xU2Y3QXhlX19kcDl0SU9zUUxiQjI2dmZFT2p6cC01bWx4dWlybHNpNFdycnkzcWRKWFhySHplOWJreTdnOERRZEQ2WkpIbzJ3VG1CbWNhNWJnenllNnFtUm96YWc3NE0zSmtSbllmdURKTnltdklPeExkdjV0TUFHLVhhV28tRVdpRXA4eng0dXkybUZfVEtMWmhuZEtNS3Z4ck53X0tObzhYRmVNU2ExOS0zUkYyYmUzOW1hUW1razZYelIwSnVXeUo2X3dEeGxIVXlhb0h5c0I1WjYtc2NERnhyVWpB0gGAA0FVX3lxTE5MaFlLcXpWdHB5eWk2cHdoNjB0Y1FfN2VNUTNzWGJwYkgxVDBXWkZMSDBreDVCTGhIUU5zMVRSVEhlWnU4NDBpam1FVnpSVVVQekxjSGVkTWtyZldMOUlOLVpQUDRlX1NqdGlxVXR0dmRNYWZRR01XMWdmSEMyTldEbVdXTHJvVFBrVnAyWTlubW8zVjJrcG9UMDgxVEY1RmlZMUR6dFB1SXhxZVNsdjE3WW5pOUU1X3RZTGFWQWhrb21RdFoxRUdscDN2MXZWMk92WklDUUV4TmlWUFk1bXVmb0hIbVNxSWgtbXJLTU5wQnh4dDFIOFlMa1VpWDF6SHpOZnk4dVdoaXkxdFpZa3kyT1psUFVtWU5nd0JoVVAtS3BWRExHXzJTcVBpNUJyTjJsX3ZnUTVHa0lDWUdmNHI5N2VmN29USjZpcE13Q19RU1VDY01odDV6RFVqWlE0OVpzamZCdm91dnVkMnFfOEczWjBkWDJiZ0ZoaGpqRmx3Sw?oc=5",
+          "publisher": "The Times of India",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T17:27:00Z",
           "form": null,
           "accession": null
         }
