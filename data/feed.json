@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T20:44:18Z",
+  "generated_at": "2026-12-28T21:25:29Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
-    "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-28T20:44:18Z"
+    "start": "2026-12-28T21:00:00Z",
+    "end": "2026-12-28T21:25:29Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 52,
+      "items_fetched": 55,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 210,
+      "items_fetched": 214,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 662,
+      "items_fetched": 663,
       "errors": []
     },
     {
@@ -912,7 +912,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-28T20:44:18Z",
+      "first_seen_at": "2026-12-28T21:25:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -947,7 +947,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-28T20:44:18Z",
+      "first_seen_at": "2026-12-28T21:25:29Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -994,7 +994,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:29:42Z",
       "first_seen_at": "2026-12-28T19:16:11Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1039,7 +1039,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T14:30:03Z",
       "first_seen_at": "2026-12-28T20:44:18Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -1073,7 +1073,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-28T13:05:01Z",
       "first_seen_at": "2026-12-28T13:50:25Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1119,7 +1119,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-28T13:00:00Z",
       "first_seen_at": "2026-12-28T13:50:25Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -1154,7 +1154,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-28T05:10:36Z",
       "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base guidance 90",
@@ -1188,7 +1188,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-27T22:53:00Z",
       "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -1226,7 +1226,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-27T22:23:00Z",
       "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1382,7 +1382,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:02:00Z",
       "first_seen_at": "2026-12-28T19:16:11Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 4,
       "score_breakdown": [
         "base executive_statement 45",
@@ -1445,7 +1445,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-28T20:44:18Z",
+      "first_seen_at": "2026-12-28T21:25:29Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1490,7 +1490,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-27T16:38:01Z",
       "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1524,7 +1524,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-27T15:51:26Z",
-      "first_seen_at": "2026-12-28T20:44:18Z",
+      "first_seen_at": "2026-12-28T21:25:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1562,7 +1562,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-27T15:23:24Z",
       "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1597,7 +1597,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-26T04:20:00Z",
       "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 3,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1830,7 +1830,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T17:22:48Z",
       "first_seen_at": "2026-12-28T18:17:49Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1863,7 +1863,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T16:02:36Z",
       "first_seen_at": "2026-12-28T17:24:18Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1896,7 +1896,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-28T12:21:31Z",
       "first_seen_at": "2026-12-28T12:41:03Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1929,7 +1929,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-28T02:51:29Z",
       "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1972,7 +1972,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-28T01:55:00Z",
       "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -2005,7 +2005,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-27T23:35:00Z",
       "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -2037,7 +2037,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-28T20:44:18Z",
+      "first_seen_at": "2026-12-28T21:25:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2074,7 +2074,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-25T12:37:48Z",
       "first_seen_at": "2026-12-25T13:17:58Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base major_contract 70",
@@ -2118,7 +2118,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-28T20:44:18Z",
+      "first_seen_at": "2026-12-28T21:25:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2154,7 +2154,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-24T21:11:17Z",
       "first_seen_at": "2026-12-24T23:18:08Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -2189,7 +2189,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-24T17:37:00Z",
       "first_seen_at": "2026-12-24T18:00:35Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -4360,7 +4360,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-27T17:27:00Z",
       "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
@@ -4394,7 +4394,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-26T12:00:08Z",
       "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
