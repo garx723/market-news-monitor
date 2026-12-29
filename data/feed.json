@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T23:43:04Z",
+  "generated_at": "2026-12-29T00:40:37Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-28T23:43:04Z"
+    "end": "2026-12-29T00:40:37Z"
   },
   "source_health": [
     {
@@ -22,21 +22,21 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 221,
+      "items_fetched": 225,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 678,
+      "items_fetched": 711,
       "errors": []
     },
     {
       "source": "gemini",
       "status": "partial",
-      "items_fetched": 1,
+      "items_fetched": 2,
       "errors": [
-        "http 429 after 4 retries: PLTR"
+        "http 429 after 4 retries: CRWD"
       ]
     }
   ],
@@ -912,7 +912,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-28T23:43:04Z",
+      "first_seen_at": "2026-12-29T00:40:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -948,7 +948,7 @@
       "published_at": "2026-12-28T22:42:32Z",
       "first_seen_at": "2026-12-28T22:59:37Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base major_contract 70",
         "+5 contains a quantified figure",
@@ -960,6 +960,16 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:42:32Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+          "url": "https://finnhub.io/api/news?id=fdfe0ffefd0a1e96f7e01118c4432fd20281024555eff4cec1362a2ad9c8747a",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T22:42:32Z",
           "form": null,
@@ -983,7 +993,7 @@
       "published_at": "2026-12-28T22:23:00Z",
       "first_seen_at": "2026-12-28T22:59:37Z",
       "is_new": true,
-      "cluster_size": 3,
+      "cluster_size": 4,
       "score_breakdown": [
         "base exec_change_c_suite 80",
         "+5 corroborated by 3+ distinct publishers",
@@ -1004,6 +1014,16 @@
           "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, 'I Want to Compete With IBM.' Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the - 24/7 Wall St",
           "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPRG1MbFE5LXVlUDR3WTdBLXViQ3ZYeXE3VDRVMHJGUUhyelR2ZGx1VmRLUjRGSkpEclhkaWpvUEEtXzVhbnlPZ3dUVXBpWlNPSTVyRi1aYkFELUlIdm9XemhWeUxuMVRMUlcyZHU3OE05OU1jTHV4OWl4ajBiSUhHNXhlYjI3Slg3QUtJMG52WlM0c2dlSFFzbUtCWU1Bb203eFdHcEQ4Tll0WHQ1NmtzSU9pS2gyYVBSbVNUdXVuVFlFZHNZdGlwenJkbTdoNWhGajZpSWFTM1N3N3VITmpNRGIxWllEc1YzUEtxaEM1VTJ5Tm03TGp4RXVnajVHMEhTUTJKcUJ6cS1HY3dTT09COFV4WldZUXRpT2ZCQlVGMF9lNmkzN193RDJmUlNnT0lna0tmQVI0aUdSTnVZdlFhRTh5dFpFT3QyT2lUbk1nZkNCaFh0ZHYzUA?oc=5",
           "publisher": "24/7 Wall St.",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:23:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
+          "url": "https://finnhub.io/api/news?id=4c98cb5d93a4d265a80b88e91ed321f8845590f76504eddc95cc36459fa421db",
+          "publisher": "Yahoo",
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T22:23:00Z",
@@ -1036,7 +1056,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-28T23:43:04Z",
+      "first_seen_at": "2026-12-29T00:40:37Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1081,7 +1101,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-28T23:43:04Z",
+      "first_seen_at": "2026-12-29T00:40:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1112,10 +1132,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
-      "what_happened": "ARK Invest reshuffles its technology holdings heading into 2027",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "Cathie Wood's ARK Invest bought $9 million in TSMC stock while trimming its holdings in Tesla and Nvidia. This trade comes as part of a reshuffle of the firm's technology holdings heading into 2027.",
+      "key_numbers": [
+        "$9 Million"
+      ],
+      "why_it_matters": "The trimming reduces ARK Invest's portfolio exposure to Nvidia as the fund reallocates capital across major technology holdings.",
+      "summary_method": "gemini",
       "published_at": "2026-12-28T18:29:42Z",
       "first_seen_at": "2026-12-28T19:16:11Z",
       "is_new": false,
@@ -1496,7 +1518,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-28T23:43:04Z",
+      "first_seen_at": "2026-12-29T00:40:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1650,7 +1672,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-27T15:51:26Z",
-      "first_seen_at": "2026-12-28T23:43:04Z",
+      "first_seen_at": "2026-12-29T00:40:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1950,10 +1972,10 @@
       "materiality": 45,
       "tier": "Medium",
       "headline": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth",
-      "what_happened": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth.",
+      "what_happened": "Palantir CEO Alex Karp warned that artificial intelligence leaders need to share the wealth.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "The executive's comments highlight potential societal and regulatory considerations surrounding the distribution of financial benefits generated by AI technology.",
+      "summary_method": "gemini",
       "published_at": "2026-12-28T17:22:48Z",
       "first_seen_at": "2026-12-28T18:17:49Z",
       "is_new": false,
@@ -2130,7 +2152,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-28T23:43:04Z",
+      "first_seen_at": "2026-12-29T00:40:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2211,7 +2233,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-28T23:43:04Z",
+      "first_seen_at": "2026-12-29T00:40:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
