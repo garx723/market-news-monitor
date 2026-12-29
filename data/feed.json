@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T19:21:32Z",
+  "generated_at": "2026-12-29T20:11:53Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T19:21:32Z"
+    "end": "2026-12-29T20:11:53Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 78,
+      "items_fetched": 83,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 292,
+      "items_fetched": 295,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 828,
+      "items_fetched": 835,
       "errors": []
     },
     {
@@ -961,7 +961,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-29T19:21:32Z",
+      "first_seen_at": "2026-12-29T20:11:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -995,7 +995,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-29T19:21:32Z",
+      "first_seen_at": "2026-12-29T20:11:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1030,7 +1030,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T19:21:32Z",
+      "first_seen_at": "2026-12-29T20:11:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1064,7 +1064,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T19:21:32Z",
+      "first_seen_at": "2026-12-29T20:11:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1213,7 +1213,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T19:21:32Z",
+      "first_seen_at": "2026-12-29T20:11:53Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1369,7 +1369,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T19:21:32Z",
+      "first_seen_at": "2026-12-29T20:11:53Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1408,14 +1408,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
-      "what_happened": "SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027. Elon Musk argues that AI's biggest gains will come from better algorithms, allowing each chip to do more over time and earn a better return.",
-      "key_numbers": [
-        "$250 billion"
-      ],
-      "why_it_matters": "The reported order represents more than a third of the revenue analysts expect from Nvidia in 2027.",
-      "summary_method": "gemini",
+      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, more than a third of the revenue analysts expect from Nvidia that year. Elon Musk argues AI’s biggest gains will come from better algorithms, so each chip SpaceX buys should do more over time and earn a better return",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-29T19:21:32Z",
+      "first_seen_at": "2026-12-29T20:11:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1481,6 +1479,41 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T18:29:42Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "58b5d1d31531",
+      "ticker": "AVGO",
+      "event_type": "Guidance",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance",
+      "what_happened": "Broadcom raised its AI revenue guidance.",
+      "key_numbers": [],
+      "why_it_matters": "The raised AI revenue guidance reflects potential growth momentum in Broadcom's AI infrastructure business.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T15:09:25Z",
+      "first_seen_at": "2026-12-29T20:11:53Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYjJGUW9pNkdCdGVyV1h5X2h6Y2JCSm5kZUZGTXpkTDEyalYwSHNmMHVCa0R5SDBldHhvNGdxcHRLWFJNU0xhYzd1U2hzaWR3cVp2Q19WdzA0clFuWjV3MlBERXRYbFdVNlJkQXNnVzQ5ZEVuY0RGb0Z0OFcyRDVOYVhtZWJmZC11cE1MT1g5dV9TcXJrWTJmM2FMVVhKOEF3?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T15:09:25Z",
           "form": null,
           "accession": null
         }
@@ -2006,7 +2039,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-29T19:21:32Z",
+      "first_seen_at": "2026-12-29T20:11:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2200,7 +2233,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-29T19:21:32Z",
+      "first_seen_at": "2026-12-29T20:11:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
