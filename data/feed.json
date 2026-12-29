@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T18:17:52Z",
+  "generated_at": "2026-12-29T19:21:32Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T18:17:52Z"
+    "end": "2026-12-29T19:21:32Z"
   },
   "source_health": [
     {
@@ -16,25 +16,25 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 79,
+      "items_fetched": 78,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 285,
+      "items_fetched": 292,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 824,
+      "items_fetched": 828,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 1,
       "errors": [
         "http 429 after 4 retries: NVDA"
       ]
@@ -961,7 +961,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-29T18:17:52Z",
+      "first_seen_at": "2026-12-29T19:21:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -995,7 +995,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-29T18:17:52Z",
+      "first_seen_at": "2026-12-29T19:21:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1030,7 +1030,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T18:17:52Z",
+      "first_seen_at": "2026-12-29T19:21:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1064,7 +1064,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T18:17:52Z",
+      "first_seen_at": "2026-12-29T19:21:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1213,7 +1213,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T18:17:52Z",
+      "first_seen_at": "2026-12-29T19:21:32Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1239,89 +1239,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T20:23:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "5f4bd08f1a67",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
-      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, more than a third of the revenue analysts expect from Nvidia that year. Elon Musk argues AI’s biggest gains will come from better algorithms, so each chip SpaceX buys should do more over time and earn a better return",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-29T18:17:52Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
-          "url": "https://finnhub.io/api/news?id=3157cc5a41e08119a84ca242de1353241fc0da1dbeb68e007fa9bb37492d1e41",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T18:50:24Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "1df89ca3e81a",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
-      "what_happened": "Cathie Wood's ARK Invest bought $9 million in TSMC stock while trimming its holdings in Tesla and Nvidia. This trade comes as part of a reshuffle of the firm's technology holdings heading into 2027.",
-      "key_numbers": [
-        "$9 Million"
-      ],
-      "why_it_matters": "The trimming reduces ARK Invest's portfolio exposure to Nvidia as the fund reallocates capital across major technology holdings.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T18:29:42Z",
-      "first_seen_at": "2026-12-28T19:16:11Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T18:29:42Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
-          "url": "https://finnhub.io/api/news?id=37f8a13330b6e34b608d15d76201fb472ff4b4fa97e5ef1f32019bf6aef5b745",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T18:29:42Z",
           "form": null,
           "accession": null
         }
@@ -1452,7 +1369,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T18:17:52Z",
+      "first_seen_at": "2026-12-29T19:21:32Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1483,118 +1400,87 @@
       ]
     },
     {
-      "id": "922a973cf6fd",
-      "ticker": "CRWD",
-      "event_type": "Executive Statement",
+      "id": "5f4bd08f1a67",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
-      "watch": false,
+      "watch": true,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
-      "what_happened": "CrowdStrike's CEO stated that Anthropic lost 'one big bucket' of trust following an undisclosed PC inspection tool.",
-      "key_numbers": [],
-      "why_it_matters": "The CEO's commentary highlights growing executive scrutiny regarding trust and transparency among AI technology partners.",
+      "headline": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
+      "what_happened": "SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027. Elon Musk argues that AI's biggest gains will come from better algorithms, allowing each chip to do more over time and earn a better return.",
+      "key_numbers": [
+        "$250 billion"
+      ],
+      "why_it_matters": "The reported order represents more than a third of the revenue analysts expect from Nvidia in 2027.",
       "summary_method": "gemini",
-      "published_at": "2026-12-28T19:02:00Z",
-      "first_seen_at": "2026-12-28T19:16:11Z",
-      "is_new": false,
-      "cluster_size": 6,
+      "published_at": "2026-12-28T18:50:24Z",
+      "first_seen_at": "2026-12-29T19:21:32Z",
+      "is_new": true,
+      "cluster_size": 1,
       "score_breakdown": [
-        "base executive_statement 45",
-        "+5 corroborated by 3+ distinct publishers"
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY3JNeC12M2owYXVuZHRfbkdBWnhvS0hzQWZxNFdPYjFFQ1AxTXVXb3ltRW5lbnNVUWdoUGRFVWIyRnVLSWQ2WE1FYTJrMVkwY3dvaXo3aS02Qm05SDRzTEdZM01hU2JETmUwV2NnTHBnaHc5YmhEYWZRbmlaQ0VrZjlneEJqSFdpaGJUU2JkR0o1ckc3T3I4LWtQNDJ0czdJcDM4SXVjWE9ndmJ3SjRhampsd1JhaUNZS1RObFZRSVpUOWxtTms1ejR1TFlBOElNNHIyQ0l2V0ZRaHNueEIzN09VVFhpaDh4ZmlkY29DcUZrclE?oc=5",
-          "publisher": "Stocktwits",
+          "title": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
+          "url": "https://finnhub.io/api/news?id=3157cc5a41e08119a84ca242de1353241fc0da1dbeb68e007fa9bb37492d1e41",
+          "publisher": "Yahoo",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-28T19:02:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNW10bEdlaDlQN3RwOWF1X1BCbC1vUkZkZVBPRVBPQVk0VlFNQi1LdU9Mb2VUcnVVY1hvV201QWJ4eklqRmpDeUtvOTNEVDY2M2tVZnY2azQ2OVFqNHFZSTRCWFpKMWRxWWRFaV9Idkl1dmwwOXd4cld6UHoxN0Vua3lHcUpTYTlvZTZqeTRNaGlubmstQklMQjczMUFNaGROcHpHbV9RRlA2UkNQUUU4WXZIREZyMkk4dTdDb0MtOFZfUzFKZzhHUkFLSjFSWFF0U2lYUHNpVGNuem9rb2tlOWhhQjBrTUl2Z3VnU1l3?oc=5",
-          "publisher": "TradingView",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T19:02:47Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
-          "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T19:02:47Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
-          "url": "https://finnhub.io/api/news?id=8951a87b0b160a107213994bbca75e3fb47cda20f1bfcd98d8c3f3d3883ba916",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T19:02:47Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGRVd1NnbHktZnNFak5oTjg4VXpDU1hJSVlPN2lWRW9Rb3dzNTRSdVplam5PVTFqaktsczV5REZBejlJeEVLY2x2d0JZRVMtTEVRc1Q3NjdCcVJETXVXbVFReHBUeENDVGgteUp0XzRiRjM3S3hBZ1R4N1ZtQmN5SHl5cmNVWDZhRXRGcjJ6dVRraEp5NHk5UkdwV0hiRE9CakQ5aGJRWmlkazg3UlV0S0VXRUpVQQ?oc=5",
-          "publisher": "Benzinga",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T16:18:27Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRV9QdHFxbFhXcGw4cmZqOVc3VFk0N3dvaVRqY1FBelgwOWcwX1NOVXk3UnZGT2thUDVuYURZZXZFeEVxRFY4R0RWdUFRRzVzbnZhdjZuV1h4b0dwTGlsSTI1dzVmRWtYNUFISmE1M2d2M2VPcDNVc0xIVU1LLVpreVZtck9kMUZGWV90U093Y3UtaFhaQ2NVVlJLcEFfNUhoYllWN3RiUFFNVm16blgxWmt1TUZiTVhGV0pEMUs0UkY3Ri00NUlsWUxEVFZkZjhJY2VJckZpVU42UQ?oc=5",
-          "publisher": "TradingView",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T16:18:27Z",
+          "published_at": "2026-12-28T18:50:24Z",
           "form": null,
           "accession": null
         }
       ]
     },
     {
-      "id": "fd531baf36dd",
+      "id": "1df89ca3e81a",
       "ticker": "NVDA",
-      "event_type": "Executive Statement",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
-      "what_happened": "Singapore charged Megaspeed International on Monday with conspiring to illegally transfer nearly $162 million worth of servers containing Nvidia (NASDAQ:NVDA) chips between two local companies. Two months ago, Nvidia CEO Jensen Huang said his company had counted every GPU Megaspeed",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-29T18:17:52Z",
-      "is_new": true,
-      "cluster_size": 1,
+      "headline": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+      "what_happened": "Cathie Wood's ARK Invest bought $9 million in TSMC stock while trimming its holdings in Tesla and Nvidia. This trade comes as part of a reshuffle of the firm's technology holdings heading into 2027.",
+      "key_numbers": [
+        "$9 Million"
+      ],
+      "why_it_matters": "The trimming reduces ARK Invest's portfolio exposure to Nvidia as the fund reallocates capital across major technology holdings.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T18:29:42Z",
+      "first_seen_at": "2026-12-28T19:16:11Z",
+      "is_new": false,
+      "cluster_size": 2,
       "score_breakdown": [
-        "base executive_statement 45",
-        "+5 contains a quantified figure"
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
-          "url": "https://finnhub.io/api/news?id=c40c4f2e1a3ff54ec55a1f348ab68798dcc019e41671d0a2ee3d6c7651c913f1",
-          "publisher": "Yahoo",
+          "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-28T19:00:12Z",
+          "published_at": "2026-12-28T18:29:42Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+          "url": "https://finnhub.io/api/news?id=37f8a13330b6e34b608d15d76201fb472ff4b4fa97e5ef1f32019bf6aef5b745",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T18:29:42Z",
           "form": null,
           "accession": null
         }
@@ -2120,7 +2006,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-29T18:17:52Z",
+      "first_seen_at": "2026-12-29T19:21:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2210,6 +2096,126 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T10:03:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "922a973cf6fd",
+      "ticker": "CRWD",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
+      "what_happened": "CrowdStrike's CEO stated that Anthropic lost 'one big bucket' of trust following an undisclosed PC inspection tool.",
+      "key_numbers": [],
+      "why_it_matters": "The CEO's commentary highlights growing executive scrutiny regarding trust and transparency among AI technology partners.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T19:02:00Z",
+      "first_seen_at": "2026-12-28T19:16:11Z",
+      "is_new": false,
+      "cluster_size": 6,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY3JNeC12M2owYXVuZHRfbkdBWnhvS0hzQWZxNFdPYjFFQ1AxTXVXb3ltRW5lbnNVUWdoUGRFVWIyRnVLSWQ2WE1FYTJrMVkwY3dvaXo3aS02Qm05SDRzTEdZM01hU2JETmUwV2NnTHBnaHc5YmhEYWZRbmlaQ0VrZjlneEJqSFdpaGJUU2JkR0o1ckc3T3I4LWtQNDJ0czdJcDM4SXVjWE9ndmJ3SjRhampsd1JhaUNZS1RObFZRSVpUOWxtTms1ejR1TFlBOElNNHIyQ0l2V0ZRaHNueEIzN09VVFhpaDh4ZmlkY29DcUZrclE?oc=5",
+          "publisher": "Stocktwits",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNW10bEdlaDlQN3RwOWF1X1BCbC1vUkZkZVBPRVBPQVk0VlFNQi1LdU9Mb2VUcnVVY1hvV201QWJ4eklqRmpDeUtvOTNEVDY2M2tVZnY2azQ2OVFqNHFZSTRCWFpKMWRxWWRFaV9Idkl1dmwwOXd4cld6UHoxN0Vua3lHcUpTYTlvZTZqeTRNaGlubmstQklMQjczMUFNaGROcHpHbV9RRlA2UkNQUUU4WXZIREZyMkk4dTdDb0MtOFZfUzFKZzhHUkFLSjFSWFF0U2lYUHNpVGNuem9rb2tlOWhhQjBrTUl2Z3VnU1l3?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
+          "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
+          "url": "https://finnhub.io/api/news?id=8951a87b0b160a107213994bbca75e3fb47cda20f1bfcd98d8c3f3d3883ba916",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGRVd1NnbHktZnNFak5oTjg4VXpDU1hJSVlPN2lWRW9Rb3dzNTRSdVplam5PVTFqaktsczV5REZBejlJeEVLY2x2d0JZRVMtTEVRc1Q3NjdCcVJETXVXbVFReHBUeENDVGgteUp0XzRiRjM3S3hBZ1R4N1ZtQmN5SHl5cmNVWDZhRXRGcjJ6dVRraEp5NHk5UkdwV0hiRE9CakQ5aGJRWmlkazg3UlV0S0VXRUpVQQ?oc=5",
+          "publisher": "Benzinga",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRV9QdHFxbFhXcGw4cmZqOVc3VFk0N3dvaVRqY1FBelgwOWcwX1NOVXk3UnZGT2thUDVuYURZZXZFeEVxRFY4R0RWdUFRRzVzbnZhdjZuV1h4b0dwTGlsSTI1dzVmRWtYNUFISmE1M2d2M2VPcDNVc0xIVU1LLVpreVZtck9kMUZGWV90U093Y3UtaFhaQ2NVVlJLcEFfNUhoYllWN3RiUFFNVm16blgxWmt1TUZiTVhGV0pEMUs0UkY3Ri00NUlsWUxEVFZkZjhJY2VJckZpVU42UQ?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "fd531baf36dd",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
+      "what_happened": "Singapore charged Megaspeed International on Monday with conspiring to illegally transfer nearly $162 million worth of servers containing Nvidia (NASDAQ:NVDA) chips between two local companies. Two months ago, Nvidia CEO Jensen Huang said his company had counted every GPU Megaspeed",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T19:00:12Z",
+      "first_seen_at": "2026-12-29T19:21:32Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
+          "url": "https://finnhub.io/api/news?id=c40c4f2e1a3ff54ec55a1f348ab68798dcc019e41671d0a2ee3d6c7651c913f1",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:00:12Z",
           "form": null,
           "accession": null
         }
@@ -4622,7 +4628,7 @@
       "published_at": "2026-12-28T17:22:48Z",
       "first_seen_at": "2026-12-28T18:17:49Z",
       "is_new": false,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45",
         "-10 older than 24 hours"
@@ -4635,6 +4641,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T17:22:48Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir CEO Alex Karp Warns AI Wealth Must Be Shared as Billionaires Risk Public Backlash - Tekedia",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTkxWZkY1RUpCQ2dRV1FJLXVEeldDVFVDc1N4cVRpZFdGWDB5bGNneTdpc1gwUEE0MUp0VllGYllmWFdUUHZORGRNYzRWb1NMcmpUQllfdkZnc1BLZFZ6ZUJCVm5PRGJhTDFoQVdpNG0yNmFGTTQ0RUpjMTdlUFZnRUlraVpRalRNajFTVjR1WDZNSzBRVDVscUtPbTk1cnhvU2otbGxOampyMnJWRzZZd2NtR1ZRQQ?oc=5",
+          "publisher": "Tekedia",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:44:29Z",
           "form": null,
           "accession": null
         }
