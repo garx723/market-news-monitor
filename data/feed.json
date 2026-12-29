@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T21:03:34Z",
+  "generated_at": "2026-12-29T21:44:34Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-29T21:03:34Z"
+    "end": "2026-12-29T21:44:34Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 79,
+      "items_fetched": 77,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 301,
+      "items_fetched": 302,
       "errors": []
     },
     {
@@ -948,6 +948,41 @@
       ]
     },
     {
+      "id": "d370a2eba65b",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
+      "what_happened": "Key TakeawaysNvidia (NVDA) could face another leadership change in 2027, according to Deepwater Asset Management’s Gene Munster, although he expects Jensen Huang to remain CEO. Wall Street expects Nvidia’s normalized earnings per share to grow approximately 124% between fiscal 2027 and fiscal 2029",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T21:07:13Z",
+      "first_seen_at": "2026-12-29T21:44:34Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
+          "url": "https://www.tikr.com/blog/jensen-huang-leaving-is-on-the-table-next-year-per-gene-munster-even-an-nvidia-bull-allows-a-handoff?ref=yahoofinance&tlnk=yf-261229-365mg7rc&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T21:07:13Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "82859f0f0cbd",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -961,7 +996,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-29T21:03:34Z",
+      "first_seen_at": "2026-12-29T21:44:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -995,7 +1030,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-29T21:03:34Z",
+      "first_seen_at": "2026-12-29T21:44:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1030,7 +1065,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T21:03:34Z",
+      "first_seen_at": "2026-12-29T21:44:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1064,7 +1099,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T21:03:34Z",
+      "first_seen_at": "2026-12-29T21:44:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1324,7 +1359,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T21:03:34Z",
+      "first_seen_at": "2026-12-29T21:44:34Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1368,7 +1403,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T21:03:34Z",
+      "first_seen_at": "2026-12-29T21:44:34Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1414,7 +1449,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-29T21:03:34Z",
+      "first_seen_at": "2026-12-29T21:44:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2040,7 +2075,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-29T21:03:34Z",
+      "first_seen_at": "2026-12-29T21:44:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2234,7 +2269,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-29T21:03:34Z",
+      "first_seen_at": "2026-12-29T21:44:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
