@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:11:53Z",
+  "generated_at": "2026-12-29T21:03:34Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
-    "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T20:11:53Z"
+    "start": "2026-12-29T21:00:00Z",
+    "end": "2026-12-29T21:03:34Z"
   },
   "source_health": [
     {
@@ -16,25 +16,25 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 83,
+      "items_fetched": 79,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 295,
+      "items_fetched": 301,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 835,
+      "items_fetched": 844,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 1,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
         "http 429 after 4 retries: NVDA"
       ]
@@ -59,7 +59,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-29T09:04:10Z",
       "first_seen_at": "2026-12-29T13:41:53Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base guidance 90",
@@ -961,7 +961,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-29T20:11:53Z",
+      "first_seen_at": "2026-12-29T21:03:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -995,7 +995,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-29T20:11:53Z",
+      "first_seen_at": "2026-12-29T21:03:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1030,7 +1030,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T20:11:53Z",
+      "first_seen_at": "2026-12-29T21:03:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1064,7 +1064,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T20:11:53Z",
+      "first_seen_at": "2026-12-29T21:03:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1102,7 +1102,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-28T22:42:32Z",
       "first_seen_at": "2026-12-28T22:59:37Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base major_contract 70",
@@ -1149,7 +1149,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-28T22:23:00Z",
       "first_seen_at": "2026-12-28T22:59:37Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 4,
       "score_breakdown": [
         "base exec_change_c_suite 80",
@@ -1194,51 +1194,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T22:49:27Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "cbb61ec7cd1b",
-      "ticker": "PANW",
-      "event_type": "Earnings",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-      "what_happened": "Palo Alto Networks’ (PANW) accelerating sales growth could push the stock higher in 2027 as businesses give artificial intelligence (AI) agents more responsibility. AI agent traffic across its network platform jumped ninefold, and Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion, per the enterprise cybersecurity leader’s Q1 FY2027 earnings report.",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T20:11:53Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base earnings 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-accelerating-202300864.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T20:23:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-          "url": "https://finnhub.io/api/news?id=24cb5d67da1bc5b2104b5999b2d39fd9520895b52bb8ea399161115798f45030",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T20:23:00Z",
           "form": null,
           "accession": null
         }
@@ -1369,7 +1324,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T20:11:53Z",
+      "first_seen_at": "2026-12-29T21:03:34Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1400,6 +1355,52 @@
       ]
     },
     {
+      "id": "cbb61ec7cd1b",
+      "ticker": "PANW",
+      "event_type": "Earnings",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
+      "what_happened": "Palo Alto Networks’ (PANW) accelerating sales growth could push the stock higher in 2027 as businesses give artificial intelligence (AI) agents more responsibility. AI agent traffic across its network platform jumped ninefold, and Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion, per the enterprise cybersecurity leader’s Q1 FY2027 earnings report.",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T20:23:00Z",
+      "first_seen_at": "2026-12-29T21:03:34Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base earnings 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-accelerating-202300864.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T20:23:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
+          "url": "https://finnhub.io/api/news?id=24cb5d67da1bc5b2104b5999b2d39fd9520895b52bb8ea399161115798f45030",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T20:23:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "5f4bd08f1a67",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -1413,7 +1414,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-29T20:11:53Z",
+      "first_seen_at": "2026-12-29T21:03:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1499,7 +1500,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-28T15:09:25Z",
       "first_seen_at": "2026-12-29T20:11:53Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base guidance 90",
@@ -2039,7 +2040,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-29T20:11:53Z",
+      "first_seen_at": "2026-12-29T21:03:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2073,7 +2074,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-29T13:03:23Z",
       "first_seen_at": "2026-12-29T13:41:53Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
@@ -2116,7 +2117,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-29T10:03:41Z",
       "first_seen_at": "2026-12-29T11:48:20Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -2233,7 +2234,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-29T20:11:53Z",
+      "first_seen_at": "2026-12-29T21:03:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
