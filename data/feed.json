@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T14:32:41Z",
+  "generated_at": "2026-12-29T15:27:49Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T14:32:41Z"
+    "end": "2026-12-29T15:27:49Z"
   },
   "source_health": [
     {
@@ -16,25 +16,25 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 67,
+      "items_fetched": 70,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 260,
+      "items_fetched": 268,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 743,
+      "items_fetched": 756,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 1,
       "errors": [
         "http 429 after 4 retries: NVDA"
       ]
@@ -57,10 +57,10 @@
       ],
       "why_it_matters": "Achieving customer acceptance enables fourth quarter 2026 revenue recognition and validates the company's full-year revenue guidance.",
       "summary_method": "gemini",
-      "published_at": "2026-12-29T13:41:53Z",
+      "published_at": "2026-12-29T09:04:10Z",
       "first_seen_at": "2026-12-29T13:41:53Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base guidance 90",
         "+10 primary source (SEC filing or company release)",
@@ -77,6 +77,16 @@
           "published_at": "2026-12-29T13:41:53Z",
           "form": "8-K",
           "accession": "0001104659-26-141165"
+        },
+        {
+          "title": "Rigetti Computing Reaffirms FY26 Revenue Guidance Of ~$20M; Delivers Its 108-Qubit Cepheus-Class System To India's Centre For Development Of Advanced Computing",
+          "url": "https://finnhub.io/api/news?id=ea52ec4f353771c1fedf58c3ed4ea0f2bf104a90fad1f6ac9397f4559bf68487",
+          "publisher": "Benzinga",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T09:04:10Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -938,6 +948,75 @@
       ]
     },
     {
+      "id": "82859f0f0cbd",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
+      "what_happened": "OpenAI buys Nvidia's chips, takes its investment money, and now eyes its customers. One benchmark flips depending on a single response-time limit, and that twist shows how much of Nvidia's stock price rests on a threat that may never arrive",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T15:08:34Z",
+      "first_seen_at": "2026-12-29T15:27:49Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
+          "url": "https://247wallst.com/investing/2026/12/29/openai-may-soon-compete-with-nvidia-as-it-wants-to-sell-its-jalapeno-chip/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T15:08:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "35fffc43bb76",
+      "ticker": "MSFT",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
+      "what_happened": "Key Takeaways:Deutsche Bank forecasts $273 billion of Anthropic revenue in 2028.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T13:50:48Z",
+      "first_seen_at": "2026-12-29T15:27:49Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
+          "url": "https://www.tikr.com/blog/deutsche-bank-sees-anthropic-reaching-half-of-microsofts-share-of-global-it-spending-by-2028-thats-a-big-problem-for-microsoft?ref=yahoofinance&tlnk=yf-261229-9qc6jmq7&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T13:50:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "fd60c9bfb84c",
       "ticker": "MSFT",
       "event_type": "Executive Change",
@@ -951,9 +1030,9 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T14:32:41Z",
+      "first_seen_at": "2026-12-29T15:27:49Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base officer_director_change 55",
         "+5 contains a quantified figure"
@@ -961,19 +1040,9 @@
       "sources": [
         {
           "title": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
-          "url": "https://www.tikr.com/blog/trump-moves-to-stop-the-corporate-offshoring-of-white-collar-jobs-microsoft-is-already-under-scrutiny?ref=yahoofinance&tlnk=yf-261229-m4wvcc69&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T11:51:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
           "url": "https://finnhub.io/api/news?id=568191f91f033f295339e2b82767eb30d63b5fd44b0ea42b818b2c645dddf4e9",
           "publisher": "Yahoo",
-          "role": "secondary",
+          "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T11:51:00Z",
           "form": null,
@@ -995,7 +1064,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T14:32:41Z",
+      "first_seen_at": "2026-12-29T15:27:49Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1154,7 +1223,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T14:32:41Z",
+      "first_seen_at": "2026-12-29T15:27:49Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1199,7 +1268,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-29T14:32:41Z",
+      "first_seen_at": "2026-12-29T15:27:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1393,7 +1462,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T14:32:41Z",
+      "first_seen_at": "2026-12-29T15:27:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1491,7 +1560,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-29T14:32:41Z",
+      "first_seen_at": "2026-12-29T15:27:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2026,10 +2095,10 @@
       "materiality": 45,
       "tier": "Medium",
       "headline": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-      "what_happened": "Some customers of cloud provider Axe Compute (NASDAQ:AGPU) have started asking for alternatives to Nvidia (NASDAQ:NVDA) chips, CEO Chris Miglino told Benzinga. \"To date it’s been all Nvidia, although we have some customers that have been asking for some additional",
+      "what_happened": "Chris Miglino, CEO of cloud provider Axe Compute, stated that some customers have started asking for alternatives to Nvidia chips. He noted that while demand has historically been concentrated entirely on Nvidia, clients are beginning to request additional options.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "Customer inquiries for alternative chips at cloud providers may indicate potential long-term risks to Nvidia's dominance in the AI hardware market.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T13:03:23Z",
       "first_seen_at": "2026-12-29T13:41:53Z",
       "is_new": true,
