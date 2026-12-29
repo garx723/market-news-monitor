@@ -1,46 +1,87 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T12:34:05Z",
+  "generated_at": "2026-12-29T13:41:53Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T12:34:05Z"
+    "end": "2026-12-29T13:41:53Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 9,
+      "items_fetched": 10,
       "errors": []
     },
     {
       "source": "google_news",
-      "status": "ok",
+      "status": "partial",
       "items_fetched": 70,
-      "errors": []
+      "errors": [
+        "http 429: ZS"
+      ]
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 239,
+      "items_fetched": 251,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 663,
+      "items_fetched": 685,
       "errors": []
     },
     {
       "source": "gemini",
       "status": "partial",
-      "items_fetched": 3,
+      "items_fetched": 2,
       "errors": [
         "http 429 after 4 retries: NVDA"
       ]
     }
   ],
   "items": [
+    {
+      "id": "64cf39961466",
+      "ticker": "RGTI",
+      "event_type": "Guidance",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 100,
+      "tier": "Critical",
+      "headline": "Rigetti Computing files 8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
+      "what_happened": "Rigetti Computing announced the successful installation and customer acceptance of its 108-qubit Cepheus-class quantum computing system at C-DAC in India. Following the completion of customer acceptance, the company expects to recognize associated revenue in the fourth quarter of 2026 and reaffirmed its full-year 2026 revenue outlook.",
+      "key_numbers": [
+        "approximately $20 million",
+        "108-qubit"
+      ],
+      "why_it_matters": "Achieving customer acceptance enables fourth quarter 2026 revenue recognition and validates the company's full-year revenue guidance.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-29T13:41:53Z",
+      "first_seen_at": "2026-12-29T13:41:53Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "clamped to 100"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926141165/tm2632842d1_8k.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-29T13:41:53Z",
+          "form": "8-K",
+          "accession": "0001104659-26-141165"
+        }
+      ]
+    },
     {
       "id": "458a9484574a",
       "ticker": "PANW",
@@ -912,7 +953,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T12:34:05Z",
+      "first_seen_at": "2026-12-29T13:41:53Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -943,41 +984,6 @@
       ]
     },
     {
-      "id": "11d396f0f516",
-      "ticker": "NVDA",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right",
-      "what_happened": "Key TakeawaysNvidia (NVDA) faces tighter AI chip export restrictions, although its $130 billion quarterly revenue guidance already excludes Chinese data center compute sales. Advanced Micro Devices (AMD) grew its third-quarter data center revenue by 97%, while Qualcomm (QCOM) generated 42% of its fiscal 2026 revenue from customers and licensees headquartered in China and Hong Kong",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T11:20:26Z",
-      "first_seen_at": "2026-12-29T12:34:05Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right",
-          "url": "https://www.tikr.com/blog/chip-curbs-will-trigger-a-trade-war-per-brad-gerstner-nvidia-loses-twice-if-hes-right?ref=yahoofinance&tlnk=yf-261229-p8h7g9x6&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T11:20:26Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "f4894edcd8b2",
       "ticker": "IONQ",
       "event_type": "M&A / Contract",
@@ -991,7 +997,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T12:34:05Z",
+      "first_seen_at": "2026-12-29T13:41:53Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1150,7 +1156,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T12:34:05Z",
+      "first_seen_at": "2026-12-29T13:41:53Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1190,12 +1196,14 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
-      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, more than a third of the revenue analysts expect from Nvidia that year. Elon Musk argues AI’s biggest gains will come from better algorithms, so each chip SpaceX buys should do more over time and earn a better return",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "SpaceX is reportedly on track to purchase about $250 billion of Nvidia chips in 2027. Elon Musk stated that improvements in AI algorithms will allow each purchased chip to do more over time and earn a better return.",
+      "key_numbers": [
+        "$250 billion"
+      ],
+      "why_it_matters": "The potential order accounts for more than a third of Nvidia's expected 2027 revenue, representing significant commercial demand for its AI chips.",
+      "summary_method": "gemini",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-29T12:34:05Z",
+      "first_seen_at": "2026-12-29T13:41:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1303,97 +1311,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T14:30:03Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "79763a8846fd",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
-      "what_happened": "Reports suggest that a commonly used approach to investing could be the best way to buy Nvidia stock right now.",
-      "key_numbers": [],
-      "why_it_matters": "The source highlights that institutional investors considering Nvidia stock may look to standard investment approaches when entering a position.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T13:05:01Z",
-      "first_seen_at": "2026-12-28T13:50:25Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
-          "url": "https://www.fool.com/investing/2026/12/28/if-you-re-going-to-buy-nvidia-stock-now-here-s-how-you-should-do-it/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T13:05:01Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
-          "url": "https://finnhub.io/api/news?id=053355b88a2814cb9eb1ebe8fa072032272aa2a7c15d14826f569947a3b7c939",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T13:05:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "972310286488",
-      "ticker": "IBM",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "FAA changes course, picks IBM for $488M modernization challenge contract",
-      "what_happened": "The FAA changed course and selected IBM for a modernization challenge contract.",
-      "key_numbers": [
-        "$488M"
-      ],
-      "why_it_matters": "This award provides IBM with a substantial government IT modernization contract win.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T13:00:00Z",
-      "first_seen_at": "2026-12-28T13:50:25Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSzN4OV93M0NqOW1aQ1N0MnIyNnZFMWpBcVVubmVaTnRmMTZKRUY0RmZ4aFoxM0dXRy1jVXlSY09ROWVEOWJrSGgxR2ZhN1ZCTUQxWGNYWk9QNUx0M0hqanFERU1tTU9LUHQ5LXI1Z3NoN3JYYmR5RWYxNWNQaTFhZnQtTHZYc25FakQwWWFJajczZHE5Qk8wUUlzYkVfanptRHRCSlBzaF9JVXd3a0ZfcnI2VG5YZ0tkemZ1ZERXWDNfQ09uMVN1QlNLN3h4TmNmUWR3LTE4d0lXc1hLeUdjb2owWVhxVjA?oc=5",
-          "publisher": "Washington Technology",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T13:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzR1Q1NQcjM0OHZSV3lfeFVVNzAwLXNBNllVa05OOW9QUnpBUG85XzIwb20yNVh0MUE3M05BdEIxSnNPNllXdXdrdkp1OTFjd0dLN3N3R2Mza05ad09BRG1QdFhiZGNvWkhTNzQ5OHlGR08wbFpBOUNHZjExNVFhZ1FJV1R2SU9QcjJkMU5DdG42bDNvNVhfQlFZT3daUEpPTUk2OVR4RDRmT0tBV2dxT0s2M0NEc0ttU3lPcXVLVktZV21lYV9aNg?oc=5",
-          "publisher": "Washington Technology",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T13:00:00Z",
           "form": null,
           "accession": null
         }
@@ -1588,7 +1505,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-29T12:34:05Z",
+      "first_seen_at": "2026-12-29T13:41:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1603,6 +1520,99 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T19:00:12Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "79763a8846fd",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
+      "what_happened": "Reports suggest that a commonly used approach to investing could be the best way to buy Nvidia stock right now.",
+      "key_numbers": [],
+      "why_it_matters": "The source highlights that institutional investors considering Nvidia stock may look to standard investment approaches when entering a position.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T13:05:01Z",
+      "first_seen_at": "2026-12-28T13:50:25Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
+          "url": "https://www.fool.com/investing/2026/12/28/if-you-re-going-to-buy-nvidia-stock-now-here-s-how-you-should-do-it/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T13:05:01Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
+          "url": "https://finnhub.io/api/news?id=053355b88a2814cb9eb1ebe8fa072032272aa2a7c15d14826f569947a3b7c939",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T13:05:01Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "972310286488",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "FAA changes course, picks IBM for $488M modernization challenge contract",
+      "what_happened": "The FAA changed course and selected IBM for a modernization challenge contract.",
+      "key_numbers": [
+        "$488M"
+      ],
+      "why_it_matters": "This award provides IBM with a substantial government IT modernization contract win.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T13:00:00Z",
+      "first_seen_at": "2026-12-28T13:50:25Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSzN4OV93M0NqOW1aQ1N0MnIyNnZFMWpBcVVubmVaTnRmMTZKRUY0RmZ4aFoxM0dXRy1jVXlSY09ROWVEOWJrSGgxR2ZhN1ZCTUQxWGNYWk9QNUx0M0hqanFERU1tTU9LUHQ5LXI1Z3NoN3JYYmR5RWYxNWNQaTFhZnQtTHZYc25FakQwWWFJajczZHE5Qk8wUUlzYkVfanptRHRCSlBzaF9JVXd3a0ZfcnI2VG5YZ0tkemZ1ZERXWDNfQ09uMVN1QlNLN3h4TmNmUWR3LTE4d0lXc1hLeUdjb2owWVhxVjA?oc=5",
+          "publisher": "Washington Technology",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T13:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzR1Q1NQcjM0OHZSV3lfeFVVNzAwLXNBNllVa05OOW9QUnpBUG85XzIwb20yNVh0MUE3M05BdEIxSnNPNllXdXdrdkp1OTFjd0dLN3N3R2Mza05ad09BRG1QdFhiZGNvWkhTNzQ5OHlGR08wbFpBOUNHZjExNVFhZ1FJV1R2SU9QcjJkMU5DdG42bDNvNVhfQlFZT3daUEpPTUk2OVR4RDRmT0tBV2dxT0s2M0NEc0ttU3lPcXVLVktZV21lYV9aNg?oc=5",
+          "publisher": "Washington Technology",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T13:00:00Z",
           "form": null,
           "accession": null
         }
@@ -1977,6 +1987,39 @@
       ]
     },
     {
+      "id": "ce17241e547a",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+      "what_happened": "Some customers of cloud provider Axe Compute (NASDAQ:AGPU) have started asking for alternatives to Nvidia (NASDAQ:NVDA) chips, CEO Chris Miglino told Benzinga. \"To date it’s been all Nvidia, although we have some customers that have been asking for some additional",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T13:03:23Z",
+      "first_seen_at": "2026-12-29T13:41:53Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64473379/nvidia-ai-chip-alternatives-axe?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T13:03:23Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "62d3596a728d",
       "ticker": "AVGO",
       "event_type": "Executive Statement",
@@ -2091,7 +2134,7 @@
       "published_at": "2026-12-28T02:51:29Z",
       "first_seen_at": "2026-12-28T11:51:51Z",
       "is_new": false,
-      "cluster_size": 5,
+      "cluster_size": 6,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -2115,6 +2158,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T06:51:29Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off - Quartz",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVpFa3A4bnRxZ3B5U3o1ZWt5ZTZkM2R1dWpkQ1EtVllkejdBdUZUU2Q3Wl81Qnp5X0VxWEk1dlp1RmduYkxUcnZBbU9rT01XUEdjTWdyelZnSWhEZ3hEUXZIRlRZbDlsRWNIWlAyR1hXNVBfT0E?oc=5",
+          "publisher": "Quartz",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T12:21:31Z",
           "form": null,
           "accession": null
         },
@@ -4451,40 +4504,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6fb30f879e78",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off",
-      "what_happened": "Microsoft CEO Satya Nadella stated that he sometimes wonders if artificial intelligence will leave people better off.",
-      "key_numbers": [],
-      "why_it_matters": "Executive perspectives on the broader impacts of artificial intelligence are relevant to assessing leadership alignment with Microsoft's strategic focus on AI technology.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T12:21:31Z",
-      "first_seen_at": "2026-12-28T12:41:03Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off - Quartz",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVpFa3A4bnRxZ3B5U3o1ZWt5ZTZkM2R1dWpkQ1EtVllkejdBdUZUU2Q3Wl81Qnp5X0VxWEk1dlp1RmduYkxUcnZBbU9rT01XUEdjTWdyelZnSWhEZ3hEUXZIRlRZbDlsRWNIWlAyR1hXNVBfT0E?oc=5",
-          "publisher": "Quartz",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T12:21:31Z",
           "form": null,
           "accession": null
         }
