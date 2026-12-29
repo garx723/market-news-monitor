@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T13:41:53Z",
+  "generated_at": "2026-12-29T14:32:41Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T13:41:53Z"
+    "end": "2026-12-29T14:32:41Z"
   },
   "source_health": [
     {
@@ -15,28 +15,26 @@
     },
     {
       "source": "google_news",
-      "status": "partial",
-      "items_fetched": 70,
-      "errors": [
-        "http 429: ZS"
-      ]
+      "status": "ok",
+      "items_fetched": 67,
+      "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 251,
+      "items_fetched": 260,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 685,
+      "items_fetched": 743,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 2,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
         "http 429 after 4 retries: NVDA"
       ]
@@ -953,7 +951,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T13:41:53Z",
+      "first_seen_at": "2026-12-29T14:32:41Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -997,7 +995,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T13:41:53Z",
+      "first_seen_at": "2026-12-29T14:32:41Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1156,7 +1154,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T13:41:53Z",
+      "first_seen_at": "2026-12-29T14:32:41Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1196,14 +1194,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
-      "what_happened": "SpaceX is reportedly on track to purchase about $250 billion of Nvidia chips in 2027. Elon Musk stated that improvements in AI algorithms will allow each purchased chip to do more over time and earn a better return.",
-      "key_numbers": [
-        "$250 billion"
-      ],
-      "why_it_matters": "The potential order accounts for more than a third of Nvidia's expected 2027 revenue, representing significant commercial demand for its AI chips.",
-      "summary_method": "gemini",
+      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, more than a third of the revenue analysts expect from Nvidia that year. Elon Musk argues AI’s biggest gains will come from better algorithms, so each chip SpaceX buys should do more over time and earn a better return",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-29T13:41:53Z",
+      "first_seen_at": "2026-12-29T14:32:41Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1267,50 +1263,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T18:29:42Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "7e1ecb0494c7",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
-      "what_happened": "Cognizant has extended its security partnership with Palo Alto Networks. Under the agreement, Palo Alto's Prisma AIRS will be incorporated into Cognizant Secure AI Services.",
-      "key_numbers": [],
-      "why_it_matters": "The expanded relationship integrates Palo Alto's Prisma AIRS technology directly into Cognizant's AI security service offerings.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T14:30:03Z",
-      "first_seen_at": "2026-12-28T20:44:18Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
-          "url": "https://www.barchart.com/story/news/9453448/cognizant-enhances-security-partnership-with-palo-alto-what-this-means-for-ctshs-security-apparatus?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T14:30:03Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
-          "url": "https://finnhub.io/api/news?id=54edd466a6e5d3dd51ae7d8ce6bdb013b6bbd88ca7379abcc90b4e09bb667097",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T14:30:03Z",
           "form": null,
           "accession": null
         }
@@ -1428,6 +1380,40 @@
       ]
     },
     {
+      "id": "65f2838cd9b1",
+      "ticker": "ANET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+      "what_happened": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T10:16:48Z",
+      "first_seen_at": "2026-12-29T14:32:41Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+          "url": "https://www.tikr.com/blog/ai-agents-generate-up-to-450-more-traffic-than-humans-per-cisco-research-thats-great-news-for-cisco-and-arista?ref=yahoofinance&tlnk=yf-261229-vhh7pwjq&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T10:16:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "922a973cf6fd",
       "ticker": "CRWD",
       "event_type": "Executive Statement",
@@ -1505,7 +1491,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-29T13:41:53Z",
+      "first_seen_at": "2026-12-29T14:32:41Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1520,6 +1506,51 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T19:00:12Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "7e1ecb0494c7",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+      "what_happened": "Cognizant has extended its security partnership with Palo Alto Networks. Under the agreement, Palo Alto's Prisma AIRS will be incorporated into Cognizant Secure AI Services.",
+      "key_numbers": [],
+      "why_it_matters": "The expanded relationship integrates Palo Alto's Prisma AIRS technology directly into Cognizant's AI security service offerings.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T14:30:03Z",
+      "first_seen_at": "2026-12-28T20:44:18Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+          "url": "https://www.barchart.com/story/news/9453448/cognizant-enhances-security-partnership-with-palo-alto-what-this-means-for-ctshs-security-apparatus?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T14:30:03Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+          "url": "https://finnhub.io/api/news?id=54edd466a6e5d3dd51ae7d8ce6bdb013b6bbd88ca7379abcc90b4e09bb667097",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T14:30:03Z",
           "form": null,
           "accession": null
         }
@@ -2002,7 +2033,7 @@
       "published_at": "2026-12-29T13:03:23Z",
       "first_seen_at": "2026-12-29T13:41:53Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
       ],
@@ -2012,6 +2043,16 @@
           "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64473379/nvidia-ai-chip-alternatives-axe?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T13:03:23Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+          "url": "https://finnhub.io/api/news?id=b79c944075a48f4edebfec05a335794d756b69c7cccac392da27147185d3fadc",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T13:03:23Z",
           "form": null,
