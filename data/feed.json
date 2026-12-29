@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T21:44:34Z",
+  "generated_at": "2026-12-29T22:20:38Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-29T21:44:34Z"
+    "end": "2026-12-29T22:20:38Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 77,
+      "items_fetched": 79,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 302,
+      "items_fetched": 303,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 844,
+      "items_fetched": 872,
       "errors": []
     },
     {
@@ -948,6 +948,40 @@
       ]
     },
     {
+      "id": "b913afb056e1",
+      "ticker": "IONQ",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
+      "what_happened": "Shares of the quantum computing company may have already gotten most of the benefit of joining the S&P MidCap 400",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T22:06:02Z",
+      "first_seen_at": "2026-12-29T22:20:38Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
+          "url": "https://www.fool.com/investing/2026/12/29/index-funds-have-to-buy-ionq-stock-by-jan-4-here-s-what-i-expect-after-that/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T22:06:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "d370a2eba65b",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -961,9 +995,9 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-29T21:44:34Z",
+      "first_seen_at": "2026-12-29T22:20:38Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base guidance 90",
         "+5 contains a quantified figure",
@@ -975,6 +1009,16 @@
           "url": "https://www.tikr.com/blog/jensen-huang-leaving-is-on-the-table-next-year-per-gene-munster-even-an-nvidia-bull-allows-a-handoff?ref=yahoofinance&tlnk=yf-261229-365mg7rc&.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T21:07:13Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
+          "url": "https://finnhub.io/api/news?id=d1e3c8bbe9107da28164eb8db938c7a4bcab98795fba7ef2548be6d8d285c2bb",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T21:07:13Z",
           "form": null,
@@ -996,7 +1040,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-29T21:44:34Z",
+      "first_seen_at": "2026-12-29T22:20:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1030,7 +1074,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-29T21:44:34Z",
+      "first_seen_at": "2026-12-29T22:20:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1065,7 +1109,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T21:44:34Z",
+      "first_seen_at": "2026-12-29T22:20:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1099,7 +1143,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T21:44:34Z",
+      "first_seen_at": "2026-12-29T22:20:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1359,7 +1403,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T21:44:34Z",
+      "first_seen_at": "2026-12-29T22:20:38Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1403,7 +1447,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T21:44:34Z",
+      "first_seen_at": "2026-12-29T22:20:38Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1449,7 +1493,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-29T21:44:34Z",
+      "first_seen_at": "2026-12-29T22:20:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2075,7 +2119,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-29T21:44:34Z",
+      "first_seen_at": "2026-12-29T22:20:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2269,7 +2313,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-29T21:44:34Z",
+      "first_seen_at": "2026-12-29T22:20:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
