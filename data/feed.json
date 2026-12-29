@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T15:27:49Z",
+  "generated_at": "2026-12-29T16:25:48Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T15:27:49Z"
+    "end": "2026-12-29T16:25:48Z"
   },
   "source_health": [
     {
@@ -16,25 +16,25 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 70,
+      "items_fetched": 73,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 268,
+      "items_fetched": 279,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 756,
+      "items_fetched": 794,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 1,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
         "http 429 after 4 retries: NVDA"
       ]
@@ -961,9 +961,9 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-29T15:27:49Z",
+      "first_seen_at": "2026-12-29T16:25:48Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
         "capped at 60 (no primary source or tier-1 outlet)"
@@ -974,6 +974,16 @@
           "url": "https://247wallst.com/investing/2026/12/29/openai-may-soon-compete-with-nvidia-as-it-wants-to-sell-its-jalapeno-chip/?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T15:08:34Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
+          "url": "https://finnhub.io/api/news?id=59e5a12430710e20e9e1f2aa811ba9e18d7f600e582c1bebf10b7f091d47b2ee",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T15:08:34Z",
           "form": null,
@@ -995,9 +1005,9 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-29T15:27:49Z",
+      "first_seen_at": "2026-12-29T16:25:48Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base guidance 90",
         "+5 contains a quantified figure",
@@ -1009,6 +1019,16 @@
           "url": "https://www.tikr.com/blog/deutsche-bank-sees-anthropic-reaching-half-of-microsofts-share-of-global-it-spending-by-2028-thats-a-big-problem-for-microsoft?ref=yahoofinance&tlnk=yf-261229-9qc6jmq7&.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T13:50:48Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
+          "url": "https://finnhub.io/api/news?id=a8b7d9dcc09e21f3bffd84ed38fcc96e8832caec253e2b83d8901720b5609e99",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T13:50:48Z",
           "form": null,
@@ -1030,7 +1050,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T15:27:49Z",
+      "first_seen_at": "2026-12-29T16:25:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1064,7 +1084,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T15:27:49Z",
+      "first_seen_at": "2026-12-29T16:25:48Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1223,7 +1243,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T15:27:49Z",
+      "first_seen_at": "2026-12-29T16:25:48Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1268,7 +1288,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-29T15:27:49Z",
+      "first_seen_at": "2026-12-29T16:25:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1462,9 +1482,9 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T15:27:49Z",
+      "first_seen_at": "2026-12-29T16:25:48Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 contains a quantified figure"
@@ -1475,6 +1495,16 @@
           "url": "https://www.tikr.com/blog/ai-agents-generate-up-to-450-more-traffic-than-humans-per-cisco-research-thats-great-news-for-cisco-and-arista?ref=yahoofinance&tlnk=yf-261229-vhh7pwjq&.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T10:16:48Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+          "url": "https://finnhub.io/api/news?id=4c319d6ffd1cad2c5892c9e869c144c7155b925d16a5a71bc78e59425ec934cb",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T10:16:48Z",
           "form": null,
@@ -1498,7 +1528,7 @@
       "published_at": "2026-12-28T19:02:00Z",
       "first_seen_at": "2026-12-28T19:16:11Z",
       "is_new": false,
-      "cluster_size": 4,
+      "cluster_size": 5,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers"
@@ -1543,6 +1573,16 @@
           "published_at": "2026-12-28T19:02:47Z",
           "form": null,
           "accession": null
+        },
+        {
+          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGRVd1NnbHktZnNFak5oTjg4VXpDU1hJSVlPN2lWRW9Rb3dzNTRSdVplam5PVTFqaktsczV5REZBejlJeEVLY2x2d0JZRVMtTEVRc1Q3NjdCcVJETXVXbVFReHBUeENDVGgteUp0XzRiRjM3S3hBZ1R4N1ZtQmN5SHl5cmNVWDZhRXRGcjJ6dVRraEp5NHk5UkdwV0hiRE9CakQ5aGJRWmlkazg3UlV0S0VXRUpVQQ?oc=5",
+          "publisher": "Benzinga",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1560,7 +1600,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-29T15:27:49Z",
+      "first_seen_at": "2026-12-29T16:25:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2190,39 +2230,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T17:22:48Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "04da58c1bfd5",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin",
-      "what_happened": "Microsoft CEO Satya Nadella stated in a new essay that spending more on smarter AI models will not build a better society by itself. He argued that people need to stay in charge as AI agents gain access to important systems.",
-      "key_numbers": [],
-      "why_it_matters": "The statement highlights Microsoft's strategic focus on AI governance and human oversight as AI agents integrate into key systems.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T16:02:36Z",
-      "first_seen_at": "2026-12-28T17:24:18Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdktTSC0tZldQOFpEMkpGSkdoRG05S1BZRE5EOTMyZkpRUWtweHZDVVBCNUR3RnV2dHFLYmFGeVUtN01PZDlkTUNlNVhIN1dleWV6aklWNWQtNWVnWGQyb3FCSWllVmRNMHBvQUhKZXE0WHZjWXNQaXhHMDZiem9rZEh4empOUQ?oc=5",
-          "publisher": "Yahoo! Finance Canada",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T16:02:36Z",
           "form": null,
           "accession": null
         }
@@ -4614,6 +4621,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "04da58c1bfd5",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin",
+      "what_happened": "Microsoft CEO Satya Nadella stated in a new essay that spending more on smarter AI models will not build a better society by itself. He argued that people need to stay in charge as AI agents gain access to important systems.",
+      "key_numbers": [],
+      "why_it_matters": "The statement highlights Microsoft's strategic focus on AI governance and human oversight as AI agents integrate into key systems.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T16:02:36Z",
+      "first_seen_at": "2026-12-28T17:24:18Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdktTSC0tZldQOFpEMkpGSkdoRG05S1BZRE5EOTMyZkpRUWtweHZDVVBCNUR3RnV2dHFLYmFGeVUtN01PZDlkTUNlNVhIN1dleWV6aklWNWQtNWVnWGQyb3FCSWllVmRNMHBvQUhKZXE0WHZjWXNQaXhHMDZiem9rZEh4empOUQ?oc=5",
+          "publisher": "Yahoo! Finance Canada",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T16:02:36Z",
           "form": null,
           "accession": null
         }
