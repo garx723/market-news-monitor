@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T16:25:48Z",
+  "generated_at": "2026-12-29T17:24:54Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T16:25:48Z"
+    "end": "2026-12-29T17:24:54Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 73,
+      "items_fetched": 75,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 279,
+      "items_fetched": 284,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 794,
+      "items_fetched": 797,
       "errors": []
     },
     {
@@ -961,9 +961,9 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-29T16:25:48Z",
+      "first_seen_at": "2026-12-29T17:24:54Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
         "capped at 60 (no primary source or tier-1 outlet)"
@@ -971,19 +971,9 @@
       "sources": [
         {
           "title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
-          "url": "https://247wallst.com/investing/2026/12/29/openai-may-soon-compete-with-nvidia-as-it-wants-to-sell-its-jalapeno-chip/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T15:08:34Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
           "url": "https://finnhub.io/api/news?id=59e5a12430710e20e9e1f2aa811ba9e18d7f600e582c1bebf10b7f091d47b2ee",
           "publisher": "Yahoo",
-          "role": "secondary",
+          "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T15:08:34Z",
           "form": null,
@@ -1005,7 +995,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-29T16:25:48Z",
+      "first_seen_at": "2026-12-29T17:24:54Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1050,7 +1040,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T16:25:48Z",
+      "first_seen_at": "2026-12-29T17:24:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1084,9 +1074,9 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T16:25:48Z",
+      "first_seen_at": "2026-12-29T17:24:54Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
         "capped at 60 (no primary source or tier-1 outlet)"
@@ -1094,19 +1084,9 @@
       "sources": [
         {
           "title": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/axiom-solutions-join-p-500-230232144.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T23:02:32Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
           "url": "https://finnhub.io/api/news?id=cd1af0f4653836d79e80b17bb6d2610a601c4f02f7fe3ff025fa7043b4c6cc65",
           "publisher": "Yahoo",
-          "role": "secondary",
+          "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T23:02:32Z",
           "form": null,
@@ -1243,7 +1223,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T16:25:48Z",
+      "first_seen_at": "2026-12-29T17:24:54Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1288,7 +1268,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-29T16:25:48Z",
+      "first_seen_at": "2026-12-29T17:24:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1482,7 +1462,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T16:25:48Z",
+      "first_seen_at": "2026-12-29T17:24:54Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1600,7 +1580,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-29T16:25:48Z",
+      "first_seen_at": "2026-12-29T17:24:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2197,39 +2177,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T10:03:41Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "cc6141e1e714",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth",
-      "what_happened": "Palantir CEO Alex Karp warned that artificial intelligence leaders need to share the wealth.",
-      "key_numbers": [],
-      "why_it_matters": "The executive's comments highlight potential societal and regulatory considerations surrounding the distribution of financial benefits generated by AI technology.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T17:22:48Z",
-      "first_seen_at": "2026-12-28T18:17:49Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXVXTmh3cE9BMEhoZENkdTdHSWRCOTRxQ1ZUdzE2dkQtanpWM3lNUXE3cmE1aTlfRnhNZmZVenFrYnJuVzRLX0RyUjJ2Z0l3djQzYmRLTktJOE9pT0hiVnFtd2JWNEhVTkpsRGtNSDBWSWtNSUY0NjVrTzlnb0tjb3QtNExJd0ZqY2pSSzlnb2phWnhmRmNITkRFRHNJSmt3?oc=5",
-          "publisher": "TipRanks",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T17:22:48Z",
           "form": null,
           "accession": null
         }
@@ -4621,6 +4568,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "cc6141e1e714",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth",
+      "what_happened": "Palantir CEO Alex Karp warned that artificial intelligence leaders need to share the wealth.",
+      "key_numbers": [],
+      "why_it_matters": "The executive's comments highlight potential societal and regulatory considerations surrounding the distribution of financial benefits generated by AI technology.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T17:22:48Z",
+      "first_seen_at": "2026-12-28T18:17:49Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXVXTmh3cE9BMEhoZENkdTdHSWRCOTRxQ1ZUdzE2dkQtanpWM3lNUXE3cmE1aTlfRnhNZmZVenFrYnJuVzRLX0RyUjJ2Z0l3djQzYmRLTktJOE9pT0hiVnFtd2JWNEhVTkpsRGtNSDBWSWtNSUY0NjVrTzlnb0tjb3QtNExJd0ZqY2pSSzlnb2phWnhmRmNITkRFRHNJSmt3?oc=5",
+          "publisher": "TipRanks",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T17:22:48Z",
           "form": null,
           "accession": null
         }
