@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T17:24:54Z",
+  "generated_at": "2026-12-29T18:17:52Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T17:24:54Z"
+    "end": "2026-12-29T18:17:52Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 75,
+      "items_fetched": 79,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 284,
+      "items_fetched": 285,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 797,
+      "items_fetched": 824,
       "errors": []
     },
     {
@@ -961,7 +961,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-29T17:24:54Z",
+      "first_seen_at": "2026-12-29T18:17:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -995,9 +995,9 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-29T17:24:54Z",
+      "first_seen_at": "2026-12-29T18:17:52Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base guidance 90",
         "+5 contains a quantified figure",
@@ -1006,19 +1006,9 @@
       "sources": [
         {
           "title": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
-          "url": "https://www.tikr.com/blog/deutsche-bank-sees-anthropic-reaching-half-of-microsofts-share-of-global-it-spending-by-2028-thats-a-big-problem-for-microsoft?ref=yahoofinance&tlnk=yf-261229-9qc6jmq7&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T13:50:48Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
           "url": "https://finnhub.io/api/news?id=a8b7d9dcc09e21f3bffd84ed38fcc96e8832caec253e2b83d8901720b5609e99",
           "publisher": "Yahoo",
-          "role": "secondary",
+          "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T13:50:48Z",
           "form": null,
@@ -1040,7 +1030,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T17:24:54Z",
+      "first_seen_at": "2026-12-29T18:17:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1074,7 +1064,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T17:24:54Z",
+      "first_seen_at": "2026-12-29T18:17:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1223,7 +1213,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T17:24:54Z",
+      "first_seen_at": "2026-12-29T18:17:52Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1268,7 +1258,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-29T17:24:54Z",
+      "first_seen_at": "2026-12-29T18:17:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1462,7 +1452,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T17:24:54Z",
+      "first_seen_at": "2026-12-29T18:17:52Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1508,7 +1498,7 @@
       "published_at": "2026-12-28T19:02:00Z",
       "first_seen_at": "2026-12-28T19:16:11Z",
       "is_new": false,
-      "cluster_size": 5,
+      "cluster_size": 6,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers"
@@ -1563,6 +1553,16 @@
           "published_at": "2026-12-29T16:18:27Z",
           "form": null,
           "accession": null
+        },
+        {
+          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRV9QdHFxbFhXcGw4cmZqOVc3VFk0N3dvaVRqY1FBelgwOWcwX1NOVXk3UnZGT2thUDVuYURZZXZFeEVxRFY4R0RWdUFRRzVzbnZhdjZuV1h4b0dwTGlsSTI1dzVmRWtYNUFISmE1M2d2M2VPcDNVc0xIVU1LLVpreVZtck9kMUZGWV90U093Y3UtaFhaQ2NVVlJLcEFfNUhoYllWN3RiUFFNVm16blgxWmt1TUZiTVhGV0pEMUs0UkY3Ri00NUlsWUxEVFZkZjhJY2VJckZpVU42UQ?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1580,7 +1580,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-29T17:24:54Z",
+      "first_seen_at": "2026-12-29T18:17:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2103,6 +2103,39 @@
           "published_at": "2026-12-09T02:08:35Z",
           "form": "10-Q",
           "accession": "0001734722-26-000058"
+        }
+      ]
+    },
+    {
+      "id": "76b1f5826b13",
+      "ticker": "RGTI",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
+      "what_happened": "CEO Subodh Kulkarni said Rigetti believes it is the only company to have delivered quantum processing units (QPUs) to national laboratories in the U.S., U.K. and India",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T17:23:03Z",
+      "first_seen_at": "2026-12-29T18:17:52Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
+          "url": "https://stocktwits.com/news-articles/markets/equity/rigetti-hits-major-quantum-computing-milestone-in-india-what-investors-need-to-know/cNdw6cuRafT?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T17:23:03Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
