@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T11:48:20Z",
+  "generated_at": "2026-12-29T12:34:05Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T11:48:20Z"
+    "end": "2026-12-29T12:34:05Z"
   },
   "source_health": [
     {
@@ -16,30 +16,26 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 64,
+      "items_fetched": 70,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 236,
+      "items_fetched": 239,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 644,
+      "items_fetched": 663,
       "errors": []
     },
     {
       "source": "gemini",
       "status": "partial",
-      "items_fetched": 2,
+      "items_fetched": 3,
       "errors": [
-        "http 503 after 4 retries: NVDA",
-        "http 503 after 4 retries: IBM",
-        "http 503 after 4 retries: NVDA",
-        "http 503 after 4 retries: NVDA",
         "http 429 after 4 retries: NVDA"
       ]
     }
@@ -903,6 +899,85 @@
       ]
     },
     {
+      "id": "fd60c9bfb84c",
+      "ticker": "MSFT",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
+      "what_happened": "Key TakeawaysMicrosoft (MSFT) and Kroger (KR) were named in a White House fact sheet accompanying President Trump’s December 24 memorandum on white-collar offshoring. Cognizant (CTSH) and Infosys (INFY) generated approximately 75% and 55% of their September-quarter revenue from North America, respectively",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T11:51:00Z",
+      "first_seen_at": "2026-12-29T12:34:05Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base officer_director_change 55",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
+          "url": "https://www.tikr.com/blog/trump-moves-to-stop-the-corporate-offshoring-of-white-collar-jobs-microsoft-is-already-under-scrutiny?ref=yahoofinance&tlnk=yf-261229-m4wvcc69&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:51:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
+          "url": "https://finnhub.io/api/news?id=568191f91f033f295339e2b82767eb30d63b5fd44b0ea42b818b2c645dddf4e9",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:51:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "11d396f0f516",
+      "ticker": "NVDA",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right",
+      "what_happened": "Key TakeawaysNvidia (NVDA) faces tighter AI chip export restrictions, although its $130 billion quarterly revenue guidance already excludes Chinese data center compute sales. Advanced Micro Devices (AMD) grew its third-quarter data center revenue by 97%, while Qualcomm (QCOM) generated 42% of its fiscal 2026 revenue from customers and licensees headquartered in China and Hong Kong",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T11:20:26Z",
+      "first_seen_at": "2026-12-29T12:34:05Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right",
+          "url": "https://www.tikr.com/blog/chip-curbs-will-trigger-a-trade-war-per-brad-gerstner-nvidia-loses-twice-if-hes-right?ref=yahoofinance&tlnk=yf-261229-p8h7g9x6&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:20:26Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "f4894edcd8b2",
       "ticker": "IONQ",
       "event_type": "M&A / Contract",
@@ -916,7 +991,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T11:48:20Z",
+      "first_seen_at": "2026-12-29T12:34:05Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -955,10 +1030,13 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
-      "what_happened": "Investing.com -- Starting Friday, Amazon can tap a loan of up to $80 billion to help pay for the machines behind its artificial intelligence push",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "Starting Friday, Amazon can tap a loan of up to $80 billion under a purported chip loan deal with Nvidia. The capital will help Amazon pay for the machines powering its artificial intelligence initiatives.",
+      "key_numbers": [
+        "$80B",
+        "up to $80 billion"
+      ],
+      "why_it_matters": "This financing structure facilitates significant capital deployment for a major cloud provider to acquire artificial intelligence hardware.",
+      "summary_method": "gemini",
       "published_at": "2026-12-28T22:42:32Z",
       "first_seen_at": "2026-12-28T22:59:37Z",
       "is_new": true,
@@ -1000,10 +1078,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
-      "what_happened": "Michael Dell was 18 when his parents flew to Austin to make him stop selling computers from his dorm. The Economist just named him its CEO of the year.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
+      "what_happened": "The Economist named Michael Dell its CEO of the Year. Dell initially started selling computers in 1983 at age 18 to compete with IBM, and now generates significantly higher sales than IBM.",
+      "key_numbers": [
+        "3 Times as Much"
+      ],
+      "why_it_matters": "Dell's reported sales scale relative to IBM highlights long-term competitive dynamics in the computer hardware market.",
+      "summary_method": "gemini",
       "published_at": "2026-12-28T22:23:00Z",
       "first_seen_at": "2026-12-28T22:59:37Z",
       "is_new": true,
@@ -1070,7 +1150,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T11:48:20Z",
+      "first_seen_at": "2026-12-29T12:34:05Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1115,7 +1195,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-29T11:48:20Z",
+      "first_seen_at": "2026-12-29T12:34:05Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1290,7 +1370,7 @@
       "published_at": "2026-12-28T13:00:00Z",
       "first_seen_at": "2026-12-28T13:50:25Z",
       "is_new": false,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base major_contract 70",
         "+5 contains a quantified figure",
@@ -1302,6 +1382,16 @@
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSzN4OV93M0NqOW1aQ1N0MnIyNnZFMWpBcVVubmVaTnRmMTZKRUY0RmZ4aFoxM0dXRy1jVXlSY09ROWVEOWJrSGgxR2ZhN1ZCTUQxWGNYWk9QNUx0M0hqanFERU1tTU9LUHQ5LXI1Z3NoN3JYYmR5RWYxNWNQaTFhZnQtTHZYc25FakQwWWFJajczZHE5Qk8wUUlzYkVfanptRHRCSlBzaF9JVXd3a0ZfcnI2VG5YZ0tkemZ1ZERXWDNfQ09uMVN1QlNLN3h4TmNmUWR3LTE4d0lXc1hLeUdjb2owWVhxVjA?oc=5",
           "publisher": "Washington Technology",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T13:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzR1Q1NQcjM0OHZSV3lfeFVVNzAwLXNBNllVa05OOW9QUnpBUG85XzIwb20yNVh0MUE3M05BdEIxSnNPNllXdXdrdkp1OTFjd0dLN3N3R2Mza05ad09BRG1QdFhiZGNvWkhTNzQ5OHlGR08wbFpBOUNHZjExNVFhZ1FJV1R2SU9QcjJkMU5DdG42bDNvNVhfQlFZT3daUEpPTUk2OVR4RDRmT0tBV2dxT0s2M0NEc0ttU3lPcXVLVktZV21lYV9aNg?oc=5",
+          "publisher": "Washington Technology",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T13:00:00Z",
           "form": null,
@@ -1498,7 +1588,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-29T11:48:20Z",
+      "first_seen_at": "2026-12-29T12:34:05Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1668,43 +1758,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-27T16:38:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "c8904430b589",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival",
-      "what_happened": "Key TakeawaysNvidia CEO Jensen Huang says Nvidia will be “a frontier AI model company,” putting it on the same turf as OpenAI, Anthropic, Alphabet’s Google and SpaceX’s xAI. SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, about a third of Nvidia’s expected sales next fiscal year",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-27T15:51:26Z",
-      "first_seen_at": "2026-12-29T11:48:20Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival",
-          "url": "https://finnhub.io/api/news?id=d9a6f99cea74b84e6322e05243dc7181d21b7b275eb1b2888f7c4de6cab73efc",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T15:51:26Z",
           "form": null,
           "accession": null
         }
@@ -1932,10 +1985,10 @@
       "materiality": 45,
       "tier": "Medium",
       "headline": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs",
-      "what_happened": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs.",
+      "what_happened": "Broadcom CEO Hock Tan stated that custom AI chips are taking market share from GPUs.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "A shift in demand from GPUs to custom AI chips could impact revenue trajectories and market positioning across the semiconductor industry.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T10:03:41Z",
       "first_seen_at": "2026-12-29T11:48:20Z",
       "is_new": true,
@@ -2023,33 +2076,75 @@
       ]
     },
     {
-      "id": "6fb30f879e78",
+      "id": "3d1d30368e75",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off",
-      "what_happened": "Microsoft CEO Satya Nadella stated that he sometimes wonders if artificial intelligence will leave people better off.",
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Outsource Responsibility’",
+      "what_happened": "Microsoft CEO Satya Nadella warned AI peers that artificial intelligence progress must prioritize human well-being and accountability rather than solely chasing breakthroughs. He emphasized that technology companies cannot outsource their responsibility.",
       "key_numbers": [],
-      "why_it_matters": "Executive perspectives on the broader impacts of artificial intelligence are relevant to assessing leadership alignment with Microsoft's strategic focus on AI technology.",
+      "why_it_matters": "Nadella's statements underscore Microsoft's focus on responsible AI development and governance, which are key to managing regulatory and reputational risks.",
       "summary_method": "gemini",
-      "published_at": "2026-12-28T12:21:31Z",
-      "first_seen_at": "2026-12-28T12:41:03Z",
+      "published_at": "2026-12-28T02:51:29Z",
+      "first_seen_at": "2026-12-28T11:51:51Z",
       "is_new": false,
-      "cluster_size": 1,
+      "cluster_size": 5,
       "score_breakdown": [
-        "base executive_statement 45"
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off - Quartz",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVpFa3A4bnRxZ3B5U3o1ZWt5ZTZkM2R1dWpkQ1EtVllkejdBdUZUU2Q3Wl81Qnp5X0VxWEk1dlp1RmduYkxUcnZBbU9rT01XUEdjTWdyelZnSWhEZ3hEUXZIRlRZbDlsRWNIWlAyR1hXNVBfT0E?oc=5",
-          "publisher": "Quartz",
+          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Outsource Responsibility’",
+          "url": "https://finnhub.io/api/news?id=41da3b900d7dc44f2ed8b55aa31449411e649d298ec615f5c2b27c0c1069d505",
+          "publisher": "Benzinga",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-28T12:21:31Z",
+          "published_at": "2026-12-28T02:51:29Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5",
+          "publisher": "Benzinga",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T06:51:29Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXp4bWl4LU1URHgxMHgwejRUZW0xaXJqdlI4VlZtWm9DRlVEUWthQnJqc3Q1SVAyb0REaHRXSjBpQ2dxa3ViaVhlMmpTLTdTaUxpclRlTFFnejl4Tl85U2NjOXlRamFBWnBDajJ1dUU5aV95YnBWLXlsVEZvQ1pQMFIzejM5dmt2VzlOT01TNEVLSG5MUTdLdTdzSjFZYUV5V2plcUFfOXZPQm1PZU9GMTI3N0VRcEk1b1pKbg?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-warns-113853010.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks",
+          "url": "https://finnhub.io/api/news?id=67c9e8a37da8ffb2ad5b345740ff97f8d01429f6bd3d77224dd44ed85f2ef3aa",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:38:53Z",
           "form": null,
           "accession": null
         }
@@ -4362,44 +4457,34 @@
       ]
     },
     {
-      "id": "3d1d30368e75",
+      "id": "6fb30f879e78",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 35,
       "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Outsource Responsibility’",
-      "what_happened": "Microsoft CEO Satya Nadella warned AI peers that artificial intelligence progress must prioritize human well-being and accountability rather than solely chasing breakthroughs. He emphasized that technology companies cannot outsource their responsibility.",
+      "headline": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off",
+      "what_happened": "Microsoft CEO Satya Nadella stated that he sometimes wonders if artificial intelligence will leave people better off.",
       "key_numbers": [],
-      "why_it_matters": "Nadella's statements underscore Microsoft's focus on responsible AI development and governance, which are key to managing regulatory and reputational risks.",
+      "why_it_matters": "Executive perspectives on the broader impacts of artificial intelligence are relevant to assessing leadership alignment with Microsoft's strategic focus on AI technology.",
       "summary_method": "gemini",
-      "published_at": "2026-12-28T02:51:29Z",
-      "first_seen_at": "2026-12-28T11:51:51Z",
+      "published_at": "2026-12-28T12:21:31Z",
+      "first_seen_at": "2026-12-28T12:41:03Z",
       "is_new": false,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
         "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Outsource Responsibility’",
-          "url": "https://finnhub.io/api/news?id=41da3b900d7dc44f2ed8b55aa31449411e649d298ec615f5c2b27c0c1069d505",
-          "publisher": "Benzinga",
+          "title": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off - Quartz",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVpFa3A4bnRxZ3B5U3o1ZWt5ZTZkM2R1dWpkQ1EtVllkejdBdUZUU2Q3Wl81Qnp5X0VxWEk1dlp1RmduYkxUcnZBbU9rT01XUEdjTWdyelZnSWhEZ3hEUXZIRlRZbDlsRWNIWlAyR1hXNVBfT0E?oc=5",
+          "publisher": "Quartz",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-28T02:51:29Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5",
-          "publisher": "Benzinga",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T06:51:29Z",
+          "published_at": "2026-12-28T12:21:31Z",
           "form": null,
           "accession": null
         }
@@ -4502,40 +4587,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-27T17:27:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "1be5e414681d",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "EXCLUSIVE: Microsoft-Backed Chip CEO Says Yann LeCun Overestimates What It Takes to Cool Nvidia Chips in Space",
-      "what_happened": "Patrick Bowen, CEO of Microsoft-backed Neurophos, stated that Yann LeCun overestimates the weight required to cool Nvidia AI chips in space.",
-      "key_numbers": [],
-      "why_it_matters": "Cooling efficiency in space could impact the feasibility and operational costs of deploying Nvidia hardware for orbital AI applications.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-26T12:00:08Z",
-      "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says Yann LeCun Overestimates What It Takes to Cool Nvidia Chips in Space",
-          "url": "https://finnhub.io/api/news?id=809fc32e3f6d39ea30629b986e058a5246cba38d7bf989b4992237038ff14f6d",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-26T12:00:08Z",
           "form": null,
           "accession": null
         }
@@ -5385,6 +5436,40 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "1be5e414681d",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "EXCLUSIVE: Microsoft-Backed Chip CEO Says Yann LeCun Overestimates What It Takes to Cool Nvidia Chips in Space",
+      "what_happened": "Patrick Bowen, CEO of Microsoft-backed Neurophos, stated that Yann LeCun overestimates the weight required to cool Nvidia AI chips in space.",
+      "key_numbers": [],
+      "why_it_matters": "Cooling efficiency in space could impact the feasibility and operational costs of deploying Nvidia hardware for orbital AI applications.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-26T12:00:08Z",
+      "first_seen_at": "2026-12-28T11:51:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says Yann LeCun Overestimates What It Takes to Cool Nvidia Chips in Space",
+          "url": "https://finnhub.io/api/news?id=809fc32e3f6d39ea30629b986e058a5246cba38d7bf989b4992237038ff14f6d",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-26T12:00:08Z",
           "form": null,
           "accession": null
         }
