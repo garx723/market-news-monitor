@@ -1,42 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T00:55:28Z",
+  "generated_at": "2026-12-30T11:27:58Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T00:55:28Z"
+    "end": "2026-12-30T11:27:58Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 10,
+      "items_fetched": 8,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 79,
+      "items_fetched": 92,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 312,
+      "items_fetched": 308,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 933,
+      "items_fetched": 928,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 8,
       "errors": [
-        "http 429 after 4 retries: NVDA"
+        "timeout after 4 retries: PANW",
+        "http 429 after 4 retries: MSFT"
       ]
     }
   ],
@@ -47,7 +48,7 @@
       "event_type": "Guidance",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 100,
+      "materiality": 95,
       "tier": "Critical",
       "headline": "Rigetti Computing files 8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
       "what_happened": "Rigetti Computing announced the successful installation and customer acceptance of its 108-qubit Cepheus-class quantum computing system at C-DAC in India. Following the completion of customer acceptance, the company expects to recognize associated revenue in the fourth quarter of 2026 and reaffirmed its full-year 2026 revenue outlook.",
@@ -65,7 +66,7 @@
         "base guidance 90",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "clamped to 100"
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
@@ -948,6 +949,108 @@
       ]
     },
     {
+      "id": "384ccc3585da",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Cegeka named supplier on Antwerp framework Microsoft contract",
+      "what_happened": "Cegeka named supplier on Antwerp framework Microsoft contract.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T09:13:47Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Cegeka named supplier on Antwerp framework Microsoft contract - Telecompaper",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVhtX2ltbmxnd2hud1JibUVzQWN6NFNDSC1rWm5ZdHlOTDR5Q253UGpOcmttZG90NGtvWFYydFpBc2FPOXktb25VUnBBVGtoUVA0ZEVsNkNLcHh0Y1EzWWFnYUt5QWxUWThlQ19EMkJhSWMtX0xFTEdmWFk0TUZmMFRBVTc2TGJ5Ujd2emtxd0s2OU1WckVuYkxXNHpaVTZZd3NJZDZRMA?oc=5",
+          "publisher": "Telecompaper",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T09:13:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "b93aaf3db682",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation",
+      "what_happened": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T06:00:54Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation - TahawulTech.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcm5mRTdCQmN4dG1vQTI1SXI5aW1SenJvSk1qUVNUaVY3UnZfcWxWNF8wQW0zQmhCQl9mV0JmakdQMVl2bksyTkxsUGhBSnZDd0VOSkJ4S1FOc0hma3l4ZXB6amJRcTZUVGk1bFBYbldYcWI2Y0M0U3JMbFNrbVA0SnZCa3FVUXloTl8tQUNrMVRsTzJONHBuT0dCN1VRWDFEdWg3S05pZ2JfQTF3UjB3bTJIb0xXbEt6LWM5SmRSUjRqOFRUc0hlTA?oc=5",
+          "publisher": "TahawulTech.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T06:00:54Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "656cfd16c0d1",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
+      "what_happened": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within a single offensive security workflow. The move pushes Rapid7 deeper into AI security operations by bringing AI red teaming into a widely used community tool, which can influence how practitioners…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T02:11:09Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
+          "url": "https://finnhub.io/api/news?id=b93268a6e6eb29a1a66c218ebd9bd31f970bddb28e3e0b89dd95360e2425b542",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T02:11:09Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "d0408c0fcf25",
       "ticker": "IBM",
       "event_type": "M&A / Contract",
@@ -960,8 +1063,8 @@
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-29T23:43:00Z",
-      "first_seen_at": "2026-12-30T00:55:28Z",
+      "published_at": "2026-12-30T00:12:00Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -971,18 +1074,18 @@
       "sources": [
         {
           "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
-          "url": "https://finnhub.io/api/news?id=c06117c3e1399d43198688f262da36ac600c3553d0c02709608595a70dc5f6b0",
-          "publisher": "Yahoo",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ibm-collaborate-state-california-advance-001200034.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-29T23:43:00Z",
+          "published_at": "2026-12-30T00:12:00Z",
           "form": null,
           "accession": null
         },
         {
           "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ibm-collaborate-state-california-advance-001200034.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "url": "https://finnhub.io/api/news?id=6967a278d5fd8789c3878cd20a9d16dd4f11e88371230e3c53dbc3f031851f1a",
+          "publisher": "Yahoo",
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-30T00:12:00Z",
@@ -1005,9 +1108,9 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-30T00:55:28Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base guidance 90",
         "+5 contains a quantified figure",
@@ -1016,19 +1119,9 @@
       "sources": [
         {
           "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-          "url": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T23:07:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
           "url": "https://finnhub.io/api/news?id=4931dd9c512b7535eaac7af083d4c5edfd8f193a9325593891bef4558994b18e",
           "publisher": "Yahoo",
-          "role": "secondary",
+          "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T23:07:00Z",
           "form": null,
@@ -1089,12 +1182,14 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
-      "what_happened": "Key TakeawaysNvidia (NVDA) could face another leadership change in 2027, according to Deepwater Asset Management’s Gene Munster, although he expects Jensen Huang to remain CEO. Wall Street expects Nvidia’s normalized earnings per share to grow approximately 124% between fiscal 2027 and fiscal 2029",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
+      "what_happened": "According to Deepwater Asset Management's Gene Munster, a leadership change at Nvidia could be on the table in 2027, although he expects Jensen Huang to remain CEO.",
+      "key_numbers": [
+        "approximately 124% normalized earnings per share growth between fiscal 2027 and fiscal 2029"
+      ],
+      "why_it_matters": "Potential executive succession discussions alongside long-term earnings growth expectations impact Nvidia's strategic continuity and valuation outlook.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-30T00:55:28Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1124,12 +1219,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
-      "what_happened": "OpenAI buys Nvidia's chips, takes its investment money, and now eyes its customers. One benchmark flips depending on a single response-time limit, and that twist shows how much of Nvidia's stock price rests on a threat that may never arrive",
+      "what_happened": "OpenAI may soon compete with Nvidia as it plans to sell its own Jalapeno chip to Nvidia's customer base. OpenAI currently buys Nvidia's chips and accepts its investment funds while eyeing its market.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "OpenAI's move to sell chips directly to Nvidia's customers highlights a potential competitive threat to Nvidia's core business and market valuation.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-30T00:55:28Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1158,12 +1253,14 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
-      "what_happened": "Key Takeaways:Deutsche Bank forecasts $273 billion of Anthropic revenue in 2028.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
+      "what_happened": "Deutsche Bank projects that Anthropic could capture half of Microsoft's share of global IT spending by 2028. The bank forecasts $273 billion of revenue for Anthropic in 2028.",
+      "key_numbers": [
+        "$273 billion of Anthropic revenue in 2028"
+      ],
+      "why_it_matters": "Anthropic's projected growth poses a potential threat to Microsoft's market share in global IT spending.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-30T00:55:28Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1193,12 +1290,15 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
-      "what_happened": "Key TakeawaysMicrosoft (MSFT) and Kroger (KR) were named in a White House fact sheet accompanying President Trump’s December 24 memorandum on white-collar offshoring. Cognizant (CTSH) and Infosys (INFY) generated approximately 75% and 55% of their September-quarter revenue from North America, respectively",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
+      "what_happened": "Microsoft and Kroger were named in a White House fact sheet accompanying President Trump's December 24 memorandum on white-collar offshoring.",
+      "key_numbers": [
+        "approximately 75% of September-quarter revenue",
+        "55% of September-quarter revenue"
+      ],
+      "why_it_matters": "Inclusion in the White House fact sheet subjects Microsoft to potential regulatory scrutiny regarding its white-collar offshoring practices.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-30T00:55:28Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1330,50 +1430,6 @@
       ]
     },
     {
-      "id": "65f2838cd9b1",
-      "ticker": "ANET",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-      "what_happened": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T00:55:28Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-          "url": "https://www.tikr.com/blog/ai-agents-generate-up-to-450-more-traffic-than-humans-per-cisco-research-thats-great-news-for-cisco-and-arista?ref=yahoofinance&tlnk=yf-261229-vhh7pwjq&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T10:16:48Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-          "url": "https://finnhub.io/api/news?id=4c319d6ffd1cad2c5892c9e869c144c7155b925d16a5a71bc78e59425ec934cb",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T10:16:48Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "f4894edcd8b2",
       "ticker": "IONQ",
       "event_type": "M&A / Contract",
@@ -1384,10 +1440,10 @@
       "headline": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
       "what_happened": "Investing.com -- S&P Dow Jones Indices announced a sweeping reshuffle across its flagship equity benchmarks on Monday, highlighted by the addition of Axiom Solutions International Inc to the S&P 500. The incoming spin-off from existing constituent Flex Ltd (NASDAQ:FLEX)), expected to close on January 4, 2027, will replace Aptiv PLC (NYSE:APTV) prior to the market open that same day, before undergoing a Global…",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "IonQ's entry into the S&P MidCap 400 alters its equity benchmark classification for index-tracking institutional investors.",
+      "summary_method": "gemini",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-30T00:55:28Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1539,9 +1595,9 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-30T00:55:28Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base earnings 90",
         "+5 contains a quantified figure",
@@ -1551,58 +1607,11 @@
       "sources": [
         {
           "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-accelerating-202300864.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T20:23:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
           "url": "https://finnhub.io/api/news?id=24cb5d67da1bc5b2104b5999b2d39fd9520895b52bb8ea399161115798f45030",
           "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T20:23:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "5f4bd08f1a67",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
-      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, more than a third of the revenue analysts expect from Nvidia that year. Elon Musk argues AI’s biggest gains will come from better algorithms, so each chip SpaceX buys should do more over time and earn a better return",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-30T00:55:28Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
-          "url": "https://finnhub.io/api/news?id=3157cc5a41e08119a84ca242de1353241fc0da1dbeb68e007fa9bb37492d1e41",
-          "publisher": "Yahoo",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-28T18:50:24Z",
+          "published_at": "2026-12-28T20:23:00Z",
           "form": null,
           "accession": null
         }
@@ -2198,6 +2207,82 @@
       ]
     },
     {
+      "id": "227ea705c011",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
+      "what_happened": "Nvidia Corp. (NASDAQ:NVDA) chips were never the real lever over China, according to Futurum Group CEO Daniel Newman, who said access to advanced chipmaking equipment is what limits Beijing’s artificial intelligence ambitions. Chips Were Never the Lever In a post on X Tuesday, the tech analyst said China will seek to build its own chips whether the U.S. sells or bans Nvidia’s, but the real lever is “a Dutch company…",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T04:44:27Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
+          "url": "https://finnhub.io/api/news?id=c8ea3986e1ed7e8c3cdeb88c8a3d877c882a8c3c57ccabafe86259abec766540",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T04:44:27Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "9ad40ef17737",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027",
+      "what_happened": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T21:19:12Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027 - Inven Global",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUFc1UnlsNlVDeUV0enZLVEhKanFfdXV5OFJ5T2thM21pZks2Q3J3MkV2eWR3Skx6TUFyU09fTWwwYTZudTkweVBsWUF4eUxoVGVMRHpYSGJwVjZkVURQcU5ONTBUTzhEeU1wcHQ1R25NelVzYWdhZjA4QnA5QVVvU040aUotYU5QRW83MHBhbFpDVVhCN1kwQ3pVQ2xNQ0VhMTM4RkUzZWp1YU5zVjZVVDllc0RUc0QzSU5QUm15eGxBZHlkUWVhUHgtSS1ET09PaEJR?oc=5",
+          "publisher": "Inven Global",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T21:19:12Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft AI CEO Mustafa Suleyman shares '15 predictions for AI in 2027', warns the year will see ‘AI dis - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPRlZGejRkUFBlRWdvNWFOUGFlTmk2TnEyUmhnOUJULUlUT3dndU5fem12NkoxTldDdVFWTUxCOHRiR1FuR080Q2wyVi14Ulh5OC1xeFlmQmtTQVVtSXJVSW5ma2RNMTVDMU13dDRPZzZ0b1QybjVRR0Y3MlR6TC1rODVybm5ZbXpRQXpqRHNFWWgtRUdybEtLY3VWcVZhQXFxYnN2V3lJRXFLb1Z0TUtocUFUaThFeWZqdGthQWlxVUJvZC1jandyMk1lbXE0ZnlqbUt2c0M1blA3eG9rZkc3VG5BVTJYY0poNGdqMkRPVTJMOWFza1dFQUpCVzVBWFNDenJsU2g4ZGU2Y1F5TTFhdUF4Z1NWVUJyWC1GYlNrdms3M2xlZDd4QVBnSkI5T243MHozeWdybnFseTlHQnVjRzg0T3BsaXg1T1Z5QkhmU21GWHBwRm5hVzkzNlhJYmlYY1JpM2RNVU5ENlJWcnVjY0tyMjA3QdIB-wJBVV95cUxOMzkyZDdvdXMybkszMnJjMlhzeFdab2VUTXdXQXVveFBtTE42djU1WlZwd3AyU2JFUllOT0JmVmxxc2ozaXhWS09xblZ3akdQOU9KZURKNXdxQjJwWDlwbTgyd0dWeXVqLWdUajRrc2NLYU1oSEN5VTVnOU54eDI0TnZOcXBDaGdyRDVDUVB2UFNleUdjNEFUZElXeENLLU44ak9LWThIOHBLNF9yMDZkbjNBZHctb2Etb1UzQmhpTHFuQWZ4dmZkZkRCRnNZTDdPQlNGVHk5M0lCS1VNWUVHWmY1Rm9XaHJDeTZsbnBkTWNIQ3FOV2YybHNwV1M5blIweXRIdWRnMVBRVV9XUU4ya3p2NU1kN3MtMWNfZlRGQl9jMXdUSVkyNF84Nk1lVWhjeGYwTmNHSWMyanZYVTBRNDJDbGxzUHpjRXIzbElpVmNzTzJ0VEc3aVNuYlp5cGtyc2V4RERoODlrdHFqSmQyNThJSmhfREVER3Bj?oc=5",
+          "publisher": "The Times of India",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T08:34:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "76b1f5826b13",
       "ticker": "RGTI",
       "event_type": "Executive Statement",
@@ -2206,14 +2291,14 @@
       "materiality": 45,
       "tier": "Medium",
       "headline": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
-      "what_happened": "CEO Subodh Kulkarni said Rigetti believes it is the only company to have delivered quantum processing units (QPUs) to national laboratories in the U.S., U.K. and India",
+      "what_happened": "CEO Subodh Kulkarni announced that Rigetti Computing believes it is the only company to have delivered quantum processing units to national laboratories in the U.S., U.K., and India.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "Achieving QPU deployments across national laboratories in multiple key global markets demonstrates Rigetti's competitive positioning and international technology adoption.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T00:55:28Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
       ],
@@ -2223,6 +2308,16 @@
           "url": "https://stocktwits.com/news-articles/markets/equity/rigetti-hits-major-quantum-computing-milestone-in-india-what-investors-need-to-know/cNdw6cuRafT?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T17:23:03Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
+          "url": "https://finnhub.io/api/news?id=fa7a62e67cd7184ee12ea2d720d0f8ac413d1f4d5b2c37ac8e088f7a669aee33",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T17:23:03Z",
           "form": null,
@@ -2274,33 +2369,45 @@
       ]
     },
     {
-      "id": "62d3596a728d",
-      "ticker": "AVGO",
+      "id": "65f2838cd9b1",
+      "ticker": "ANET",
       "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs",
-      "what_happened": "Broadcom CEO Hock Tan stated that custom AI chips are taking market share from GPUs.",
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+      "what_happened": "Cisco research found that AI agents use up to 450% more network traffic than humans on the same task. Arista's CFO stated that agent-driven networks operate at 70% to 80% utilization, compared to 30% to 40% previously.",
       "key_numbers": [],
-      "why_it_matters": "A shift in demand from GPUs to custom AI chips could impact revenue trajectories and market positioning across the semiconductor industry.",
+      "why_it_matters": "Higher network traffic and utilization driven by AI agents could increase structural demand for networking equipment and infrastructure.",
       "summary_method": "gemini",
-      "published_at": "2026-12-29T10:03:41Z",
-      "first_seen_at": "2026-12-29T11:48:20Z",
-      "is_new": false,
-      "cluster_size": 1,
+      "published_at": "2026-12-29T10:16:48Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
+      "is_new": true,
+      "cluster_size": 2,
       "score_breakdown": [
-        "base executive_statement 45"
+        "base executive_statement 45",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs - PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDRWVklzZml2SnF2eU1NUGhOX2R0UzFVNWY0SmpEaElEZHhfdFdtVnZoaHM0N0h2WVFTSWM4OGlWbVNYSEdySEVxOTBjM1FzWktqNlMwRUhDcEZ6QkNvLTdKTWY0MTVQVkpVYjVTeFVIY0dET3h1eTF5S0pWVW1Qajg3NHhqYjUycnViOU1rT1oweWFnemZCQzFXNUs?oc=5",
-          "publisher": "PrimeXBT",
+          "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+          "url": "https://www.tikr.com/blog/ai-agents-generate-up-to-450-more-traffic-than-humans-per-cisco-research-thats-great-news-for-cisco-and-arista?ref=yahoofinance&tlnk=yf-261229-vhh7pwjq&.tsrc=rss",
+          "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-29T10:03:41Z",
+          "published_at": "2026-12-29T10:16:48Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+          "url": "https://finnhub.io/api/news?id=4c319d6ffd1cad2c5892c9e869c144c7155b925d16a5a71bc78e59425ec934cb",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T10:16:48Z",
           "form": null,
           "accession": null
         }
@@ -2386,41 +2493,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T16:18:27Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "fd531baf36dd",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
-      "what_happened": "Singapore charged Megaspeed International on Monday with conspiring to illegally transfer nearly $162 million worth of servers containing Nvidia (NASDAQ:NVDA) chips between two local companies. Two months ago, Nvidia CEO Jensen Huang said his company had counted every GPU Megaspeed",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-30T00:55:28Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
-          "url": "https://finnhub.io/api/news?id=c40c4f2e1a3ff54ec55a1f348ab68798dcc019e41671d0a2ee3d6c7651c913f1",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T19:00:12Z",
           "form": null,
           "accession": null
         }
@@ -4812,6 +4884,84 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "62d3596a728d",
+      "ticker": "AVGO",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs",
+      "what_happened": "Broadcom CEO Hock Tan stated that custom AI chips are taking market share from GPUs.",
+      "key_numbers": [],
+      "why_it_matters": "A shift in demand from GPUs to custom AI chips could impact revenue trajectories and market positioning across the semiconductor industry.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-29T10:03:41Z",
+      "first_seen_at": "2026-12-29T11:48:20Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs - PrimeXBT",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDRWVklzZml2SnF2eU1NUGhOX2R0UzFVNWY0SmpEaElEZHhfdFdtVnZoaHM0N0h2WVFTSWM4OGlWbVNYSEdySEVxOTBjM1FzWktqNlMwRUhDcEZ6QkNvLTdKTWY0MTVQVkpVYjVTeFVIY0dET3h1eTF5S0pWVW1Qajg3NHhqYjUycnViOU1rT1oweWFnemZCQzFXNUs?oc=5",
+          "publisher": "PrimeXBT",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T10:03:41Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom CEO Says Custom Chips Are Stealing Share From Nvidia GPUs. Here Is What It Means for 2027 - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44WEo1aGpEM21VTkwyNDJzc3N3M2E0anlNWmVWTWhuZEtRU3ZEUmNLYm55d19rZTRpcTlUZWtLSWZtMVhnT1g4RkJndGxxdE1QclEtUHpOQjZtdVA4dlRHOFo1Q284SjhjbVJaRWljMGpyNHRiaXc?oc=5",
+          "publisher": "BigGo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T06:05:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "428f0a430fc9",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Nvidia CEO says 'we are the frontier' in AI, except for language",
+      "what_happened": "Nvidia's CEO stated that the company represents the frontier in artificial intelligence, with the exception of language.",
+      "key_numbers": [],
+      "why_it_matters": "The executive statement reflects Nvidia's perceived market leadership and competitive positioning across artificial intelligence domains outside of language processing.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-29T05:28:44Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO says 'we are the frontier' in AI, except for language - NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON0E0UGRjYWEwOFJfQ2E0QlVjMnNQdVhXUlVERE9hTkREakVXM1V3UVRXUHZXYXJVQzNtVFE0Q3Y1b3ktREh6R0g2T2doTG1CeW9ydXFqajVPVDhrUHVsRDl5TUJOclNsdGZRX0JfSW45MlB2OERTM25jemM0NWE0eThudDJJY3ozSmZfU0ctMGxlU3pJQkZyLTZ2MlNlSlgxeG5EcEs5UXpERWxWZTFVNEJxM2VNcXZCZ1VJS2IybDc?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T05:28:44Z",
           "form": null,
           "accession": null
         }
