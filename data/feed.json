@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T15:24:45Z",
+  "generated_at": "2026-12-30T16:25:44Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T15:24:45Z"
+    "end": "2026-12-30T16:25:44Z"
   },
   "source_health": [
     {
@@ -22,13 +22,13 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 326,
+      "items_fetched": 327,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1000,
+      "items_fetched": 1056,
       "errors": []
     },
     {
@@ -948,6 +948,77 @@
       ]
     },
     {
+      "id": "f9db21017a92",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
+      "what_happened": "Key TakeawaysThe Information argued Dec. 28 that Microsoft may have the strongest reason to buy CoreWeave, at an enterprise value near the cost of building its data centers",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T14:50:53Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
+          "url": "https://www.tikr.com/blog/coreweave-could-become-a-microsoft-takeover-target-near-build-cost-its-62-billion-of-debt-is-the-catch?ref=yahoofinance&tlnk=yf-261230-5ghpmqfj&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:50:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "506d042750cc",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
+      "what_happened": "Key TakeawaysThe Information argued Dec. 28 that Microsoft may have the strongest reason to buy CoreWeave, at an enterprise value near the cost of building its data centers",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T14:50:53Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
+          "url": "https://finnhub.io/api/news?id=ddda0a0569ffcaaca71629f02d3d5e1397eee8433ec3fc14d8aa7c49ee07dd64",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:50:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "2ab9c960bd17",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -961,7 +1032,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -972,8 +1043,8 @@
       "sources": [
         {
           "title": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
-          "url": "https://www.proactiveinvestors.com/companies/news/1104146/cathie-wood-s-ark-boosts-tsmc-stake-while-halving-nvidia-holding-1104146.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "url": "https://finnhub.io/api/news?id=128642efb6b528bc1376ecb6bda19e08aef6a5de77282ba4267ccf390e02d3f7",
+          "publisher": "Yahoo",
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T14:25:00Z",
@@ -992,13 +1063,16 @@
       "tier": "Medium",
       "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
       "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
-      "key_numbers": [],
+      "key_numbers": [
+        "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion…",
+        "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion…"
+      ],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:57:00Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 4,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -1012,6 +1086,36 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T13:57:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
+          "url": "https://finnhub.io/api/news?id=051974df724c8ce04d5f75552e73c85e76a1dbeffd912ead287d92518c9b9c01",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T13:57:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+          "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:18:46Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+          "url": "https://finnhub.io/api/news?id=367ded33d4c593f4bf7fd475e72477047af33017e344f3df129ab3cc70e5c5ef",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:18:46Z",
           "form": null,
           "accession": null
         }
@@ -1031,7 +1135,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1067,7 +1171,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1170,7 +1274,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1204,7 +1308,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1248,7 +1352,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1327,7 +1431,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1460,6 +1564,60 @@
       ]
     },
     {
+      "id": "87db0090f00a",
+      "ticker": "CRWD",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
+      "what_happened": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T15:18:00Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
+      "is_new": true,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEpKNTVtMXUtaUlsRXh5ZGJwTjdwU2FPa0R2Y1lsdmF2ZFZzZHRWLTRKZ0t0anNLS3ZpbWZTbWZsbks3ZElLVUdFbzVWamt4UGNSR2hqZ2hDY3JPYnJicndzQjFWTldHbk55ZjlfbGlxYjFvMC11NTMta2RuWTNKbEJ0d3F0YlphVG9nOG95UzB5N1hzOUZITlB6RVBTeFRhU2pXWlE5QkVSZk5rNXc5T1FJUjkxbkQ1SnJsOWV2WEgtNm8ySFR6eTVfUVYxS2NQazVuUjVCXzZKcUoxcFh1Mm5leGZZQQ?oc=5",
+          "publisher": "24/7 Wall St.",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:18:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVRpZG1iLW1fMklhRGJyWnZ3N1J4NWVmX1l4QmtOd1M0TUtycGRYUy1uZlU5NHdudU9BRHFWNGtiMklUSU1VNUl3T0p5UVp0V3oydFBoekxyR01uYU9MSW9NQVQ1dWtqbUlOWUtTdDhSQ3BGV1JpSFlkM0JQVl84UFl6UUNqRWdvcFNCVWlmRXdQMExQUWlPY003X252S24yd3lR?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:18:16Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRVpHalFrRTN1Mm9CYWtubTNsSXZDUjc1dWYweUl0dDcwV1d3RnQ5SkVoeTUtNDdGWElNdXZTd0dKU3hvek9TYVB3S1pwdEdnQjN6OTRuTXc4Mjg2WFNBa1ozMXhrb2RhcjFwbmtxT1VnWVFwc0RCQ1Vza2hzbXFSQ25iT1ZEazdkNkNkX1hIVm5wR2ticjNNZEtocHMxeVNhUlJCeEhBeEVGZUJONVltNnh2RVlmRlBFU0g4TGFJdDJqM2pOOG1UajdVRFdEWWVnUTc0LTY5T3FfRzc0b3QyMUVGdGVmZkM3U3V6am5nR1dlYUxBVDA4UHZ5RS1mYzg0UWh1MnFrWnBySUlISzgwcWFPUjB2MmhZdjNHcA?oc=5",
+          "publisher": "The Globe and Mail",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:28:39Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "82859f0f0cbd",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -1473,7 +1631,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1508,7 +1666,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1544,7 +1702,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1579,7 +1737,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1731,7 +1889,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2308,39 +2466,6 @@
       ]
     },
     {
-      "id": "87db0090f00a",
-      "ticker": "CRWD",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
-      "what_happened": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T15:18:00Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEpKNTVtMXUtaUlsRXh5ZGJwTjdwU2FPa0R2Y1lsdmF2ZFZzZHRWLTRKZ0t0anNLS3ZpbWZTbWZsbks3ZElLVUdFbzVWamt4UGNSR2hqZ2hDY3JPYnJicndzQjFWTldHbk55ZjlfbGlxYjFvMC11NTMta2RuWTNKbEJ0d3F0YlphVG9nOG95UzB5N1hzOUZITlB6RVBTeFRhU2pXWlE5QkVSZk5rNXc5T1FJUjkxbkQ1SnJsOWV2WEgtNm8ySFR6eTVfUVYxS2NQazVuUjVCXzZKcUoxcFh1Mm5leGZZQQ?oc=5",
-          "publisher": "24/7 Wall St.",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T15:18:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "904024100f5f",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -2387,7 +2512,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2463,7 +2588,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2506,7 +2631,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T15:24:45Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
