@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:17:51Z",
+  "generated_at": "2026-12-30T22:57:46Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-30T22:17:51Z"
+    "end": "2026-12-30T22:57:46Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 95,
+      "items_fetched": 94,
       "errors": []
     },
     {
@@ -28,7 +28,7 @@
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1159,
+      "items_fetched": 1161,
       "errors": []
     },
     {
@@ -1031,7 +1031,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1138,7 +1138,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1250,7 +1250,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1286,7 +1286,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1389,7 +1389,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1423,7 +1423,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1467,7 +1467,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1722,7 +1722,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1793,7 +1793,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1828,7 +1828,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1864,7 +1864,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1899,7 +1899,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2051,7 +2051,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2366,91 +2366,6 @@
       ]
     },
     {
-      "id": "2f5778484a9c",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide",
-      "what_happened": "Palantir faces a February earnings test as its contract growth slows and investor camps divide.",
-      "key_numbers": [],
-      "why_it_matters": "The upcoming earnings test and slowing contract growth serve as key indicators of the company's near-term growth trajectory and market sentiment.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-27T22:53:00Z",
-      "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide - Foreign Policy Journal",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGo0aWNVRWJ4bGxQbmZCRGVodnE0RE9JWTduUktnRzhnakVmcjJPcHdkNGtiM2tEY2h5ZnBKcC1lYUJDVm5uVllLbzJQb2JXRHZLQ2JxcXotSVFtS2RDdmlqVXhkZDlTWm16OVhqRGl6ZHY0WnRHZ2VqMnhBNDNFYjZ5TFdxREFoYkxXWlhtVTlhMlpDb0J5UzNGeXJQbVZzYW1sS0dXT0FkWFE0MFFYd0FDN2lfNEhDb0dKZ25ibm1WbVJ2LXVzTkwtXy1FN1A2T1ZjWFlRVWR1SFhwZDNDekNrZU5URU4xaVln?oc=5",
-          "publisher": "Foreign Policy Journal",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T22:53:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "32537e053be3",
-      "ticker": "MSFT",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
-      "what_happened": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion.",
-      "key_numbers": [
-        "$2 billion",
-        "10.5 billion",
-        "21 billion"
-      ],
-      "why_it_matters": "The comparison highlights Microsoft stock's substantial long-term equity appreciation relative to major sports asset investments since 2014.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-27T22:23:00Z",
-      "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
-          "url": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T22:23:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
-          "url": "https://finnhub.io/api/news?id=1ce791995e2c43850045d7460e36f0c1d7306975d30102dd73ac5dc98dcd58ab",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-27T22:23:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "8b149223af8f",
       "ticker": "CRWD",
       "event_type": "Executive Change",
@@ -2675,7 +2590,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2708,7 +2623,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2904,6 +2819,91 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2f5778484a9c",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide",
+      "what_happened": "Palantir faces a February earnings test as its contract growth slows and investor camps divide.",
+      "key_numbers": [],
+      "why_it_matters": "The upcoming earnings test and slowing contract growth serve as key indicators of the company's near-term growth trajectory and market sentiment.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-27T22:53:00Z",
+      "first_seen_at": "2026-12-28T11:51:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide - Foreign Policy Journal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGo0aWNVRWJ4bGxQbmZCRGVodnE0RE9JWTduUktnRzhnakVmcjJPcHdkNGtiM2tEY2h5ZnBKcC1lYUJDVm5uVllLbzJQb2JXRHZLQ2JxcXotSVFtS2RDdmlqVXhkZDlTWm16OVhqRGl6ZHY0WnRHZ2VqMnhBNDNFYjZ5TFdxREFoYkxXWlhtVTlhMlpDb0J5UzNGeXJQbVZzYW1sS0dXT0FkWFE0MFFYd0FDN2lfNEhDb0dKZ25ibm1WbVJ2LXVzTkwtXy1FN1A2T1ZjWFlRVWR1SFhwZDNDekNrZU5URU4xaVln?oc=5",
+          "publisher": "Foreign Policy Journal",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T22:53:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "32537e053be3",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+      "what_happened": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion.",
+      "key_numbers": [
+        "$2 billion",
+        "10.5 billion",
+        "21 billion"
+      ],
+      "why_it_matters": "The comparison highlights Microsoft stock's substantial long-term equity appreciation relative to major sports asset investments since 2014.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-27T22:23:00Z",
+      "first_seen_at": "2026-12-28T11:51:51Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+          "url": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T22:23:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+          "url": "https://finnhub.io/api/news?id=1ce791995e2c43850045d7460e36f0c1d7306975d30102dd73ac5dc98dcd58ab",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-27T22:23:00Z",
           "form": null,
           "accession": null
         }
@@ -5343,7 +5343,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T22:17:51Z",
+      "first_seen_at": "2026-12-30T22:57:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
