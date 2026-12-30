@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T11:27:58Z",
+  "generated_at": "2026-12-30T12:16:07Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T11:27:58Z"
+    "end": "2026-12-30T12:16:07Z"
   },
   "source_health": [
     {
@@ -16,28 +16,28 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 92,
+      "items_fetched": 91,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 308,
+      "items_fetched": 310,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 928,
+      "items_fetched": 941,
       "errors": []
     },
     {
       "source": "gemini",
       "status": "partial",
-      "items_fetched": 8,
+      "items_fetched": 2,
       "errors": [
-        "timeout after 4 retries: PANW",
-        "http 429 after 4 retries: MSFT"
+        "timeout after 4 retries: IBM",
+        "http 429 after 4 retries: PANW"
       ]
     }
   ],
@@ -957,10 +957,10 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Cegeka named supplier on Antwerp framework Microsoft contract",
-      "what_happened": "Cegeka named supplier on Antwerp framework Microsoft contract.",
+      "what_happened": "Cegeka was named as a supplier on an Antwerp framework contract for Microsoft.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The selection establishes Cegeka as a partner supplying Microsoft services under the Antwerp framework contract.",
+      "summary_method": "gemini",
       "published_at": "2026-12-30T09:13:47Z",
       "first_seen_at": "2026-12-30T11:27:58Z",
       "is_new": true,
@@ -1030,7 +1030,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
+      "first_seen_at": "2026-12-30T12:16:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1064,7 +1064,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
+      "first_seen_at": "2026-12-30T12:16:07Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1108,7 +1108,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
+      "first_seen_at": "2026-12-30T12:16:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1182,14 +1182,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
-      "what_happened": "According to Deepwater Asset Management's Gene Munster, a leadership change at Nvidia could be on the table in 2027, although he expects Jensen Huang to remain CEO.",
-      "key_numbers": [
-        "approximately 124% normalized earnings per share growth between fiscal 2027 and fiscal 2029"
-      ],
-      "why_it_matters": "Potential executive succession discussions alongside long-term earnings growth expectations impact Nvidia's strategic continuity and valuation outlook.",
-      "summary_method": "gemini",
+      "what_happened": "Key TakeawaysNvidia (NVDA) could face another leadership change in 2027, according to Deepwater Asset Management’s Gene Munster, although he expects Jensen Huang to remain CEO. Wall Street expects Nvidia’s normalized earnings per share to grow approximately 124% between fiscal 2027 and fiscal 2029",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
+      "first_seen_at": "2026-12-30T12:16:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1219,12 +1217,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
-      "what_happened": "OpenAI may soon compete with Nvidia as it plans to sell its own Jalapeno chip to Nvidia's customer base. OpenAI currently buys Nvidia's chips and accepts its investment funds while eyeing its market.",
+      "what_happened": "OpenAI buys Nvidia's chips, takes its investment money, and now eyes its customers. One benchmark flips depending on a single response-time limit, and that twist shows how much of Nvidia's stock price rests on a threat that may never arrive",
       "key_numbers": [],
-      "why_it_matters": "OpenAI's move to sell chips directly to Nvidia's customers highlights a potential competitive threat to Nvidia's core business and market valuation.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
+      "first_seen_at": "2026-12-30T12:16:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1253,14 +1251,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
-      "what_happened": "Deutsche Bank projects that Anthropic could capture half of Microsoft's share of global IT spending by 2028. The bank forecasts $273 billion of revenue for Anthropic in 2028.",
-      "key_numbers": [
-        "$273 billion of Anthropic revenue in 2028"
-      ],
-      "why_it_matters": "Anthropic's projected growth poses a potential threat to Microsoft's market share in global IT spending.",
-      "summary_method": "gemini",
+      "what_happened": "Key Takeaways:Deutsche Bank forecasts $273 billion of Anthropic revenue in 2028.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
+      "first_seen_at": "2026-12-30T12:16:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1276,43 +1272,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T13:50:48Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "fd60c9bfb84c",
-      "ticker": "MSFT",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
-      "what_happened": "Microsoft and Kroger were named in a White House fact sheet accompanying President Trump's December 24 memorandum on white-collar offshoring.",
-      "key_numbers": [
-        "approximately 75% of September-quarter revenue",
-        "55% of September-quarter revenue"
-      ],
-      "why_it_matters": "Inclusion in the White House fact sheet subjects Microsoft to potential regulatory scrutiny regarding its white-collar offshoring practices.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base officer_director_change 55",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
-          "url": "https://finnhub.io/api/news?id=568191f91f033f295339e2b82767eb30d63b5fd44b0ea42b818b2c645dddf4e9",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T11:51:00Z",
           "form": null,
           "accession": null
         }
@@ -1430,6 +1389,41 @@
       ]
     },
     {
+      "id": "fd60c9bfb84c",
+      "ticker": "MSFT",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
+      "what_happened": "Key TakeawaysMicrosoft (MSFT) and Kroger (KR) were named in a White House fact sheet accompanying President Trump’s December 24 memorandum on white-collar offshoring. Cognizant (CTSH) and Infosys (INFY) generated approximately 75% and 55% of their September-quarter revenue from North America, respectively",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T11:51:00Z",
+      "first_seen_at": "2026-12-30T12:16:07Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base officer_director_change 55",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
+          "url": "https://finnhub.io/api/news?id=568191f91f033f295339e2b82767eb30d63b5fd44b0ea42b818b2c645dddf4e9",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:51:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "f4894edcd8b2",
       "ticker": "IONQ",
       "event_type": "M&A / Contract",
@@ -1440,10 +1434,10 @@
       "headline": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
       "what_happened": "Investing.com -- S&P Dow Jones Indices announced a sweeping reshuffle across its flagship equity benchmarks on Monday, highlighted by the addition of Axiom Solutions International Inc to the S&P 500. The incoming spin-off from existing constituent Flex Ltd (NASDAQ:FLEX)), expected to close on January 4, 2027, will replace Aptiv PLC (NYSE:APTV) prior to the market open that same day, before undergoing a Global…",
       "key_numbers": [],
-      "why_it_matters": "IonQ's entry into the S&P MidCap 400 alters its equity benchmark classification for index-tracking institutional investors.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
+      "first_seen_at": "2026-12-30T12:16:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1595,7 +1589,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
+      "first_seen_at": "2026-12-30T12:16:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2220,7 +2214,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
+      "first_seen_at": "2026-12-30T12:16:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2250,8 +2244,8 @@
       "headline": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027",
       "what_happened": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "Public statements from Microsoft AI leadership regarding rapid advancements in artificial intelligence highlight the long-term technological vision and expectations driving the company's AI strategy.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T21:19:12Z",
       "first_seen_at": "2026-12-30T11:27:58Z",
       "is_new": true,
@@ -2291,12 +2285,12 @@
       "materiality": 45,
       "tier": "Medium",
       "headline": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
-      "what_happened": "CEO Subodh Kulkarni announced that Rigetti Computing believes it is the only company to have delivered quantum processing units to national laboratories in the U.S., U.K., and India.",
+      "what_happened": "CEO Subodh Kulkarni said Rigetti believes it is the only company to have delivered quantum processing units (QPUs) to national laboratories in the U.S., U.K. and India",
       "key_numbers": [],
-      "why_it_matters": "Achieving QPU deployments across national laboratories in multiple key global markets demonstrates Rigetti's competitive positioning and international technology adoption.",
-      "summary_method": "gemini",
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
+      "first_seen_at": "2026-12-30T12:16:07Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2377,12 +2371,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-      "what_happened": "Cisco research found that AI agents use up to 450% more network traffic than humans on the same task. Arista's CFO stated that agent-driven networks operate at 70% to 80% utilization, compared to 30% to 40% previously.",
+      "what_happened": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%",
       "key_numbers": [],
-      "why_it_matters": "Higher network traffic and utilization driven by AI agents could increase structural demand for networking equipment and infrastructure.",
-      "summary_method": "gemini",
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
+      "first_seen_at": "2026-12-30T12:16:07Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
