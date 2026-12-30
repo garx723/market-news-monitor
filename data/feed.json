@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T12:16:07Z",
+  "generated_at": "2026-12-30T13:23:53Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T12:16:07Z"
+    "end": "2026-12-30T13:23:53Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 91,
+      "items_fetched": 95,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 310,
+      "items_fetched": 314,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 941,
+      "items_fetched": 947,
       "errors": []
     },
     {
@@ -36,8 +36,7 @@
       "status": "partial",
       "items_fetched": 2,
       "errors": [
-        "timeout after 4 retries: IBM",
-        "http 429 after 4 retries: PANW"
+        "http 429 after 4 retries: IONQ"
       ]
     }
   ],
@@ -991,10 +990,10 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation",
-      "what_happened": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation.",
+      "what_happened": "IBM and Mashreq have expanded their long-standing technology partnership to advance banking modernisation.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The expanded agreement reflects IBM's ability to retain and grow enterprise technology contracts within the financial services industry.",
+      "summary_method": "gemini",
       "published_at": "2026-12-30T06:00:54Z",
       "first_seen_at": "2026-12-30T11:27:58Z",
       "is_new": true,
@@ -1030,7 +1029,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-30T12:16:07Z",
+      "first_seen_at": "2026-12-30T13:23:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1064,7 +1063,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T12:16:07Z",
+      "first_seen_at": "2026-12-30T13:23:53Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1108,7 +1107,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-30T12:16:07Z",
+      "first_seen_at": "2026-12-30T13:23:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1187,7 +1186,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-30T12:16:07Z",
+      "first_seen_at": "2026-12-30T13:23:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1222,7 +1221,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-30T12:16:07Z",
+      "first_seen_at": "2026-12-30T13:23:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1256,7 +1255,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-30T12:16:07Z",
+      "first_seen_at": "2026-12-30T13:23:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1402,7 +1401,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-30T12:16:07Z",
+      "first_seen_at": "2026-12-30T13:23:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1437,7 +1436,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-30T12:16:07Z",
+      "first_seen_at": "2026-12-30T13:23:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1584,12 +1583,15 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-      "what_happened": "Palo Alto Networks’ (PANW) accelerating sales growth could push the stock higher in 2027 as businesses give artificial intelligence (AI) agents more responsibility. AI agent traffic across its network platform jumped ninefold, and Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion, per the enterprise cybersecurity leader’s Q1 FY2027 earnings report.",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
+      "what_happened": "Palo Alto Networks reported its Q1 FY2027 earnings report, showing accelerated sales growth as businesses expand artificial intelligence agent usage. AI agent traffic across its network platform jumped ninefold during the period.",
+      "key_numbers": [
+        "$3.44 billion",
+        "39% year-over-year"
+      ],
+      "why_it_matters": "Accelerating revenue growth demonstrates Palo Alto Networks' ability to monetize expanding cybersecurity requirements as enterprises give AI agents greater system access.",
+      "summary_method": "gemini",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-30T12:16:07Z",
+      "first_seen_at": "2026-12-30T13:23:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2214,7 +2216,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-30T12:16:07Z",
+      "first_seen_at": "2026-12-30T13:23:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2290,7 +2292,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T12:16:07Z",
+      "first_seen_at": "2026-12-30T13:23:53Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2320,49 +2322,6 @@
       ]
     },
     {
-      "id": "ce17241e547a",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-      "what_happened": "Chris Miglino, CEO of cloud provider Axe Compute, stated that some customers have started asking for alternatives to Nvidia chips. He noted that while demand has historically been concentrated entirely on Nvidia, clients are beginning to request additional options.",
-      "key_numbers": [],
-      "why_it_matters": "Customer inquiries for alternative chips at cloud providers may indicate potential long-term risks to Nvidia's dominance in the AI hardware market.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-29T13:03:23Z",
-      "first_seen_at": "2026-12-29T13:41:53Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64473379/nvidia-ai-chip-alternatives-axe?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T13:03:23Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-          "url": "https://finnhub.io/api/news?id=b79c944075a48f4edebfec05a335794d756b69c7cccac392da27147185d3fadc",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T13:03:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "65f2838cd9b1",
       "ticker": "ANET",
       "event_type": "Executive Statement",
@@ -2376,7 +2335,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T12:16:07Z",
+      "first_seen_at": "2026-12-30T13:23:53Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -4878,6 +4837,50 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "ce17241e547a",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+      "what_happened": "Chris Miglino, CEO of cloud provider Axe Compute, stated that some customers have started asking for alternatives to Nvidia chips. He noted that while demand has historically been concentrated entirely on Nvidia, clients are beginning to request additional options.",
+      "key_numbers": [],
+      "why_it_matters": "Customer inquiries for alternative chips at cloud providers may indicate potential long-term risks to Nvidia's dominance in the AI hardware market.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-29T13:03:23Z",
+      "first_seen_at": "2026-12-29T13:41:53Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64473379/nvidia-ai-chip-alternatives-axe?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T13:03:23Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+          "url": "https://finnhub.io/api/news?id=b79c944075a48f4edebfec05a335794d756b69c7cccac392da27147185d3fadc",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T13:03:23Z",
           "form": null,
           "accession": null
         }
