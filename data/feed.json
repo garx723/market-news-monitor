@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T16:25:44Z",
+  "generated_at": "2026-12-30T17:22:37Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T16:25:44Z"
+    "end": "2026-12-30T17:22:37Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 8,
+      "items_fetched": 7,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 95,
+      "items_fetched": 93,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 327,
+      "items_fetched": 330,
       "errors": []
     },
     {
@@ -33,8 +33,8 @@
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 3,
       "errors": [
         "http 429 after 4 retries: MSFT"
       ]
@@ -948,6 +948,40 @@
       ]
     },
     {
+      "id": "c440cc9347bc",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
+      "what_happened": "Investing.com -- Amazon rents out two kinds of AI chips: the ones it buys from Nvidia and the ones it designs itself",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T16:51:11Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
+          "url": "https://finance.yahoo.com/technology/ai/articles/amazon-keeps-raising-rent-nvidia-165111087.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T16:51:11Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "f9db21017a92",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -956,10 +990,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
-      "what_happened": "Key TakeawaysThe Information argued Dec. 28 that Microsoft may have the strongest reason to buy CoreWeave, at an enterprise value near the cost of building its data centers",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "The Information reported that Microsoft may have a strong rationale to acquire CoreWeave at an enterprise value close to the cost of building its data centers. However, the potential transaction is complicated by CoreWeave's $62 billion debt load.",
+      "key_numbers": [
+        "$62 Billion"
+      ],
+      "why_it_matters": "A potential takeover by Microsoft could set a valuation anchor around data center build costs, though CoreWeave's substantial debt remains a major strategic constraint.",
+      "summary_method": "gemini",
       "published_at": "2026-12-30T14:50:53Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
@@ -1032,7 +1068,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1063,16 +1099,13 @@
       "tier": "Medium",
       "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
       "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
-      "key_numbers": [
-        "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion…",
-        "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion…"
-      ],
+      "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:57:00Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
-      "cluster_size": 4,
+      "cluster_size": 3,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -1081,19 +1114,9 @@
       "sources": [
         {
           "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-          "url": "https://www.proactiveinvestors.com/companies/news/1104145/oracle-said-to-be-exploring-15-7-billion-broadcom-loan-for-openai-s-jalapeno-chips-1104145.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T13:57:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
           "url": "https://finnhub.io/api/news?id=051974df724c8ce04d5f75552e73c85e76a1dbeffd912ead287d92518c9b9c01",
           "publisher": "Yahoo",
-          "role": "secondary",
+          "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T13:57:00Z",
           "form": null,
@@ -1135,7 +1158,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1171,7 +1194,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1274,7 +1297,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1308,7 +1331,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1352,7 +1375,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1431,7 +1454,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1572,14 +1595,14 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
-      "what_happened": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St.",
+      "what_happened": "The CEO of CrowdStrike stated that Anthropic is losing trust \"in buckets,\" which was supposed to be its main competitive advantage.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "Executive commentary regarding trust in major AI players highlights potential shifts in market positioning and partner dynamics across the security and tech landscape.",
+      "summary_method": "gemini",
       "published_at": "2026-12-30T15:18:00Z",
       "first_seen_at": "2026-12-30T15:24:45Z",
       "is_new": true,
-      "cluster_size": 3,
+      "cluster_size": 4,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers"
@@ -1614,6 +1637,16 @@
           "published_at": "2026-12-30T15:28:39Z",
           "form": null,
           "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPa2tNakNJdW14NzFPYjlVT1Rkek0wMS1WMTJmNlNZZHhlcnFPdzcxRmtUNExzcVVpMzYtM3JGbXBXWkQ5NGFyTGJKMk5HcUZicWRuVnhHSjdCbWI1V2ozX2ZHdGJzNVhMaHlpUDBkU1hqSTJfalROcEZ2SnFCUDVONkI5ZGdlX21BQUZuWkxkMldLQzZQaHBDRjh0NVFKTDRoeXFHQ09XNm42SzU3bnI0M0J6TGt2SHZSYW5ZZlRJQ1g5RnctNExoN01hUHg5RnA1WWJzYXdHRmhwbWZQUzAzX3BkUmVmX1hha2kwLWlGNWNkOFpQT2tzSkRtZVRlWmhRT0VDOVRqdWlab3JnYkFsOWI4WE9zQU94MEJz?oc=5",
+          "publisher": "The Globe and Mail",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:39:47Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1631,7 +1664,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1666,7 +1699,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1702,7 +1735,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1737,7 +1770,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1889,7 +1922,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1954,6 +1987,42 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T18:29:42Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "ce5fe7bc9e07",
+      "ticker": "NVDA",
+      "event_type": "Capital Return",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run",
+      "what_happened": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run.",
+      "key_numbers": [],
+      "why_it_matters": "Signals management's view of cash generation and valuation; compare size to market cap and free cash flow.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T16:19:02Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base capital_return_program 65",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHV1UWh5LVVaRDJMMFZULWtQcTVJd250MldHUWdYa0Q4dVc1RGhRcHdlcF9HRk0xcHBqcGEzTlViZWpmRDZPVHhNYlNpdDZMM3ZNeXJvSWR1ck53WFB3LV90WGtZNVhZVG5MaEVlRTlfQ1VmZkxIaDBpWHd2NFJ4NC13QjFvaGp2eDJ2MVRLTjBoeGFRTlVwSGhSTGUwN0JvQVVPazhZNTM?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T16:19:02Z",
           "form": null,
           "accession": null
         }
@@ -2253,41 +2322,6 @@
       ]
     },
     {
-      "id": "36d15add7635",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027",
-      "what_happened": "Yahoo published an article discussing three AI stocks beyond Nvidia and Amazon that could be big winners from the AI boom. The author noted they are waiting for more attractive entry prices before purchasing.",
-      "key_numbers": [],
-      "why_it_matters": "The article highlights investor sentiment looking past current market leaders like Nvidia for long-term AI opportunities while seeking better entry valuations.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-27T16:38:01Z",
-      "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027",
-          "url": "https://finnhub.io/api/news?id=199c3ea314a8adbd90695f629af9899d439c19219bd847f05aab8297ed6352cd",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T16:38:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "8b149223af8f",
       "ticker": "CRWD",
       "event_type": "Executive Change",
@@ -2474,10 +2508,10 @@
       "materiality": 45,
       "tier": "Medium",
       "headline": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’",
-      "what_happened": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’.",
+      "what_happened": "Microsoft AI's CEO warned that 2027 could mark the start of a battle between humanity and artificial intelligence.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "Leadership commentary regarding potential existential AI risks highlights safety and regulatory considerations surrounding the company's long-term AI strategy.",
+      "summary_method": "gemini",
       "published_at": "2026-12-30T13:51:00Z",
       "first_seen_at": "2026-12-30T14:27:36Z",
       "is_new": true,
@@ -2512,7 +2546,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2588,7 +2622,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2631,7 +2665,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2827,6 +2861,41 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "36d15add7635",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027",
+      "what_happened": "Yahoo published an article discussing three AI stocks beyond Nvidia and Amazon that could be big winners from the AI boom. The author noted they are waiting for more attractive entry prices before purchasing.",
+      "key_numbers": [],
+      "why_it_matters": "The article highlights investor sentiment looking past current market leaders like Nvidia for long-term AI opportunities while seeking better entry valuations.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-27T16:38:01Z",
+      "first_seen_at": "2026-12-28T11:51:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027",
+          "url": "https://finnhub.io/api/news?id=199c3ea314a8adbd90695f629af9899d439c19219bd847f05aab8297ed6352cd",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T16:38:01Z",
           "form": null,
           "accession": null
         }
