@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T20:50:16Z",
+  "generated_at": "2026-12-30T21:27:29Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
-    "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T20:50:16Z"
+    "start": "2026-12-30T21:00:00Z",
+    "end": "2026-12-30T21:27:29Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 98,
+      "items_fetched": 94,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 336,
+      "items_fetched": 339,
       "errors": []
     },
     {
@@ -962,7 +962,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-30T19:04:00Z",
       "first_seen_at": "2026-12-30T20:06:53Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base earnings 90",
@@ -995,7 +995,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1032,7 +1032,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-30T14:50:53Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1068,7 +1068,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:50:53Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1102,7 +1102,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1140,8 +1140,8 @@
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:57:00Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
-      "is_new": true,
-      "cluster_size": 4,
+      "is_new": false,
+      "cluster_size": 5,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -1187,6 +1187,16 @@
           "published_at": "2026-12-30T16:00:04Z",
           "form": null,
           "accession": null
+        },
+        {
+          "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom’s Own Chips",
+          "url": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T18:19:05Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1204,7 +1214,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1240,7 +1250,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1276,7 +1286,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-30T09:13:47Z",
       "first_seen_at": "2026-12-30T11:27:58Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -1310,7 +1320,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-30T06:00:54Z",
       "first_seen_at": "2026-12-30T11:27:58Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -1343,7 +1353,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1377,7 +1387,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1421,7 +1431,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1457,7 +1467,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-29T22:06:02Z",
       "first_seen_at": "2026-12-29T22:20:38Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1481,41 +1491,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T22:06:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "d370a2eba65b",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
-      "what_happened": "Key TakeawaysNvidia (NVDA) could face another leadership change in 2027, according to Deepwater Asset Management’s Gene Munster, although he expects Jensen Huang to remain CEO. Wall Street expects Nvidia’s normalized earnings per share to grow approximately 124% between fiscal 2027 and fiscal 2029",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
-          "url": "https://finnhub.io/api/news?id=d1e3c8bbe9107da28164eb8db938c7a4bcab98795fba7ef2548be6d8d285c2bb",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T21:07:13Z",
           "form": null,
           "accession": null
         }
@@ -1647,7 +1622,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-30T15:18:00Z",
       "first_seen_at": "2026-12-30T15:24:45Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 4,
       "score_breakdown": [
         "base executive_statement 45",
@@ -1697,6 +1672,42 @@
       ]
     },
     {
+      "id": "d370a2eba65b",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
+      "what_happened": "Key TakeawaysNvidia (NVDA) could face another leadership change in 2027, according to Deepwater Asset Management’s Gene Munster, although he expects Jensen Huang to remain CEO. Wall Street expects Nvidia’s normalized earnings per share to grow approximately 124% between fiscal 2027 and fiscal 2029",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T21:07:13Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
+          "url": "https://finnhub.io/api/news?id=d1e3c8bbe9107da28164eb8db938c7a4bcab98795fba7ef2548be6d8d285c2bb",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T21:07:13Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "91884d768d3f",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -1711,7 +1722,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-29T16:23:13Z",
       "first_seen_at": "2026-12-30T20:06:53Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1745,7 +1756,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1780,7 +1791,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1816,7 +1827,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1851,7 +1862,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2003,7 +2014,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2088,7 +2099,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T16:19:02Z",
       "first_seen_at": "2026-12-30T17:22:37Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base capital_return_program 65",
@@ -2595,7 +2606,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-30T13:51:00Z",
       "first_seen_at": "2026-12-30T14:27:36Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -2627,7 +2638,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2647,49 +2658,6 @@
       ]
     },
     {
-      "id": "9ad40ef17737",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027",
-      "what_happened": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027.",
-      "key_numbers": [],
-      "why_it_matters": "Public statements from Microsoft AI leadership regarding rapid advancements in artificial intelligence highlight the long-term technological vision and expectations driving the company's AI strategy.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-29T21:19:12Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027 - Inven Global",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUFc1UnlsNlVDeUV0enZLVEhKanFfdXV5OFJ5T2thM21pZks2Q3J3MkV2eWR3Skx6TUFyU09fTWwwYTZudTkweVBsWUF4eUxoVGVMRHpYSGJwVjZkVURQcU5ONTBUTzhEeU1wcHQ1R25NelVzYWdhZjA4QnA5QVVvU040aUotYU5QRW83MHBhbFpDVVhCN1kwQ3pVQ2xNQ0VhMTM4RkUzZWp1YU5zVjZVVDllc0RUc0QzSU5QUm15eGxBZHlkUWVhUHgtSS1ET09PaEJR?oc=5",
-          "publisher": "Inven Global",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T21:19:12Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft AI CEO Mustafa Suleyman shares '15 predictions for AI in 2027', warns the year will see ‘AI dis - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPRlZGejRkUFBlRWdvNWFOUGFlTmk2TnEyUmhnOUJULUlUT3dndU5fem12NkoxTldDdVFWTUxCOHRiR1FuR080Q2wyVi14Ulh5OC1xeFlmQmtTQVVtSXJVSW5ma2RNMTVDMU13dDRPZzZ0b1QybjVRR0Y3MlR6TC1rODVybm5ZbXpRQXpqRHNFWWgtRUdybEtLY3VWcVZhQXFxYnN2V3lJRXFLb1Z0TUtocUFUaThFeWZqdGthQWlxVUJvZC1jandyMk1lbXE0ZnlqbUt2c0M1blA3eG9rZkc3VG5BVTJYY0poNGdqMkRPVTJMOWFza1dFQUpCVzVBWFNDenJsU2g4ZGU2Y1F5TTFhdUF4Z1NWVUJyWC1GYlNrdms3M2xlZDd4QVBnSkI5T243MHozeWdybnFseTlHQnVjRzg0T3BsaXg1T1Z5QkhmU21GWHBwRm5hVzkzNlhJYmlYY1JpM2RNVU5ENlJWcnVjY0tyMjA3QdIB-wJBVV95cUxOMzkyZDdvdXMybkszMnJjMlhzeFdab2VUTXdXQXVveFBtTE42djU1WlZwd3AyU2JFUllOT0JmVmxxc2ozaXhWS09xblZ3akdQOU9KZURKNXdxQjJwWDlwbTgyd0dWeXVqLWdUajRrc2NLYU1oSEN5VTVnOU54eDI0TnZOcXBDaGdyRDVDUVB2UFNleUdjNEFUZElXeENLLU44ak9LWThIOHBLNF9yMDZkbjNBZHctb2Etb1UzQmhpTHFuQWZ4dmZkZkRCRnNZTDdPQlNGVHk5M0lCS1VNWUVHWmY1Rm9XaHJDeTZsbnBkTWNIQ3FOV2YybHNwV1M5blIweXRIdWRnMVBRVV9XUU4ya3p2NU1kN3MtMWNfZlRGQl9jMXdUSVkyNF84Nk1lVWhjeGYwTmNHSWMyanZYVTBRNDJDbGxzUHpjRXIzbElpVmNzTzJ0VEc3aVNuYlp5cGtyc2V4RERoODlrdHFqSmQyNThJSmhfREVER3Bj?oc=5",
-          "publisher": "The Times of India",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T08:34:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "65f2838cd9b1",
       "ticker": "ANET",
       "event_type": "Executive Statement",
@@ -2703,7 +2671,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -5281,6 +5249,50 @@
       ]
     },
     {
+      "id": "9ad40ef17737",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027",
+      "what_happened": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027.",
+      "key_numbers": [],
+      "why_it_matters": "Public statements from Microsoft AI leadership regarding rapid advancements in artificial intelligence highlight the long-term technological vision and expectations driving the company's AI strategy.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-29T21:19:12Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027 - Inven Global",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUFc1UnlsNlVDeUV0enZLVEhKanFfdXV5OFJ5T2thM21pZks2Q3J3MkV2eWR3Skx6TUFyU09fTWwwYTZudTkweVBsWUF4eUxoVGVMRHpYSGJwVjZkVURQcU5ONTBUTzhEeU1wcHQ1R25NelVzYWdhZjA4QnA5QVVvU040aUotYU5QRW83MHBhbFpDVVhCN1kwQ3pVQ2xNQ0VhMTM4RkUzZWp1YU5zVjZVVDllc0RUc0QzSU5QUm15eGxBZHlkUWVhUHgtSS1ET09PaEJR?oc=5",
+          "publisher": "Inven Global",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T21:19:12Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft AI CEO Mustafa Suleyman shares '15 predictions for AI in 2027', warns the year will see ‘AI dis - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPRlZGejRkUFBlRWdvNWFOUGFlTmk2TnEyUmhnOUJULUlUT3dndU5fem12NkoxTldDdVFWTUxCOHRiR1FuR080Q2wyVi14Ulh5OC1xeFlmQmtTQVVtSXJVSW5ma2RNMTVDMU13dDRPZzZ0b1QybjVRR0Y3MlR6TC1rODVybm5ZbXpRQXpqRHNFWWgtRUdybEtLY3VWcVZhQXFxYnN2V3lJRXFLb1Z0TUtocUFUaThFeWZqdGthQWlxVUJvZC1jandyMk1lbXE0ZnlqbUt2c0M1blA3eG9rZkc3VG5BVTJYY0poNGdqMkRPVTJMOWFza1dFQUpCVzVBWFNDenJsU2g4ZGU2Y1F5TTFhdUF4Z1NWVUJyWC1GYlNrdms3M2xlZDd4QVBnSkI5T243MHozeWdybnFseTlHQnVjRzg0T3BsaXg1T1Z5QkhmU21GWHBwRm5hVzkzNlhJYmlYY1JpM2RNVU5ENlJWcnVjY0tyMjA3QdIB-wJBVV95cUxOMzkyZDdvdXMybkszMnJjMlhzeFdab2VUTXdXQXVveFBtTE42djU1WlZwd3AyU2JFUllOT0JmVmxxc2ozaXhWS09xblZ3akdQOU9KZURKNXdxQjJwWDlwbTgyd0dWeXVqLWdUajRrc2NLYU1oSEN5VTVnOU54eDI0TnZOcXBDaGdyRDVDUVB2UFNleUdjNEFUZElXeENLLU44ak9LWThIOHBLNF9yMDZkbjNBZHctb2Etb1UzQmhpTHFuQWZ4dmZkZkRCRnNZTDdPQlNGVHk5M0lCS1VNWUVHWmY1Rm9XaHJDeTZsbnBkTWNIQ3FOV2YybHNwV1M5blIweXRIdWRnMVBRVV9XUU4ya3p2NU1kN3MtMWNfZlRGQl9jMXdUSVkyNF84Nk1lVWhjeGYwTmNHSWMyanZYVTBRNDJDbGxzUHpjRXIzbElpVmNzTzJ0VEc3aVNuYlp5cGtyc2V4RERoODlrdHFqSmQyNThJSmhfREVER3Bj?oc=5",
+          "publisher": "The Times of India",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T08:34:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "76b1f5826b13",
       "ticker": "RGTI",
       "event_type": "Executive Statement",
@@ -5294,7 +5306,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T20:50:16Z",
+      "first_seen_at": "2026-12-30T21:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5417,7 +5429,7 @@
       "summary_method": "gemini",
       "published_at": "2026-12-29T05:28:44Z",
       "first_seen_at": "2026-12-30T11:27:58Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
