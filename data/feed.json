@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T20:06:53Z",
+  "generated_at": "2026-12-30T20:50:16Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T20:06:53Z"
+    "end": "2026-12-30T20:50:16Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 96,
+      "items_fetched": 98,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 335,
+      "items_fetched": 336,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1106,
+      "items_fetched": 1132,
       "errors": []
     },
     {
@@ -995,7 +995,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1102,7 +1102,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1141,7 +1141,7 @@
       "published_at": "2026-12-30T13:57:00Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": true,
-      "cluster_size": 5,
+      "cluster_size": 4,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -1180,16 +1180,6 @@
         },
         {
           "title": "Broadcom Agreed To Lend Up To $15.7 Billion, Reportedly To Oracle. The Loan Isn't The Real Risk",
-          "url": "https://www.trefis.com/stock/avgo/articles/640080/broadcom-agreed-to-lend-up-to-15-7-billion-to-buy-its-chips-the-loan-isn-t-the-real-risk/2026-12-30?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T16:00:04Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Broadcom Agreed To Lend Up To $15.7 Billion, Reportedly To Oracle. The Loan Isn't The Real Risk",
           "url": "https://finnhub.io/api/news?id=9bce8ccf56155d9aed7b8d6ec48da97ac32640aa6f677872ec50cebbc5389e24",
           "publisher": "Yahoo",
           "role": "secondary",
@@ -1214,7 +1204,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1250,7 +1240,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1353,7 +1343,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1387,7 +1377,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1431,7 +1421,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1510,7 +1500,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1755,7 +1745,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1790,7 +1780,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1826,7 +1816,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1861,7 +1851,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2013,7 +2003,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2637,7 +2627,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2713,7 +2703,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -5304,9 +5294,9 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
+      "first_seen_at": "2026-12-30T20:50:16Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
         "-10 older than 24 hours"
@@ -5314,19 +5304,9 @@
       "sources": [
         {
           "title": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
-          "url": "https://stocktwits.com/news-articles/markets/equity/rigetti-hits-major-quantum-computing-milestone-in-india-what-investors-need-to-know/cNdw6cuRafT?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T17:23:03Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
           "url": "https://finnhub.io/api/news?id=fa7a62e67cd7184ee12ea2d720d0f8ac413d1f4d5b2c37ac8e088f7a669aee33",
           "publisher": "Yahoo",
-          "role": "secondary",
+          "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T17:23:03Z",
           "form": null,
