@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T00:22:44Z",
+  "generated_at": "2026-12-30T00:55:28Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T00:22:44Z"
+    "end": "2026-12-30T00:55:28Z"
   },
   "source_health": [
     {
@@ -28,7 +28,7 @@
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 889,
+      "items_fetched": 933,
       "errors": []
     },
     {
@@ -961,7 +961,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:43:00Z",
-      "first_seen_at": "2026-12-30T00:22:44Z",
+      "first_seen_at": "2026-12-30T00:55:28Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1005,7 +1005,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-30T00:22:44Z",
+      "first_seen_at": "2026-12-30T00:55:28Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1052,7 +1052,7 @@
       "published_at": "2026-12-29T22:06:02Z",
       "first_seen_at": "2026-12-29T22:20:38Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
         "capped at 60 (no primary source or tier-1 outlet)"
@@ -1063,6 +1063,16 @@
           "url": "https://www.fool.com/investing/2026/12/29/index-funds-have-to-buy-ionq-stock-by-jan-4-here-s-what-i-expect-after-that/?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T22:06:02Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
+          "url": "https://finnhub.io/api/news?id=60acf1b161c956f9d0839b31a3c7a2523096be315473ffe5934d755cbd38bee0",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T22:06:02Z",
           "form": null,
@@ -1084,7 +1094,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-30T00:22:44Z",
+      "first_seen_at": "2026-12-30T00:55:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1119,7 +1129,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-30T00:22:44Z",
+      "first_seen_at": "2026-12-30T00:55:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1153,7 +1163,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-30T00:22:44Z",
+      "first_seen_at": "2026-12-30T00:55:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1188,7 +1198,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-30T00:22:44Z",
+      "first_seen_at": "2026-12-30T00:55:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1333,7 +1343,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T00:22:44Z",
+      "first_seen_at": "2026-12-30T00:55:28Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1377,7 +1387,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-30T00:22:44Z",
+      "first_seen_at": "2026-12-30T00:55:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1529,7 +1539,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-30T00:22:44Z",
+      "first_seen_at": "2026-12-30T00:55:28Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1575,7 +1585,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-30T00:22:44Z",
+      "first_seen_at": "2026-12-30T00:55:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2201,7 +2211,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T00:22:44Z",
+      "first_seen_at": "2026-12-30T00:55:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2395,7 +2405,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-30T00:22:44Z",
+      "first_seen_at": "2026-12-30T00:55:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
