@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T23:39:52Z",
+  "generated_at": "2026-12-30T00:22:44Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-29T23:39:52Z"
+    "end": "2026-12-30T00:22:44Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 80,
+      "items_fetched": 79,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 310,
+      "items_fetched": 312,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 872,
+      "items_fetched": 889,
       "errors": []
     },
     {
@@ -948,6 +948,50 @@
       ]
     },
     {
+      "id": "d0408c0fcf25",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+      "what_happened": "IBM (NYSE: IBM) today announced that the State of California has awarded a Quantum FAST (Funding for Accelerated Scale and Transformation) Challenge grant that will include IBM participation to fuel quantum innovation and workforce development across the state. The awards are part of new investments within the Quantum California initiative and build on IBM's commitment to foster an ecosystem of quantum research and…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T23:43:00Z",
+      "first_seen_at": "2026-12-30T00:22:44Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+          "url": "https://finnhub.io/api/news?id=c06117c3e1399d43198688f262da36ac600c3553d0c02709608595a70dc5f6b0",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T23:43:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ibm-collaborate-state-california-advance-001200034.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T00:12:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "305dcdfa565b",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -961,9 +1005,9 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-29T23:39:52Z",
+      "first_seen_at": "2026-12-30T00:22:44Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base guidance 90",
         "+5 contains a quantified figure",
@@ -975,6 +1019,16 @@
           "url": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T23:07:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
+          "url": "https://finnhub.io/api/news?id=4931dd9c512b7535eaac7af083d4c5edfd8f193a9325593891bef4558994b18e",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T23:07:00Z",
           "form": null,
@@ -1030,7 +1084,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-29T23:39:52Z",
+      "first_seen_at": "2026-12-30T00:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1065,7 +1119,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-29T23:39:52Z",
+      "first_seen_at": "2026-12-30T00:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1099,7 +1153,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-29T23:39:52Z",
+      "first_seen_at": "2026-12-30T00:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1134,7 +1188,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T23:39:52Z",
+      "first_seen_at": "2026-12-30T00:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1279,7 +1333,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T23:39:52Z",
+      "first_seen_at": "2026-12-30T00:22:44Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1323,7 +1377,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T23:39:52Z",
+      "first_seen_at": "2026-12-30T00:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1475,7 +1529,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T23:39:52Z",
+      "first_seen_at": "2026-12-30T00:22:44Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1521,7 +1575,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-29T23:39:52Z",
+      "first_seen_at": "2026-12-30T00:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2147,7 +2201,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-29T23:39:52Z",
+      "first_seen_at": "2026-12-30T00:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2341,7 +2395,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-29T23:39:52Z",
+      "first_seen_at": "2026-12-30T00:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
