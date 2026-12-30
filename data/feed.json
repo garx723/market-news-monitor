@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T14:27:36Z",
+  "generated_at": "2026-12-30T15:24:45Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T14:27:36Z"
+    "end": "2026-12-30T15:24:45Z"
   },
   "source_health": [
     {
@@ -16,27 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 96,
+      "items_fetched": 95,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 320,
+      "items_fetched": 326,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 998,
+      "items_fetched": 1000,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 5,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: NVDA"
+        "http 429 after 4 retries: MSFT"
       ]
     }
   ],
@@ -948,6 +948,76 @@
       ]
     },
     {
+      "id": "2ab9c960bd17",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
+      "what_happened": "Cathie Wood's flagship ARK Innovation fund increased its stake in Taiwan Semiconductor Manufacturing Co (ADR) (NYSE:TSM), the world's largest contract chipmaker, by about 29% in two weeks while nearly halving its Nvidia holding. The fund held 151,881 TSMC American depositary shares (US-listed",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T14:25:00Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
+          "url": "https://www.proactiveinvestors.com/companies/news/1104146/cathie-wood-s-ark-boosts-tsmc-stake-while-halving-nvidia-holding-1104146.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "30a51bf5188f",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
+      "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T13:57:00Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
+          "url": "https://www.proactiveinvestors.com/companies/news/1104145/oracle-said-to-be-exploring-15-7-billion-broadcom-loan-for-openai-s-jalapeno-chips-1104145.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T13:57:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a163a50b7b22",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -961,9 +1031,9 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -973,21 +1043,46 @@
       "sources": [
         {
           "title": "SpaceX Is “the Largest Single Customer of NVIDIA,” per David Faber. One Buyer Now Swings Nvidia’s Estimates",
-          "url": "https://www.tikr.com/blog/spacex-is-the-largest-single-customer-of-nvidia-per-david-faber-one-buyer-now-swings-nvidias-estimates?ref=yahoofinance&tlnk=yf-261230-82f462q7&.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "url": "https://finnhub.io/api/news?id=f094ede0a542c08564fd426c21c6ff5669715910bbc7d3fc6643c3aaed6deb43",
+          "publisher": "Yahoo",
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T13:06:55Z",
           "form": null,
           "accession": null
-        },
+        }
+      ]
+    },
+    {
+      "id": "2ff7c0122b73",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Nvidia: Why I Just Doubled My Position Before 2027",
+      "what_happened": "Nvidia raised its FY2028 revenue growth outlook to 75%, supported by $2.5 trillion in cloud agreements and persistent supply constraints",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T09:43:55Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
         {
-          "title": "SpaceX Is “the Largest Single Customer of NVIDIA,” per David Faber. One Buyer Now Swings Nvidia’s Estimates",
-          "url": "https://finnhub.io/api/news?id=f094ede0a542c08564fd426c21c6ff5669715910bbc7d3fc6643c3aaed6deb43",
-          "publisher": "Yahoo",
-          "role": "secondary",
+          "title": "Nvidia: Why I Just Doubled My Position Before 2027",
+          "url": "https://finnhub.io/api/news?id=ec8239747aa542ada6dd2ccba1e722b55849b6ea3efef17e1e3d5d40c44b15da",
+          "publisher": "SeekingAlpha",
+          "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-30T13:06:55Z",
+          "published_at": "2026-12-30T09:43:55Z",
           "form": null,
           "accession": null
         }
@@ -1075,7 +1170,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1109,7 +1204,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1153,7 +1248,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1232,7 +1327,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1248,40 +1343,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T21:07:13Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "82859f0f0cbd",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
-      "what_happened": "OpenAI buys Nvidia's chips, takes its investment money, and now eyes its customers. One benchmark flips depending on a single response-time limit, and that twist shows how much of Nvidia's stock price rests on a threat that may never arrive",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
-          "url": "https://finnhub.io/api/news?id=59e5a12430710e20e9e1f2aa811ba9e18d7f600e582c1bebf10b7f091d47b2ee",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T15:08:34Z",
           "form": null,
           "accession": null
         }
@@ -1399,6 +1460,41 @@
       ]
     },
     {
+      "id": "82859f0f0cbd",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
+      "what_happened": "OpenAI buys Nvidia's chips, takes its investment money, and now eyes its customers. One benchmark flips depending on a single response-time limit, and that twist shows how much of Nvidia's stock price rests on a threat that may never arrive",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T15:08:34Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
+          "url": "https://finnhub.io/api/news?id=59e5a12430710e20e9e1f2aa811ba9e18d7f600e582c1bebf10b7f091d47b2ee",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T15:08:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "35fffc43bb76",
       "ticker": "MSFT",
       "event_type": "Guidance",
@@ -1407,14 +1503,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
-      "what_happened": "Deutsche Bank projects that Anthropic could reach half of Microsoft's share of global IT spending by 2028. The bank forecasts $273 billion in revenue for Anthropic in 2028.",
-      "key_numbers": [
-        "$273 billion"
-      ],
-      "why_it_matters": "Anthropic's projected market share growth poses a potential long-term competitive challenge to Microsoft's share of global IT spending.",
-      "summary_method": "gemini",
+      "what_happened": "Key Takeaways:Deutsche Bank forecasts $273 billion of Anthropic revenue in 2028.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1445,15 +1539,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
-      "what_happened": "Microsoft and Kroger were named in a White House fact sheet accompanying President Trump’s December 24 memorandum on white-collar offshoring.",
-      "key_numbers": [
-        "75% of Cognizant September-quarter revenue from North America",
-        "55% of Infosys September-quarter revenue from North America"
-      ],
-      "why_it_matters": "Microsoft faces heightened government scrutiny as the White House targets the corporate offshoring of white-collar jobs.",
-      "summary_method": "gemini",
+      "what_happened": "Key TakeawaysMicrosoft (MSFT) and Kroger (KR) were named in a White House fact sheet accompanying President Trump’s December 24 memorandum on white-collar offshoring. Cognizant (CTSH) and Infosys (INFY) generated approximately 75% and 55% of their September-quarter revenue from North America, respectively",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1485,10 +1576,10 @@
       "headline": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
       "what_happened": "Investing.com -- S&P Dow Jones Indices announced a sweeping reshuffle across its flagship equity benchmarks on Monday, highlighted by the addition of Axiom Solutions International Inc to the S&P 500. The incoming spin-off from existing constituent Flex Ltd (NASDAQ:FLEX)), expected to close on January 4, 2027, will replace Aptiv PLC (NYSE:APTV) prior to the market open that same day, before undergoing a Global…",
       "key_numbers": [],
-      "why_it_matters": "Inclusion in the S&P MidCap 400 index typically increases a company's visibility and can drive buying demand from index-tracking funds and institutional investors.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1635,15 +1726,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-      "what_happened": "Palo Alto Networks reported that Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion. Additionally, AI agent traffic across its network platform jumped ninefold as businesses assign more responsibility to artificial intelligence agents.",
-      "key_numbers": [
-        "Fiscal Q1 revenue: $3.44 billion",
-        "Fiscal Q1 revenue growth: 39% year-over-year"
-      ],
-      "why_it_matters": "Accelerating top-line growth and expanding AI agent traffic highlight growing demand for enterprise cybersecurity solutions as artificial intelligence adoption increases.",
-      "summary_method": "gemini",
+      "what_happened": "Palo Alto Networks’ (PANW) accelerating sales growth could push the stock higher in 2027 as businesses give artificial intelligence (AI) agents more responsibility. AI agent traffic across its network platform jumped ninefold, and Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion, per the enterprise cybersecurity leader’s Q1 FY2027 earnings report.",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2042,41 +2130,6 @@
       ]
     },
     {
-      "id": "423a0197d204",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security",
-      "what_happened": "Palo Alto Networks announced plans to acquire Terra Security, an Israeli cybersecurity startup.",
-      "key_numbers": [],
-      "why_it_matters": "The transaction reflects Palo Alto Networks' continued strategic expansion of its cybersecurity portfolio through targeted acquisitions.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-27T15:23:24Z",
-      "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security - The Jerusalem Post",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVDhnZzFWd0wxSUFIRGxLeGdzWTBnLTRZOUdESXVqQ0FOY3V6cEczUWxPeGFfMjNGQWRSdzFWZDZ4T0tiSTB4bUtLcTQ4cV9aVHVfUGlUWlFkUEFUVVBkLXVIVWkwQzZEaTR0aA?oc=5",
-          "publisher": "The Jerusalem Post",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T15:23:24Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "8b149223af8f",
       "ticker": "CRWD",
       "event_type": "Executive Change",
@@ -2255,6 +2308,39 @@
       ]
     },
     {
+      "id": "87db0090f00a",
+      "ticker": "CRWD",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
+      "what_happened": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T15:18:00Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEpKNTVtMXUtaUlsRXh5ZGJwTjdwU2FPa0R2Y1lsdmF2ZFZzZHRWLTRKZ0t0anNLS3ZpbWZTbWZsbks3ZElLVUdFbzVWamt4UGNSR2hqZ2hDY3JPYnJicndzQjFWTldHbk55ZjlfbGlxYjFvMC11NTMta2RuWTNKbEJ0d3F0YlphVG9nOG95UzB5N1hzOUZITlB6RVBTeFRhU2pXWlE5QkVSZk5rNXc5T1FJUjkxbkQ1SnJsOWV2WEgtNm8ySFR6eTVfUVYxS2NQazVuUjVCXzZKcUoxcFh1Mm5leGZZQQ?oc=5",
+          "publisher": "24/7 Wall St.",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:18:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "904024100f5f",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -2301,7 +2387,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2377,7 +2463,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2415,12 +2501,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-      "what_happened": "Cisco research found that AI agents generate up to 450% more network traffic than humans on the same task. Arista's CFO noted that agent-driven networks operate at 70% to 80% utilization, compared to previous levels of 30% to 40%.",
+      "what_happened": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%",
       "key_numbers": [],
-      "why_it_matters": "Substantially higher traffic generation and network utilization rates from AI agents represent a positive demand driver for Arista's networking infrastructure.",
-      "summary_method": "gemini",
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
+      "first_seen_at": "2026-12-30T15:24:45Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2616,6 +2702,41 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "423a0197d204",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security",
+      "what_happened": "Palo Alto Networks announced plans to acquire Terra Security, an Israeli cybersecurity startup.",
+      "key_numbers": [],
+      "why_it_matters": "The transaction reflects Palo Alto Networks' continued strategic expansion of its cybersecurity portfolio through targeted acquisitions.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-27T15:23:24Z",
+      "first_seen_at": "2026-12-28T11:51:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVDhnZzFWd0wxSUFIRGxLeGdzWTBnLTRZOUdESXVqQ0FOY3V6cEczUWxPeGFfMjNGQWRSdzFWZDZ4T0tiSTB4bUtLcTQ4cV9aVHVfUGlUWlFkUEFUVVBkLXVIVWkwQzZEaTR0aA?oc=5",
+          "publisher": "The Jerusalem Post",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T15:23:24Z",
           "form": null,
           "accession": null
         }
