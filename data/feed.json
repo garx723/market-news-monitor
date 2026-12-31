@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T13:38:46Z",
+  "generated_at": "2026-12-31T14:38:10Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T13:38:46Z"
+    "end": "2026-12-31T14:38:10Z"
   },
   "source_health": [
     {
@@ -16,27 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 98,
+      "items_fetched": 97,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 341,
+      "items_fetched": 339,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1252,
+      "items_fetched": 1294,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 4,
       "errors": [
-        "http 429 after 4 retries: AVGO"
+        "http 429 after 4 retries: NVDA"
       ]
     }
   ],
@@ -963,7 +963,7 @@
       "published_at": "2026-12-31T13:12:01Z",
       "first_seen_at": "2026-12-31T13:38:46Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
         "capped at 60 (no primary source or tier-1 outlet)"
@@ -974,6 +974,16 @@
           "url": "https://www.fool.com/investing/2026/12/31/2-stocks-that-are-better-buys-than-nvidia-right-now/?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T13:12:01Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "2 Stocks That Are Better Buys Than Nvidia Right Now",
+          "url": "https://finnhub.io/api/news?id=25bd157a5a4e57dae128393aaacc7a031e65a0c4a6c80352bcb085401280d5cc",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-31T13:12:01Z",
           "form": null,
@@ -995,7 +1005,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1042,7 +1052,7 @@
       "published_at": "2026-12-31T05:25:39Z",
       "first_seen_at": "2026-12-31T13:38:46Z",
       "is_new": true,
-      "cluster_size": 3,
+      "cluster_size": 5,
       "score_breakdown": [
         "base major_contract 70",
         "+5 contains a quantified figure",
@@ -1073,6 +1083,26 @@
           "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
           "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T13:36:36Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir stock hits record high as its biggest Pentagon contract surges - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWE1SEpjT3hxZnllSEZmU1BGZVYxc25WaTA4eC1PMEdJdmd3Qm9FY0drTHUxVWstNjczVGpmT21lc2FxVjc5U0dEMGZMLVVLUnozczlDbl9iR0Y4QVdhRXpwV1RnYWlLR1hvOHZfUGtwZ0hkemtING9MQ3pGM1Y4WnBtWkl3eXBzVGJBNTN1NDhMU05mc0xfR1dCRnpkVlgxT3lERFRuSzdoSEU1MFEtYWtfYXZCdHYxTVhPZ0JIamY1VGhJSmkzemFoQQ?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T13:36:36Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
+          "url": "https://finnhub.io/api/news?id=cfc0d60dd60fc32e52105ae051b3577ca625d3c4496f386de9f3377291a8629b",
+          "publisher": "Yahoo",
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-31T13:36:36Z",
@@ -1138,10 +1168,10 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Zscaler (NASDAQ:ZS) Stock Draws Trading Attention: First Quarter Fiscal 2027 Results and CrowdStrike Merger Agreement",
-      "what_happened": "Zscaler (NASDAQ:ZS) Stock Draws Trading Attention: First Quarter Fiscal 2027 Results and CrowdStrike Merger Agreement.",
+      "what_happened": "Zscaler reported its first quarter fiscal 2027 results and announced a merger agreement involving CrowdStrike.",
       "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "A potential merger agreement between Zscaler and CrowdStrike could significantly alter CrowdStrike's business structure and long-term strategic positioning.",
+      "summary_method": "gemini",
       "published_at": "2026-12-30T19:04:00Z",
       "first_seen_at": "2026-12-30T20:06:53Z",
       "is_new": false,
@@ -1177,7 +1207,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1267,118 +1297,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T14:50:53Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2ab9c960bd17",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
-      "what_happened": "Cathie Wood's flagship ARK Innovation fund increased its stake in Taiwan Semiconductor Manufacturing Co (ADR) (NYSE:TSM), the world's largest contract chipmaker, by about 29% in two weeks while nearly halving its Nvidia holding. The fund held 151,881 TSMC American depositary shares (US-listed",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
-          "url": "https://finnhub.io/api/news?id=128642efb6b528bc1376ecb6bda19e08aef6a5de77282ba4267ccf390e02d3f7",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T14:25:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "30a51bf5188f",
-      "ticker": "AVGO",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-      "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
-      "key_numbers": [
-        "It has agreed to lend a customer up to $15.7 billion to buy its chips."
-      ],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T13:57:00Z",
-      "first_seen_at": "2026-12-30T16:25:44Z",
-      "is_new": false,
-      "cluster_size": 5,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-          "url": "https://finnhub.io/api/news?id=051974df724c8ce04d5f75552e73c85e76a1dbeffd912ead287d92518c9b9c01",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T13:57:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
-          "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T14:18:46Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
-          "url": "https://finnhub.io/api/news?id=367ded33d4c593f4bf7fd475e72477047af33017e344f3df129ab3cc70e5c5ef",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T14:18:46Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Broadcom Agreed To Lend Up To $15.7 Billion, Reportedly To Oracle. The Loan Isn't The Real Risk",
-          "url": "https://finnhub.io/api/news?id=9bce8ccf56155d9aed7b8d6ec48da97ac32640aa6f677872ec50cebbc5389e24",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T16:00:04Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom’s Own Chips",
-          "url": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T18:19:05Z",
           "form": null,
           "accession": null
         }
@@ -1496,6 +1414,60 @@
       ]
     },
     {
+      "id": "4e589e7c6225",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says",
+      "what_happened": "Kalshi has pitched its markets as protection against swings in rental prices for Nvidia (NASDAQ:NVDA) chips. Chris Miglino, whose cloud company rents them out, isn’t convinced.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T12:45:31Z",
+      "first_seen_at": "2026-12-31T13:38:46Z",
+      "is_new": true,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers"
+      ],
+      "sources": [
+        {
+          "title": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlVITGt1NlR6VGVkNkpONm5qNTBXRVVES0NIYTc4ekY4SExFajhyMURDc3prMWZQTkRQM2swa2E0Y0JDdTA0c0JUX2Rfak1NcXctUDNrNExLZ0dEOTE3LS1kVFJ3TFBOWE5rY0hBUF85MDFSVVp6bUZDZVlVbmJseVh3UmFWV1BxVDJoeGxTbkdPck9QQUhCRTBvUXowbVJuUGpz?oc=5",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T12:45:31Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64525572/kalshi-nvidia-gpu-hedging-gambling?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T12:45:31Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says",
+          "url": "https://finnhub.io/api/news?id=147aeafa0923a3e4dd5ac445126343510f10de48031cf7d086b06ca5d77a165b",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T12:45:31Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "594069fb96a2",
       "ticker": "CRWD",
       "event_type": "Executive Statement",
@@ -1504,10 +1476,10 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
-      "what_happened": "Zscaler CEO Jay Chaudhry said rising AI-powered cyberattacks prompted its proposed CrowdStrike merger",
+      "what_happened": "Zscaler CEO Jay Chaudhry stated that rising AI-powered cyberattacks served as the catalyst for the company's proposed merger with CrowdStrike.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "The potential transaction highlights how cybersecurity vendors are consolidating to counter increasingly sophisticated AI-driven threats.",
+      "summary_method": "gemini",
       "published_at": "2026-12-31T01:55:00Z",
       "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
@@ -1624,6 +1596,120 @@
       ]
     },
     {
+      "id": "2ab9c960bd17",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
+      "what_happened": "Cathie Wood's flagship ARK Innovation fund increased its stake in Taiwan Semiconductor Manufacturing Co (ADR) (NYSE:TSM), the world's largest contract chipmaker, by about 29% in two weeks while nearly halving its Nvidia holding. The fund held 151,881 TSMC American depositary shares (US-listed",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T14:25:00Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
+          "url": "https://finnhub.io/api/news?id=128642efb6b528bc1376ecb6bda19e08aef6a5de77282ba4267ccf390e02d3f7",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "30a51bf5188f",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
+      "what_happened": "Broadcom has reportedly agreed to lend up to $15.7 billion to Oracle so Oracle can buy Jalapeño chips developed by Broadcom with OpenAI. Oracle could subsequently lease the purchased chips to OpenAI.",
+      "key_numbers": [
+        "$15.7 billion"
+      ],
+      "why_it_matters": "The massive vendor-financing arrangement directly links Broadcom's chip revenue and customer demand to its credit exposure.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-30T13:57:00Z",
+      "first_seen_at": "2026-12-30T16:25:44Z",
+      "is_new": false,
+      "cluster_size": 5,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
+          "url": "https://finnhub.io/api/news?id=051974df724c8ce04d5f75552e73c85e76a1dbeffd912ead287d92518c9b9c01",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T13:57:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+          "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:18:46Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+          "url": "https://finnhub.io/api/news?id=367ded33d4c593f4bf7fd475e72477047af33017e344f3df129ab3cc70e5c5ef",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:18:46Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom Agreed To Lend Up To $15.7 Billion, Reportedly To Oracle. The Loan Isn't The Real Risk",
+          "url": "https://finnhub.io/api/news?id=9bce8ccf56155d9aed7b8d6ec48da97ac32640aa6f677872ec50cebbc5389e24",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T16:00:04Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom’s Own Chips",
+          "url": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T18:19:05Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a163a50b7b22",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -1637,7 +1723,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1674,7 +1760,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1780,7 +1866,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1815,7 +1901,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1860,7 +1946,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1928,42 +2014,6 @@
       ]
     },
     {
-      "id": "d370a2eba65b",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
-      "what_happened": "Key TakeawaysNvidia (NVDA) could face another leadership change in 2027, according to Deepwater Asset Management’s Gene Munster, although he expects Jensen Huang to remain CEO. Wall Street expects Nvidia’s normalized earnings per share to grow approximately 124% between fiscal 2027 and fiscal 2029",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
-          "url": "https://finnhub.io/api/news?id=d1e3c8bbe9107da28164eb8db938c7a4bcab98795fba7ef2548be6d8d285c2bb",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T21:07:13Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "91884d768d3f",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -2012,7 +2062,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2048,7 +2098,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2083,7 +2133,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2235,7 +2285,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2373,51 +2423,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T15:09:25Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "7e1ecb0494c7",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
-      "what_happened": "Cognizant has extended its security partnership with Palo Alto Networks. Under the agreement, Palo Alto's Prisma AIRS will be incorporated into Cognizant Secure AI Services.",
-      "key_numbers": [],
-      "why_it_matters": "The expanded relationship integrates Palo Alto's Prisma AIRS technology directly into Cognizant's AI security service offerings.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T14:30:03Z",
-      "first_seen_at": "2026-12-28T20:44:18Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
-          "url": "https://www.barchart.com/story/news/9453448/cognizant-enhances-security-partnership-with-palo-alto-what-this-means-for-ctshs-security-apparatus?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T14:30:03Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
-          "url": "https://finnhub.io/api/news?id=54edd466a6e5d3dd51ae7d8ce6bdb013b6bbd88ca7379abcc90b4e09bb667097",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T14:30:03Z",
           "form": null,
           "accession": null
         }
@@ -2602,49 +2607,6 @@
       ]
     },
     {
-      "id": "4e589e7c6225",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says",
-      "what_happened": "Kalshi has pitched its markets as protection against swings in rental prices for Nvidia (NASDAQ:NVDA) chips. Chris Miglino, whose cloud company rents them out, isn’t convinced.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-31T12:45:31Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlVITGt1NlR6VGVkNkpONm5qNTBXRVVES0NIYTc4ekY4SExFajhyMURDc3prMWZQTkRQM2swa2E0Y0JDdTA0c0JUX2Rfak1NcXctUDNrNExLZ0dEOTE3LS1kVFJ3TFBOWE5rY0hBUF85MDFSVVp6bUZDZVlVbmJseVh3UmFWV1BxVDJoeGxTbkdPck9QQUhCRTBvUXowbVJuUGpz?oc=5",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-31T12:45:31Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says",
-          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64525572/kalshi-nvidia-gpu-hedging-gambling?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-31T12:45:31Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "1c8cfcba5736",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -2686,10 +2648,10 @@
       "materiality": 45,
       "tier": "Medium",
       "headline": "US agencies warn AI could break internet security and Cloudflare CEO says not a drill",
-      "what_happened": "US agencies warn AI could break internet security and Cloudflare CEO says not a drill.",
+      "what_happened": "U.S. agencies warned that artificial intelligence could break internet security, a concern Cloudflare's CEO stated is not a drill.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "The warning underscores potential cybersecurity risks and heightened focus on threat mitigation for internet security providers like Cloudflare.",
+      "summary_method": "gemini",
       "published_at": "2026-12-31T04:34:58Z",
       "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
@@ -2711,39 +2673,6 @@
       ]
     },
     {
-      "id": "904024100f5f",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’",
-      "what_happened": "Microsoft AI's CEO warned that 2027 could mark the start of a battle between humanity and artificial intelligence.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership commentary regarding potential existential AI risks highlights safety and regulatory considerations surrounding the company's long-term AI strategy.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-30T13:51:00Z",
-      "first_seen_at": "2026-12-30T14:27:36Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’ - Barron's",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTUk5JbFVmTUg1VWJ2QTl5R1lCRDNIdlhNQUFHdUN6Y2RWUDh3SDJhZllmZS0xVm9jRk9oNXpyYXhFRmRxNk9iQk9OT2dQZUVGLXdOUXk0V3NVS2o5cEVSNGZaUUtKcjcyQ1RmY0NRVTk3NU5ycDNoQ1AzMjhhRVk?oc=5",
-          "publisher": "Barron's",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T13:51:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "65f2838cd9b1",
       "ticker": "ANET",
       "event_type": "Executive Statement",
@@ -2757,7 +2686,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2868,6 +2797,51 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "7e1ecb0494c7",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+      "what_happened": "Cognizant has extended its security partnership with Palo Alto Networks. Under the agreement, Palo Alto's Prisma AIRS will be incorporated into Cognizant Secure AI Services.",
+      "key_numbers": [],
+      "why_it_matters": "The expanded relationship integrates Palo Alto's Prisma AIRS technology directly into Cognizant's AI security service offerings.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T14:30:03Z",
+      "first_seen_at": "2026-12-28T20:44:18Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+          "url": "https://www.barchart.com/story/news/9453448/cognizant-enhances-security-partnership-with-palo-alto-what-this-means-for-ctshs-security-apparatus?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T14:30:03Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+          "url": "https://finnhub.io/api/news?id=54edd466a6e5d3dd51ae7d8ce6bdb013b6bbd88ca7379abcc90b4e09bb667097",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T14:30:03Z",
           "form": null,
           "accession": null
         }
@@ -5463,6 +5437,40 @@
       ]
     },
     {
+      "id": "904024100f5f",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’",
+      "what_happened": "Microsoft AI's CEO warned that 2027 could mark the start of a battle between humanity and artificial intelligence.",
+      "key_numbers": [],
+      "why_it_matters": "Leadership commentary regarding potential existential AI risks highlights safety and regulatory considerations surrounding the company's long-term AI strategy.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-30T13:51:00Z",
+      "first_seen_at": "2026-12-30T14:27:36Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’ - Barron's",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTUk5JbFVmTUg1VWJ2QTl5R1lCRDNIdlhNQUFHdUN6Y2RWUDh3SDJhZllmZS0xVm9jRk9oNXpyYXhFRmRxNk9iQk9OT2dQZUVGLXdOUXk0V3NVS2o5cEVSNGZaUUtKcjcyQ1RmY0NRVTk3NU5ycDNoQ1AzMjhhRVk?oc=5",
+          "publisher": "Barron's",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T13:51:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "227ea705c011",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -5476,7 +5484,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5554,7 +5562,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
+      "first_seen_at": "2026-12-31T14:38:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
