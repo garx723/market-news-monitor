@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T11:35:16Z",
+  "generated_at": "2026-12-31T12:22:44Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T11:35:16Z"
+    "end": "2026-12-31T12:22:44Z"
   },
   "source_health": [
     {
@@ -16,28 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 98,
+      "items_fetched": 97,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 346,
+      "items_fetched": 344,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1228,
+      "items_fetched": 1242,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 13,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
-        "http 503 after 4 retries: CRWD",
-        "http 429 after 4 retries: IBM"
+        "http 429 after 4 retries: AVGO"
       ]
     }
   ],
@@ -962,7 +961,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -997,7 +996,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T05:25:39Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1124,7 +1123,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1233,7 +1232,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1263,12 +1262,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-      "what_happened": "Broadcom has reportedly agreed to lend up to $15.7 billion to Oracle to purchase Jalapeño AI chips developed by Broadcom with OpenAI. Oracle plans to lease the acquired chips back to OpenAI.",
+      "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
       "key_numbers": [
-        "$15.7 billion"
+        "It has agreed to lend a customer up to $15.7 billion to buy its chips."
       ],
-      "why_it_matters": "This substantial vendor-financing agreement facilitates large-scale chip sales for OpenAI's infrastructure while exposing Broadcom to customer credit and demand risks.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-30T13:57:00Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": false,
@@ -1345,7 +1344,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1620,7 +1619,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1726,7 +1725,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1761,7 +1760,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1801,15 +1800,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-      "what_happened": "A $2.6 billion AI stock with ties to Nvidia rebounded after an 11% plunge. Wall Street anticipates a sharp earnings recovery for the data center company in 2027.",
-      "key_numbers": [
-        "$2.6 billion",
-        "11%"
-      ],
-      "why_it_matters": "The anticipated 2027 earnings recovery reflects Wall Street expectations for the Nvidia-linked data center firm following recent stock volatility.",
-      "summary_method": "gemini",
+      "what_happened": "Wall Street expects a sharp earnings recovery for the $2.6 billion data center company in 2027",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1885,14 +1881,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
-      "what_happened": "Gene Munster of Deepwater Asset Management indicated that a leadership change at Nvidia could be on the table in 2027, though he still expects CEO Jensen Huang to remain in his position.",
-      "key_numbers": [
-        "124% normalized earnings per share growth between fiscal 2027 and fiscal 2029"
-      ],
-      "why_it_matters": "Potential leadership succession surrounding CEO Jensen Huang presents a key governance factor for long-term investors alongside multi-year earnings expectations.",
-      "summary_method": "gemini",
+      "what_happened": "Key TakeawaysNvidia (NVDA) could face another leadership change in 2027, according to Deepwater Asset Management’s Gene Munster, although he expects Jensen Huang to remain CEO. Wall Street expects Nvidia’s normalized earnings per share to grow approximately 124% between fiscal 2027 and fiscal 2029",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1958,14 +1952,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
-      "what_happened": "Deutsche Bank forecasts that Anthropic could reach half of Microsoft's share of global IT spending by 2028. The bank projects $273 billion of Anthropic revenue in 2028.",
-      "key_numbers": [
-        "$273 billion"
-      ],
-      "why_it_matters": "Anthropic's projected revenue growth could pose a risk to Microsoft's share of global IT spending.",
-      "summary_method": "gemini",
+      "what_happened": "Key Takeaways:Deutsche Bank forecasts $273 billion of Anthropic revenue in 2028.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1996,15 +1988,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
-      "what_happened": "Microsoft and Kroger were named in a White House fact sheet accompanying President Trump's December 24 memorandum aimed at stopping white-collar offshoring.",
-      "key_numbers": [
-        "approximately 75% of September-quarter revenue from North America (Cognizant)",
-        "approximately 55% of September-quarter revenue from North America (Infosys)"
-      ],
-      "why_it_matters": "Inclusion in the White House fact sheet places Microsoft under heightened policy and regulatory scrutiny regarding its domestic and foreign white-collar employment practices.",
-      "summary_method": "gemini",
+      "what_happened": "Key TakeawaysMicrosoft (MSFT) and Kroger (KR) were named in a White House fact sheet accompanying President Trump’s December 24 memorandum on white-collar offshoring. Cognizant (CTSH) and Infosys (INFY) generated approximately 75% and 55% of their September-quarter revenue from North America, respectively",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2034,12 +2023,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
-      "what_happened": "S&P Dow Jones Indices announced a benchmark reshuffle in which IonQ will enter the S&P MidCap 400 index.",
+      "what_happened": "Investing.com -- S&P Dow Jones Indices announced a sweeping reshuffle across its flagship equity benchmarks on Monday, highlighted by the addition of Axiom Solutions International Inc to the S&P 500. The incoming spin-off from existing constituent Flex Ltd (NASDAQ:FLEX)), expected to close on January 4, 2027, will replace Aptiv PLC (NYSE:APTV) prior to the market open that same day, before undergoing a Global…",
       "key_numbers": [],
-      "why_it_matters": "IonQ's entry into the S&P MidCap 400 changes its index inclusion status within S&P Dow Jones Indices' flagship equity benchmarks.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2186,15 +2175,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-      "what_happened": "Palo Alto Networks reported in its Q1 FY2027 earnings report that Fiscal Q1 revenue grew 39% year-over-year to $3.44 billion. The cybersecurity company also saw AI agent traffic across its network platform jump ninefold as businesses assign more responsibility to AI agents.",
-      "key_numbers": [
-        "39% year-over-year",
-        "$3.44 billion"
-      ],
-      "why_it_matters": "Accelerating revenue growth and surging AI agent network traffic signal expanding enterprise demand for platform protection as AI adoption increases.",
-      "summary_method": "gemini",
+      "what_happened": "Palo Alto Networks’ (PANW) accelerating sales growth could push the stock higher in 2027 as businesses give artificial intelligence (AI) agents more responsibility. AI agent traffic across its network platform jumped ninefold, and Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion, per the enterprise cybersecurity leader’s Q1 FY2027 earnings report.",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2728,12 +2714,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-      "what_happened": "Cisco research revealed that AI agents generate up to 450% more network traffic than humans performing the same task. Additionally, Arista's CFO noted that agent-driven networks operate at 70% to 80% utilization, up from 30% to 40%.",
+      "what_happened": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%",
       "key_numbers": [],
-      "why_it_matters": "Significantly higher network traffic and utilization driven by AI agents could increase enterprise demand for Arista's networking infrastructure.",
-      "summary_method": "gemini",
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -5359,7 +5345,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5432,12 +5418,12 @@
       "materiality": 35,
       "tier": "Low",
       "headline": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
-      "what_happened": "Rigetti Computing CEO Subodh Kulkarni stated that the company believes it is the only provider to have delivered quantum processing units to national laboratories in the U.S., U.K., and India.",
+      "what_happened": "CEO Subodh Kulkarni said Rigetti believes it is the only company to have delivered quantum processing units (QPUs) to national laboratories in the U.S., U.K. and India",
       "key_numbers": [],
-      "why_it_matters": "Successfully delivering quantum processing units to national laboratories across multiple countries demonstrates Rigetti's technological adoption and international market deployment.",
-      "summary_method": "gemini",
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
+      "first_seen_at": "2026-12-31T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
