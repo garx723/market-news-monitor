@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T23:39:40Z",
+  "generated_at": "2026-12-31T00:22:54Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-30T23:39:40Z"
+    "end": "2026-12-31T00:22:54Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 94,
+      "items_fetched": 93,
       "errors": []
     },
     {
@@ -28,15 +28,15 @@
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1161,
+      "items_fetched": 1198,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 1,
       "errors": [
-        "http 429 after 4 retries: MSFT"
+        "http 429 after 4 retries: AVGO"
       ]
     }
   ],
@@ -1031,7 +1031,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1098,10 +1098,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
-      "what_happened": "Key TakeawaysThe Information argued Dec. 28 that Microsoft may have the strongest reason to buy CoreWeave, at an enterprise value near the cost of building its data centers",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "The Information argued that Microsoft may have the strongest reason to buy CoreWeave at an enterprise value near the cost of building its data centers.",
+      "key_numbers": [
+        "$62 Billion"
+      ],
+      "why_it_matters": "A potential acquisition could expand Microsoft's data center footprint near build cost, though CoreWeave's $62 billion debt load represents a significant financial consideration.",
+      "summary_method": "gemini",
       "published_at": "2026-12-30T14:50:53Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": false,
@@ -1138,7 +1140,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1250,7 +1252,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1286,7 +1288,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1389,7 +1391,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1404,50 +1406,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T02:11:09Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "d0408c0fcf25",
-      "ticker": "IBM",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
-      "what_happened": "IBM (NYSE: IBM) today announced that the State of California has awarded a Quantum FAST (Funding for Accelerated Scale and Transformation) Challenge grant that will include IBM participation to fuel quantum innovation and workforce development across the state. The awards are part of new investments within the Quantum California initiative and build on IBM's commitment to foster an ecosystem of quantum research and…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ibm-collaborate-state-california-advance-001200034.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T00:12:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
-          "url": "https://finnhub.io/api/news?id=6967a278d5fd8789c3878cd20a9d16dd4f11e88371230e3c53dbc3f031851f1a",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T00:12:00Z",
           "form": null,
           "accession": null
         }
@@ -1629,6 +1587,51 @@
       ]
     },
     {
+      "id": "d0408c0fcf25",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+      "what_happened": "IBM (NYSE: IBM) today announced that the State of California has awarded a Quantum FAST (Funding for Accelerated Scale and Transformation) Challenge grant that will include IBM participation to fuel quantum innovation and workforce development across the state. The awards are part of new investments within the Quantum California initiative and build on IBM's commitment to foster an ecosystem of quantum research and…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T00:12:00Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ibm-collaborate-state-california-advance-001200034.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T00:12:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+          "url": "https://finnhub.io/api/news?id=6967a278d5fd8789c3878cd20a9d16dd4f11e88371230e3c53dbc3f031851f1a",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T00:12:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "305dcdfa565b",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -1642,7 +1645,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1723,7 +1726,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1794,7 +1797,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1829,7 +1832,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1865,7 +1868,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1900,7 +1903,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2052,7 +2055,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2591,7 +2594,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2624,7 +2627,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -5344,7 +5347,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T23:39:40Z",
+      "first_seen_at": "2026-12-31T00:22:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
