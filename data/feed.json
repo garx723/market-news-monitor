@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T18:16:49Z",
+  "generated_at": "2026-12-31T19:10:14Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T18:16:49Z"
+    "end": "2026-12-31T19:10:14Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 101,
+      "items_fetched": 99,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 335,
+      "items_fetched": 334,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1354,
+      "items_fetched": 1363,
       "errors": []
     },
     {
@@ -1005,7 +1005,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1154,40 +1154,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-30T21:20:38Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a17506b223cf",
-      "ticker": "CRWD",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Zscaler (NASDAQ:ZS) Stock Draws Trading Attention: First Quarter Fiscal 2027 Results and CrowdStrike Merger Agreement",
-      "what_happened": "Zscaler reported its first quarter fiscal 2027 results and announced a merger agreement involving CrowdStrike.",
-      "key_numbers": [],
-      "why_it_matters": "A potential merger agreement between Zscaler and CrowdStrike could significantly alter CrowdStrike's business structure and long-term strategic positioning.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-30T19:04:00Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Zscaler (NASDAQ:ZS) Stock Draws Trading Attention: First Quarter Fiscal 2027 Results and CrowdStrike Merger Agreement - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmdJd0w3N1lMTWFWYlBLcDNzTDdud1BrU0dJRVlmYlB3cjJYRkNHcTZtcGRpODZpbkZaUG5tRExlcTRzTnV1cXlRTTl4a2ZGTnZfMDJhYTlrYnZCcHluNm0zOUtKSDR2cmFxa1FtSTZOQUVwcDluUzhtcWRrQ3BQTVR5RDRDRER0eUpyb2RlclNBU1oxaFpFVlo3bG4wTVBpUDZmSVVkbnZlRHd5cUtucEcxSjhkOTVNYXNaaURvRkhOLVVNcV9TUmtJbFNKZHRJM0lRNEZWUVhpWXdFSzMtaTBn?oc=5",
-          "publisher": "kalkine.ca",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T19:04:00Z",
           "form": null,
           "accession": null
         }
@@ -1423,6 +1389,41 @@
       ]
     },
     {
+      "id": "a17506b223cf",
+      "ticker": "CRWD",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Zscaler (NASDAQ:ZS) Stock Draws Trading Attention: First Quarter Fiscal 2027 Results and CrowdStrike Merger Agreement",
+      "what_happened": "Zscaler reported its first quarter fiscal 2027 results and announced a merger agreement involving CrowdStrike.",
+      "key_numbers": [],
+      "why_it_matters": "A potential merger agreement between Zscaler and CrowdStrike could significantly alter CrowdStrike's business structure and long-term strategic positioning.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-30T19:04:00Z",
+      "first_seen_at": "2026-12-30T20:06:53Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Zscaler (NASDAQ:ZS) Stock Draws Trading Attention: First Quarter Fiscal 2027 Results and CrowdStrike Merger Agreement - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmdJd0w3N1lMTWFWYlBLcDNzTDdud1BrU0dJRVlmYlB3cjJYRkNHcTZtcGRpODZpbkZaUG5tRExlcTRzTnV1cXlRTTl4a2ZGTnZfMDJhYTlrYnZCcHluNm0zOUtKSDR2cmFxa1FtSTZOQUVwcDluUzhtcWRrQ3BQTVR5RDRDRER0eUpyb2RlclNBU1oxaFpFVlo3bG4wTVBpUDZmSVVkbnZlRHd5cUtucEcxSjhkOTVNYXNaaURvRkhOLVVNcV9TUmtJbFNKZHRJM0lRNEZWUVhpWXdFSzMtaTBn?oc=5",
+          "publisher": "kalkine.ca",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T19:04:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "c440cc9347bc",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -1436,7 +1437,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1548,7 +1549,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1662,7 +1663,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1699,7 +1700,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1805,7 +1806,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1930,7 +1931,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1966,7 +1967,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2001,7 +2002,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2153,7 +2154,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2170,54 +2171,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T20:23:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "1df89ca3e81a",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
-      "what_happened": "Cathie Wood's ARK Invest bought $9 million in TSMC stock while trimming its holdings in Tesla and Nvidia. This trade comes as part of a reshuffle of the firm's technology holdings heading into 2027.",
-      "key_numbers": [
-        "$9 Million"
-      ],
-      "why_it_matters": "The trimming reduces ARK Invest's portfolio exposure to Nvidia as the fund reallocates capital across major technology holdings.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T18:29:42Z",
-      "first_seen_at": "2026-12-28T19:16:11Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T18:29:42Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
-          "url": "https://finnhub.io/api/news?id=37f8a13330b6e34b608d15d76201fb472ff4b4fa97e5ef1f32019bf6aef5b745",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T18:29:42Z",
           "form": null,
           "accession": null
         }
@@ -2415,7 +2368,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2524,7 +2477,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T15:35:03Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2623,7 +2576,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2655,85 +2608,48 @@
       ]
     },
     {
-      "id": "922a973cf6fd",
-      "ticker": "CRWD",
-      "event_type": "Executive Statement",
+      "id": "1df89ca3e81a",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 40,
       "tier": "Low",
-      "headline": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
-      "what_happened": "CrowdStrike's CEO stated that Anthropic lost 'one big bucket' of trust following an undisclosed PC inspection tool.",
-      "key_numbers": [],
-      "why_it_matters": "The CEO's commentary highlights growing executive scrutiny regarding trust and transparency among AI technology partners.",
+      "headline": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+      "what_happened": "Cathie Wood's ARK Invest bought $9 million in TSMC stock while trimming its holdings in Tesla and Nvidia. This trade comes as part of a reshuffle of the firm's technology holdings heading into 2027.",
+      "key_numbers": [
+        "$9 Million"
+      ],
+      "why_it_matters": "The trimming reduces ARK Invest's portfolio exposure to Nvidia as the fund reallocates capital across major technology holdings.",
       "summary_method": "gemini",
-      "published_at": "2026-12-28T19:02:00Z",
+      "published_at": "2026-12-28T18:29:42Z",
       "first_seen_at": "2026-12-28T19:16:11Z",
       "is_new": false,
-      "cluster_size": 6,
+      "cluster_size": 2,
       "score_breakdown": [
-        "base executive_statement 45",
-        "+5 corroborated by 3+ distinct publishers",
-        "-10 older than 24 hours"
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY3JNeC12M2owYXVuZHRfbkdBWnhvS0hzQWZxNFdPYjFFQ1AxTXVXb3ltRW5lbnNVUWdoUGRFVWIyRnVLSWQ2WE1FYTJrMVkwY3dvaXo3aS02Qm05SDRzTEdZM01hU2JETmUwV2NnTHBnaHc5YmhEYWZRbmlaQ0VrZjlneEJqSFdpaGJUU2JkR0o1ckc3T3I4LWtQNDJ0czdJcDM4SXVjWE9ndmJ3SjRhampsd1JhaUNZS1RObFZRSVpUOWxtTms1ejR1TFlBOElNNHIyQ0l2V0ZRaHNueEIzN09VVFhpaDh4ZmlkY29DcUZrclE?oc=5",
-          "publisher": "Stocktwits",
+          "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-28T19:02:00Z",
+          "published_at": "2026-12-28T18:29:42Z",
           "form": null,
           "accession": null
         },
         {
-          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNW10bEdlaDlQN3RwOWF1X1BCbC1vUkZkZVBPRVBPQVk0VlFNQi1LdU9Mb2VUcnVVY1hvV201QWJ4eklqRmpDeUtvOTNEVDY2M2tVZnY2azQ2OVFqNHFZSTRCWFpKMWRxWWRFaV9Idkl1dmwwOXd4cld6UHoxN0Vua3lHcUpTYTlvZTZqeTRNaGlubmstQklMQjczMUFNaGROcHpHbV9RRlA2UkNQUUU4WXZIREZyMkk4dTdDb0MtOFZfUzFKZzhHUkFLSjFSWFF0U2lYUHNpVGNuem9rb2tlOWhhQjBrTUl2Z3VnU1l3?oc=5",
-          "publisher": "TradingView",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T19:02:47Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
-          "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T19:02:47Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
-          "url": "https://finnhub.io/api/news?id=8951a87b0b160a107213994bbca75e3fb47cda20f1bfcd98d8c3f3d3883ba916",
+          "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+          "url": "https://finnhub.io/api/news?id=37f8a13330b6e34b608d15d76201fb472ff4b4fa97e5ef1f32019bf6aef5b745",
           "publisher": "Yahoo",
           "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-28T19:02:47Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGRVd1NnbHktZnNFak5oTjg4VXpDU1hJSVlPN2lWRW9Rb3dzNTRSdVplam5PVTFqaktsczV5REZBejlJeEVLY2x2d0JZRVMtTEVRc1Q3NjdCcVJETXVXbVFReHBUeENDVGgteUp0XzRiRjM3S3hBZ1R4N1ZtQmN5SHl5cmNVWDZhRXRGcjJ6dVRraEp5NHk5UkdwV0hiRE9CakQ5aGJRWmlkazg3UlV0S0VXRUpVQQ?oc=5",
-          "publisher": "Benzinga",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T16:18:27Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRV9QdHFxbFhXcGw4cmZqOVc3VFk0N3dvaVRqY1FBelgwOWcwX1NOVXk3UnZGT2thUDVuYURZZXZFeEVxRFY4R0RWdUFRRzVzbnZhdjZuV1h4b0dwTGlsSTI1dzVmRWtYNUFISmE1M2d2M2VPcDNVc0xIVU1LLVpreVZtck9kMUZGWV90U093Y3UtaFhaQ2NVVlJLcEFfNUhoYllWN3RiUFFNVm16blgxWmt1TUZiTVhGV0pEMUs0UkY3Ri00NUlsWUxEVFZkZjhJY2VJckZpVU42UQ?oc=5",
-          "publisher": "TradingView",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T16:18:27Z",
+          "published_at": "2026-12-28T18:29:42Z",
           "form": null,
           "accession": null
         }
@@ -5538,7 +5454,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-31T18:16:49Z",
+      "first_seen_at": "2026-12-31T19:10:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5823,6 +5739,91 @@
           "published_at": "2026-12-07T18:00:34Z",
           "form": "8-K",
           "accession": "0001104659-26-135030"
+        }
+      ]
+    },
+    {
+      "id": "922a973cf6fd",
+      "ticker": "CRWD",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 30,
+      "tier": "Low",
+      "headline": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
+      "what_happened": "CrowdStrike's CEO stated that Anthropic lost 'one big bucket' of trust following an undisclosed PC inspection tool.",
+      "key_numbers": [],
+      "why_it_matters": "The CEO's commentary highlights growing executive scrutiny regarding trust and transparency among AI technology partners.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T19:02:00Z",
+      "first_seen_at": "2026-12-28T19:16:11Z",
+      "is_new": false,
+      "cluster_size": 6,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY3JNeC12M2owYXVuZHRfbkdBWnhvS0hzQWZxNFdPYjFFQ1AxTXVXb3ltRW5lbnNVUWdoUGRFVWIyRnVLSWQ2WE1FYTJrMVkwY3dvaXo3aS02Qm05SDRzTEdZM01hU2JETmUwV2NnTHBnaHc5YmhEYWZRbmlaQ0VrZjlneEJqSFdpaGJUU2JkR0o1ckc3T3I4LWtQNDJ0czdJcDM4SXVjWE9ndmJ3SjRhampsd1JhaUNZS1RObFZRSVpUOWxtTms1ejR1TFlBOElNNHIyQ0l2V0ZRaHNueEIzN09VVFhpaDh4ZmlkY29DcUZrclE?oc=5",
+          "publisher": "Stocktwits",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNW10bEdlaDlQN3RwOWF1X1BCbC1vUkZkZVBPRVBPQVk0VlFNQi1LdU9Mb2VUcnVVY1hvV201QWJ4eklqRmpDeUtvOTNEVDY2M2tVZnY2azQ2OVFqNHFZSTRCWFpKMWRxWWRFaV9Idkl1dmwwOXd4cld6UHoxN0Vua3lHcUpTYTlvZTZqeTRNaGlubmstQklMQjczMUFNaGROcHpHbV9RRlA2UkNQUUU4WXZIREZyMkk4dTdDb0MtOFZfUzFKZzhHUkFLSjFSWFF0U2lYUHNpVGNuem9rb2tlOWhhQjBrTUl2Z3VnU1l3?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
+          "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
+          "url": "https://finnhub.io/api/news?id=8951a87b0b160a107213994bbca75e3fb47cda20f1bfcd98d8c3f3d3883ba916",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGRVd1NnbHktZnNFak5oTjg4VXpDU1hJSVlPN2lWRW9Rb3dzNTRSdVplam5PVTFqaktsczV5REZBejlJeEVLY2x2d0JZRVMtTEVRc1Q3NjdCcVJETXVXbVFReHBUeENDVGgteUp0XzRiRjM3S3hBZ1R4N1ZtQmN5SHl5cmNVWDZhRXRGcjJ6dVRraEp5NHk5UkdwV0hiRE9CakQ5aGJRWmlkazg3UlV0S0VXRUpVQQ?oc=5",
+          "publisher": "Benzinga",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRV9QdHFxbFhXcGw4cmZqOVc3VFk0N3dvaVRqY1FBelgwOWcwX1NOVXk3UnZGT2thUDVuYURZZXZFeEVxRFY4R0RWdUFRRzVzbnZhdjZuV1h4b0dwTGlsSTI1dzVmRWtYNUFISmE1M2d2M2VPcDNVc0xIVU1LLVpreVZtck9kMUZGWV90U093Y3UtaFhaQ2NVVlJLcEFfNUhoYllWN3RiUFFNVm16blgxWmt1TUZiTVhGV0pEMUs0UkY3Ri00NUlsWUxEVFZkZjhJY2VJckZpVU42UQ?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
