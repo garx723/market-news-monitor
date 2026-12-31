@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T00:22:54Z",
+  "generated_at": "2026-12-31T00:53:18Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T00:22:54Z"
+    "end": "2026-12-31T00:53:18Z"
   },
   "source_health": [
     {
@@ -16,25 +16,25 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 93,
+      "items_fetched": 95,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 342,
+      "items_fetched": 341,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1198,
+      "items_fetched": 1213,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 1,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
         "http 429 after 4 retries: AVGO"
       ]
@@ -1031,7 +1031,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1140,7 +1140,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1252,7 +1252,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1288,7 +1288,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1391,7 +1391,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1600,7 +1600,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1645,7 +1645,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1726,7 +1726,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1797,7 +1797,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1832,7 +1832,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1868,7 +1868,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1903,7 +1903,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2055,7 +2055,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2594,7 +2594,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2627,7 +2627,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -5347,7 +5347,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-31T00:22:54Z",
+      "first_seen_at": "2026-12-31T00:53:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
