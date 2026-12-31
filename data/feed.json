@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T16:26:50Z",
+  "generated_at": "2026-12-31T17:22:58Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T16:26:50Z"
+    "end": "2026-12-31T17:22:58Z"
   },
   "source_health": [
     {
@@ -16,27 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 97,
+      "items_fetched": 99,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 337,
+      "items_fetched": 335,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1335,
+      "items_fetched": 1336,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 4,
       "errors": [
-        "http 429 after 4 retries: AVGO"
+        "http 429 after 4 retries: NVDA"
       ]
     }
   ],
@@ -956,10 +956,10 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "2 Stocks That Are Better Buys Than Nvidia Right Now",
-      "what_happened": "Intuitive Surgical and GSK are healthcare stocks that offer less risk than Nvidia",
+      "what_happened": "Intuitive Surgical and GSK were highlighted as healthcare stocks that offer less risk than Nvidia.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "Intuitive Surgical and GSK are positioned as lower-risk stock alternatives to Nvidia for investors.",
+      "summary_method": "gemini",
       "published_at": "2026-12-31T13:12:01Z",
       "first_seen_at": "2026-12-31T13:38:46Z",
       "is_new": true,
@@ -1005,7 +1005,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1045,10 +1045,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
-      "what_happened": "William Blair estimates that annualized run-rate revenue from Palantir’s Maven contract with the U.S. Defense Department will double to around $2 billion next year",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "Palantir stock reached a record high driven by growth in its U.S. Defense Department business. William Blair estimates that annualized run-rate revenue from the company's Maven contract will double to around $2 billion next year.",
+      "key_numbers": [
+        "$2 billion"
+      ],
+      "why_it_matters": "The projected revenue expansion from the Maven contract underscores the scaling potential of Palantir's core defense and AI business.",
+      "summary_method": "gemini",
       "published_at": "2026-12-31T05:25:39Z",
       "first_seen_at": "2026-12-31T13:38:46Z",
       "is_new": true,
@@ -1194,40 +1196,6 @@
       ]
     },
     {
-      "id": "c440cc9347bc",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
-      "what_happened": "Investing.com -- Amazon rents out two kinds of AI chips: the ones it buys from Nvidia and the ones it designs itself",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
-          "url": "https://finnhub.io/api/news?id=d02d067563338cf80e44a9d5fc1e8d3b14b6938f4837a3ff794c85b42de7bb38",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T16:51:11Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -1347,10 +1315,10 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says",
-      "what_happened": "Kalshi has pitched its markets as protection against swings in rental prices for Nvidia (NASDAQ:NVDA) chips. Chris Miglino, whose cloud company rents them out, isn’t convinced.",
+      "what_happened": "Chris Miglino, CEO of an AI cloud company that rents out Nvidia chips, rejected Kalshi's pitch offering markets to protect against chip rental price swings, calling the hedging strategy 'pure gambling.'",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "Skepticism from cloud operators questions the practical utility of prediction markets as financial risk mitigation tools for Nvidia chip rental price volatility.",
+      "summary_method": "gemini",
       "published_at": "2026-12-31T12:45:31Z",
       "first_seen_at": "2026-12-31T13:38:46Z",
       "is_new": true,
@@ -1457,6 +1425,41 @@
       ]
     },
     {
+      "id": "c440cc9347bc",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
+      "what_happened": "Investing.com -- Amazon rents out two kinds of AI chips: the ones it buys from Nvidia and the ones it designs itself",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T16:51:11Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
+          "url": "https://finnhub.io/api/news?id=d02d067563338cf80e44a9d5fc1e8d3b14b6938f4837a3ff794c85b42de7bb38",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T16:51:11Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "f9db21017a92",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -1547,7 +1550,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1578,12 +1581,14 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-      "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
+      "what_happened": "Broadcom has reportedly agreed to lend up to $15.7 billion to Oracle so Oracle can buy Jalapeño AI chips developed by Broadcom and OpenAI. Oracle could subsequently lease the chips to OpenAI.",
       "key_numbers": [
-        "It has agreed to lend a customer up to $15.7 billion to buy its chips."
+        "$15.7 billion",
+        "$15.7B",
+        "up to $15.7 billion"
       ],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "Broadcom's vendor-financing deal ties sales directly to customer loans, exposing the chipmaker to potential credit loss and buyer risk if the borrower runs short.",
+      "summary_method": "gemini",
       "published_at": "2026-12-30T13:57:00Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": false,
@@ -1661,7 +1666,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1698,7 +1703,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1804,7 +1809,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1839,7 +1844,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1964,7 +1969,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2000,7 +2005,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2035,7 +2040,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2187,7 +2192,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2580,7 +2585,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -5451,7 +5456,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5529,7 +5534,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-31T16:26:50Z",
+      "first_seen_at": "2026-12-31T17:22:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5700,50 +5705,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T05:28:44Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "cc6141e1e714",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth",
-      "what_happened": "Palantir CEO Alex Karp warned that artificial intelligence leaders need to share the wealth.",
-      "key_numbers": [],
-      "why_it_matters": "The executive's comments highlight potential societal and regulatory considerations surrounding the distribution of financial benefits generated by AI technology.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T17:22:48Z",
-      "first_seen_at": "2026-12-28T18:17:49Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXVXTmh3cE9BMEhoZENkdTdHSWRCOTRxQ1ZUdzE2dkQtanpWM3lNUXE3cmE1aTlfRnhNZmZVenFrYnJuVzRLX0RyUjJ2Z0l3djQzYmRLTktJOE9pT0hiVnFtd2JWNEhVTkpsRGtNSDBWSWtNSUY0NjVrTzlnb0tjb3QtNExJd0ZqY2pSSzlnb2phWnhmRmNITkRFRHNJSmt3?oc=5",
-          "publisher": "TipRanks",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T17:22:48Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palantir CEO Alex Karp Warns AI Wealth Must Be Shared as Billionaires Risk Public Backlash - Tekedia",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTkxWZkY1RUpCQ2dRV1FJLXVEeldDVFVDc1N4cVRpZFdGWDB5bGNneTdpc1gwUEE0MUp0VllGYllmWFdUUHZORGRNYzRWb1NMcmpUQllfdkZnc1BLZFZ6ZUJCVm5PRGJhTDFoQVdpNG0yNmFGTTQ0RUpjMTdlUFZnRUlraVpRalRNajFTVjR1WDZNSzBRVDVscUtPbTk1cnhvU2otbGxOampyMnJWRzZZd2NtR1ZRQQ?oc=5",
-          "publisher": "Tekedia",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T11:44:29Z",
           "form": null,
           "accession": null
         }
@@ -6678,6 +6639,50 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "cc6141e1e714",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth",
+      "what_happened": "Palantir CEO Alex Karp warned that artificial intelligence leaders need to share the wealth.",
+      "key_numbers": [],
+      "why_it_matters": "The executive's comments highlight potential societal and regulatory considerations surrounding the distribution of financial benefits generated by AI technology.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T17:22:48Z",
+      "first_seen_at": "2026-12-28T18:17:49Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXVXTmh3cE9BMEhoZENkdTdHSWRCOTRxQ1ZUdzE2dkQtanpWM3lNUXE3cmE1aTlfRnhNZmZVenFrYnJuVzRLX0RyUjJ2Z0l3djQzYmRLTktJOE9pT0hiVnFtd2JWNEhVTkpsRGtNSDBWSWtNSUY0NjVrTzlnb0tjb3QtNExJd0ZqY2pSSzlnb2phWnhmRmNITkRFRHNJSmt3?oc=5",
+          "publisher": "TipRanks",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T17:22:48Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir CEO Alex Karp Warns AI Wealth Must Be Shared as Billionaires Risk Public Backlash - Tekedia",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTkxWZkY1RUpCQ2dRV1FJLXVEeldDVFVDc1N4cVRpZFdGWDB5bGNneTdpc1gwUEE0MUp0VllGYllmWFdUUHZORGRNYzRWb1NMcmpUQllfdkZnc1BLZFZ6ZUJCVm5PRGJhTDFoQVdpNG0yNmFGTTQ0RUpjMTdlUFZnRUlraVpRalRNajFTVjR1WDZNSzBRVDVscUtPbTk1cnhvU2otbGxOampyMnJWRzZZd2NtR1ZRQQ?oc=5",
+          "publisher": "Tekedia",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:44:29Z",
           "form": null,
           "accession": null
         }
