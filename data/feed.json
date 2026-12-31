@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T22:14:25Z",
+  "generated_at": "2026-12-31T22:56:20Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2026-12-31T22:14:25Z"
+    "end": "2026-12-31T22:56:20Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 102,
+      "items_fetched": 99,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 336,
+      "items_fetched": 339,
       "errors": []
     },
     {
@@ -1005,7 +1005,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T22:14:25Z",
+      "first_seen_at": "2026-12-31T22:56:20Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1448,7 +1448,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-31T22:14:25Z",
+      "first_seen_at": "2026-12-31T22:56:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1560,7 +1560,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-31T22:14:25Z",
+      "first_seen_at": "2026-12-31T22:56:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1674,7 +1674,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-31T22:14:25Z",
+      "first_seen_at": "2026-12-31T22:56:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1781,7 +1781,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T22:14:25Z",
+      "first_seen_at": "2026-12-31T22:56:20Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1906,7 +1906,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-31T22:14:25Z",
+      "first_seen_at": "2026-12-31T22:56:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1942,7 +1942,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-31T22:14:25Z",
+      "first_seen_at": "2026-12-31T22:56:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1977,7 +1977,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-31T22:14:25Z",
+      "first_seen_at": "2026-12-31T22:56:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1993,123 +1993,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T23:02:32Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2a4ef594aded",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
-      "what_happened": "Starting Friday, Amazon can tap a loan of up to $80 billion under a purported chip loan deal with Nvidia. The capital will help Amazon pay for the machines powering its artificial intelligence initiatives.",
-      "key_numbers": [
-        "$80B",
-        "up to $80 billion"
-      ],
-      "why_it_matters": "This financing structure facilitates significant capital deployment for a major cloud provider to acquire artificial intelligence hardware.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T22:42:32Z",
-      "first_seen_at": "2026-12-28T22:59:37Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
-          "url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T22:42:32Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
-          "url": "https://finnhub.io/api/news?id=fdfe0ffefd0a1e96f7e01118c4432fd20281024555eff4cec1362a2ad9c8747a",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T22:42:32Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "107accfe09f3",
-      "ticker": "IBM",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
-      "what_happened": "The Economist named Michael Dell its CEO of the Year. Dell initially started selling computers in 1983 at age 18 to compete with IBM, and now generates significantly higher sales than IBM.",
-      "key_numbers": [
-        "3 Times as Much"
-      ],
-      "why_it_matters": "Dell's reported sales scale relative to IBM highlights long-term competitive dynamics in the computer hardware market.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T22:23:00Z",
-      "first_seen_at": "2026-12-28T22:59:37Z",
-      "is_new": false,
-      "cluster_size": 4,
-      "score_breakdown": [
-        "base exec_change_c_suite 80",
-        "+5 corroborated by 3+ distinct publishers",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
-          "url": "https://247wallst.com/investing/2026/12/28/michael-dell-was-18-in-1983-when-his-parents-made-a-surprise-visit-to-his-dorm-to-make-him-quit-selling-computers-he-told-his-father-i-want-to-compete-with-ibm-dell-now-sells-3-times-as-much-as/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T22:23:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, 'I Want to Compete With IBM.' Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the - 24/7 Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPRG1MbFE5LXVlUDR3WTdBLXViQ3ZYeXE3VDRVMHJGUUhyelR2ZGx1VmRLUjRGSkpEclhkaWpvUEEtXzVhbnlPZ3dUVXBpWlNPSTVyRi1aYkFELUlIdm9XemhWeUxuMVRMUlcyZHU3OE05OU1jTHV4OWl4ajBiSUhHNXhlYjI3Slg3QUtJMG52WlM0c2dlSFFzbUtCWU1Bb203eFdHcEQ4Tll0WHQ1NmtzSU9pS2gyYVBSbVNUdXVuVFlFZHNZdGlwenJkbTdoNWhGajZpSWFTM1N3N3VITmpNRGIxWllEc1YzUEtxaEM1VTJ5Tm03TGp4RXVnajVHMEhTUTJKcUJ6cS1HY3dTT09COFV4WldZUXRpT2ZCQlVGMF9lNmkzN193RDJmUlNnT0lna0tmQVI0aUdSTnVZdlFhRTh5dFpFT3QyT2lUbk1nZkNCaFh0ZHYzUA?oc=5",
-          "publisher": "24/7 Wall St.",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T22:23:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
-          "url": "https://finnhub.io/api/news?id=4c98cb5d93a4d265a80b88e91ed321f8845590f76504eddc95cc36459fa421db",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T22:23:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of th - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOS3VKazVzMjlTcTA3V0NuSGNYSW1QRGk4NG1fZTIyYkk5Vm5PdlFKa1Q1cFVQakVINmZtYkhfVjM4aTYwaGdNOWZSOHRqOTJmSXNFX0FKMkJXMFM2YUlMTFdvWXcwTGctVWFrU0wzcjBfZ1FxTE9jaUQzMmw4WXJZYmFQelVreXRaU3E4WFRPSnFQcXpWc0E5QnFxTzgzRjZDNWxSQmxocm1VY0lLMWRjdHkyVzIwNDJwanZIRzNlRkdfMEVPMTJtT09Ga0g4NTdUdFd0ZVRGNjM0VDVNa3dGUy1manVabEg2VFV5UGpHdVJMeWN5QUw1T05xVjBwUGJZZVJobXlnNDNfbWJrQmFDMmdJeTlxYzZ3MnJldDVfV2xzZUxDa2J0dU1yRDV1czBNZmRfVXNvdU9KSG5ySENldlYwbUVvSG1NbnQzeUdnMWhUTzZtZGpuelQ1azVPbm81aDdVdXFqbHR4RWk1YXVWS1hHbkRLczBxc1Z4VXlieklKdE5ZaklsNTdxZmMwVXZlOU9raGhuVnFObHhrU0dwd2hyRU5hMTZWRFJvem9vMEY0WUZSVERFZlJUUVI0dDdxNGNtYUdxSWswRkZjX29HTldmTlk?oc=5",
-          "publisher": "The Globe and Mail",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T22:49:27Z",
           "form": null,
           "accession": null
         }
@@ -2307,7 +2190,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2026-12-31T22:14:25Z",
+      "first_seen_at": "2026-12-31T22:56:20Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2416,7 +2299,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T15:35:03Z",
-      "first_seen_at": "2026-12-31T22:14:25Z",
+      "first_seen_at": "2026-12-31T22:56:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2515,7 +2398,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T22:14:25Z",
+      "first_seen_at": "2026-12-31T22:56:20Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2547,6 +2430,123 @@
       ]
     },
     {
+      "id": "2a4ef594aded",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+      "what_happened": "Starting Friday, Amazon can tap a loan of up to $80 billion under a purported chip loan deal with Nvidia. The capital will help Amazon pay for the machines powering its artificial intelligence initiatives.",
+      "key_numbers": [
+        "$80B",
+        "up to $80 billion"
+      ],
+      "why_it_matters": "This financing structure facilitates significant capital deployment for a major cloud provider to acquire artificial intelligence hardware.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T22:42:32Z",
+      "first_seen_at": "2026-12-28T22:59:37Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+          "url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:42:32Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+          "url": "https://finnhub.io/api/news?id=fdfe0ffefd0a1e96f7e01118c4432fd20281024555eff4cec1362a2ad9c8747a",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:42:32Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "107accfe09f3",
+      "ticker": "IBM",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
+      "what_happened": "The Economist named Michael Dell its CEO of the Year. Dell initially started selling computers in 1983 at age 18 to compete with IBM, and now generates significantly higher sales than IBM.",
+      "key_numbers": [
+        "3 Times as Much"
+      ],
+      "why_it_matters": "Dell's reported sales scale relative to IBM highlights long-term competitive dynamics in the computer hardware market.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T22:23:00Z",
+      "first_seen_at": "2026-12-28T22:59:37Z",
+      "is_new": false,
+      "cluster_size": 4,
+      "score_breakdown": [
+        "base exec_change_c_suite 80",
+        "+5 corroborated by 3+ distinct publishers",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
+          "url": "https://247wallst.com/investing/2026/12/28/michael-dell-was-18-in-1983-when-his-parents-made-a-surprise-visit-to-his-dorm-to-make-him-quit-selling-computers-he-told-his-father-i-want-to-compete-with-ibm-dell-now-sells-3-times-as-much-as/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:23:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, 'I Want to Compete With IBM.' Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the - 24/7 Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPRG1MbFE5LXVlUDR3WTdBLXViQ3ZYeXE3VDRVMHJGUUhyelR2ZGx1VmRLUjRGSkpEclhkaWpvUEEtXzVhbnlPZ3dUVXBpWlNPSTVyRi1aYkFELUlIdm9XemhWeUxuMVRMUlcyZHU3OE05OU1jTHV4OWl4ajBiSUhHNXhlYjI3Slg3QUtJMG52WlM0c2dlSFFzbUtCWU1Bb203eFdHcEQ4Tll0WHQ1NmtzSU9pS2gyYVBSbVNUdXVuVFlFZHNZdGlwenJkbTdoNWhGajZpSWFTM1N3N3VITmpNRGIxWllEc1YzUEtxaEM1VTJ5Tm03TGp4RXVnajVHMEhTUTJKcUJ6cS1HY3dTT09COFV4WldZUXRpT2ZCQlVGMF9lNmkzN193RDJmUlNnT0lna0tmQVI0aUdSTnVZdlFhRTh5dFpFT3QyT2lUbk1nZkNCaFh0ZHYzUA?oc=5",
+          "publisher": "24/7 Wall St.",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:23:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
+          "url": "https://finnhub.io/api/news?id=4c98cb5d93a4d265a80b88e91ed321f8845590f76504eddc95cc36459fa421db",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:23:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of th - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOS3VKazVzMjlTcTA3V0NuSGNYSW1QRGk4NG1fZTIyYkk5Vm5PdlFKa1Q1cFVQakVINmZtYkhfVjM4aTYwaGdNOWZSOHRqOTJmSXNFX0FKMkJXMFM2YUlMTFdvWXcwTGctVWFrU0wzcjBfZ1FxTE9jaUQzMmw4WXJZYmFQelVreXRaU3E4WFRPSnFQcXpWc0E5QnFxTzgzRjZDNWxSQmxocm1VY0lLMWRjdHkyVzIwNDJwanZIRzNlRkdfMEVPMTJtT09Ga0g4NTdUdFd0ZVRGNjM0VDVNa3dGUy1manVabEg2VFV5UGpHdVJMeWN5QUw1T05xVjBwUGJZZVJobXlnNDNfbWJrQmFDMmdJeTlxYzZ3MnJldDVfV2xzZUxDa2J0dU1yRDV1czBNZmRfVXNvdU9KSG5ySENldlYwbUVvSG1NbnQzeUdnMWhUTzZtZGpuelQ1azVPbm81aDdVdXFqbHR4RWk1YXVWS1hHbkRLczBxc1Z4VXlieklKdE5ZaklsNTdxZmMwVXZlOU9raGhuVnFObHhrU0dwd2hyRU5hMTZWRFJvem9vMEY0WUZSVERFZlJUUVI0dDdxNGNtYUdxSWswRkZjX29HTldmTlk?oc=5",
+          "publisher": "The Globe and Mail",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:49:27Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "cbb61ec7cd1b",
       "ticker": "PANW",
       "event_type": "Earnings",
@@ -2560,7 +2560,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-31T22:14:25Z",
+      "first_seen_at": "2026-12-31T22:56:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5429,7 +5429,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-31T22:14:25Z",
+      "first_seen_at": "2026-12-31T22:56:20Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
