@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T17:22:58Z",
+  "generated_at": "2026-12-31T18:16:49Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T17:22:58Z"
+    "end": "2026-12-31T18:16:49Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 99,
+      "items_fetched": 101,
       "errors": []
     },
     {
@@ -28,15 +28,15 @@
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1336,
+      "items_fetched": 1354,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 4,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: NVDA"
+        "http 429 after 4 retries: AVGO"
       ]
     }
   ],
@@ -1005,7 +1005,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1045,12 +1045,10 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
-      "what_happened": "Palantir stock reached a record high driven by growth in its U.S. Defense Department business. William Blair estimates that annualized run-rate revenue from the company's Maven contract will double to around $2 billion next year.",
-      "key_numbers": [
-        "$2 billion"
-      ],
-      "why_it_matters": "The projected revenue expansion from the Maven contract underscores the scaling potential of Palantir's core defense and AI business.",
-      "summary_method": "gemini",
+      "what_happened": "William Blair estimates that annualized run-rate revenue from Palantir’s Maven contract with the U.S. Defense Department will double to around $2 billion next year",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-31T05:25:39Z",
       "first_seen_at": "2026-12-31T13:38:46Z",
       "is_new": true,
@@ -1438,7 +1436,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1550,7 +1548,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1581,14 +1579,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-      "what_happened": "Broadcom has reportedly agreed to lend up to $15.7 billion to Oracle so Oracle can buy Jalapeño AI chips developed by Broadcom and OpenAI. Oracle could subsequently lease the chips to OpenAI.",
+      "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
       "key_numbers": [
-        "$15.7 billion",
-        "$15.7B",
-        "up to $15.7 billion"
+        "It has agreed to lend a customer up to $15.7 billion to buy its chips."
       ],
-      "why_it_matters": "Broadcom's vendor-financing deal ties sales directly to customer loans, exposing the chipmaker to potential credit loss and buyer risk if the borrower runs short.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-30T13:57:00Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": false,
@@ -1666,7 +1662,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1703,7 +1699,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1796,41 +1792,6 @@
       ]
     },
     {
-      "id": "656cfd16c0d1",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
-      "what_happened": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within a single offensive security workflow. The move pushes Rapid7 deeper into AI security operations by bringing AI red teaming into a widely used community tool, which can influence how practitioners…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
-          "url": "https://finnhub.io/api/news?id=b93268a6e6eb29a1a66c218ebd9bd31f970bddb28e3e0b89dd95360e2425b542",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T02:11:09Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "d0408c0fcf25",
       "ticker": "IBM",
       "event_type": "M&A / Contract",
@@ -1844,7 +1805,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1969,7 +1930,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2005,7 +1966,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2040,7 +2001,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2192,7 +2153,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2441,6 +2402,49 @@
       ]
     },
     {
+      "id": "4713ebfe2390",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Microsoft’s AI Chief Is “Deeply Shaken by What We’re Seeing.” That Adds Regulatory Risk to Microsoft’s AI Spending",
+      "what_happened": "Key TakeawaysMicrosoft AI CEO Mustafa Suleyman said he is deeply shaken by what he’s seeing in AI and called it the greatest challenge humanity has ever faced. His warning comes weeks before top AI CEOs testify to Congress on Feb",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T17:42:43Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft’s AI Chief Is “Deeply Shaken by What We’re Seeing.” That Adds Regulatory Risk to Microsoft’s AI Spending",
+          "url": "https://www.tikr.com/blog/microsofts-ai-chief-is-deeply-shaken-by-what-were-seeing-that-adds-regulatory-risk-to-microsofts-ai-spending?ref=yahoofinance&tlnk=yf-261231-97v8c6pc&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T17:42:43Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft’s AI Chief Is “Deeply Shaken by What We’re Seeing.” That Adds Regulatory Risk to Microsoft’s AI Spending",
+          "url": "https://finnhub.io/api/news?id=7bfa58eb194780dfb683babcd46883b84c95b9bd70d7575d81676107f1b60c73",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T17:42:43Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "1c8cfcba5736",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -2501,6 +2505,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-31T04:34:58Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "c6730c2d0175",
+      "ticker": "MSFT",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Dan Ives: Microsoft is perhaps the most underestimated large cap name out there",
+      "what_happened": "Dan Ives, Partner and Senior Managing Director at Yorkville Ives, joins 'Closing Bell' to discuss SpaceX, his 2027 tech outlook, and more",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T15:35:03Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base officer_director_change 55",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Dan Ives: Microsoft is perhaps the most underestimated large cap name out there",
+          "url": "https://finnhub.io/api/news?id=8677383eb8325ab38e79ee43053d1c89313d9ff4d6f00b053e2585094992b7cc",
+          "publisher": "CNBC",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:35:03Z",
           "form": null,
           "accession": null
         }
@@ -2585,7 +2623,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -5443,40 +5481,6 @@
       ]
     },
     {
-      "id": "227ea705c011",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
-      "what_happened": "Nvidia Corp. (NASDAQ:NVDA) chips were never the real lever over China, according to Futurum Group CEO Daniel Newman, who said access to advanced chipmaking equipment is what limits Beijing’s artificial intelligence ambitions. Chips Were Never the Lever In a post on X Tuesday, the tech analyst said China will seek to build its own chips whether the U.S. sells or bans Nvidia’s, but the real lever is “a Dutch company…",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
-          "url": "https://finnhub.io/api/news?id=c8ea3986e1ed7e8c3cdeb88c8a3d877c882a8c3c57ccabafe86259abec766540",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T04:44:27Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "9ad40ef17737",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -5534,7 +5538,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-31T17:22:58Z",
+      "first_seen_at": "2026-12-31T18:16:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
