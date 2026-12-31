@@ -1,42 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T00:53:18Z",
+  "generated_at": "2026-12-31T11:35:16Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T00:53:18Z"
+    "end": "2026-12-31T11:35:16Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 7,
+      "items_fetched": 6,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 95,
+      "items_fetched": 98,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 341,
+      "items_fetched": 346,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1213,
+      "items_fetched": 1228,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 13,
       "errors": [
-        "http 429 after 4 retries: AVGO"
+        "http 503 after 4 retries: CRWD",
+        "http 429 after 4 retries: IBM"
       ]
     }
   ],
@@ -948,6 +949,86 @@
       ]
     },
     {
+      "id": "96b6278daeba",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "CoreWeave Can Still Borrow at “More Like 7 Percent,” Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal",
+      "what_happened": "Key TakeawaysCoreWeave (CRWV) closed a $4. 3 billion contract-backed loan with a 7",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T11:05:26Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "CoreWeave Can Still Borrow at “More Like 7 Percent,” Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal",
+          "url": "https://www.tikr.com/blog/coreweave-can-still-borrow-at-more-like-7-percent-less-than-half-what-its-unsecured-bonds-yield-per-jim-lebenthal?ref=yahoofinance&tlnk=yf-261231-pjc8vhmv&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T11:05:26Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2656caf4a186",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
+      "what_happened": "William Blair estimates that annualized run-rate revenue from Palantir’s Maven contract with the U.S. Defense Department will double to around $2 billion next year",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T05:25:39Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
+          "url": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-hits-record-high-as-beth-kindig-flags-rare-ai-growth-analyst-sees-pentagon-ai-business-doubling-in-2027/cN3GweeRaXS?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T05:25:39Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
+          "url": "https://finnhub.io/api/news?id=50239b9b9725c65befaa2639c085a1ee57fe3a59c5e2a08ca5577caaf67ef47b",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T05:25:39Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "7dcbc000c22f",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -956,14 +1037,16 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason",
-      "what_happened": "Key TakeawaysApplied Digital (APLD) has approximately $11 billion in long-term lease commitments from CoreWeave (CRWV) at its Polaris Forge 1 campus. A potential acquisition of CoreWeave by Microsoft (MSFT) could help Applied Digital refinance billions of dollars in debt if its leases receive stronger credit backing",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "what_happened": "CoreWeave is involved in takeover talks regarding a potential acquisition by Microsoft. Applied Digital currently holds approximately $11 billion in long-term lease commitments from CoreWeave at its Polaris Forge 1 campus.",
+      "key_numbers": [
+        "approximately $11 billion"
+      ],
+      "why_it_matters": "A potential acquisition of CoreWeave by Microsoft could provide stronger credit backing to help Applied Digital refinance billions of dollars in debt.",
+      "summary_method": "gemini",
       "published_at": "2026-12-30T21:20:38Z",
       "first_seen_at": "2026-12-30T22:17:51Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -976,6 +1059,16 @@
           "url": "https://www.tikr.com/blog/applied-digital-is-the-real-winner-in-coreweaves-takeover-talk-heres-the-11-billion-reason?ref=yahoofinance&tlnk=yf-261230-4j82vv6g&.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T21:20:38Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason",
+          "url": "https://finnhub.io/api/news?id=07c874ceff6f64ca5e31c6788e497a22db51dca8917850a9269021f1bfca1b30",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-30T21:20:38Z",
           "form": null,
@@ -1031,7 +1124,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1140,7 +1233,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1170,12 +1263,12 @@
       "materiality": 60,
       "tier": "Medium",
       "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-      "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
+      "what_happened": "Broadcom has reportedly agreed to lend up to $15.7 billion to Oracle to purchase Jalapeño AI chips developed by Broadcom with OpenAI. Oracle plans to lease the acquired chips back to OpenAI.",
       "key_numbers": [
-        "It has agreed to lend a customer up to $15.7 billion to buy its chips."
+        "$15.7 billion"
       ],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "This substantial vendor-financing agreement facilitates large-scale chip sales for OpenAI's infrastructure while exposing Broadcom to customer credit and demand risks.",
+      "summary_method": "gemini",
       "published_at": "2026-12-30T13:57:00Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": false,
@@ -1252,7 +1345,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1269,143 +1362,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T13:06:55Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2ff7c0122b73",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Nvidia: Why I Just Doubled My Position Before 2027",
-      "what_happened": "Nvidia raised its FY2028 revenue growth outlook to 75%, supported by $2.5 trillion in cloud agreements and persistent supply constraints",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia: Why I Just Doubled My Position Before 2027",
-          "url": "https://finnhub.io/api/news?id=ec8239747aa542ada6dd2ccba1e722b55849b6ea3efef17e1e3d5d40c44b15da",
-          "publisher": "SeekingAlpha",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T09:43:55Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "384ccc3585da",
-      "ticker": "MSFT",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Cegeka named supplier on Antwerp framework Microsoft contract",
-      "what_happened": "Cegeka was named as a supplier on an Antwerp framework contract for Microsoft.",
-      "key_numbers": [],
-      "why_it_matters": "The selection establishes Cegeka as a partner supplying Microsoft services under the Antwerp framework contract.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-30T09:13:47Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Cegeka named supplier on Antwerp framework Microsoft contract - Telecompaper",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVhtX2ltbmxnd2hud1JibUVzQWN6NFNDSC1rWm5ZdHlOTDR5Q253UGpOcmttZG90NGtvWFYydFpBc2FPOXktb25VUnBBVGtoUVA0ZEVsNkNLcHh0Y1EzWWFnYUt5QWxUWThlQ19EMkJhSWMtX0xFTEdmWFk0TUZmMFRBVTc2TGJ5Ujd2emtxd0s2OU1WckVuYkxXNHpaVTZZd3NJZDZRMA?oc=5",
-          "publisher": "Telecompaper",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T09:13:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "b93aaf3db682",
-      "ticker": "IBM",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation",
-      "what_happened": "IBM and Mashreq have expanded their long-standing technology partnership to advance banking modernisation.",
-      "key_numbers": [],
-      "why_it_matters": "The expanded agreement reflects IBM's ability to retain and grow enterprise technology contracts within the financial services industry.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-30T06:00:54Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation - TahawulTech.com",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcm5mRTdCQmN4dG1vQTI1SXI5aW1SenJvSk1qUVNUaVY3UnZfcWxWNF8wQW0zQmhCQl9mV0JmakdQMVl2bksyTkxsUGhBSnZDd0VOSkJ4S1FOc0hma3l4ZXB6amJRcTZUVGk1bFBYbldYcWI2Y0M0U3JMbFNrbVA0SnZCa3FVUXloTl8tQUNrMVRsTzJONHBuT0dCN1VRWDFEdWg3S05pZ2JfQTF3UjB3bTJIb0xXbEt6LWM5SmRSUjRqOFRUc0hlTA?oc=5",
-          "publisher": "TahawulTech.com",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T06:00:54Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "656cfd16c0d1",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
-      "what_happened": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within a single offensive security workflow. The move pushes Rapid7 deeper into AI security operations by bringing AI red teaming into a widely used community tool, which can influence how practitioners…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
-          "url": "https://finnhub.io/api/news?id=b93268a6e6eb29a1a66c218ebd9bd31f970bddb28e3e0b89dd95360e2425b542",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T02:11:09Z",
           "form": null,
           "accession": null
         }
@@ -1523,6 +1479,70 @@
       ]
     },
     {
+      "id": "594069fb96a2",
+      "ticker": "CRWD",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+      "what_happened": "Zscaler CEO Jay Chaudhry said rising AI-powered cyberattacks prompted its proposed CrowdStrike merger",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T01:55:00Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
+      "is_new": true,
+      "cluster_size": 4,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers"
+      ],
+      "sources": [
+        {
+          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’ - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYlRNbjVSREt2RjhoLW1TYTBMU3VtMjZ0UGltUE5ZNGxPVjIzQ0ZXaXVuYmNMVEx5TmphR1ByTVlaa3dZc1FUVXF3bUhWWkUtSU0xb2lXTlJVN0JMV1FEU2d5d1pvM0hiQVktR29QRERrQUE3TVRWWTBLLWFlYjNMSGVVZ0NfM3J0YW5HUjAzdnZ2TEtUeWJoYWZqM2tRc2k3VUdzLTYwTkxRMU8xNDBiZkdGZF9QSzEwVFdySDJIZGgxeUptVi0yRFFlb2ZVWEMydWNydWdPSjdFV3l4T2VLQkZ5YjRVZw?oc=5",
+          "publisher": "TradingView",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T01:55:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+          "url": "https://stocktwits.com/news-articles/markets/equity/zscaler-ceo-ai-attacks-cybersecurity-crowdstrike-deal-hackers/cN3GpZTRaX4?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T01:55:15Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+          "url": "https://finnhub.io/api/news?id=dea4278ca6b6c918f32bb810fce28d9cbf66ea7e5faeb0145b8e0c99121d7c9d",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T01:55:15Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’ - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRkU5cHUtcUFFb09rMnFjN0l2aXBjSFJTWjNxbURRXzBPb0FpOFpPM1g1MjNNTkVJcTFpM0JSaFF3dnZkWU1kelA4N0VHNWRzOFB2VFp1a3FDTTJaRlVMT183b3BIOENhdzh6eUo0bVZrYl9FeFg5d1VabUhXV1hEcmtSYXl0Wjd3QjhiS0NuMFJhME1mNlUxVWZ6dlhtcFg3NUZ1YkNqX01fNFJRcUdfTEM2dzZxVV95VlJ1RDZINHlnVUk?oc=5",
+          "publisher": "Stocktwits",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T01:58:40Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "87db0090f00a",
       "ticker": "CRWD",
       "event_type": "Executive Statement",
@@ -1587,6 +1607,147 @@
       ]
     },
     {
+      "id": "2ff7c0122b73",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Nvidia: Why I Just Doubled My Position Before 2027",
+      "what_happened": "Nvidia raised its FY2028 revenue growth outlook to 75%, supported by $2.5 trillion in cloud agreements and persistent supply constraints",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T09:43:55Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia: Why I Just Doubled My Position Before 2027",
+          "url": "https://finnhub.io/api/news?id=ec8239747aa542ada6dd2ccba1e722b55849b6ea3efef17e1e3d5d40c44b15da",
+          "publisher": "SeekingAlpha",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T09:43:55Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "384ccc3585da",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Cegeka named supplier on Antwerp framework Microsoft contract",
+      "what_happened": "Cegeka was named as a supplier on an Antwerp framework contract for Microsoft.",
+      "key_numbers": [],
+      "why_it_matters": "The selection establishes Cegeka as a partner supplying Microsoft services under the Antwerp framework contract.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-30T09:13:47Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cegeka named supplier on Antwerp framework Microsoft contract - Telecompaper",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVhtX2ltbmxnd2hud1JibUVzQWN6NFNDSC1rWm5ZdHlOTDR5Q253UGpOcmttZG90NGtvWFYydFpBc2FPOXktb25VUnBBVGtoUVA0ZEVsNkNLcHh0Y1EzWWFnYUt5QWxUWThlQ19EMkJhSWMtX0xFTEdmWFk0TUZmMFRBVTc2TGJ5Ujd2emtxd0s2OU1WckVuYkxXNHpaVTZZd3NJZDZRMA?oc=5",
+          "publisher": "Telecompaper",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T09:13:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "b93aaf3db682",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation",
+      "what_happened": "IBM and Mashreq have expanded their long-standing technology partnership to advance banking modernisation.",
+      "key_numbers": [],
+      "why_it_matters": "The expanded agreement reflects IBM's ability to retain and grow enterprise technology contracts within the financial services industry.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-30T06:00:54Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation - TahawulTech.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcm5mRTdCQmN4dG1vQTI1SXI5aW1SenJvSk1qUVNUaVY3UnZfcWxWNF8wQW0zQmhCQl9mV0JmakdQMVl2bksyTkxsUGhBSnZDd0VOSkJ4S1FOc0hma3l4ZXB6amJRcTZUVGk1bFBYbldYcWI2Y0M0U3JMbFNrbVA0SnZCa3FVUXloTl8tQUNrMVRsTzJONHBuT0dCN1VRWDFEdWg3S05pZ2JfQTF3UjB3bTJIb0xXbEt6LWM5SmRSUjRqOFRUc0hlTA?oc=5",
+          "publisher": "TahawulTech.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T06:00:54Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "656cfd16c0d1",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
+      "what_happened": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within a single offensive security workflow. The move pushes Rapid7 deeper into AI security operations by bringing AI red teaming into a widely used community tool, which can influence how practitioners…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T02:11:09Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
+          "url": "https://finnhub.io/api/news?id=b93268a6e6eb29a1a66c218ebd9bd31f970bddb28e3e0b89dd95360e2425b542",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T02:11:09Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "d0408c0fcf25",
       "ticker": "IBM",
       "event_type": "M&A / Contract",
@@ -1600,7 +1761,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1640,12 +1801,15 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-      "what_happened": "Wall Street expects a sharp earnings recovery for the $2.6 billion data center company in 2027",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
+      "what_happened": "A $2.6 billion AI stock with ties to Nvidia rebounded after an 11% plunge. Wall Street anticipates a sharp earnings recovery for the data center company in 2027.",
+      "key_numbers": [
+        "$2.6 billion",
+        "11%"
+      ],
+      "why_it_matters": "The anticipated 2027 earnings recovery reflects Wall Street expectations for the Nvidia-linked data center firm following recent stock volatility.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1721,12 +1885,14 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
-      "what_happened": "Key TakeawaysNvidia (NVDA) could face another leadership change in 2027, according to Deepwater Asset Management’s Gene Munster, although he expects Jensen Huang to remain CEO. Wall Street expects Nvidia’s normalized earnings per share to grow approximately 124% between fiscal 2027 and fiscal 2029",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
+      "what_happened": "Gene Munster of Deepwater Asset Management indicated that a leadership change at Nvidia could be on the table in 2027, though he still expects CEO Jensen Huang to remain in his position.",
+      "key_numbers": [
+        "124% normalized earnings per share growth between fiscal 2027 and fiscal 2029"
+      ],
+      "why_it_matters": "Potential leadership succession surrounding CEO Jensen Huang presents a key governance factor for long-term investors alongside multi-year earnings expectations.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1757,10 +1923,10 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Palo Alto Networks to acquire Terra Security for agentic offensive security",
-      "what_happened": "Palo Alto Networks to acquire Terra Security for agentic offensive security.",
+      "what_happened": "Palo Alto Networks announced an agreement to acquire Terra Security for agentic offensive security.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "The acquisition expands Palo Alto Networks' cybersecurity capabilities by adding agentic offensive security technology to its portfolio.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T16:23:13Z",
       "first_seen_at": "2026-12-30T20:06:53Z",
       "is_new": false,
@@ -1784,41 +1950,6 @@
       ]
     },
     {
-      "id": "82859f0f0cbd",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
-      "what_happened": "OpenAI buys Nvidia's chips, takes its investment money, and now eyes its customers. One benchmark flips depending on a single response-time limit, and that twist shows how much of Nvidia's stock price rests on a threat that may never arrive",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
-          "url": "https://finnhub.io/api/news?id=59e5a12430710e20e9e1f2aa811ba9e18d7f600e582c1bebf10b7f091d47b2ee",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T15:08:34Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "35fffc43bb76",
       "ticker": "MSFT",
       "event_type": "Guidance",
@@ -1827,12 +1958,14 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
-      "what_happened": "Key Takeaways:Deutsche Bank forecasts $273 billion of Anthropic revenue in 2028.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
+      "what_happened": "Deutsche Bank forecasts that Anthropic could reach half of Microsoft's share of global IT spending by 2028. The bank projects $273 billion of Anthropic revenue in 2028.",
+      "key_numbers": [
+        "$273 billion"
+      ],
+      "why_it_matters": "Anthropic's projected revenue growth could pose a risk to Microsoft's share of global IT spending.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1863,12 +1996,15 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
-      "what_happened": "Key TakeawaysMicrosoft (MSFT) and Kroger (KR) were named in a White House fact sheet accompanying President Trump’s December 24 memorandum on white-collar offshoring. Cognizant (CTSH) and Infosys (INFY) generated approximately 75% and 55% of their September-quarter revenue from North America, respectively",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
+      "what_happened": "Microsoft and Kroger were named in a White House fact sheet accompanying President Trump's December 24 memorandum aimed at stopping white-collar offshoring.",
+      "key_numbers": [
+        "approximately 75% of September-quarter revenue from North America (Cognizant)",
+        "approximately 55% of September-quarter revenue from North America (Infosys)"
+      ],
+      "why_it_matters": "Inclusion in the White House fact sheet places Microsoft under heightened policy and regulatory scrutiny regarding its domestic and foreign white-collar employment practices.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1898,12 +2034,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
-      "what_happened": "Investing.com -- S&P Dow Jones Indices announced a sweeping reshuffle across its flagship equity benchmarks on Monday, highlighted by the addition of Axiom Solutions International Inc to the S&P 500. The incoming spin-off from existing constituent Flex Ltd (NASDAQ:FLEX)), expected to close on January 4, 2027, will replace Aptiv PLC (NYSE:APTV) prior to the market open that same day, before undergoing a Global…",
+      "what_happened": "S&P Dow Jones Indices announced a benchmark reshuffle in which IonQ will enter the S&P MidCap 400 index.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "IonQ's entry into the S&P MidCap 400 changes its index inclusion status within S&P Dow Jones Indices' flagship equity benchmarks.",
+      "summary_method": "gemini",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2050,12 +2186,15 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-      "what_happened": "Palo Alto Networks’ (PANW) accelerating sales growth could push the stock higher in 2027 as businesses give artificial intelligence (AI) agents more responsibility. AI agent traffic across its network platform jumped ninefold, and Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion, per the enterprise cybersecurity leader’s Q1 FY2027 earnings report.",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
+      "what_happened": "Palo Alto Networks reported in its Q1 FY2027 earnings report that Fiscal Q1 revenue grew 39% year-over-year to $3.44 billion. The cybersecurity company also saw AI agent traffic across its network platform jump ninefold as businesses assign more responsibility to AI agents.",
+      "key_numbers": [
+        "39% year-over-year",
+        "$3.44 billion"
+      ],
+      "why_it_matters": "Accelerating revenue growth and surging AI agent network traffic signal expanding enterprise demand for platform protection as AI adoption increases.",
+      "summary_method": "gemini",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2134,10 +2273,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run",
-      "what_happened": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run.",
-      "key_numbers": [],
-      "why_it_matters": "Signals management's view of cash generation and valuation; compare size to market cap and free cash flow.",
-      "summary_method": "extractive",
+      "what_happened": "Nvidia authorized a $227 billion buyback program that is set to top Apple's record buyback run.",
+      "key_numbers": [
+        "$227 Billion"
+      ],
+      "why_it_matters": "The record share repurchase authorization signals a massive capital return initiative for shareholders.",
+      "summary_method": "gemini",
       "published_at": "2026-12-28T16:19:02Z",
       "first_seen_at": "2026-12-30T17:22:37Z",
       "is_new": false,
@@ -2335,41 +2476,6 @@
       ]
     },
     {
-      "id": "0639fba85ade",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
-      "what_happened": "World Trade Securities stated in a note that chip stocks including NVIDIA could see a recovery in 2027 as earnings and backlog signal expansion despite a stock correction.",
-      "key_numbers": [],
-      "why_it_matters": "Investors may begin paying higher valuation multiples for chip stocks if earnings estimates hold.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T05:10:36Z",
-      "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
-          "url": "https://finnhub.io/api/news?id=d29ef3ed486934fea9abb14ef155793ba01db31bc543d721fbbb4fe64b4f0fe1",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T05:10:36Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "8b149223af8f",
       "ticker": "CRWD",
       "event_type": "Executive Change",
@@ -2548,6 +2654,39 @@
       ]
     },
     {
+      "id": "6c25836e6448",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "US agencies warn AI could break internet security and Cloudflare CEO says not a drill",
+      "what_happened": "US agencies warn AI could break internet security and Cloudflare CEO says not a drill.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T04:34:58Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "US agencies warn AI could break internet security and Cloudflare CEO says not a drill - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYWRBSWcweUs1YW5WbFNLTnVuNS1UMFFnWXJlRzhyUzdHSzBNdTRyZGFLTlVURENZTWJpWkpKVXdaR19fN0NPWDhnTXFZNTlEU2NSLW5EUlRqdFZSZ1Rpb2x2Rm1HbUJnVjB4TmFIVGZNYWIxUDFpX0I3cTRoREhxMHhWSHVwbXVTeGk0NVF6RFhrQkVEN19KVThGOExJYnlrLXlSak9kUDJVbEdOZmRKZF9KSkI1b2FaY1VtczJnX1BGVEUwcWM1RWxfVEs5Uk1DRmttVlJfWTR3M2RKTHItbnl2RmdvQzA?oc=5",
+          "publisher": "India Today",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T04:34:58Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "904024100f5f",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -2581,39 +2720,6 @@
       ]
     },
     {
-      "id": "227ea705c011",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
-      "what_happened": "Nvidia Corp. (NASDAQ:NVDA) chips were never the real lever over China, according to Futurum Group CEO Daniel Newman, who said access to advanced chipmaking equipment is what limits Beijing’s artificial intelligence ambitions. Chips Were Never the Lever In a post on X Tuesday, the tech analyst said China will seek to build its own chips whether the U.S. sells or bans Nvidia’s, but the real lever is “a Dutch company…",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
-          "url": "https://finnhub.io/api/news?id=c8ea3986e1ed7e8c3cdeb88c8a3d877c882a8c3c57ccabafe86259abec766540",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T04:44:27Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "65f2838cd9b1",
       "ticker": "ANET",
       "event_type": "Executive Statement",
@@ -2622,12 +2728,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-      "what_happened": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%",
+      "what_happened": "Cisco research revealed that AI agents generate up to 450% more network traffic than humans performing the same task. Additionally, Arista's CFO noted that agent-driven networks operate at 70% to 80% utilization, up from 30% to 40%.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "Significantly higher network traffic and utilization driven by AI agents could increase enterprise demand for Arista's networking infrastructure.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2744,85 +2850,35 @@
       ]
     },
     {
-      "id": "3d1d30368e75",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
+      "id": "0639fba85ade",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 40,
       "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Outsource Responsibility’",
-      "what_happened": "Microsoft CEO Satya Nadella warned AI peers that artificial intelligence progress must prioritize human well-being and accountability rather than solely chasing breakthroughs. He emphasized that technology companies cannot outsource their responsibility.",
+      "headline": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+      "what_happened": "World Trade Securities stated in a note that chip stocks including NVIDIA could see a recovery in 2027 as earnings and backlog signal expansion despite a stock correction.",
       "key_numbers": [],
-      "why_it_matters": "Nadella's statements underscore Microsoft's focus on responsible AI development and governance, which are key to managing regulatory and reputational risks.",
+      "why_it_matters": "Investors may begin paying higher valuation multiples for chip stocks if earnings estimates hold.",
       "summary_method": "gemini",
-      "published_at": "2026-12-28T02:51:29Z",
+      "published_at": "2026-12-28T05:10:36Z",
       "first_seen_at": "2026-12-28T11:51:51Z",
       "is_new": false,
-      "cluster_size": 6,
+      "cluster_size": 1,
       "score_breakdown": [
-        "base executive_statement 45",
-        "+5 corroborated by 3+ distinct publishers",
-        "-10 older than 24 hours"
+        "base guidance 90",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Outsource Responsibility’",
-          "url": "https://finnhub.io/api/news?id=41da3b900d7dc44f2ed8b55aa31449411e649d298ec615f5c2b27c0c1069d505",
-          "publisher": "Benzinga",
+          "title": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+          "url": "https://finnhub.io/api/news?id=d29ef3ed486934fea9abb14ef155793ba01db31bc543d721fbbb4fe64b4f0fe1",
+          "publisher": "Yahoo",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-28T02:51:29Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5",
-          "publisher": "Benzinga",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T06:51:29Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off - Quartz",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVpFa3A4bnRxZ3B5U3o1ZWt5ZTZkM2R1dWpkQ1EtVllkejdBdUZUU2Q3Wl81Qnp5X0VxWEk1dlp1RmduYkxUcnZBbU9rT01XUEdjTWdyelZnSWhEZ3hEUXZIRlRZbDlsRWNIWlAyR1hXNVBfT0E?oc=5",
-          "publisher": "Quartz",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T12:21:31Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXp4bWl4LU1URHgxMHgwejRUZW0xaXJqdlI4VlZtWm9DRlVEUWthQnJqc3Q1SVAyb0REaHRXSjBpQ2dxa3ViaVhlMmpTLTdTaUxpclRlTFFnejl4Tl85U2NjOXlRamFBWnBDajJ1dUU5aV95YnBWLXlsVEZvQ1pQMFIzejM5dmt2VzlOT01TNEVLSG5MUTdLdTdzSjFZYUV5V2plcUFfOXZPQm1PZU9GMTI3N0VRcEk1b1pKbg?oc=5",
-          "publisher": "TradingView",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T11:38:53Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-warns-113853010.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T11:38:53Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks",
-          "url": "https://finnhub.io/api/news?id=67c9e8a37da8ffb2ad5b345740ff97f8d01429f6bd3d77224dd44ed85f2ef3aa",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T11:38:53Z",
+          "published_at": "2026-12-28T05:10:36Z",
           "form": null,
           "accession": null
         }
@@ -5290,6 +5346,40 @@
       ]
     },
     {
+      "id": "227ea705c011",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
+      "what_happened": "Nvidia Corp. (NASDAQ:NVDA) chips were never the real lever over China, according to Futurum Group CEO Daniel Newman, who said access to advanced chipmaking equipment is what limits Beijing’s artificial intelligence ambitions. Chips Were Never the Lever In a post on X Tuesday, the tech analyst said China will seek to build its own chips whether the U.S. sells or bans Nvidia’s, but the real lever is “a Dutch company…",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T04:44:27Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
+          "url": "https://finnhub.io/api/news?id=c8ea3986e1ed7e8c3cdeb88c8a3d877c882a8c3c57ccabafe86259abec766540",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T04:44:27Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "9ad40ef17737",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -5342,12 +5432,12 @@
       "materiality": 35,
       "tier": "Low",
       "headline": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
-      "what_happened": "CEO Subodh Kulkarni said Rigetti believes it is the only company to have delivered quantum processing units (QPUs) to national laboratories in the U.S., U.K. and India",
+      "what_happened": "Rigetti Computing CEO Subodh Kulkarni stated that the company believes it is the only provider to have delivered quantum processing units to national laboratories in the U.S., U.K., and India.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
+      "why_it_matters": "Successfully delivering quantum processing units to national laboratories across multiple countries demonstrates Rigetti's technological adoption and international market deployment.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-31T00:53:18Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5362,6 +5452,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T17:23:03Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "e8e556d96e0f",
+      "ticker": "IBM",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "IBM CEO Says Open-Weight Models Beat Closed-Source on Cost-Performance, Driving Surge in On-Premises Enterprise Demand",
+      "what_happened": "IBM's CEO stated that open-weight AI models outperform closed-source alternatives on cost-performance, driving a surge in on-premises enterprise demand.",
+      "key_numbers": [],
+      "why_it_matters": "Enterprise preference for cost-effective open-weight models and on-premises deployment could directly influence IBM's hardware and hybrid cloud adoption strategy.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-29T13:18:29Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "IBM CEO Says Open-Weight Models Beat Closed-Source on Cost-Performance, Driving Surge in On-Premises Enterprise Demand - finance.biggo.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nUm12dTVvbHFjempIb3pjSGtaVzQ0OFNzZ1VsaEVaLUpnWkxjTk5ucHFPeGQ5VzNsaTdieGY1VUNZM0hhSVJjYVFLd2wtcXkzQkpjMXFsTUM5ZzFEZmNIWEJPeFlNQVFLVTAtU1BDMXlSbTRfcFE?oc=5",
+          "publisher": "finance.biggo.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T13:18:29Z",
           "form": null,
           "accession": null
         }
@@ -5568,40 +5692,6 @@
       ]
     },
     {
-      "id": "660d033af3eb",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks",
-      "what_happened": "Microsoft CEO Satya Nadella stated that AI progress should be measured by real-world outcomes rather than model benchmarks.",
-      "key_numbers": [],
-      "why_it_matters": "The statement highlights Microsoft's executive focus on evaluating artificial intelligence development through practical, real-world results.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T01:55:00Z",
-      "first_seen_at": "2026-12-28T11:51:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeThaQndYWnd2OFM2VnhUUVVQYUxGNmVxTXlOc0dINm9OV3VwenJGb1lnckpNQzZrQlJLNG11WVFqTm9idmh0RlhFamY1UUtvOGJRNWs0Z3JvX0dRWFVkeUZ0SzBqa3RfVUFDWVpXeDRUbDlQT1lVSjdYRmVFQTI4Wko0SHBjVE0xdFFrVEJVNzNnVHpwOEZ3eXVuWmZDWEtLNk52Tm0yN29KaWFIdjZmLTVhU1NEQU9LeGt3R09YZUNqd21LWHQxOWV1U0dyUG80N09kYk9yT2VLR1lId2RhQ202MzB3Vk5fNWh5cU5GRG9MSU43cUR6OTdVOGRjUnM?oc=5",
-          "publisher": "TradingView",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T01:55:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "da2b62a5d5db",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -5710,6 +5800,91 @@
           "published_at": "2026-12-07T18:00:34Z",
           "form": "8-K",
           "accession": "0001104659-26-135030"
+        }
+      ]
+    },
+    {
+      "id": "3d1d30368e75",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 30,
+      "tier": "Low",
+      "headline": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Outsource Responsibility’",
+      "what_happened": "Microsoft CEO Satya Nadella warned AI peers that artificial intelligence progress must prioritize human well-being and accountability rather than solely chasing breakthroughs. He emphasized that technology companies cannot outsource their responsibility.",
+      "key_numbers": [],
+      "why_it_matters": "Nadella's statements underscore Microsoft's focus on responsible AI development and governance, which are key to managing regulatory and reputational risks.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T02:51:29Z",
+      "first_seen_at": "2026-12-28T11:51:51Z",
+      "is_new": false,
+      "cluster_size": 6,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Outsource Responsibility’",
+          "url": "https://finnhub.io/api/news?id=41da3b900d7dc44f2ed8b55aa31449411e649d298ec615f5c2b27c0c1069d505",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T02:51:29Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5",
+          "publisher": "Benzinga",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T06:51:29Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off - Quartz",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVpFa3A4bnRxZ3B5U3o1ZWt5ZTZkM2R1dWpkQ1EtVllkejdBdUZUU2Q3Wl81Qnp5X0VxWEk1dlp1RmduYkxUcnZBbU9rT01XUEdjTWdyelZnSWhEZ3hEUXZIRlRZbDlsRWNIWlAyR1hXNVBfT0E?oc=5",
+          "publisher": "Quartz",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T12:21:31Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXp4bWl4LU1URHgxMHgwejRUZW0xaXJqdlI4VlZtWm9DRlVEUWthQnJqc3Q1SVAyb0REaHRXSjBpQ2dxa3ViaVhlMmpTLTdTaUxpclRlTFFnejl4Tl85U2NjOXlRamFBWnBDajJ1dUU5aV95YnBWLXlsVEZvQ1pQMFIzejM5dmt2VzlOT01TNEVLSG5MUTdLdTdzSjFZYUV5V2plcUFfOXZPQm1PZU9GMTI3N0VRcEk1b1pKbg?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-warns-113853010.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks",
+          "url": "https://finnhub.io/api/news?id=67c9e8a37da8ffb2ad5b345740ff97f8d01429f6bd3d77224dd44ed85f2ef3aa",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -6445,6 +6620,40 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "660d033af3eb",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks",
+      "what_happened": "Microsoft CEO Satya Nadella stated that AI progress should be measured by real-world outcomes rather than model benchmarks.",
+      "key_numbers": [],
+      "why_it_matters": "The statement highlights Microsoft's executive focus on evaluating artificial intelligence development through practical, real-world results.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T01:55:00Z",
+      "first_seen_at": "2026-12-28T11:51:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeThaQndYWnd2OFM2VnhUUVVQYUxGNmVxTXlOc0dINm9OV3VwenJGb1lnckpNQzZrQlJLNG11WVFqTm9idmh0RlhFamY1UUtvOGJRNWs0Z3JvX0dRWFVkeUZ0SzBqa3RfVUFDWVpXeDRUbDlQT1lVSjdYRmVFQTI4Wko0SHBjVE0xdFFrVEJVNzNnVHpwOEZ3eXVuWmZDWEtLNk52Tm0yN29KaWFIdjZmLTVhU1NEQU9LeGt3R09YZUNqd21LWHQxOWV1U0dyUG80N09kYk9yT2VLR1lId2RhQ202MzB3Vk5fNWh5cU5GRG9MSU43cUR6OTdVOGRjUnM?oc=5",
+          "publisher": "TradingView",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T01:55:00Z",
           "form": null,
           "accession": null
         }
