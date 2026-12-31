@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:34:04Z",
+  "generated_at": "2026-12-31T16:26:50Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T15:34:04Z"
+    "end": "2026-12-31T16:26:50Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 6,
+      "items_fetched": 4,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 99,
+      "items_fetched": 97,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 339,
+      "items_fetched": 337,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1299,
+      "items_fetched": 1335,
       "errors": []
     },
     {
@@ -1005,7 +1005,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1207,7 +1207,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1547,7 +1547,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1661,7 +1661,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1698,7 +1698,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T09:43:55Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1804,7 +1804,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T02:11:09Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1839,7 +1839,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1865,42 +1865,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-30T00:12:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "305dcdfa565b",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-      "what_happened": "Wall Street expects a sharp earnings recovery for the $2.6 billion data center company in 2027",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-          "url": "https://finnhub.io/api/news?id=4931dd9c512b7535eaac7af083d4c5edfd8f193a9325593891bef4558994b18e",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T23:07:00Z",
           "form": null,
           "accession": null
         }
@@ -2000,7 +1964,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2036,7 +2000,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2071,7 +2035,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2223,7 +2187,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2288,44 +2252,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T18:29:42Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "ce5fe7bc9e07",
-      "ticker": "NVDA",
-      "event_type": "Capital Return",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run",
-      "what_happened": "Nvidia authorized a $227 billion buyback program that is set to top Apple's record buyback run.",
-      "key_numbers": [
-        "$227 Billion"
-      ],
-      "why_it_matters": "The record share repurchase authorization signals a massive capital return initiative for shareholders.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T16:19:02Z",
-      "first_seen_at": "2026-12-30T17:22:37Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base capital_return_program 65",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHV1UWh5LVVaRDJMMFZULWtQcTVJd250MldHUWdYa0Q4dVc1RGhRcHdlcF9HRk0xcHBqcGEzTlViZWpmRDZPVHhNYlNpdDZMM3ZNeXJvSWR1ck53WFB3LV90WGtZNVhZVG5MaEVlRTlfQ1VmZkxIaDBpWHd2NFJ4NC13QjFvaGp2eDJ2MVRLTjBoeGFRTlVwSGhSTGUwN0JvQVVPazhZNTM?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T16:19:02Z",
           "form": null,
           "accession": null
         }
@@ -2654,7 +2580,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2765,6 +2691,44 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "ce5fe7bc9e07",
+      "ticker": "NVDA",
+      "event_type": "Capital Return",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run",
+      "what_happened": "Nvidia authorized a $227 billion buyback program that is set to top Apple's record buyback run.",
+      "key_numbers": [
+        "$227 Billion"
+      ],
+      "why_it_matters": "The record share repurchase authorization signals a massive capital return initiative for shareholders.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T16:19:02Z",
+      "first_seen_at": "2026-12-30T17:22:37Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base capital_return_program 65",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHV1UWh5LVVaRDJMMFZULWtQcTVJd250MldHUWdYa0Q4dVc1RGhRcHdlcF9HRk0xcHBqcGEzTlViZWpmRDZPVHhNYlNpdDZMM3ZNeXJvSWR1ck53WFB3LV90WGtZNVhZVG5MaEVlRTlfQ1VmZkxIaDBpWHd2NFJ4NC13QjFvaGp2eDJ2MVRLTjBoeGFRTlVwSGhSTGUwN0JvQVVPazhZNTM?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T16:19:02Z",
           "form": null,
           "accession": null
         }
@@ -5487,7 +5451,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T04:44:27Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5565,7 +5529,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-31T15:34:04Z",
+      "first_seen_at": "2026-12-31T16:26:50Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5780,40 +5744,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T11:44:29Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "04da58c1bfd5",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin",
-      "what_happened": "Microsoft CEO Satya Nadella stated in a new essay that spending more on smarter AI models will not build a better society by itself. He argued that people need to stay in charge as AI agents gain access to important systems.",
-      "key_numbers": [],
-      "why_it_matters": "The statement highlights Microsoft's strategic focus on AI governance and human oversight as AI agents integrate into key systems.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-28T16:02:36Z",
-      "first_seen_at": "2026-12-28T17:24:18Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdktTSC0tZldQOFpEMkpGSkdoRG05S1BZRE5EOTMyZkpRUWtweHZDVVBCNUR3RnV2dHFLYmFGeVUtN01PZDlkTUNlNVhIN1dleWV6aklWNWQtNWVnWGQyb3FCSWllVmRNMHBvQUhKZXE0WHZjWXNQaXhHMDZiem9rZEh4empOUQ?oc=5",
-          "publisher": "Yahoo! Finance Canada",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T16:02:36Z",
           "form": null,
           "accession": null
         }
@@ -6748,6 +6678,40 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "04da58c1bfd5",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin",
+      "what_happened": "Microsoft CEO Satya Nadella stated in a new essay that spending more on smarter AI models will not build a better society by itself. He argued that people need to stay in charge as AI agents gain access to important systems.",
+      "key_numbers": [],
+      "why_it_matters": "The statement highlights Microsoft's strategic focus on AI governance and human oversight as AI agents integrate into key systems.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-28T16:02:36Z",
+      "first_seen_at": "2026-12-28T17:24:18Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdktTSC0tZldQOFpEMkpGSkdoRG05S1BZRE5EOTMyZkpRUWtweHZDVVBCNUR3RnV2dHFLYmFGeVUtN01PZDlkTUNlNVhIN1dleWV6aklWNWQtNWVnWGQyb3FCSWllVmRNMHBvQUhKZXE0WHZjWXNQaXhHMDZiem9rZEh4empOUQ?oc=5",
+          "publisher": "Yahoo! Finance Canada",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T16:02:36Z",
           "form": null,
           "accession": null
         }
