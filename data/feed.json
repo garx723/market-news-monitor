@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T17:19:26Z",
+  "generated_at": "2027-01-01T17:54:39Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T17:19:26Z"
+    "end": "2027-01-01T17:54:39Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 86,
+      "items_fetched": 85,
       "errors": []
     },
     {
@@ -33,10 +33,10 @@
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 5,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: RGTI"
+        "http 429 after 4 retries: AVGO"
       ]
     }
   ],
@@ -1059,6 +1059,43 @@
       ]
     },
     {
+      "id": "88a94be2f651",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts",
+      "what_happened": "Key TakeawaysBroadcom is lending OpenAI’s new landlord up to $15. 7 billion to buy Jalapeño, the chip Broadcom custom-designed with OpenAI, The Information reported",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T16:12:30Z",
+      "first_seen_at": "2027-01-01T17:54:39Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts",
+          "url": "https://www.tikr.com/blog/openai-is-getting-its-own-chips-coreweave-holds-up-to-22-4-billion-of-its-contracts?ref=yahoofinance&tlnk=yf-261231-prqg257c&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T16:12:30Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "6fb15ad2a23d",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -1117,7 +1154,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T17:19:26Z",
+      "first_seen_at": "2027-01-01T17:54:39Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1158,12 +1195,10 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
-      "what_happened": "Palantir stock reached a record high driven by growth expectations for its primary U.S. Defense Department contract. William Blair estimates that annualized run-rate revenue from Palantir’s Maven contract will double to around $2 billion next year.",
-      "key_numbers": [
-        "$2 billion"
-      ],
-      "why_it_matters": "The anticipated expansion of the Maven contract underscores strong growth momentum in Palantir's government and defense AI enterprise.",
-      "summary_method": "gemini",
+      "what_happened": "William Blair estimates that annualized run-rate revenue from Palantir’s Maven contract with the U.S. Defense Department will double to around $2 billion next year",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-31T05:25:39Z",
       "first_seen_at": "2026-12-31T13:38:46Z",
       "is_new": false,
@@ -1408,13 +1443,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-      "what_happened": "Oracle has reportedly arranged to borrow up to $15.7 billion from Broadcom to buy Jalapeño chips developed by Broadcom and OpenAI. Oracle could then lease these chips directly to OpenAI.",
+      "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
       "key_numbers": [
-        "$15.7 billion",
-        "$15.7B"
+        "It has agreed to lend a customer up to $15.7 billion to buy its chips."
       ],
-      "why_it_matters": "The loan facilitates chip sales to Oracle for OpenAI's use, but leaves Broadcom exposed to losing both the loan funds and a key buyer if the customer runs short.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-30T13:57:00Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": false,
@@ -1572,7 +1606,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T17:19:26Z",
+      "first_seen_at": "2027-01-01T17:54:39Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1827,39 +1861,6 @@
       ]
     },
     {
-      "id": "4713ebfe2390",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Microsoft’s AI Chief Is “Deeply Shaken by What We’re Seeing.” That Adds Regulatory Risk to Microsoft’s AI Spending",
-      "what_happened": "Key TakeawaysMicrosoft AI CEO Mustafa Suleyman said he is deeply shaken by what he’s seeing in AI and called it the greatest challenge humanity has ever faced. His warning comes weeks before top AI CEOs testify to Congress on Feb",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2027-01-01T17:19:26Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft’s AI Chief Is “Deeply Shaken by What We’re Seeing.” That Adds Regulatory Risk to Microsoft’s AI Spending",
-          "url": "https://finnhub.io/api/news?id=7bfa58eb194780dfb683babcd46883b84c95b9bd70d7575d81676107f1b60c73",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-31T17:42:43Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c6730c2d0175",
       "ticker": "MSFT",
       "event_type": "Executive Change",
@@ -1873,7 +1874,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T15:35:03Z",
-      "first_seen_at": "2027-01-01T17:19:26Z",
+      "first_seen_at": "2027-01-01T17:54:39Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2132,14 +2133,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
-      "what_happened": "Deutsche Bank projects that Anthropic could reach half of Microsoft's share of global IT spending by 2028.",
-      "key_numbers": [
-        "$273 billion of Anthropic revenue in 2028"
-      ],
-      "why_it_matters": "Anthropic's projected market share growth poses a potential competitive challenge to Microsoft's share of global IT spending.",
-      "summary_method": "gemini",
+      "what_happened": "Key Takeaways:Deutsche Bank forecasts $273 billion of Anthropic revenue in 2028.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2027-01-01T17:19:26Z",
+      "first_seen_at": "2027-01-01T17:54:39Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2170,15 +2169,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
-      "what_happened": "Microsoft and Kroger were named in a White House fact sheet accompanying President Trump's December 24 memorandum on white-collar offshoring. The action comes as part of broader administration efforts to stop the corporate offshoring of white-collar jobs.",
-      "key_numbers": [
-        "75% of September-quarter revenue from North America (Cognizant)",
-        "55% of September-quarter revenue from North America (Infosys)"
-      ],
-      "why_it_matters": "Inclusion in a White House fact sheet regarding white-collar offshoring poses potential regulatory and operational scrutiny for Microsoft.",
-      "summary_method": "gemini",
+      "what_happened": "Key TakeawaysMicrosoft (MSFT) and Kroger (KR) were named in a White House fact sheet accompanying President Trump’s December 24 memorandum on white-collar offshoring. Cognizant (CTSH) and Infosys (INFY) generated approximately 75% and 55% of their September-quarter revenue from North America, respectively",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2027-01-01T17:19:26Z",
+      "first_seen_at": "2027-01-01T17:54:39Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5072,6 +5068,40 @@
       ]
     },
     {
+      "id": "4713ebfe2390",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Microsoft’s AI Chief Is “Deeply Shaken by What We’re Seeing.” That Adds Regulatory Risk to Microsoft’s AI Spending",
+      "what_happened": "Key TakeawaysMicrosoft AI CEO Mustafa Suleyman said he is deeply shaken by what he’s seeing in AI and called it the greatest challenge humanity has ever faced. His warning comes weeks before top AI CEOs testify to Congress on Feb",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T17:42:43Z",
+      "first_seen_at": "2027-01-01T17:54:39Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft’s AI Chief Is “Deeply Shaken by What We’re Seeing.” That Adds Regulatory Risk to Microsoft’s AI Spending",
+          "url": "https://finnhub.io/api/news?id=7bfa58eb194780dfb683babcd46883b84c95b9bd70d7575d81676107f1b60c73",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T17:42:43Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "1c8cfcba5736",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -5218,40 +5248,6 @@
       ]
     },
     {
-      "id": "76b1f5826b13",
-      "ticker": "RGTI",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
-      "what_happened": "CEO Subodh Kulkarni said Rigetti believes it is the only company to have delivered quantum processing units (QPUs) to national laboratories in the U.S., U.K. and India",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2027-01-01T17:19:26Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
-          "url": "https://finnhub.io/api/news?id=fa7a62e67cd7184ee12ea2d720d0f8ac413d1f4d5b2c37ac8e088f7a669aee33",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T17:23:03Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "da2b62a5d5db",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -5372,16 +5368,12 @@
       "materiality": 30,
       "tier": "Low",
       "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-      "what_happened": "Cisco research shows that AI agents generate up to 450% more network traffic than humans for the same task. Arista's CFO reported that agent-driven networks operate at 70% to 80% utilization, up from 30% to 40%.",
-      "key_numbers": [
-        "up to 450%",
-        "70% to 80%",
-        "30% to 40%"
-      ],
-      "why_it_matters": "Substantially higher network traffic and utilization rates driven by AI agents may boost demand for Arista's network infrastructure solutions.",
-      "summary_method": "gemini",
+      "what_happened": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2027-01-01T17:19:26Z",
+      "first_seen_at": "2027-01-01T17:54:39Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -6304,6 +6296,40 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "76b1f5826b13",
+      "ticker": "RGTI",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
+      "what_happened": "CEO Subodh Kulkarni said Rigetti believes it is the only company to have delivered quantum processing units (QPUs) to national laboratories in the U.S., U.K. and India",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T17:23:03Z",
+      "first_seen_at": "2027-01-01T17:54:39Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
+          "url": "https://finnhub.io/api/news?id=fa7a62e67cd7184ee12ea2d720d0f8ac413d1f4d5b2c37ac8e088f7a669aee33",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T17:23:03Z",
           "form": null,
           "accession": null
         }
