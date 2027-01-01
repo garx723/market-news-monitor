@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T23:38:18Z",
+  "generated_at": "2027-01-01T00:22:28Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2026-12-31T23:38:18Z"
+    "end": "2027-01-01T00:22:28Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 100,
+      "items_fetched": 98,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 340,
+      "items_fetched": 341,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1387,
+      "items_fetched": 1394,
       "errors": []
     },
     {
@@ -1005,7 +1005,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T23:38:18Z",
+      "first_seen_at": "2027-01-01T00:22:28Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1448,7 +1448,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-31T23:38:18Z",
+      "first_seen_at": "2027-01-01T00:22:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1560,7 +1560,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-31T23:38:18Z",
+      "first_seen_at": "2027-01-01T00:22:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1661,43 +1661,6 @@
       ]
     },
     {
-      "id": "a163a50b7b22",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "SpaceX Is “the Largest Single Customer of NVIDIA,” per David Faber. One Buyer Now Swings Nvidia’s Estimates",
-      "what_happened": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia’s chips in 2027, and CNBC’s David Faber called it Nvidia’s largest single customer. That’s about a third of the $727 billion analysts expect Nvidia to bring in over its year to January 2028, so one buyer’s plans now move the estimates",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T13:06:55Z",
-      "first_seen_at": "2026-12-31T23:38:18Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "SpaceX Is “the Largest Single Customer of NVIDIA,” per David Faber. One Buyer Now Swings Nvidia’s Estimates",
-          "url": "https://finnhub.io/api/news?id=f094ede0a542c08564fd426c21c6ff5669715910bbc7d3fc6643c3aaed6deb43",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T13:06:55Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "384ccc3585da",
       "ticker": "MSFT",
       "event_type": "M&A / Contract",
@@ -1781,7 +1744,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T23:38:18Z",
+      "first_seen_at": "2027-01-01T00:22:28Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1906,7 +1869,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-31T23:38:18Z",
+      "first_seen_at": "2027-01-01T00:22:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1942,7 +1905,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-31T23:38:18Z",
+      "first_seen_at": "2027-01-01T00:22:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2155,7 +2118,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2026-12-31T23:38:18Z",
+      "first_seen_at": "2027-01-01T00:22:28Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2264,7 +2227,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T15:35:03Z",
-      "first_seen_at": "2026-12-31T23:38:18Z",
+      "first_seen_at": "2027-01-01T00:22:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2363,7 +2326,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T23:38:18Z",
+      "first_seen_at": "2027-01-01T00:22:28Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2408,7 +2371,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-31T23:38:18Z",
+      "first_seen_at": "2027-01-01T00:22:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2560,7 +2523,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-31T23:38:18Z",
+      "first_seen_at": "2027-01-01T00:22:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5429,7 +5392,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-31T23:38:18Z",
+      "first_seen_at": "2027-01-01T00:22:28Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
