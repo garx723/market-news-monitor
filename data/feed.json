@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T17:54:39Z",
+  "generated_at": "2027-01-01T18:49:14Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T17:54:39Z"
+    "end": "2027-01-01T18:49:14Z"
   },
   "source_health": [
     {
@@ -22,21 +22,21 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 327,
+      "items_fetched": 326,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1253,
+      "items_fetched": 1263,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 1,
       "errors": [
-        "http 429 after 4 retries: AVGO"
+        "http 429 after 4 retries: PLTR"
       ]
     }
   ],
@@ -1072,7 +1072,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T16:12:30Z",
-      "first_seen_at": "2027-01-01T17:54:39Z",
+      "first_seen_at": "2027-01-01T18:49:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1154,7 +1154,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T17:54:39Z",
+      "first_seen_at": "2027-01-01T18:49:14Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1443,12 +1443,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-      "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
+      "what_happened": "Broadcom has reportedly agreed to lend up to $15.7 billion to Oracle to purchase Jalapeño chips developed with OpenAI. Oracle could subsequently lease the chips to OpenAI.",
       "key_numbers": [
-        "It has agreed to lend a customer up to $15.7 billion to buy its chips."
+        "$15.7 billion"
       ],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
+      "why_it_matters": "Broadcom faces potential financial exposure beyond the loan itself if the borrowing customer runs short and cannot sustain chip purchases.",
+      "summary_method": "gemini",
       "published_at": "2026-12-30T13:57:00Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": false,
@@ -1606,7 +1606,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T17:54:39Z",
+      "first_seen_at": "2027-01-01T18:49:14Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1874,7 +1874,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T15:35:03Z",
-      "first_seen_at": "2027-01-01T17:54:39Z",
+      "first_seen_at": "2027-01-01T18:49:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2138,7 +2138,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2027-01-01T17:54:39Z",
+      "first_seen_at": "2027-01-01T18:49:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2174,7 +2174,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2027-01-01T17:54:39Z",
+      "first_seen_at": "2027-01-01T18:49:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5081,7 +5081,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2027-01-01T17:54:39Z",
+      "first_seen_at": "2027-01-01T18:49:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5360,6 +5360,39 @@
       ]
     },
     {
+      "id": "0c52a327cc08",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 30,
+      "tier": "Low",
+      "headline": "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year",
+      "what_happened": "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2027-01-01T13:00:17Z",
+      "first_seen_at": "2027-01-01T18:49:14Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJId2lFd2xHZnVCUnRuU3RVUWJSekhQN3pkMVQyVV9yaWVYS2gtWDFFLWFra3R5dE51TE8xd1RsQ0dtRkdYekh3Qmh0RHZqSkVFem1aQ205WmtQcXQwSTQ5MTdKVWdlZGx2cEU5WXhiN0JGLUg1MVNlUFRJNUZPTGtXVllON19lTlVVaXdoV0tvY0Q5RlNZdGxWSW9xYTYtaWw4LW93YTdOODJzWkJUMQ?oc=5",
+          "publisher": "Bloomberg",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2027-01-01T13:00:17Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "65f2838cd9b1",
       "ticker": "ANET",
       "event_type": "Executive Statement",
@@ -5373,7 +5406,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2027-01-01T17:54:39Z",
+      "first_seen_at": "2027-01-01T18:49:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -6315,7 +6348,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2027-01-01T17:54:39Z",
+      "first_seen_at": "2027-01-01T18:49:14Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
