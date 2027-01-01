@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T21:38:31Z",
+  "generated_at": "2027-01-01T22:21:57Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T21:38:31Z"
+    "end": "2027-01-01T22:21:57Z"
   },
   "source_health": [
     {
@@ -22,13 +22,13 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 321,
+      "items_fetched": 319,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1267,
+      "items_fetched": 1268,
       "errors": []
     },
     {
@@ -1072,7 +1072,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T16:12:30Z",
-      "first_seen_at": "2027-01-01T21:38:31Z",
+      "first_seen_at": "2027-01-01T22:21:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1154,7 +1154,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T21:38:31Z",
+      "first_seen_at": "2027-01-01T22:21:57Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1606,7 +1606,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T21:38:31Z",
+      "first_seen_at": "2027-01-01T22:21:57Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1632,51 +1632,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-30T00:12:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "b913afb056e1",
-      "ticker": "IONQ",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
-      "what_happened": "Shares of the quantum computing company may have already gotten most of the benefit of joining the S&P MidCap 400",
-      "key_numbers": [],
-      "why_it_matters": "The company's shares may have already captured most of the benefit from joining the S&P MidCap 400 index.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-29T22:06:02Z",
-      "first_seen_at": "2026-12-29T22:20:38Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
-          "url": "https://www.fool.com/investing/2026/12/29/index-funds-have-to-buy-ionq-stock-by-jan-4-here-s-what-i-expect-after-that/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T22:06:02Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
-          "url": "https://finnhub.io/api/news?id=60acf1b161c956f9d0839b31a3c7a2523096be315473ffe5934d755cbd38bee0",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T22:06:02Z",
           "form": null,
           "accession": null
         }
@@ -1909,7 +1864,7 @@
       "published_at": "2027-01-01T19:00:08Z",
       "first_seen_at": "2027-01-01T20:15:58Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
       ],
@@ -1919,6 +1874,16 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2027-01-01T19:00:08Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+          "url": "https://finnhub.io/api/news?id=35359f9565ff2893f82eb014eecfd861d6c58b8009fef927a26f7903cdbe304c",
+          "publisher": "Yahoo",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2027-01-01T19:00:08Z",
           "form": null,
@@ -1940,7 +1905,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T15:35:03Z",
-      "first_seen_at": "2027-01-01T21:38:31Z",
+      "first_seen_at": "2027-01-01T22:21:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2156,6 +2121,51 @@
       ]
     },
     {
+      "id": "b913afb056e1",
+      "ticker": "IONQ",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
+      "what_happened": "Shares of the quantum computing company may have already gotten most of the benefit of joining the S&P MidCap 400",
+      "key_numbers": [],
+      "why_it_matters": "The company's shares may have already captured most of the benefit from joining the S&P MidCap 400 index.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-29T22:06:02Z",
+      "first_seen_at": "2026-12-29T22:20:38Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
+          "url": "https://www.fool.com/investing/2026/12/29/index-funds-have-to-buy-ionq-stock-by-jan-4-here-s-what-i-expect-after-that/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T22:06:02Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
+          "url": "https://finnhub.io/api/news?id=60acf1b161c956f9d0839b31a3c7a2523096be315473ffe5934d755cbd38bee0",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T22:06:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "91884d768d3f",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -2204,7 +2214,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2027-01-01T21:38:31Z",
+      "first_seen_at": "2027-01-01T22:21:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2240,7 +2250,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2027-01-01T21:38:31Z",
+      "first_seen_at": "2027-01-01T22:21:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5147,7 +5157,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2027-01-01T21:38:31Z",
+      "first_seen_at": "2027-01-01T22:21:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5428,7 +5438,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2027-01-01T21:38:31Z",
+      "first_seen_at": "2027-01-01T22:21:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -6414,7 +6424,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2027-01-01T21:38:31Z",
+      "first_seen_at": "2027-01-01T22:21:57Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
