@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T15:26:06Z",
+  "generated_at": "2027-01-01T16:24:10Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T15:26:06Z"
+    "end": "2027-01-01T16:24:10Z"
   },
   "source_health": [
     {
@@ -16,19 +16,19 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 89,
+      "items_fetched": 86,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 330,
+      "items_fetched": 329,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1243,
+      "items_fetched": 1253,
       "errors": []
     },
     {
@@ -1117,7 +1117,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T15:26:06Z",
+      "first_seen_at": "2027-01-01T16:24:10Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1415,7 +1415,7 @@
       "published_at": "2026-12-30T13:57:00Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": false,
-      "cluster_size": 5,
+      "cluster_size": 6,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -1467,6 +1467,16 @@
           "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom’s Own Chips",
           "url": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
           "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T18:19:05Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom’s Own Chips",
+          "url": "https://finnhub.io/api/news?id=5ee2b4af51d43aea2b7dbd8579057e0647e50040a9d3a82e2e34062fe30a04f6",
+          "publisher": "Yahoo",
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-30T18:19:05Z",
@@ -1559,7 +1569,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T15:26:06Z",
+      "first_seen_at": "2027-01-01T16:24:10Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1630,41 +1640,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T22:06:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "91884d768d3f",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks to acquire Terra Security for agentic offensive security",
-      "what_happened": "Palo Alto Networks announced an agreement to acquire Terra Security for agentic offensive security.",
-      "key_numbers": [],
-      "why_it_matters": "The acquisition expands Palo Alto Networks' cybersecurity capabilities by adding agentic offensive security technology to its portfolio.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-29T16:23:13Z",
-      "first_seen_at": "2026-12-30T20:06:53Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to acquire Terra Security for agentic offensive security - MSSP Alert",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNczlBY1RuVFRZWDVaM2FhekMycXRjLXNXRnlaazVKaTZDNzRqOWRRZ2ZFVE93aHRrSFlBWVBOelJLSUhwQTF6MGRUY3NZdXdLMUFYcTRtV3BKckt2bzA1MTNJUXluUXhYWWV6SERtazc0T2Yzbmxqb0IzMmdYS0tDM3NKVU9fbW5mbmhYV3F6NVpVemxtSnhyTnZpeVJ6RklUYVBqSHpLekpseEk?oc=5",
-          "publisher": "MSSP Alert",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T16:23:13Z",
           "form": null,
           "accession": null
         }
@@ -1862,7 +1837,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2027-01-01T15:26:06Z",
+      "first_seen_at": "2027-01-01T16:24:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1895,7 +1870,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T15:35:03Z",
-      "first_seen_at": "2027-01-01T15:26:06Z",
+      "first_seen_at": "2027-01-01T16:24:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2111,6 +2086,41 @@
       ]
     },
     {
+      "id": "91884d768d3f",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Palo Alto Networks to acquire Terra Security for agentic offensive security",
+      "what_happened": "Palo Alto Networks announced an agreement to acquire Terra Security for agentic offensive security.",
+      "key_numbers": [],
+      "why_it_matters": "The acquisition expands Palo Alto Networks' cybersecurity capabilities by adding agentic offensive security technology to its portfolio.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-29T16:23:13Z",
+      "first_seen_at": "2026-12-30T20:06:53Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to acquire Terra Security for agentic offensive security - MSSP Alert",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNczlBY1RuVFRZWDVaM2FhekMycXRjLXNXRnlaazVKaTZDNzRqOWRRZ2ZFVE93aHRrSFlBWVBOelJLSUhwQTF6MGRUY3NZdXdLMUFYcTRtV3BKckt2bzA1MTNJUXluUXhYWWV6SERtazc0T2Yzbmxqb0IzMmdYS0tDM3NKVU9fbW5mbmhYV3F6NVpVemxtSnhyTnZpeVJ6RklUYVBqSHpLekpseEk?oc=5",
+          "publisher": "MSSP Alert",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T16:23:13Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "35fffc43bb76",
       "ticker": "MSFT",
       "event_type": "Guidance",
@@ -2124,7 +2134,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2027-01-01T15:26:06Z",
+      "first_seen_at": "2027-01-01T16:24:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2160,7 +2170,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2027-01-01T15:26:06Z",
+      "first_seen_at": "2027-01-01T16:24:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5213,7 +5223,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2027-01-01T15:26:06Z",
+      "first_seen_at": "2027-01-01T16:24:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5359,7 +5369,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2027-01-01T15:26:06Z",
+      "first_seen_at": "2027-01-01T16:24:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
