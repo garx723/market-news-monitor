@@ -1,42 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T00:57:38Z",
+  "generated_at": "2027-01-01T11:32:25Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T00:57:38Z"
+    "end": "2027-01-01T11:32:25Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 4,
+      "items_fetched": 3,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 97,
+      "items_fetched": 95,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 341,
+      "items_fetched": 335,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1406,
+      "items_fetched": 1171,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "failed",
-      "items_fetched": 0,
+      "status": "partial",
+      "items_fetched": 5,
       "errors": [
-        "http 429 after 4 retries: AVGO"
+        "timeout after 4 retries: AVGO",
+        "http 429 after 4 retries: RGTI"
       ]
     }
   ],
@@ -47,7 +48,7 @@
       "event_type": "Guidance",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 95,
+      "materiality": 85,
       "tier": "Critical",
       "headline": "Rigetti Computing files 8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
       "what_happened": "Rigetti Computing announced the successful installation and customer acceptance of its 108-qubit Cepheus-class quantum computing system at C-DAC in India. Following the completion of customer acceptance, the company expects to recognize associated revenue in the fourth quarter of 2026 and reaffirmed its full-year 2026 revenue outlook.",
@@ -65,7 +66,7 @@
         "base guidance 90",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-10 older than 24 hours"
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
@@ -992,126 +993,6 @@
       ]
     },
     {
-      "id": "96b6278daeba",
-      "ticker": "CRWV",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "CoreWeave Can Still Borrow at “More Like 7 Percent,” Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal",
-      "what_happened": "Key TakeawaysCoreWeave (CRWV) closed a $4. 3 billion contract-backed loan with a 7",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T00:57:38Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "CoreWeave Can Still Borrow at “More Like 7 Percent,” Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal",
-          "url": "https://www.tikr.com/blog/coreweave-can-still-borrow-at-more-like-7-percent-less-than-half-what-its-unsecured-bonds-yield-per-jim-lebenthal?ref=yahoofinance&tlnk=yf-261231-pjc8vhmv&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-31T11:05:26Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CoreWeave Can Still Borrow at “More Like 7 Percent,” Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal",
-          "url": "https://finnhub.io/api/news?id=08f45dbef649cb2ea3b412c1119a29b048d45a5c0317ac5d2ba524d53b443665",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-31T11:05:26Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2656caf4a186",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
-      "what_happened": "William Blair estimates that annualized run-rate revenue from Palantir’s Maven contract with the U.S. Defense Department will double to around $2 billion next year",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-31T05:25:39Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
-      "is_new": false,
-      "cluster_size": 5,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
-          "url": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-hits-record-high-as-beth-kindig-flags-rare-ai-growth-analyst-sees-pentagon-ai-business-doubling-in-2027/cN3GweeRaXS?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-31T05:25:39Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
-          "url": "https://finnhub.io/api/news?id=50239b9b9725c65befaa2639c085a1ee57fe3a59c5e2a08ca5577caaf67ef47b",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-31T05:25:39Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
-          "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-31T13:36:36Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palantir stock hits record high as its biggest Pentagon contract surges - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWE1SEpjT3hxZnllSEZmU1BGZVYxc25WaTA4eC1PMEdJdmd3Qm9FY0drTHUxVWstNjczVGpmT21lc2FxVjc5U0dEMGZMLVVLUnozczlDbl9iR0Y4QVdhRXpwV1RnYWlLR1hvOHZfUGtwZ0hkemtING9MQ3pGM1Y4WnBtWkl3eXBzVGJBNTN1NDhMU05mc0xfR1dCRnpkVlgxT3lERFRuSzdoSEU1MFEtYWtfYXZCdHYxTVhPZ0JIamY1VGhJSmkzemFoQQ?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-31T13:36:36Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
-          "url": "https://finnhub.io/api/news?id=cfc0d60dd60fc32e52105ae051b3577ca625d3c4496f386de9f3377291a8629b",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-31T13:36:36Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -1277,74 +1158,135 @@
       ]
     },
     {
-      "id": "594069fb96a2",
-      "ticker": "CRWD",
-      "event_type": "Executive Statement",
+      "id": "96b6278daeba",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
-      "what_happened": "Zscaler CEO Jay Chaudhry stated that rising AI-powered cyberattacks served as the catalyst for the company's proposed merger with CrowdStrike.",
+      "headline": "CoreWeave Can Still Borrow at “More Like 7 Percent,” Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal",
+      "what_happened": "Key TakeawaysCoreWeave (CRWV) closed a $4. 3 billion contract-backed loan with a 7",
       "key_numbers": [],
-      "why_it_matters": "The potential transaction highlights how cybersecurity vendors are consolidating to counter increasingly sophisticated AI-driven threats.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-31T01:55:00Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
-      "is_new": false,
-      "cluster_size": 5,
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T11:05:26Z",
+      "first_seen_at": "2027-01-01T11:32:25Z",
+      "is_new": true,
+      "cluster_size": 2,
       "score_breakdown": [
-        "base executive_statement 45",
-        "+5 corroborated by 3+ distinct publishers"
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’ - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYlRNbjVSREt2RjhoLW1TYTBMU3VtMjZ0UGltUE5ZNGxPVjIzQ0ZXaXVuYmNMVEx5TmphR1ByTVlaa3dZc1FUVXF3bUhWWkUtSU0xb2lXTlJVN0JMV1FEU2d5d1pvM0hiQVktR29QRERrQUE3TVRWWTBLLWFlYjNMSGVVZ0NfM3J0YW5HUjAzdnZ2TEtUeWJoYWZqM2tRc2k3VUdzLTYwTkxRMU8xNDBiZkdGZF9QSzEwVFdySDJIZGgxeUptVi0yRFFlb2ZVWEMydWNydWdPSjdFV3l4T2VLQkZ5YjRVZw?oc=5",
-          "publisher": "TradingView",
+          "title": "CoreWeave Can Still Borrow at “More Like 7 Percent,” Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal",
+          "url": "https://www.tikr.com/blog/coreweave-can-still-borrow-at-more-like-7-percent-less-than-half-what-its-unsecured-bonds-yield-per-jim-lebenthal?ref=yahoofinance&tlnk=yf-261231-pjc8vhmv&.tsrc=rss",
+          "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-31T01:55:00Z",
+          "published_at": "2026-12-31T11:05:26Z",
           "form": null,
           "accession": null
         },
         {
-          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’ - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHYyNndHLXc1cC11ZEI2QTNWbmcySEotRjJyM01qME16bnNSYTdGNEotZVA4MVNnQzF1M2E0OTVDM3pOZmNpcDgwMHNsMXl4ekJScDhQMlp3bklBYzgwRFUzRlBXMldSdlYwVW1TM2h4dm1meEE4M2NoYmpIVU1PYm1fSnBpdWYtc21nMU9GOFMyVkRNRUE?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-31T01:55:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
-          "url": "https://stocktwits.com/news-articles/markets/equity/zscaler-ceo-ai-attacks-cybersecurity-crowdstrike-deal-hackers/cN3GpZTRaX4?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-31T01:55:15Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
-          "url": "https://finnhub.io/api/news?id=dea4278ca6b6c918f32bb810fce28d9cbf66ea7e5faeb0145b8e0c99121d7c9d",
+          "title": "CoreWeave Can Still Borrow at “More Like 7 Percent,” Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal",
+          "url": "https://finnhub.io/api/news?id=08f45dbef649cb2ea3b412c1119a29b048d45a5c0317ac5d2ba524d53b443665",
           "publisher": "Yahoo",
           "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-31T01:55:15Z",
+          "published_at": "2026-12-31T11:05:26Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2656caf4a186",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
+      "what_happened": "Palantir stock hit a record high following reports of surging growth in its Maven contract with the U.S. Defense Department. Analyst firm William Blair estimates that annualized run-rate revenue from the contract will double to around $2 billion next year.",
+      "key_numbers": [
+        "around $2 billion"
+      ],
+      "why_it_matters": "The projected expansion of Palantir's primary Pentagon contract underscores strong growth momentum within its U.S. government AI business.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-31T05:25:39Z",
+      "first_seen_at": "2026-12-31T13:38:46Z",
+      "is_new": false,
+      "cluster_size": 6,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 corroborated by 3+ distinct publishers",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
+          "url": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-hits-record-high-as-beth-kindig-flags-rare-ai-growth-analyst-sees-pentagon-ai-business-doubling-in-2027/cN3GweeRaXS?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T05:25:39Z",
           "form": null,
           "accession": null
         },
         {
-          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’ - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRkU5cHUtcUFFb09rMnFjN0l2aXBjSFJTWjNxbURRXzBPb0FpOFpPM1g1MjNNTkVJcTFpM0JSaFF3dnZkWU1kelA4N0VHNWRzOFB2VFp1a3FDTTJaRlVMT183b3BIOENhdzh6eUo0bVZrYl9FeFg5d1VabUhXV1hEcmtSYXl0Wjd3QjhiS0NuMFJhME1mNlUxVWZ6dlhtcFg3NUZ1YkNqX01fNFJRcUdfTEM2dzZxVV95VlJ1RDZINHlnVUk?oc=5",
-          "publisher": "Stocktwits",
+          "title": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
+          "url": "https://finnhub.io/api/news?id=50239b9b9725c65befaa2639c085a1ee57fe3a59c5e2a08ca5577caaf67ef47b",
+          "publisher": "Yahoo",
           "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-31T01:58:40Z",
+          "published_at": "2026-12-31T05:25:39Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
+          "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T13:36:36Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir stock hits record high as its biggest Pentagon contract surges - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWE1SEpjT3hxZnllSEZmU1BGZVYxc25WaTA4eC1PMEdJdmd3Qm9FY0drTHUxVWstNjczVGpmT21lc2FxVjc5U0dEMGZMLVVLUnozczlDbl9iR0Y4QVdhRXpwV1RnYWlLR1hvOHZfUGtwZ0hkemtING9MQ3pGM1Y4WnBtWkl3eXBzVGJBNTN1NDhMU05mc0xfR1dCRnpkVlgxT3lERFRuSzdoSEU1MFEtYWtfYXZCdHYxTVhPZ0JIamY1VGhJSmkzemFoQQ?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T13:36:36Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
+          "url": "https://finnhub.io/api/news?id=cfc0d60dd60fc32e52105ae051b3577ca625d3c4496f386de9f3377291a8629b",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T13:36:36Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir stock hits record high with Maven contract growing - Washington Examiner",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTEdZSUt5XzZJNWZmaEFrcWk0MFRKdmpnazBGSjd4Zm9WTDZ4NGJ3NTVjbklfT1JuendOR3hOcWZZeHIxSEdYdjd5eTJrTC1SbFRmYlczN0FDN1U2X3E2NVFhLVkzVG1fMnZIMy1hWDNaYUNYU1U2cE10NjhvS29ESzIwallFRE10VnQ0ZzlFeHV3TVRpQjdmSG5BS1JjNTI3ei1VSkdxYk5WaHNv?oc=5",
+          "publisher": "Washington Examiner",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T19:40:07Z",
           "form": null,
           "accession": null
         }
@@ -1448,7 +1390,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2027-01-01T00:57:38Z",
+      "first_seen_at": "2027-01-01T11:32:25Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1541,42 +1483,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T14:50:53Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2ab9c960bd17",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
-      "what_happened": "Cathie Wood's flagship ARK Innovation fund increased its stake in Taiwan Semiconductor Manufacturing Co (ADR) (NYSE:TSM), the world's largest contract chipmaker, by about 29% in two weeks while nearly halving its Nvidia holding. The fund held 151,881 TSMC American depositary shares (US-listed",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2027-01-01T00:57:38Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
-          "url": "https://finnhub.io/api/news?id=128642efb6b528bc1376ecb6bda19e08aef6a5de77282ba4267ccf390e02d3f7",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T14:25:00Z",
           "form": null,
           "accession": null
         }
@@ -1744,7 +1650,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T00:57:38Z",
+      "first_seen_at": "2027-01-01T11:32:25Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1864,12 +1770,14 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
-      "what_happened": "Key Takeaways:Deutsche Bank forecasts $273 billion of Anthropic revenue in 2028.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
+      "what_happened": "Deutsche Bank forecasts that Anthropic could reach half of Microsoft's share of global IT spending by 2028. The bank projects $273 billion in revenue for Anthropic in 2028.",
+      "key_numbers": [
+        "$273 billion of Anthropic revenue in 2028"
+      ],
+      "why_it_matters": "Anthropic's projected expansion poses a potential competitive risk to Microsoft's long-term share of global IT spending.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2027-01-01T00:57:38Z",
+      "first_seen_at": "2027-01-01T11:32:25Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1900,12 +1808,15 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
-      "what_happened": "Key TakeawaysMicrosoft (MSFT) and Kroger (KR) were named in a White House fact sheet accompanying President Trump’s December 24 memorandum on white-collar offshoring. Cognizant (CTSH) and Infosys (INFY) generated approximately 75% and 55% of their September-quarter revenue from North America, respectively",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
+      "what_happened": "Microsoft and Kroger were named in a White House fact sheet accompanying President Trump's December 24 memorandum targeting the corporate offshoring of white-collar jobs.",
+      "key_numbers": [
+        "Approximately 75% of Cognizant's September-quarter revenue from North America",
+        "Approximately 55% of Infosys's September-quarter revenue from North America"
+      ],
+      "why_it_matters": "White House scrutiny regarding white-collar offshoring creates potential regulatory and reputational headwinds for Microsoft.",
+      "summary_method": "gemini",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2027-01-01T00:57:38Z",
+      "first_seen_at": "2027-01-01T11:32:25Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2118,7 +2029,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2027-01-01T00:57:38Z",
+      "first_seen_at": "2027-01-01T11:32:25Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -2148,72 +2059,6 @@
       ]
     },
     {
-      "id": "1c8cfcba5736",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Trump downplayed Nvidia CEO's affair with alleged spy to protect chip sales, report says | America News",
-      "what_happened": "Trump downplayed Nvidia CEO's affair with alleged spy to protect chip sales, report says | America News.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-31T09:05:20Z",
-      "first_seen_at": "2026-12-31T13:38:46Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Trump downplayed Nvidia CEO's affair with alleged spy to protect chip sales, report says | America News - Yeni Safak English",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbFBjakpyUzRzOW9hb0szWDROclVxeDlnVThVV1VDTFBIczFhYXRlT0tCWFRkc3FNNnVXRXk3Y3VheW9tcUNfaGVlQ1UtNnJERlpJOWRLQkRWQTZMaWZpR3ViSXFKcG1yU2oyMnpuNW43cUFmeEwwWVZSaktTVVowbjdwY3lZbHdaSmZYTllDQ05lTnN5OFNvejBLeUdLY2FlRzF1d09SN0owakxhY2RVTy15S0g4VU5pNXJ1Vm52bGdlVHc?oc=5",
-          "publisher": "Yeni Safak English",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-31T09:05:20Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6c25836e6448",
-      "ticker": "NET",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "US agencies warn AI could break internet security and Cloudflare CEO says not a drill",
-      "what_happened": "U.S. agencies warned that artificial intelligence could break internet security, a concern Cloudflare's CEO stated is not a drill.",
-      "key_numbers": [],
-      "why_it_matters": "The warning underscores potential cybersecurity risks and heightened focus on threat mitigation for internet security providers like Cloudflare.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-31T04:34:58Z",
-      "first_seen_at": "2026-12-31T11:35:16Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "US agencies warn AI could break internet security and Cloudflare CEO says not a drill - India Today",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYWRBSWcweUs1YW5WbFNLTnVuNS1UMFFnWXJlRzhyUzdHSzBNdTRyZGFLTlVURENZTWJpWkpKVXdaR19fN0NPWDhnTXFZNTlEU2NSLW5EUlRqdFZSZ1Rpb2x2Rm1HbUJnVjB4TmFIVGZNYWIxUDFpX0I3cTRoREhxMHhWSHVwbXVTeGk0NVF6RFhrQkVEN19KVThGOExJYnlrLXlSak9kUDJVbEdOZmRKZF9KSkI1b2FaY1VtczJnX1BGVEUwcWM1RWxfVEs5Uk1DRmttVlJfWTR3M2RKTHItbnl2RmdvQzA?oc=5",
-          "publisher": "India Today",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-31T04:34:58Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c6730c2d0175",
       "ticker": "MSFT",
       "event_type": "Executive Change",
@@ -2227,7 +2072,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T15:35:03Z",
-      "first_seen_at": "2027-01-01T00:57:38Z",
+      "first_seen_at": "2027-01-01T11:32:25Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2242,6 +2087,81 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T15:35:03Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "594069fb96a2",
+      "ticker": "CRWD",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+      "what_happened": "Zscaler CEO Jay Chaudhry stated that rising AI-powered cyberattacks served as the catalyst for the company's proposed merger with CrowdStrike.",
+      "key_numbers": [],
+      "why_it_matters": "The potential transaction highlights how cybersecurity vendors are consolidating to counter increasingly sophisticated AI-driven threats.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-31T01:55:00Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
+      "is_new": false,
+      "cluster_size": 5,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’ - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYlRNbjVSREt2RjhoLW1TYTBMU3VtMjZ0UGltUE5ZNGxPVjIzQ0ZXaXVuYmNMVEx5TmphR1ByTVlaa3dZc1FUVXF3bUhWWkUtSU0xb2lXTlJVN0JMV1FEU2d5d1pvM0hiQVktR29QRERrQUE3TVRWWTBLLWFlYjNMSGVVZ0NfM3J0YW5HUjAzdnZ2TEtUeWJoYWZqM2tRc2k3VUdzLTYwTkxRMU8xNDBiZkdGZF9QSzEwVFdySDJIZGgxeUptVi0yRFFlb2ZVWEMydWNydWdPSjdFV3l4T2VLQkZ5YjRVZw?oc=5",
+          "publisher": "TradingView",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T01:55:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’ - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHYyNndHLXc1cC11ZEI2QTNWbmcySEotRjJyM01qME16bnNSYTdGNEotZVA4MVNnQzF1M2E0OTVDM3pOZmNpcDgwMHNsMXl4ekJScDhQMlp3bklBYzgwRFUzRlBXMldSdlYwVW1TM2h4dm1meEE4M2NoYmpIVU1PYm1fSnBpdWYtc21nMU9GOFMyVkRNRUE?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T01:55:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+          "url": "https://stocktwits.com/news-articles/markets/equity/zscaler-ceo-ai-attacks-cybersecurity-crowdstrike-deal-hackers/cN3GpZTRaX4?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T01:55:15Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+          "url": "https://finnhub.io/api/news?id=dea4278ca6b6c918f32bb810fce28d9cbf66ea7e5faeb0145b8e0c99121d7c9d",
+          "publisher": "Yahoo",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T01:55:15Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’ - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRkU5cHUtcUFFb09rMnFjN0l2aXBjSFJTWjNxbURRXzBPb0FpOFpPM1g1MjNNTkVJcTFpM0JSaFF3dnZkWU1kelA4N0VHNWRzOFB2VFp1a3FDTTJaRlVMT183b3BIOENhdzh6eUo0bVZrYl9FeFg5d1VabUhXV1hEcmtSYXl0Wjd3QjhiS0NuMFJhME1mNlUxVWZ6dlhtcFg3NUZ1YkNqX01fNFJRcUdfTEM2dzZxVV95VlJ1RDZINHlnVUk?oc=5",
+          "publisher": "Stocktwits",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T01:58:40Z",
           "form": null,
           "accession": null
         }
@@ -2307,86 +2227,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-30T15:39:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "65f2838cd9b1",
-      "ticker": "ANET",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-      "what_happened": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2027-01-01T00:57:38Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-          "url": "https://www.tikr.com/blog/ai-agents-generate-up-to-450-more-traffic-than-humans-per-cisco-research-thats-great-news-for-cisco-and-arista?ref=yahoofinance&tlnk=yf-261229-vhh7pwjq&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T10:16:48Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-          "url": "https://finnhub.io/api/news?id=4c319d6ffd1cad2c5892c9e869c144c7155b925d16a5a71bc78e59425ec934cb",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T10:16:48Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f4894edcd8b2",
-      "ticker": "IONQ",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
-      "what_happened": "Investing.com -- S&P Dow Jones Indices announced a sweeping reshuffle across its flagship equity benchmarks on Monday, highlighted by the addition of Axiom Solutions International Inc to the S&P 500. The incoming spin-off from existing constituent Flex Ltd (NASDAQ:FLEX)), expected to close on January 4, 2027, will replace Aptiv PLC (NYSE:APTV) prior to the market open that same day, before undergoing a Global…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2027-01-01T00:57:38Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
-          "url": "https://finnhub.io/api/news?id=cd1af0f4653836d79e80b17bb6d2610a601c4f02f7fe3ff025fa7043b4c6cc65",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T23:02:32Z",
           "form": null,
           "accession": null
         }
@@ -2504,42 +2344,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T22:49:27Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "cbb61ec7cd1b",
-      "ticker": "PANW",
-      "event_type": "Earnings",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-      "what_happened": "Palo Alto Networks’ (PANW) accelerating sales growth could push the stock higher in 2027 as businesses give artificial intelligence (AI) agents more responsibility. AI agent traffic across its network platform jumped ninefold, and Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion, per the enterprise cybersecurity leader’s Q1 FY2027 earnings report.",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2027-01-01T00:57:38Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-          "url": "https://finnhub.io/api/news?id=24cb5d67da1bc5b2104b5999b2d39fd9520895b52bb8ea399161115798f45030",
-          "publisher": "Yahoo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T20:23:00Z",
           "form": null,
           "accession": null
         }
@@ -5301,6 +5105,74 @@
       ]
     },
     {
+      "id": "1c8cfcba5736",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Trump downplayed Nvidia CEO's affair with alleged spy to protect chip sales, report says | America News",
+      "what_happened": "According to a report, Donald Trump downplayed Nvidia's CEO's alleged affair with a suspected spy to protect chip sales.",
+      "key_numbers": [],
+      "why_it_matters": "Executive controversies and related political interventions regarding chip sales can introduce reputational and governance risks for institutional investors.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-31T09:05:20Z",
+      "first_seen_at": "2026-12-31T13:38:46Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Trump downplayed Nvidia CEO's affair with alleged spy to protect chip sales, report says | America News - Yeni Safak English",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbFBjakpyUzRzOW9hb0szWDROclVxeDlnVThVV1VDTFBIczFhYXRlT0tCWFRkc3FNNnVXRXk3Y3VheW9tcUNfaGVlQ1UtNnJERlpJOWRLQkRWQTZMaWZpR3ViSXFKcG1yU2oyMnpuNW43cUFmeEwwWVZSaktTVVowbjdwY3lZbHdaSmZYTllDQ05lTnN5OFNvejBLeUdLY2FlRzF1d09SN0owakxhY2RVTy15S0g4VU5pNXJ1Vm52bGdlVHc?oc=5",
+          "publisher": "Yeni Safak English",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T09:05:20Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "6c25836e6448",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "US agencies warn AI could break internet security and Cloudflare CEO says not a drill",
+      "what_happened": "U.S. agencies warned that artificial intelligence could break internet security, a concern Cloudflare's CEO stated is not a drill.",
+      "key_numbers": [],
+      "why_it_matters": "The warning underscores potential cybersecurity risks and heightened focus on threat mitigation for internet security providers like Cloudflare.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-31T04:34:58Z",
+      "first_seen_at": "2026-12-31T11:35:16Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "US agencies warn AI could break internet security and Cloudflare CEO says not a drill - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYWRBSWcweUs1YW5WbFNLTnVuNS1UMFFnWXJlRzhyUzdHSzBNdTRyZGFLTlVURENZTWJpWkpKVXdaR19fN0NPWDhnTXFZNTlEU2NSLW5EUlRqdFZSZ1Rpb2x2Rm1HbUJnVjB4TmFIVGZNYWIxUDFpX0I3cTRoREhxMHhWSHVwbXVTeGk0NVF6RFhrQkVEN19KVThGOExJYnlrLXlSak9kUDJVbEdOZmRKZF9KSkI1b2FaY1VtczJnX1BGVEUwcWM1RWxfVEs5Uk1DRmttVlJfWTR3M2RKTHItbnl2RmdvQzA?oc=5",
+          "publisher": "India Today",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T04:34:58Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "904024100f5f",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -5392,7 +5264,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2027-01-01T00:57:38Z",
+      "first_seen_at": "2027-01-01T11:32:25Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5485,84 +5357,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T13:03:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "62d3596a728d",
-      "ticker": "AVGO",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs",
-      "what_happened": "Broadcom CEO Hock Tan stated that custom AI chips are taking market share from GPUs.",
-      "key_numbers": [],
-      "why_it_matters": "A shift in demand from GPUs to custom AI chips could impact revenue trajectories and market positioning across the semiconductor industry.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-29T10:03:41Z",
-      "first_seen_at": "2026-12-29T11:48:20Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs - PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDRWVklzZml2SnF2eU1NUGhOX2R0UzFVNWY0SmpEaElEZHhfdFdtVnZoaHM0N0h2WVFTSWM4OGlWbVNYSEdySEVxOTBjM1FzWktqNlMwRUhDcEZ6QkNvLTdKTWY0MTVQVkpVYjVTeFVIY0dET3h1eTF5S0pWVW1Qajg3NHhqYjUycnViOU1rT1oweWFnemZCQzFXNUs?oc=5",
-          "publisher": "PrimeXBT",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T10:03:41Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Broadcom CEO Says Custom Chips Are Stealing Share From Nvidia GPUs. Here Is What It Means for 2027 - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44WEo1aGpEM21VTkwyNDJzc3N3M2E0anlNWmVWTWhuZEtRU3ZEUmNLYm55d19rZTRpcTlUZWtLSWZtMVhnT1g4RkJndGxxdE1QclEtUHpOQjZtdVA4dlRHOFo1Q284SjhjbVJaRWljMGpyNHRiaXc?oc=5",
-          "publisher": "BigGo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T06:05:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "428f0a430fc9",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Nvidia CEO says 'we are the frontier' in AI, except for language",
-      "what_happened": "Nvidia's CEO stated that the company represents the frontier in artificial intelligence, with the exception of language.",
-      "key_numbers": [],
-      "why_it_matters": "The executive statement reflects Nvidia's perceived market leadership and competitive positioning across artificial intelligence domains outside of language processing.",
-      "summary_method": "gemini",
-      "published_at": "2026-12-29T05:28:44Z",
-      "first_seen_at": "2026-12-30T11:27:58Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO says 'we are the frontier' in AI, except for language - NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON0E0UGRjYWEwOFJfQ2E0QlVjMnNQdVhXUlVERE9hTkREakVXM1V3UVRXUHZXYXJVQzNtVFE0Q3Y1b3ktREh6R0g2T2doTG1CeW9ydXFqajVPVDhrUHVsRDl5TUJOclNsdGZRX0JfSW45MlB2OERTM25jemM0NWE0eThudDJJY3ozSmZfU0ctMGxlU3pJQkZyLTZ2MlNlSlgxeG5EcEs5UXpERWxWZTFVNEJxM2VNcXZCZ1VJS2IybDc?oc=5",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T05:28:44Z",
           "form": null,
           "accession": null
         }
@@ -5677,6 +5471,45 @@
           "published_at": "2026-12-07T18:00:34Z",
           "form": "8-K",
           "accession": "0001104659-26-135030"
+        }
+      ]
+    },
+    {
+      "id": "65f2838cd9b1",
+      "ticker": "ANET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 30,
+      "tier": "Low",
+      "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+      "what_happened": "Cisco research revealed that AI agents use up to 450% more network traffic than humans on the same task. Arista's CFO stated that agent-driven networks run at 70% to 80% utilization, up from 30% to 40%.",
+      "key_numbers": [
+        "up to 450% more network traffic",
+        "70% to 80% utilization",
+        "30% to 40%"
+      ],
+      "why_it_matters": "Higher network traffic and utilization from AI agents could drive increased demand for networking infrastructure solutions provided by companies like Arista Networks.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-29T10:16:48Z",
+      "first_seen_at": "2027-01-01T11:32:25Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+          "url": "https://finnhub.io/api/news?id=4c319d6ffd1cad2c5892c9e869c144c7155b925d16a5a71bc78e59425ec934cb",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T10:16:48Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -6582,6 +6415,84 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "62d3596a728d",
+      "ticker": "AVGO",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs",
+      "what_happened": "Broadcom CEO Hock Tan stated that custom AI chips are taking market share from GPUs.",
+      "key_numbers": [],
+      "why_it_matters": "A shift in demand from GPUs to custom AI chips could impact revenue trajectories and market positioning across the semiconductor industry.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-29T10:03:41Z",
+      "first_seen_at": "2026-12-29T11:48:20Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs - PrimeXBT",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDRWVklzZml2SnF2eU1NUGhOX2R0UzFVNWY0SmpEaElEZHhfdFdtVnZoaHM0N0h2WVFTSWM4OGlWbVNYSEdySEVxOTBjM1FzWktqNlMwRUhDcEZ6QkNvLTdKTWY0MTVQVkpVYjVTeFVIY0dET3h1eTF5S0pWVW1Qajg3NHhqYjUycnViOU1rT1oweWFnemZCQzFXNUs?oc=5",
+          "publisher": "PrimeXBT",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T10:03:41Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom CEO Says Custom Chips Are Stealing Share From Nvidia GPUs. Here Is What It Means for 2027 - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44WEo1aGpEM21VTkwyNDJzc3N3M2E0anlNWmVWTWhuZEtRU3ZEUmNLYm55d19rZTRpcTlUZWtLSWZtMVhnT1g4RkJndGxxdE1QclEtUHpOQjZtdVA4dlRHOFo1Q284SjhjbVJaRWljMGpyNHRiaXc?oc=5",
+          "publisher": "BigGo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T06:05:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "428f0a430fc9",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Nvidia CEO says 'we are the frontier' in AI, except for language",
+      "what_happened": "Nvidia's CEO stated that the company represents the frontier in artificial intelligence, with the exception of language.",
+      "key_numbers": [],
+      "why_it_matters": "The executive statement reflects Nvidia's perceived market leadership and competitive positioning across artificial intelligence domains outside of language processing.",
+      "summary_method": "gemini",
+      "published_at": "2026-12-29T05:28:44Z",
+      "first_seen_at": "2026-12-30T11:27:58Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO says 'we are the frontier' in AI, except for language - NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON0E0UGRjYWEwOFJfQ2E0QlVjMnNQdVhXUlVERE9hTkREakVXM1V3UVRXUHZXYXJVQzNtVFE0Q3Y1b3ktREh6R0g2T2doTG1CeW9ydXFqajVPVDhrUHVsRDl5TUJOclNsdGZRX0JfSW45MlB2OERTM25jemM0NWE0eThudDJJY3ozSmZfU0ctMGxlU3pJQkZyLTZ2MlNlSlgxeG5EcEs5UXpERWxWZTFVNEJxM2VNcXZCZ1VJS2IybDc?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T05:28:44Z",
           "form": null,
           "accession": null
         }
