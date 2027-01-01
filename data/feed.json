@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T22:58:45Z",
+  "generated_at": "2027-01-01T23:37:03Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T22:58:45Z"
+    "end": "2027-01-01T23:37:03Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 79,
+      "items_fetched": 78,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 315,
+      "items_fetched": 314,
       "errors": []
     },
     {
@@ -948,6 +948,85 @@
       ]
     },
     {
+      "id": "887168781eca",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Negative",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+      "what_happened": "Despite the Jensen Huang debacle and concerns over whether Nvidia violated export controls, Nvidia actually raised its forward guidance in November",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2027-01-01T22:53:02Z",
+      "first_seen_at": "2027-01-01T23:37:03Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base guidance 90",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027 - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFNwWko0RVJTYmZ4X2loQWdaWHdNVmRVdlRVUkc5N3NOV0JfcllWSExqcHJxdEhpVW0zQkFGLU1nUDJVV1RXaC1zYTZxcHQ3MFNKYWlRNE5VTUgzeGJFeEJxZHJrS2NuR3pTRzBBbHdPTkU2ODJKT25MUFdLb2tvYnlJTEQxSmxieTVaYkF2SDhZSnpmckpmWmtvSnFrbGEtbmhhcHhn?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2027-01-01T22:53:02Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+          "url": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2027-01-01T22:53:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5dacee578d51",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+      "what_happened": "Key TakeawaysNvidia (NVDA) closed at $134.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2027-01-01T22:50:16Z",
+      "first_seen_at": "2027-01-01T23:37:03Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+          "url": "https://www.tikr.com/blog/warning-for-nvidia-investors-not-a-single-analyst-has-cut-its-2028-revenue-forecast-per-cameron-dawson?ref=yahoofinance&tlnk=yf-270101-5h2mh6hg&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2027-01-01T22:50:16Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -1072,7 +1151,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T16:12:30Z",
-      "first_seen_at": "2027-01-01T22:58:45Z",
+      "first_seen_at": "2027-01-01T23:37:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1154,7 +1233,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T22:58:45Z",
+      "first_seen_at": "2027-01-01T23:37:03Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1606,7 +1685,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T22:58:45Z",
+      "first_seen_at": "2027-01-01T23:37:03Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1905,7 +1984,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T15:35:03Z",
-      "first_seen_at": "2027-01-01T22:58:45Z",
+      "first_seen_at": "2027-01-01T23:37:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2214,7 +2293,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2027-01-01T22:58:45Z",
+      "first_seen_at": "2027-01-01T23:37:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2250,7 +2329,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2027-01-01T22:58:45Z",
+      "first_seen_at": "2027-01-01T23:37:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5157,7 +5236,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2027-01-01T22:58:45Z",
+      "first_seen_at": "2027-01-01T23:37:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5438,7 +5517,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2027-01-01T22:58:45Z",
+      "first_seen_at": "2027-01-01T23:37:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -6424,7 +6503,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2027-01-01T22:58:45Z",
+      "first_seen_at": "2027-01-01T23:37:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
