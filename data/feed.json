@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T19:31:19Z",
+  "generated_at": "2027-01-01T20:15:58Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T19:31:19Z"
+    "end": "2027-01-01T20:15:58Z"
   },
   "source_health": [
     {
@@ -22,21 +22,21 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 324,
+      "items_fetched": 323,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1263,
+      "items_fetched": 1267,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 1,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: PLTR"
+        "http 429 after 4 retries: AVGO"
       ]
     }
   ],
@@ -1072,7 +1072,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T16:12:30Z",
-      "first_seen_at": "2027-01-01T19:31:19Z",
+      "first_seen_at": "2027-01-01T20:15:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1154,7 +1154,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T19:31:19Z",
+      "first_seen_at": "2027-01-01T20:15:58Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1443,12 +1443,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-      "what_happened": "Broadcom has reportedly agreed to lend up to $15.7 billion to Oracle to finance the purchase of Broadcom's Jalapeño chips developed with OpenAI. Oracle reportedly plans to lease the purchased chips to OpenAI.",
+      "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
       "key_numbers": [
-        "$15.7 billion"
+        "It has agreed to lend a customer up to $15.7 billion to buy its chips."
       ],
-      "why_it_matters": "Directly lending to a customer to facilitate chip purchases highlights Broadcom's aggressive commercial strategy, though it exposes the company to broader risks if the borrower defaults or cuts future purchases.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-30T13:57:00Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": false,
@@ -1606,7 +1606,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T19:31:19Z",
+      "first_seen_at": "2027-01-01T20:15:58Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1861,6 +1861,72 @@
       ]
     },
     {
+      "id": "8c108b8b569f",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Microsoft CEO warns that AI is making it easier, faster to mount cyberattacks",
+      "what_happened": "Microsoft CEO warns that AI is making it easier, faster to mount cyberattacks.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2027-01-01T19:43:02Z",
+      "first_seen_at": "2027-01-01T20:15:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO warns that AI is making it easier, faster to mount cyberattacks - Santa Clarita Valley Signal",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU3ZqNlFLV3Q2dlNFLThIZk9LQTFlam9LZEs4MGk5ck9MRFNJREJJdTJEcG9ha1Uyd0VnN3BtRkRIcXFRUjZTRThDZmRFYXpiSHk2aVFVWnBBNXlJZkRNTzRkUjlWQ013RlZpeS1OUmhIUUFOdkhKR21BcTl4aU5BbW80UFNYREU0M1JveDNYZGZQelZ5YU9RLXQ3WWh6OGdfVDlQTmdLRFdQZHc?oc=5",
+          "publisher": "Santa Clarita Valley Signal",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2027-01-01T19:43:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "da10a6d2a222",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+      "what_happened": "Quick Read Some AI cloud customers are beginning to explore alternatives to Nvidia GPUs, according to Axe Compute CEO Chris Miglino, who said the company started hearing requests for other chips in the second half of 2026.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2027-01-01T19:00:08Z",
+      "first_seen_at": "2027-01-01T20:15:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2027-01-01T19:00:08Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "c6730c2d0175",
       "ticker": "MSFT",
       "event_type": "Executive Change",
@@ -1874,7 +1940,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T15:35:03Z",
-      "first_seen_at": "2027-01-01T19:31:19Z",
+      "first_seen_at": "2027-01-01T20:15:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2138,7 +2204,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2027-01-01T19:31:19Z",
+      "first_seen_at": "2027-01-01T20:15:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2174,7 +2240,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2027-01-01T19:31:19Z",
+      "first_seen_at": "2027-01-01T20:15:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5081,7 +5147,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2027-01-01T19:31:19Z",
+      "first_seen_at": "2027-01-01T20:15:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5406,7 +5472,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2027-01-01T19:31:19Z",
+      "first_seen_at": "2027-01-01T20:15:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -6348,7 +6414,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2027-01-01T19:31:19Z",
+      "first_seen_at": "2027-01-01T20:15:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
