@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T14:27:08Z",
+  "generated_at": "2027-01-01T15:26:06Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T14:27:08Z"
+    "end": "2027-01-01T15:26:06Z"
   },
   "source_health": [
     {
@@ -16,27 +16,27 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 86,
+      "items_fetched": 89,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 331,
+      "items_fetched": 330,
       "errors": []
     },
     {
       "source": "finnhub",
       "status": "ok",
-      "items_fetched": 1239,
+      "items_fetched": 1243,
       "errors": []
     },
     {
       "source": "gemini",
-      "status": "partial",
-      "items_fetched": 4,
+      "status": "failed",
+      "items_fetched": 0,
       "errors": [
-        "http 429 after 4 retries: MSFT"
+        "http 429 after 4 retries: AVGO"
       ]
     }
   ],
@@ -1117,7 +1117,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T14:27:08Z",
+      "first_seen_at": "2027-01-01T15:26:06Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1158,12 +1158,10 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
-      "what_happened": "Palantir stock hit a record high following growth in its key Pentagon contract. William Blair estimates that annualized run-rate revenue from Palantir's Maven contract with the U.S. Defense Department will double to around $2 billion next year.",
-      "key_numbers": [
-        "around $2 billion"
-      ],
-      "why_it_matters": "The anticipated expansion of the Maven contract underscores accelerating revenue growth within Palantir's defense and government AI business.",
-      "summary_method": "gemini",
+      "what_happened": "William Blair estimates that annualized run-rate revenue from Palantir’s Maven contract with the U.S. Defense Department will double to around $2 billion next year",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-31T05:25:39Z",
       "first_seen_at": "2026-12-31T13:38:46Z",
       "is_new": false,
@@ -1408,12 +1406,12 @@
       "materiality": 50,
       "tier": "Medium",
       "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-      "what_happened": "Broadcom has reportedly agreed to lend up to $15.7 billion to cloud computing company Oracle to purchase Jalapeño chips developed by Broadcom with OpenAI. Oracle would then lease these chips to OpenAI.",
+      "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
       "key_numbers": [
-        "$15.7 billion"
+        "It has agreed to lend a customer up to $15.7 billion to buy its chips."
       ],
-      "why_it_matters": "The large vendor financing arrangement helps drive demand for Broadcom's AI chips, though it exposes the company to financial risk if the borrower fails to make payments.",
-      "summary_method": "gemini",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-30T13:57:00Z",
       "first_seen_at": "2026-12-30T16:25:44Z",
       "is_new": false,
@@ -1561,7 +1559,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T14:27:08Z",
+      "first_seen_at": "2027-01-01T15:26:06Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1864,7 +1862,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2027-01-01T14:27:08Z",
+      "first_seen_at": "2027-01-01T15:26:06Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1897,7 +1895,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T15:35:03Z",
-      "first_seen_at": "2027-01-01T14:27:08Z",
+      "first_seen_at": "2027-01-01T15:26:06Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2126,7 +2124,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2027-01-01T14:27:08Z",
+      "first_seen_at": "2027-01-01T15:26:06Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2157,15 +2155,12 @@
       "materiality": 40,
       "tier": "Low",
       "headline": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
-      "what_happened": "Microsoft and Kroger were named in a White House fact sheet accompanying President Trump's December 24 memorandum on white-collar offshoring.",
-      "key_numbers": [
-        "approximately 75%",
-        "55%"
-      ],
-      "why_it_matters": "Microsoft faces heightened government scrutiny regarding its white-collar offshoring practices.",
-      "summary_method": "gemini",
+      "what_happened": "Key TakeawaysMicrosoft (MSFT) and Kroger (KR) were named in a White House fact sheet accompanying President Trump’s December 24 memorandum on white-collar offshoring. Cognizant (CTSH) and Infosys (INFY) generated approximately 75% and 55% of their September-quarter revenue from North America, respectively",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2027-01-01T14:27:08Z",
+      "first_seen_at": "2027-01-01T15:26:06Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5218,7 +5213,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2027-01-01T14:27:08Z",
+      "first_seen_at": "2027-01-01T15:26:06Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5359,16 +5354,12 @@
       "materiality": 30,
       "tier": "Low",
       "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-      "what_happened": "Cisco research revealed that AI agents generate up to 450% more network traffic than humans on the same task. Additionally, Arista's CFO stated that agent-driven networks run at 70% to 80% utilization, up from 30% to 40%.",
-      "key_numbers": [
-        "Up to 450% more network traffic",
-        "70% to 80% utilization",
-        "30% to 40% utilization"
-      ],
-      "why_it_matters": "Substantially higher network traffic and utilization driven by AI agents may increase demand for networking infrastructure from Arista.",
-      "summary_method": "gemini",
+      "what_happened": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2027-01-01T14:27:08Z",
+      "first_seen_at": "2027-01-01T15:26:06Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
