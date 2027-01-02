@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T23:37:03Z",
+  "generated_at": "2027-01-02T00:12:18Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T23:37:03Z"
+    "end": "2027-01-02T00:12:18Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 78,
+      "items_fetched": 79,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 314,
+      "items_fetched": 312,
       "errors": []
     },
     {
@@ -1151,7 +1151,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T16:12:30Z",
-      "first_seen_at": "2027-01-01T23:37:03Z",
+      "first_seen_at": "2027-01-02T00:12:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1233,7 +1233,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T23:37:03Z",
+      "first_seen_at": "2027-01-02T00:12:18Z",
       "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
@@ -1672,51 +1672,6 @@
       ]
     },
     {
-      "id": "d0408c0fcf25",
-      "ticker": "IBM",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
-      "what_happened": "IBM (NYSE: IBM) today announced that the State of California has awarded a Quantum FAST (Funding for Accelerated Scale and Transformation) Challenge grant that will include IBM participation to fuel quantum innovation and workforce development across the state. The awards are part of new investments within the Quantum California initiative and build on IBM's commitment to foster an ecosystem of quantum research and…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T23:37:03Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ibm-collaborate-state-california-advance-001200034.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T00:12:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
-          "url": "https://finnhub.io/api/news?id=6967a278d5fd8789c3878cd20a9d16dd4f11e88371230e3c53dbc3f031851f1a",
-          "publisher": "Yahoo",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T00:12:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "8b149223af8f",
       "ticker": "CRWD",
       "event_type": "Executive Change",
@@ -1984,7 +1939,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T15:35:03Z",
-      "first_seen_at": "2027-01-01T23:37:03Z",
+      "first_seen_at": "2027-01-02T00:12:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2200,6 +2155,41 @@
       ]
     },
     {
+      "id": "d0408c0fcf25",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+      "what_happened": "IBM (NYSE: IBM) today announced that the State of California has awarded a Quantum FAST (Funding for Accelerated Scale and Transformation) Challenge grant that will include IBM participation to fuel quantum innovation and workforce development across the state. The awards are part of new investments within the Quantum California initiative and build on IBM's commitment to foster an ecosystem of quantum research and…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T00:12:00Z",
+      "first_seen_at": "2027-01-02T00:12:18Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+          "url": "https://finnhub.io/api/news?id=6967a278d5fd8789c3878cd20a9d16dd4f11e88371230e3c53dbc3f031851f1a",
+          "publisher": "Yahoo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T00:12:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "b913afb056e1",
       "ticker": "IONQ",
       "event_type": "M&A / Contract",
@@ -2293,7 +2283,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2027-01-01T23:37:03Z",
+      "first_seen_at": "2027-01-02T00:12:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2329,7 +2319,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2027-01-01T23:37:03Z",
+      "first_seen_at": "2027-01-02T00:12:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5236,7 +5226,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2027-01-01T23:37:03Z",
+      "first_seen_at": "2027-01-02T00:12:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -5517,7 +5507,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2027-01-01T23:37:03Z",
+      "first_seen_at": "2027-01-02T00:12:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -6503,7 +6493,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2027-01-01T23:37:03Z",
+      "first_seen_at": "2027-01-02T00:12:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
